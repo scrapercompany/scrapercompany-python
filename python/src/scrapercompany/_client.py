@@ -199,7 +199,7 @@ class ScraperCompany(SyncResources, _BaseClient):
         timeout: Seconds (or an ``httpx.Timeout``) per attempt. Default 120.
         max_retries: Extra attempts after a 429, 5xx or a connection failure. Default 2.
         default_headers: Headers sent with every request.
-        http_client: Your own ``httpx.Client`` (proxies, custom transport...). It is not closed by
+        http_client: Your own ``httpx.Client`` (custom transport, event hooks...). It is not closed by
             this client.
     """
 

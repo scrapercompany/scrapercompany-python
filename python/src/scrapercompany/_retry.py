@@ -18,7 +18,7 @@ MAX_RETRY_AFTER = 60.0
 
 
 def parse_retry_after(headers: Mapping[str, str]) -> Optional[float]:
-    """Seconds from a ``Retry-After`` header (the API does not send one today, but a proxy might)."""
+    """Seconds from a ``Retry-After`` header (the API does not send one today, but a gateway might)."""
     raw = headers.get("retry-after")
     if not raw:
         return None

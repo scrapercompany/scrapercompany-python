@@ -259,7 +259,7 @@ client = ScraperCompany(
     api_key="sk_...",  # default: $SCRAPERCOMPANY_API_KEY
     timeout=60,  # seconds per attempt, default 120 (or an httpx.Timeout)
     max_retries=4,  # default 2; 0 turns retries off
-    http_client=httpx.Client(proxy="http://localhost:8080"),  # bring your own httpx client
+    http_client=httpx.Client(headers={"User-Agent": "my-app/1.0"}),  # bring your own httpx client
 )
 client.with_options(max_retries=0, timeout=10).google_hotels.calendar(token=token)  # per-call overrides
 ```

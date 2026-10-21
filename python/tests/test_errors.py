@@ -83,10 +83,10 @@ def test_unlisted_statuses_still_raise_typed_errors() -> None:
 
 
 def test_non_json_success_body_is_an_error() -> None:
-    client = make_client(Recorder(httpx.Response(200, text="<html>proxy page</html>")), max_retries=0)
+    client = make_client(Recorder(httpx.Response(200, text="<html>gateway page</html>")), max_retries=0)
     with pytest.raises(sc.InvalidResponseError) as info:
         client.markets.list()
-    assert "proxy page" in info.value.body
+    assert "gateway page" in info.value.body
 
 
 def test_hierarchy() -> None:
