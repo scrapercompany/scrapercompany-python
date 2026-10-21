@@ -1,0 +1,37 @@
+{
+  "search_parameters": {
+    "engine": "google_autocomplete",
+    "q": "coffee",
+    "client": "chrome",
+    "gl": "us",
+    "hl": "en"
+  },
+  "suggestions": [
+    {
+      "value": "coffee near me",
+      "type": "QUERY",
+      "relevance": 1250
+    },
+    {
+      "value": "coffee shops near me",
+      "type": "QUERY",
+      "relevance": 950
+    },
+    {
+      "value": "coffee shop",
+      "type": "QUERY",
+      "relevance": 601
+    },
+    {
+      "value": "coffee table",
+      "type": "QUERY",
+      "relevance": 600
+    }
+  ],
+  "verbatim_relevance": 1300,
+  "total": 4,
+  "meta": {
+    "source": "google_autocomplete",
+    "elapsed_s": 0.21
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "search_parameters": {
+    "engine": "agoda_search",
+    "name": "Moxy Boston Downtown",
+    "city": "Boston",
+    "origin": "US",
+    "limit": 5
+  },
+  "search_status": "matched",
+  "recommended_match": {
+    "property_id": "8795952",
+    "name": "Moxy Boston Downtown",
+    "city": "Boston (MA)",
+    "country": "US",
+    "location": "Boston (MA), United States",
+    "rank": 0,
+    "score": 1.0,
+    "name_score": 1.0,
+    "identity_score": 1.0,
+    "match_score": 1.0,
+    "confidence": "high",
+    "city_score": 1.0
+  },
+  "warnings": [],
+  "matches": [
+    {
+      "property_id": "8795952",
+      "name": "Moxy Boston Downtown",
+      "city": "Boston (MA)",
+      "country": "US",
+      "location": "Boston (MA), United States",
+      "rank": 0,
+      "score": 1.0,
+      "name_score": 1.0,
+      "identity_score": 1.0,
+      "match_score": 1.0,
+      "confidence": "high",
+      "city_score": 1.0
+    }
+  ],
+  "meta": {
+    "source": "agoda",
+    "matches": 1,
+    "selection_method": "name_city_confidence",
+    "match_threshold": 0.8,
+    "match_margin": 0.12,
+    "elapsed_s": 0.221
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "search_parameters": {
+    "engine": "ota_compare",
+    "check_in_date": "2026-12-15",
+    "check_out_date": "2026-12-16",
+    "adults": 2,
+    "currency": "USD",
+    "booking_pagename": "moxy-boston-downtown",
+    "agoda_property_id": "8795952"
+  },
+  "comparison": {
+    "status": "comparable",
+    "comparable": true,
+    "identifiers": {
+      "booking": "moxy-boston-downtown",
+      "agoda": "8795952"
+    },
+    "lowest_price": 285.0,
+    "lowest_source": "booking",
+    "spread": 47.0,
+    "prices": {
+      "booking": 285.0,
+      "agoda": 332.0
+    },
+    "currencies": {
+      "booking": "USD",
+      "agoda": "USD"
+    },
+    "price_provenance": {},
+    "reason": "Sources price on different bases (booking_display_average, total_including_taxes_and_fees); the headline minimum mixes them. Compare within `by_price_basis`.",
+    "price_basis_consistent": false,
+    "by_price_basis": {
+      "booking_display_average": {
+        "sources": [
+          "booking"
+        ],
+        "currencies": [
+          "USD"
+        ],
+        "lowest_source": "booking",
+        "lowest_price_per_night": 285.0
+      },
+      "total_including_taxes_and_fees": {
+        "sources": [
+          "agoda"
+        ],
+        "currencies": [
+          "USD"
+        ],
+        "lowest_source": "agoda",
+        "lowest_price_per_night": 332.0
+      }
+    }
+  },
+  "sources": {
+    "booking": {
+      "status": "ok",
+      "price_per_night": 285.0,
+      "currency": "USD",
+      "availability": "available",
+      "is_soldout": false,
+      "price_basis": "booking_display_average"
+    },
+    "agoda": {
+      "status": "ok",
+      "price_per_night": 332.0,
+      "currency": "USD",
+      "availability": "available",
+      "is_soldout": false,
+      "price_basis": "total_including_taxes_and_fees"
+    },
+    "expedia": {
+      "status": "no_price",
+      "currency": "USD",
+      "availability": "min_stay",
+      "is_soldout": false,
+      "availability_reason": "This property requires you to stay at least 7 nights.",
+      "min_length_of_stay": 7
+    },
+    "hotels": {
+      "status": "error",
+      "error": "ExpediaBlocked: HTTP 429",
+      "availability": "blocked",
+      "is_soldout": false,
+      "availability_reason": "ExpediaBlocked: HTTP 429"
+    }
+  },
+  "availability": {
+    "booking": "available",
+    "agoda": "available",
+    "expedia": "min_stay",
+    "hotels": "blocked"
+  },
+  "meta": {
+    "requested": 4,
+    "ok": 2,
+    "elapsed_s": 15.89
+  }
+}

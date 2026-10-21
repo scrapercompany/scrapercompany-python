@@ -1,0 +1,61 @@
+{
+  "search_parameters": {
+    "engine": "hotels_search",
+    "name": "Moxy Boston Downtown",
+    "city": "Boston",
+    "market": "US",
+    "limit": 5
+  },
+  "search_status": "matched",
+  "recommended_match": {
+    "property_id": "38766175",
+    "name": "Moxy Boston Downtown",
+    "city": "Boston",
+    "address": "240 TREMONT STREET, Boston, MA",
+    "country": "USA",
+    "url": "https://www.hotels.com/ho38766175",
+    "rank": 0,
+    "score": 1.0,
+    "name_score": 1.0,
+    "identity_score": 1.0,
+    "match_score": 1.0,
+    "confidence": "high",
+    "city_score": 1.0,
+    "winner_reason": "EXACT_MATCH",
+    "coordinates": {
+      "latitude": 42.350952,
+      "longitude": -71.064804
+    }
+  },
+  "warnings": [],
+  "matches": [
+    {
+      "property_id": "38766175",
+      "name": "Moxy Boston Downtown",
+      "city": "Boston",
+      "address": "240 TREMONT STREET, Boston, MA",
+      "country": "USA",
+      "url": "https://www.hotels.com/ho38766175",
+      "rank": 0,
+      "score": 1.0,
+      "name_score": 1.0,
+      "identity_score": 1.0,
+      "match_score": 1.0,
+      "confidence": "high",
+      "city_score": 1.0,
+      "winner_reason": "EXACT_MATCH",
+      "coordinates": {
+        "latitude": 42.350952,
+        "longitude": -71.064804
+      }
+    }
+  ],
+  "meta": {
+    "source": "hotels",
+    "matches": 1,
+    "selection_method": "name_city_confidence",
+    "match_threshold": 0.8,
+    "match_margin": 0.12,
+    "elapsed_s": 0.184
+  }
+}

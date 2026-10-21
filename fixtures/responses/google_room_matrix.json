@@ -1,0 +1,70 @@
+{
+  "search_parameters": {
+    "engine": "google_hotels_rooms",
+    "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+    "check_in_date": "2026-12-15",
+    "check_out_date": "2026-12-16",
+    "adults": 2,
+    "currency": "USD",
+    "sources": [
+      "Official site",
+      "Booking.com",
+      "Hotels.com",
+      "Expedia"
+    ]
+  },
+  "property": {
+    "name": "Hilton Chicago",
+    "currency": "USD",
+    "currency_matches_request": true,
+    "requested_market": "US",
+    "egress_market": "US",
+    "egress_geo_locked_ok": true
+  },
+  "status": "ok",
+  "render": {
+    "renders": 1,
+    "carried_room_detail": true
+  },
+  "sources": [
+    {
+      "source": "Official site",
+      "rooms": 23,
+      "cheapest": 420.06,
+      "dearest": 527.98,
+      "currency": "USD",
+      "is_official": true
+    },
+    {
+      "source": "Hotels.com",
+      "rooms": 28,
+      "cheapest": 419.51,
+      "dearest": 1974.23,
+      "currency": "USD",
+      "is_official": false,
+      "duplicate_of": "Expedia"
+    }
+  ],
+  "rows": [
+    {
+      "signature": "1 king",
+      "cells": {
+        "Official site": {
+          "name": "1 KING BED",
+          "price": 420.06,
+          "total": 499.45
+        },
+        "Expedia": {
+          "name": "Room, 1 King Bed",
+          "price": 419.51,
+          "total": 498.79
+        }
+      }
+    }
+  ],
+  "totals": {
+    "sources_present": 4,
+    "sources_with_rooms": 3,
+    "distinct_signatures": 32
+  }
+}

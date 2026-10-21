@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "amazon_search",
+    "q": "bathrobe"
+  },
+  "products": [
+    {
+      "asin": "B084PBWBJR",
+      "title": "PAVILIA Premium Womens Plush Soft Robe, Fluffy Warm Fleece Sherpa Bathrobe",
+      "price": 42.52,
+      "price_text": "CAD 42.52",
+      "currency": "CAD",
+      "rating": 4.6,
+      "ratings_count": 13206,
+      "url": "https://www.amazon.com/dp/B084PBWBJR",
+      "image": "https://m.media-amazon.com/images/I/61VOJmplqeL._AC_UL320_.jpg",
+      "sponsored": false
+    },
+    {
+      "asin": "B07FZSP1BR",
+      "title": "Alexander Del Rossa Womens Robe, Long Fleece Bathrobe",
+      "price": 55.0,
+      "price_text": "CAD 55.00",
+      "currency": "CAD",
+      "rating": 4.7,
+      "ratings_count": 8941,
+      "url": "https://www.amazon.com/dp/B07FZSP1BR",
+      "sponsored": true
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "amazon_search",
+    "elapsed_s": 1.212
+  }
+}

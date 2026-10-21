@@ -1,0 +1,83 @@
+{
+  "_comment": "AUTO-GENERATED from spec/openapi.json by tools/generate.py. Do not edit by hand.",
+  "responses": {
+    "BadRequest": {
+      "description": "Bad request: the parameters are well-formed but unusable (for example an unknown market or a malformed token).",
+      "body": {
+        "detail": "end must be on or after start"
+      }
+    },
+    "Unauthorized": {
+      "description": "Missing or invalid API key.",
+      "body": {
+        "detail": "missing or invalid API key"
+      }
+    },
+    "NotFound": {
+      "description": "The property, stay, job or record was not found.",
+      "body": {
+        "detail": "job not found"
+      }
+    },
+    "Conflict": {
+      "description": "The Idempotency-Key was already used for a different request body.",
+      "body": {
+        "detail": "Idempotency-Key was already used for a different request"
+      }
+    },
+    "ValidationError": {
+      "description": "Request validation failed.",
+      "body": {
+        "detail": [
+          {
+            "loc": [
+              "body",
+              "token"
+            ],
+            "msg": "Field required",
+            "type": "missing"
+          }
+        ]
+      }
+    },
+    "UnprocessableRequest": {
+      "description": "Request validation failed. `detail` is a list of problems for schema errors, or a string for semantic checks performed by the endpoint.",
+      "body": {
+        "detail": [
+          {
+            "loc": [
+              "body",
+              "name"
+            ],
+            "msg": "Field required",
+            "type": "missing"
+          }
+        ]
+      }
+    },
+    "RateLimited": {
+      "description": "Too many requests: the key's requests-per-minute limit was exceeded, or (in `enforce` credits mode) the plan's concurrent-request limit. No rate-limit or Retry-After headers are sent; back off and retry.",
+      "body": {
+        "detail": "rate limit 60/min exceeded"
+      }
+    },
+    "InsufficientCredits": {
+      "description": "Not enough credits for this request: the account's credits mode is `enforce` (`mode` in `GET /v1/billing`) and the request costs more than the available credits. Nothing is run or charged.",
+      "body": {
+        "detail": "insufficient credits: this request costs 5, 0 available. Credits renew 2026-11-01."
+      }
+    },
+    "UpstreamError": {
+      "description": "The upstream source failed, blocked the request or returned an unusable answer. Safe to retry later; failed requests are not charged.",
+      "body": {
+        "detail": "RuntimeError"
+      }
+    },
+    "ServiceUnavailable": {
+      "description": "Temporarily unavailable: a dependency of this endpoint is down, or the upstream source changed its contract. Retry later.",
+      "body": {
+        "detail": "database unavailable: OperationalError"
+      }
+    }
+  }
+}

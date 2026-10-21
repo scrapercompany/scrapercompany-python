@@ -1,0 +1,41 @@
+{
+  "search_parameters": {
+    "engine": "google_maps_search",
+    "q": "Hilton Chicago",
+    "gl": "us",
+    "hl": "en"
+  },
+  "places": [
+    {
+      "place_token": "0x880e2c99242c7a2f:0x4de3d4bb09dba1",
+      "name": "Hilton Chicago",
+      "address": "720 S Michigan Ave, Chicago, IL 60605",
+      "gps_coordinates": {
+        "latitude": 41.872259199999995,
+        "longitude": -87.624696
+      },
+      "rating": 4.3,
+      "phone": "(312) 922-4400",
+      "website": "https://www.hilton.com/en/hotels/chichhh-hilton-chicago/",
+      "category": "Hotel"
+    },
+    {
+      "place_token": "0x880e2c99242c7a2f:0x31660dda0c86665",
+      "name": "The Chicago Hotel Collection Wrigleyville",
+      "address": "844 W Addison St, Chicago, IL 60613",
+      "gps_coordinates": {
+        "latitude": 41.945531,
+        "longitude": -87.654866
+      },
+      "rating": 4.1,
+      "phone": "(773) 525-4700",
+      "website": "https://www.chicago-hotel-collection.com/",
+      "category": "Hotel"
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "google_maps",
+    "elapsed_s": 0.712
+  }
+}

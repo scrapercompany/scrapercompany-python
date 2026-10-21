@@ -1,0 +1,37 @@
+{
+  "search_parameters": {
+    "engine": "walmart_search",
+    "q": "bathrobe"
+  },
+  "products": [
+    {
+      "item_id": "5255687930",
+      "name": "Black Womens Robe, Fleece Plush Soft Fluffy Bathrobe, S/M",
+      "brand": "Pavilia",
+      "price": 19.99,
+      "currency": "USD",
+      "rating": 4.4,
+      "ratings_count": 2484,
+      "url": "https://www.walmart.com/ip/PAVILIA-Black-Women-Robe-5255687930",
+      "image": "https://i5.walmartimages.com/seo/PAVILIA-Black-Women-Robe_482875EB",
+      "sponsored": false
+    },
+    {
+      "item_id": "17299362344",
+      "name": "Mainstays Fleece Bathrobe, Unisex, Adult",
+      "brand": "Mainstays",
+      "price": 16.98,
+      "currency": "USD",
+      "rating": 4.5,
+      "ratings_count": 1290,
+      "url": "https://www.walmart.com/ip/Mainstays-Fleece-Bathrobe-17299362344",
+      "sponsored": true
+    }
+  ],
+  "aggregated_count": 387,
+  "total": 2,
+  "meta": {
+    "source": "walmart_search",
+    "elapsed_s": 1.344
+  }
+}

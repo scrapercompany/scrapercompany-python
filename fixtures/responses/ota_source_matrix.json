@@ -1,0 +1,118 @@
+{
+  "sources": {
+    "booking": {
+      "engine": "booking_calendar",
+      "primary_operation": "calendar",
+      "identifier": "pagename (URL slug) + country",
+      "granularity": "daily lowest rate",
+      "multi_date": true,
+      "max_dates_per_call": 61,
+      "per_room": false,
+      "currency_selectable": true,
+      "needs_browser_token": true,
+      "operations": {
+        "search": {
+          "supported": true,
+          "needs_browser_token": true,
+          "available": true
+        },
+        "rates": {
+          "supported": true,
+          "needs_browser_token": true,
+          "available": true
+        },
+        "rooms": {
+          "supported": true,
+          "needs_browser_token": true,
+          "available": true
+        },
+        "calendar": {
+          "supported": true,
+          "needs_browser_token": true,
+          "available": true
+        }
+      },
+      "notes": "Cheapest horizon sweep. A year costs 6 calls / ~33 KB.",
+      "available": true
+    },
+    "hotels": {
+      "engine": "hotels_property",
+      "primary_operation": "rates",
+      "identifier": "numeric property id",
+      "granularity": "headline price for one stay window",
+      "multi_date": false,
+      "max_dates_per_call": 1,
+      "per_room": false,
+      "currency_selectable": true,
+      "currency_mechanism": "point-of-sale",
+      "markets": [
+        "AU"
+      ],
+      "needs_browser_token": true,
+      "operations": {
+        "search": {
+          "supported": true,
+          "needs_browser_token": false,
+          "available": true
+        },
+        "rates": {
+          "supported": true,
+          "needs_browser_token": true,
+          "available": true
+        },
+        "rooms": {
+          "supported": true,
+          "needs_browser_token": true,
+          "available": true
+        },
+        "calendar": {
+          "supported": false,
+          "needs_browser_token": false,
+          "available": false,
+          "unavailable_reason": "not supported"
+        }
+      },
+      "notes": "No calendar exists; one call per date. Prices are NOT comparable across markets …",
+      "available": true
+    },
+    "agoda": {
+      "engine": "agoda_property",
+      "primary_operation": "rates",
+      "identifier": "numeric property id",
+      "granularity": "every room type and rate plan",
+      "multi_date": false,
+      "max_dates_per_call": 1,
+      "per_room": true,
+      "currency_selectable": true,
+      "currencies": [
+        "AED"
+      ],
+      "needs_browser_token": false,
+      "operations": {
+        "search": {
+          "supported": true,
+          "needs_browser_token": false,
+          "available": true
+        },
+        "rates": {
+          "supported": true,
+          "needs_browser_token": false,
+          "available": true
+        },
+        "rooms": {
+          "supported": true,
+          "needs_browser_token": false,
+          "available": true
+        },
+        "calendar": {
+          "supported": false,
+          "needs_browser_token": false,
+          "available": false,
+          "unavailable_reason": "not supported"
+        }
+      },
+      "notes": "No anti-bot gate. Richest per-date answer, and its currencies are genuine FX con…",
+      "available": true
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "property": {
+    "property_id": "122942416",
+    "calendar_start": "2027-01-20",
+    "calendar_end": "2028-01-19",
+    "available_by_default": false,
+    "default_min_stay": 1,
+    "default_max_stay": 999,
+    "stay_increment_days": 1
+  },
+  "summary": {
+    "days": 365,
+    "available_days": 357,
+    "unavailable_days": 8,
+    "checkin_days": 353,
+    "checkout_days": 365
+  },
+  "calendar": [
+    {
+      "date": "2027-01-20",
+      "available": true,
+      "checkin_allowed": false,
+      "checkout_allowed": true,
+      "checkin_rule": "min_prior_notification",
+      "checkout_rule": "valid",
+      "min_stay": 2,
+      "max_stay": 357
+    },
+    {
+      "date": "2027-01-21",
+      "available": true,
+      "checkin_allowed": true,
+      "checkout_allowed": true,
+      "checkin_rule": "valid",
+      "checkout_rule": "valid",
+      "min_stay": 2,
+      "max_stay": 356
+    },
+    {
+      "date": "2028-01-15",
+      "available": false,
+      "checkin_allowed": false,
+      "checkout_allowed": true,
+      "checkin_rule": "not_available",
+      "checkout_rule": "valid",
+      "min_stay": 1,
+      "max_stay": 0
+    }
+  ],
+  "search_parameters": {
+    "engine": "vrbo_calendar",
+    "property_id": "122942416",
+    "start_date": "2027-01-20",
+    "end_date": "2028-01-19",
+    "months": 12,
+    "include_prices": false,
+    "market": "US"
+  },
+  "meta": {
+    "source": "vrbo",
+    "market": "US",
+    "priced": false,
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z",
+    "upstream_elapsed_s": 0.62,
+    "cached": false,
+    "listing_resolved": false,
+    "elapsed_s": 0.66
+  }
+}

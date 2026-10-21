@@ -1,0 +1,45 @@
+{
+  "search_parameters": {
+    "engine": "google_jobs",
+    "q": "hotel jobs chicago"
+  },
+  "jobs_results": [
+    {
+      "title": "Housekeeping Supervisor - Part Time",
+      "company": "Sonesta International Hotels",
+      "location": "Chicago, IL, United States",
+      "via": "LinkedIn",
+      "posted": "1 day ago",
+      "employment_type": "Part-time",
+      "apply_options": [
+        {
+          "source": "LinkedIn",
+          "link": "https://www.google.com/goto?url=CAES9wEB6zswFTBT"
+        },
+        {
+          "source": "Indeed",
+          "link": "https://www.google.com/goto?url=CAESugEB6zswFdeT"
+        }
+      ]
+    },
+    {
+      "title": "Assistant Room Operations Manager- Housekeeping",
+      "company": "Marriott",
+      "location": "Chicago, IL, United States",
+      "via": "Marriott Careers",
+      "posted": "6 days ago",
+      "employment_type": "Full-time",
+      "apply_options": [
+        {
+          "source": "Marriott Careers",
+          "link": "https://www.google.com/goto?url=CAESugEB6zswFxyz"
+        }
+      ]
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "google_jobs",
+    "elapsed_s": 9.8
+  }
+}

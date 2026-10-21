@@ -1,0 +1,245 @@
+{
+  "departure_airport": "YUL",
+  "arrival_airport": "CDG",
+  "departure_date": "2027-02-04",
+  "currency": "USD",
+  "adults": 1,
+  "itineraries": [
+    {
+      "legs": [
+        {
+          "segments": [
+            {
+              "departure_airport": "YUL",
+              "arrival_airport": "CDG",
+              "departure_time": "2026-11-04T18:10:00",
+              "arrival_time": "2026-11-05T07:20:00",
+              "airline": "Air Canada",
+              "airline_code": "AC",
+              "flight_number": "AC 874",
+              "duration_minutes": 430,
+              "aircraft": "Airbus A330",
+              "cabin_class": "economy",
+              "departure_airport_name": "Montréal-Pierre Elliott Trudeau International Airport",
+              "arrival_airport_name": "Aéroport de Paris-Charles de Gaulle",
+              "ticket_also_sold_by": [
+                "LH 6809",
+                "SN 9636"
+              ],
+              "legroom": "31 in",
+              "legroom_category": "average",
+              "overnight": true,
+              "red_eye": false,
+              "often_delayed_by_over_30_min": false,
+              "carbon_emissions_kg": 325,
+              "extensions": [
+                "Average legroom (31 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 325 kg"
+              ],
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png"
+            }
+          ],
+          "departure_airport": "YUL",
+          "arrival_airport": "CDG",
+          "duration_minutes": 430,
+          "stops": 0,
+          "layover_airports": [],
+          "is_direct": true,
+          "layovers": [],
+          "airlines": [
+            "Air Canada"
+          ],
+          "departure_time": "2026-11-04T18:10:00",
+          "arrival_time": "2026-11-05T07:20:00"
+        }
+      ],
+      "price": 527.0,
+      "currency": "USD",
+      "display_price": "$527",
+      "carbon_emissions_kg": 325,
+      "carbon_emissions_comparison": "19% lower than typical",
+      "trip_type": "round_trip",
+      "total_stops": 0,
+      "is_direct": true,
+      "departure_token": "gf1.eNqFUMkKwjAU_Jd3TiGpVqU3TVuhBO1iIhpyEhe09NJWBfHfTRexxS2BlxneMvNygzPYBMEObJkWSYKqQOpHKo0kQbi8Cr3yn4IsD6w4A12rVMmBOtOGVSW4VQ4mNgcGwQax4Dmg7u5k6hF1x5hqPhr2Qf3w0quU29JdW9-NmCb8WbEReFMnCkFWfWMONtBj5C1db8bdq8dEFMRYzBm3AkHJhAnfC_klj0XkL04iDoW_1kttdBuPHY0OiYbbVKN9iYoM7g_hQ347",
+      "google_flights_url": "https://www.google.com/travel/flights/search?tfs=CBwQAho_EgoyMDI2LTExLTA0Ih8KA1lVTBIKMjAyNi0xMS0wNBoDQ0RHKgJBQzIDODc0agc...",
+      "group": "best",
+      "price_exact": 526.19,
+      "carbon_emissions": {
+        "this_flight": 325000,
+        "typical_for_this_route": 399000,
+        "difference_percent": -19
+      },
+      "total_duration_minutes": 430,
+      "carry_on_bags_included": 1,
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png"
+    },
+    {
+      "legs": [
+        {
+          "segments": [
+            {
+              "departure_airport": "YUL",
+              "arrival_airport": "YYZ",
+              "departure_time": "2026-11-04T10:10:00",
+              "arrival_time": "2026-11-04T11:45:00",
+              "airline": "Air Canada",
+              "airline_code": "AC",
+              "flight_number": "AC 407",
+              "duration_minutes": 95,
+              "aircraft": "Airbus A321",
+              "cabin_class": "economy",
+              "departure_airport_name": "Montréal-Pierre Elliott Trudeau International Airport",
+              "arrival_airport_name": "Toronto Pearson International Airport",
+              "ticket_also_sold_by": [],
+              "legroom": "31 in",
+              "legroom_category": "average",
+              "overnight": false,
+              "red_eye": false,
+              "often_delayed_by_over_30_min": false,
+              "carbon_emissions_kg": 71,
+              "extensions": [
+                "Average legroom (31 in)",
+                "Free Wi-Fi",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 71 kg"
+              ],
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png"
+            },
+            {
+              "departure_airport": "YYZ",
+              "arrival_airport": "CDG",
+              "departure_time": "2026-11-04T21:10:00",
+              "arrival_time": "2026-11-05T10:20:00",
+              "airline": "Air Canada",
+              "airline_code": "AC",
+              "flight_number": "AC 872",
+              "duration_minutes": 430,
+              "aircraft": "Boeing 777",
+              "cabin_class": "economy",
+              "departure_airport_name": "Toronto Pearson International Airport",
+              "arrival_airport_name": "Aéroport de Paris-Charles de Gaulle",
+              "ticket_also_sold_by": [],
+              "legroom": "31 in",
+              "legroom_category": "average",
+              "overnight": true,
+              "red_eye": true,
+              "often_delayed_by_over_30_min": true,
+              "carbon_emissions_kg": 394,
+              "extensions": [
+                "Average legroom (31 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 394 kg"
+              ],
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png"
+            }
+          ],
+          "departure_airport": "YUL",
+          "arrival_airport": "CDG",
+          "duration_minutes": 1090,
+          "stops": 1,
+          "layover_airports": [
+            "YYZ"
+          ],
+          "is_direct": false,
+          "layovers": [
+            {
+              "duration_minutes": 565,
+              "airport": "YYZ",
+              "airport_name": "Toronto Pearson International Airport",
+              "city": "Toronto",
+              "departure_airport": "YYZ",
+              "change_of_airport": false,
+              "overnight": false
+            }
+          ],
+          "airlines": [
+            "Air Canada"
+          ],
+          "departure_time": "2026-11-04T10:10:00",
+          "arrival_time": "2026-11-05T10:20:00"
+        }
+      ],
+      "price": 535.0,
+      "currency": "USD",
+      "display_price": "$535",
+      "carbon_emissions_kg": 464,
+      "carbon_emissions_comparison": "16% higher than typical",
+      "trip_type": "round_trip",
+      "total_stops": 1,
+      "is_direct": false,
+      "departure_token": "gf1.eNqFUMkKwjAU_Jd3TiGpVqU3TVuhBO1iIhpyEhe09NJWBfHfTRexxS2BlxneMvNygzPYBMEObJkWSYKqQOpHKo0kQbi8Cr3yn4IsD6w4A12rVMmBOtOGVSW4VQ4mNgcGwQax4Dmg7u5k6hF1x5hqPhr2Qf3w0quU29JdW9-NmCb8WbEReFMnCkFWfWMONtBj5C1db8bdq8dEFMRYzBm3AkHJhAnfC_klj0XkL04iDoW_1kttdBuPHY0OiYbbVKN9iYoM7g_hQ347",
+      "google_flights_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhpgEgoyMDI2LTExLTA0Ih8KA1lVTBIKMjAyNi0xMS0wNBoDWVlaKgJBQzIDNDA3Ih8...",
+      "group": "other",
+      "price_exact": 534.12,
+      "carbon_emissions": {
+        "this_flight": 464000,
+        "typical_for_this_route": 399000,
+        "difference_percent": 16
+      },
+      "total_duration_minutes": 1090,
+      "carry_on_bags_included": 1,
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png"
+    }
+  ],
+  "elapsed_s": 0.942,
+  "cheapest_price": 527.0,
+  "trip_type": "round_trip",
+  "leg_index": 0,
+  "legs_total": 2,
+  "itinerary_count": 69,
+  "best_count": 3,
+  "price_insights": {
+    "lowest_price": 527,
+    "price_level": "typical",
+    "typical_price_range": [
+      475,
+      530
+    ],
+    "price_history": [
+      [
+        1790568000,
+        528
+      ],
+      [
+        1790654400,
+        528
+      ],
+      [
+        1790740800,
+        527
+      ]
+    ]
+  },
+  "airlines_available": [
+    {
+      "code": "ONEWORLD",
+      "name": "Oneworld",
+      "type": "alliance"
+    },
+    {
+      "code": "SKYTEAM",
+      "name": "SkyTeam",
+      "type": "alliance"
+    },
+    {
+      "code": "STAR_ALLIANCE",
+      "name": "Star Alliance",
+      "type": "alliance"
+    },
+    {
+      "code": "A3",
+      "name": "Aegean",
+      "type": "airline"
+    }
+  ],
+  "google_flights_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTA0agcIARIDWVVMcgcIARIDQ0RHGh4SCjIwMjYtMTEtMTFqBwgBEgNDREdyBwgBEgNZVUxAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD",
+  "source": "rpc",
+  "return_date": "2027-02-11"
+}

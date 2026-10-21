@@ -1,0 +1,92 @@
+{
+  "search_parameters": {
+    "engine": "google_hotels_property",
+    "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+    "check_in_date": "2026-12-15",
+    "check_out_date": "2026-12-16",
+    "adults": 2,
+    "currency": "USD",
+    "gl": "us",
+    "nights": 1
+  },
+  "property": {
+    "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+    "name": "Hilton Chicago",
+    "hotel_class": "4-star hotel",
+    "hotel_class_stars": 4,
+    "rating": 4.3,
+    "reviews": 10695,
+    "deal": "25% less than usual",
+    "deal_description": "Great Deal",
+    "has_deal": true,
+    "price_insights": {
+      "lowest_price": "$304",
+      "price_level": "typical",
+      "price_level_code": 2,
+      "typical_price_range": {
+        "low_price": "$304",
+        "high_price": "$521"
+      }
+    },
+    "all_offers": [
+      {
+        "source": "Hilton Chicago",
+        "is_official": true,
+        "num_guests": 2,
+        "room_id": "rate-plan-42",
+        "price_per_night": {
+          "price": "$2,907",
+          "extracted_price": 2907.11,
+          "extracted_price_before_taxes": 2445.0,
+          "currency": "USD"
+        },
+        "total_price": {
+          "price": "$2,907",
+          "extracted_price": 2907.11,
+          "extracted_price_before_taxes": 2445.0,
+          "currency": "USD"
+        },
+        "tax_basis": "deeplink",
+        "is_outlier": false
+      }
+    ],
+    "featured_offers": [
+      {
+        "source": "Hilton Chicago",
+        "is_official": true,
+        "num_guests": 2,
+        "room_id": "rate-plan-42",
+        "price_per_night": {
+          "price": "$2,907",
+          "extracted_price": 2907.11,
+          "extracted_price_before_taxes": 2445.0,
+          "currency": "USD"
+        },
+        "total_price": {
+          "price": "$2,907",
+          "extracted_price": 2907.11,
+          "extracted_price_before_taxes": 2445.0,
+          "currency": "USD"
+        },
+        "tax_basis": "deeplink",
+        "is_outlier": false
+      }
+    ],
+    "price_per_night": {
+      "price": "$2,208",
+      "extracted_price": 2207.96
+    },
+    "currency_verified": true,
+    "tax_profile": {
+      "rate": 0.208,
+      "confidence": "low"
+    }
+  },
+  "meta": {
+    "elapsed_s": 1.548,
+    "offers": 15,
+    "priced": 15,
+    "property_fetch": "miss",
+    "tax_profile_cache": "hit"
+  }
+}

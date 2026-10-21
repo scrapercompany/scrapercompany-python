@@ -1,0 +1,72 @@
+{
+  "search_parameters": {
+    "engine": "youtube_video",
+    "video_id": "8jPQjjsBbIc",
+    "hl": "en",
+    "gl": "US"
+  },
+  "video": {
+    "video_id": "8jPQjjsBbIc",
+    "title": "How to stay calm when you know you'll be stressed | Daniel Levitin | TED",
+    "link": "https://www.youtube.com/watch?v=8jPQjjsBbIc",
+    "description": "Visit http://TED.com to get our entire library of TED Talks, transcripts, translations, personalized talk recommendations and more.",
+    "channel": {
+      "name": "TED",
+      "id": "UCAuUUnT6oDeKwE6v1NGQxug",
+      "handle": "@TED",
+      "link": "https://www.youtube.com/@TED",
+      "verified": true,
+      "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s176-c-k-c0x00ffffff-no-rj",
+      "subscribers_text": "27.9M subscribers"
+    },
+    "views": 20045814,
+    "views_text": "20,045,814 views",
+    "likes": 268948,
+    "likes_text": "268K",
+    "published_date": "2015-11-23T08:58:55-08:00",
+    "upload_date": "2015-11-23T08:58:55-08:00",
+    "date_text": "Nov 23, 2015",
+    "relative_date_text": "10 years ago",
+    "length_seconds": 740,
+    "category": "Science & Technology",
+    "keywords": [
+      "TED Talk",
+      "TED Talks",
+      "TED Talks (video) (Broadcast Content)",
+      "Daniel Levitin (Author)",
+      "Neuroscience (Field Of Study)",
+      "stress"
+    ],
+    "hashtags": [],
+    "is_live": false,
+    "is_live_content": false,
+    "is_family_safe": true,
+    "is_unlisted": false,
+    "is_private": false,
+    "age_restricted": false,
+    "thumbnails": [
+      {
+        "url": "https://i.ytimg.com/vi_webp/8jPQjjsBbIc/maxresdefault.webp",
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "chapters": [
+      {
+        "title": "The personal crisis",
+        "start_s": 0.0,
+        "source": "AUTO_CHAPTERS"
+      },
+      {
+        "title": "Brain function under stress",
+        "start_s": 96.08,
+        "source": "AUTO_CHAPTERS"
+      }
+    ],
+    "comment_count_text": "4K"
+  },
+  "meta": {
+    "source": "youtube",
+    "elapsed_s": 0.81
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "q": "paris",
+  "locations": [
+    {
+      "type": "city",
+      "name": "Paris, France",
+      "id": "/m/05qtj",
+      "city": "Paris",
+      "description": "Capital of France",
+      "airports": [
+        {
+          "iata": "CDG",
+          "name": "Aéroport de Paris-Charles de Gaulle",
+          "city": "Paris",
+          "type": "airport",
+          "distance": "14 mi"
+        },
+        {
+          "iata": "ORY",
+          "name": "Paris Orly Airport",
+          "city": "Paris",
+          "type": "airport",
+          "distance": "9 mi"
+        },
+        {
+          "iata": "BVA",
+          "name": "Paris Beauvais Airport",
+          "city": "Paris",
+          "type": "airport",
+          "distance": "42 mi"
+        },
+        {
+          "iata": "XHP",
+          "name": "Gare de l'Est",
+          "city": "Paris",
+          "type": "train_station",
+          "distance": "1 mi"
+        },
+        {
+          "iata": "XPG",
+          "name": "Gare du Nord",
+          "city": "Paris",
+          "type": "train_station",
+          "distance": "1 mi"
+        }
+      ]
+    },
+    {
+      "type": "airport",
+      "name": "Paris Airport-Le Bourget",
+      "iata": "LBG",
+      "id": "/m/02vwgn",
+      "city": "Paris",
+      "description": "Airport in France",
+      "airports": []
+    }
+  ],
+  "count": 5,
+  "elapsed_s": 0.146,
+  "cached": false
+}

@@ -1,0 +1,32 @@
+{
+  "search_parameters": {
+    "engine": "trustpilot_reviews",
+    "domain": "www.spotify.com",
+    "page": 1
+  },
+  "business": {
+    "name": "Spotify",
+    "domain": "www.spotify.com",
+    "trust_score": 1.5,
+    "stars": 1.5,
+    "total_reviews": 5875,
+    "website": "https://www.spotify.com"
+  },
+  "reviews": [
+    {
+      "source": "trustpilot",
+      "review_id": "6ace4979",
+      "rating": 1.0,
+      "title": "Example title",
+      "text": "Example review body.",
+      "date": "2026-10-13",
+      "author": "Example Author",
+      "helpful_votes": 0
+    }
+  ],
+  "total": 5875,
+  "meta": {
+    "source": "trustpilot",
+    "elapsed_s": 9.8
+  }
+}

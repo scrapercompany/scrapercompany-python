@@ -1,0 +1,31 @@
+{
+  "mode": "shadow",
+  "plan": {
+    "code": "starter",
+    "name": "Starter",
+    "monthly_credits": 40000,
+    "price_usd": 49,
+    "concurrency": 10
+  },
+  "credits": {
+    "balance": 45710,
+    "reserved": 20,
+    "available": 45690,
+    "topup": 7500,
+    "allowance_left": 38210,
+    "credits_used": 1790,
+    "credits_refunded": 0,
+    "billable_requests": 312,
+    "credits_adjusted": 0
+  },
+  "period": {
+    "start": "2026-10-01T00:00:00+00:00",
+    "end": "2026-11-01T00:00:00+00:00"
+  },
+  "subscription": {
+    "status": "active",
+    "stripe_managed": true,
+    "cancel_at_period_end": true,
+    "cancels_at": "2026-11-01T00:00:00+00:00"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "search_parameters": {
+    "engine": "google_videos",
+    "q": "how to make cold brew",
+    "page": 1,
+    "gl": "us",
+    "hl": "en"
+  },
+  "videos": [
+    {
+      "position": 1,
+      "title": "Everything I Learned About Cold Brew Coffee",
+      "link": "https://www.youtube.com/watch?v=AB0QLjroFss",
+      "displayed_link": "www.youtube.com › watch",
+      "snippet": "75g coffee, ground to a fine mokapot or AeroPress setting, or around a 250 micron burr gap. · 1L water suitable for filter coffee, room ...",
+      "length": "26:50",
+      "source": "YouTube",
+      "channel": "James Hoffmann",
+      "date": "Oct 1, 2025",
+      "thumbnail": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPD",
+      "video_id": "AB0QLjroFss",
+      "key_moments": [
+        {
+          "time": "03:02",
+          "seconds": 182,
+          "title": "Why does cold brew waste coffee?",
+          "link": "https://www.google.com/goto?url=CAESbAHrOzAVbC6RLkF4"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "COLD BREW (concentrate) // one of the most “just let it do its ...",
+      "link": "https://www.google.com/goto?url=CAESbAHrOzAVUV1PV-EAZGyB",
+      "displayed_link": "www.instagram.com › reel",
+      "snippet": "Save this cold brew method. Combine 1 cup of coarse coffee with 4 cups of cold water. Steep for 12-18 hours ...",
+      "length": "1:45",
+      "source": "Instagram",
+      "channel": "Morgan Eckroth",
+      "date": "Mar 11, 2026",
+      "thumbnail": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPD"
+    }
+  ],
+  "related_searches": [
+    {
+      "query": "how to make cold brew coffee - youtube",
+      "link": "https://www.google.com/search?udm=7&q=How+to+make+cold+brew+coffee+-+youtube"
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "google_videos",
+    "elapsed_s": 5.1,
+    "rendered": true
+  }
+}

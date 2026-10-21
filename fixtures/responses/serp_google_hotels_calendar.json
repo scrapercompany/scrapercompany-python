@@ -1,0 +1,65 @@
+{
+  "search_parameters": {
+    "engine": "google_hotels_calendar",
+    "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+    "days": 5,
+    "adults": 2,
+    "currency": "USD",
+    "gl": "us",
+    "los": 1
+  },
+  "calendar": [
+    {
+      "date": "2026-11-04",
+      "price": {
+        "price": "$327",
+        "extracted_price": 327.11
+      },
+      "extracted_price_before_taxes": 352.11,
+      "extracted_price_base": 327.11,
+      "extracted_price_total": 418.65,
+      "tax": 66.54,
+      "fees": 25,
+      "currency": "USD",
+      "rates_include_tax": false,
+      "provenance": {
+        "schema_version": 1,
+        "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+        "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+        "observed_at": "2026-08-07T01:23:45.678Z",
+        "source": "google_hotels_calendar",
+        "source_kind": "calendar",
+        "source_property_id": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "requested_market": "US",
+        "requested_currency": "USD",
+        "returned_currency": "USD",
+        "price_basis": "room_base_before_taxes_and_fees",
+        "derivation": "normalized_upstream"
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "price": {
+        "price": "$324",
+        "extracted_price": 324.37
+      },
+      "extracted_price_before_taxes": 349.37,
+      "extracted_price_base": 324.37,
+      "extracted_price_total": 415.4,
+      "tax": 66.03,
+      "fees": 25,
+      "currency": "USD",
+      "rates_include_tax": false
+    }
+  ],
+  "unavailable_dates": [],
+  "tax_profile": {
+    "rate": 0.2051,
+    "confidence": "high"
+  },
+  "meta": {
+    "coverage": 1.0,
+    "elapsed_s": 0.171,
+    "retries": 0
+  }
+}

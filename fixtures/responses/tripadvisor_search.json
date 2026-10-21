@@ -1,0 +1,60 @@
+{
+  "search_parameters": {
+    "engine": "tripadvisor_search",
+    "name": "Moxy Boston Downtown",
+    "city": "Boston",
+    "limit": 5
+  },
+  "search_status": "matched",
+  "recommended_match": {
+    "location_id": "17768161",
+    "geo_id": "60745",
+    "type": "hotel",
+    "name": "Moxy Boston Downtown",
+    "city": "Boston, Massachusetts",
+    "address": "240 Tremont Street",
+    "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d17768161-Reviews-Moxy_Boston_Downtown-Boston_Massachusetts.html",
+    "rank": 0,
+    "score": 1.0,
+    "name_score": 1.0,
+    "identity_score": 1.0,
+    "match_score": 1.0,
+    "confidence": "high",
+    "city_score": 1.0,
+    "coordinates": {
+      "latitude": 42.350933,
+      "longitude": -71.064842
+    }
+  },
+  "warnings": [],
+  "matches": [
+    {
+      "location_id": "17768161",
+      "geo_id": "60745",
+      "type": "hotel",
+      "name": "Moxy Boston Downtown",
+      "city": "Boston, Massachusetts",
+      "address": "240 Tremont Street",
+      "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d17768161-Reviews-Moxy_Boston_Downtown-Boston_Massachusetts.html",
+      "rank": 0,
+      "score": 1.0,
+      "name_score": 1.0,
+      "identity_score": 1.0,
+      "match_score": 1.0,
+      "confidence": "high",
+      "city_score": 1.0,
+      "coordinates": {
+        "latitude": 42.350933,
+        "longitude": -71.064842
+      }
+    }
+  ],
+  "meta": {
+    "source": "tripadvisor",
+    "matches": 1,
+    "selection_method": "name_city_confidence",
+    "match_threshold": 0.8,
+    "match_margin": 0.12,
+    "elapsed_s": 0.289
+  }
+}

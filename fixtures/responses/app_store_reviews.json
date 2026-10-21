@@ -1,0 +1,40 @@
+{
+  "search_parameters": {
+    "engine": "app_store_reviews",
+    "app_id": "1010865877",
+    "country": "us",
+    "sort": "most_recent",
+    "offset": 0
+  },
+  "reviews": [
+    {
+      "review_id": "14626730862",
+      "title": "Year later update",
+      "text": "Same satisfaction as last post.…",
+      "rating": 5,
+      "author": "Reviewer A",
+      "date": "2026-10-04T13:25:50Z",
+      "edited": true,
+      "developer_response": {
+        "id": "61336294",
+        "text": "Thanks for posting this encouragement!…",
+        "date": "2026-04-17T04:16:19Z"
+      }
+    },
+    {
+      "review_id": "14628768234",
+      "title": "Super Capable Budgeting App",
+      "text": "This is the best subscription I have.…",
+      "rating": 5,
+      "author": "Reviewer B",
+      "date": "2026-10-05T00:42:40Z",
+      "edited": false
+    }
+  ],
+  "total": 2,
+  "next_offset": 20,
+  "meta": {
+    "source": "app_store",
+    "elapsed_s": 0.069
+  }
+}

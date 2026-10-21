@@ -1,0 +1,236 @@
+{
+  "currency": "USD",
+  "trip_type": "round_trip",
+  "legs": [
+    {
+      "segments": [
+        {
+          "departure_airport": "YUL",
+          "arrival_airport": "CDG",
+          "departure_time": "2026-11-04T18:10:00",
+          "arrival_time": "2026-11-05T07:20:00",
+          "airline": "Air Canada",
+          "airline_code": "AC",
+          "flight_number": "AC 874",
+          "duration_minutes": 430,
+          "aircraft": "Airbus A330",
+          "cabin_class": "economy",
+          "departure_airport_name": "Montréal-Pierre Elliott Trudeau International Airport",
+          "arrival_airport_name": "Aéroport de Paris-Charles de Gaulle",
+          "ticket_also_sold_by": [
+            "LH 6809",
+            "SN 9636"
+          ],
+          "legroom": "31 in",
+          "legroom_category": "average",
+          "overnight": true,
+          "red_eye": false,
+          "often_delayed_by_over_30_min": false,
+          "carbon_emissions_kg": 325,
+          "extensions": [
+            "Average legroom (31 in)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 325 kg"
+          ],
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png"
+        }
+      ],
+      "departure_airport": "YUL",
+      "arrival_airport": "CDG",
+      "duration_minutes": 430,
+      "stops": 0,
+      "layover_airports": [],
+      "is_direct": true,
+      "layovers": [],
+      "airlines": [
+        "Air Canada"
+      ],
+      "departure_time": "2026-11-04T18:10:00",
+      "arrival_time": "2026-11-05T07:20:00"
+    },
+    {
+      "segments": [
+        {
+          "departure_airport": "CDG",
+          "arrival_airport": "ZRH",
+          "departure_time": "2026-11-11T07:15:00",
+          "arrival_time": "2026-11-11T08:35:00",
+          "airline": "SWISS",
+          "airline_code": "LX",
+          "flight_number": "LX 647",
+          "duration_minutes": 80,
+          "aircraft": "Airbus A320",
+          "cabin_class": "economy",
+          "departure_airport_name": "Aéroport de Paris-Charles de Gaulle",
+          "arrival_airport_name": "Zurich Airport",
+          "ticket_also_sold_by": [],
+          "legroom": "29 in",
+          "legroom_category": "below_average",
+          "overnight": false,
+          "red_eye": false,
+          "often_delayed_by_over_30_min": false,
+          "carbon_emissions_kg": 62,
+          "extensions": [
+            "Below average legroom (29 in)",
+            "Carbon emissions estimate: 62 kg"
+          ],
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+        },
+        {
+          "departure_airport": "ZRH",
+          "arrival_airport": "YUL",
+          "departure_time": "2026-11-11T12:40:00",
+          "arrival_time": "2026-11-11T15:10:00",
+          "airline": "SWISS",
+          "airline_code": "LX",
+          "flight_number": "LX 86",
+          "duration_minutes": 510,
+          "aircraft": "Airbus A330",
+          "cabin_class": "economy",
+          "departure_airport_name": "Zurich Airport",
+          "arrival_airport_name": "Montréal-Pierre Elliott Trudeau International Airport",
+          "ticket_also_sold_by": [
+            "AC 6821"
+          ],
+          "legroom": "31 in",
+          "legroom_category": "average",
+          "overnight": false,
+          "red_eye": false,
+          "often_delayed_by_over_30_min": true,
+          "carbon_emissions_kg": 351,
+          "extensions": [
+            "Average legroom (31 in)",
+            "Wi-Fi for a fee",
+            "On-demand video",
+            "Carbon emissions estimate: 351 kg"
+          ],
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+        }
+      ],
+      "departure_airport": "CDG",
+      "arrival_airport": "YUL",
+      "duration_minutes": 835,
+      "stops": 1,
+      "layover_airports": [
+        "ZRH"
+      ],
+      "is_direct": false,
+      "layovers": [
+        {
+          "duration_minutes": 245,
+          "airport": "ZRH",
+          "airport_name": "Zurich Airport",
+          "city": "Zürich",
+          "departure_airport": "ZRH",
+          "change_of_airport": false,
+          "overnight": false
+        }
+      ],
+      "airlines": [
+        "SWISS"
+      ],
+      "departure_time": "2026-11-11T07:15:00",
+      "arrival_time": "2026-11-11T15:10:00"
+    }
+  ],
+  "booking_options": [
+    {
+      "book_with": "SWISS",
+      "seller_code": "LX",
+      "is_airline": true,
+      "price": 527.0,
+      "currency": "USD",
+      "display_price": "$527",
+      "local_prices": [
+        {
+          "currency": "CAD",
+          "price": 749
+        }
+      ],
+      "marketed_as": [
+        "LH 6809",
+        "LX 647",
+        "LX 86"
+      ],
+      "booking_request": {
+        "url": "https://www.google.com/travel/clk/f",
+        "post_data": "u=ADowPOL...&v=1"
+      },
+      "booking_url": "https://www.google.com/travel/clk/f?u=ADowPOL...&v=1",
+      "seller_domain": "www.swiss.com/...",
+      "separate_tickets": false,
+      "sellers": [
+        "SWISS"
+      ],
+      "extensions": [],
+      "baggage_prices": [
+        "1st checked bag: $127",
+        "2nd checked bag: $183",
+        "1 free carry-on"
+      ]
+    },
+    {
+      "book_with": "Lufthansa",
+      "seller_code": "LH",
+      "is_airline": true,
+      "price": 527.0,
+      "currency": "USD",
+      "display_price": "$527",
+      "local_prices": [
+        {
+          "currency": "CAD",
+          "price": 749
+        }
+      ],
+      "marketed_as": [
+        "LH 6809",
+        "LX 647",
+        "LX 86"
+      ],
+      "booking_request": {
+        "url": "https://www.google.com/travel/clk/f",
+        "post_data": "u=ADowPOL...&v=1"
+      },
+      "booking_url": "https://www.google.com/travel/clk/f?u=ADowPOL...&v=1",
+      "seller_domain": "www.lufthansa.com/...",
+      "separate_tickets": false,
+      "sellers": [
+        "Lufthansa"
+      ],
+      "extensions": [],
+      "baggage_prices": [
+        "1st checked bag: $127",
+        "2nd checked bag: $183",
+        "1 free carry-on"
+      ]
+    }
+  ],
+  "option_count": 9,
+  "cheapest_price": 527.0,
+  "price_insights": {
+    "lowest_price": 527,
+    "price_level": "typical",
+    "typical_price_range": [
+      495,
+      880
+    ],
+    "price_history": [
+      [
+        1790568000,
+        529
+      ],
+      [
+        1790654400,
+        528
+      ],
+      [
+        1790740800,
+        527
+      ]
+    ]
+  },
+  "google_flights_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI2LTExLTA0Ih8KA1lVTBIKMjAyNi0xMS0wNBoDQ0RHKgJBQzIDODc0ag...",
+  "elapsed_s": 6.247
+}

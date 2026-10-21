@@ -1,0 +1,22 @@
+{
+  "query": "Blue Horizons Garden Resort St George's",
+  "gl": "us",
+  "requested_market": "GD",
+  "attempted_markets": [
+    "GD",
+    "US"
+  ],
+  "matched_market": "US",
+  "market_fallback_used": true,
+  "search_status": "matched",
+  "external_fallback_recommended": false,
+  "matches": [
+    {
+      "token": "ChcI7LnnsZLasKYOGgsvZy8xdHJzejFiORAB",
+      "rank": 0,
+      "verified": true,
+      "name": "Blue Horizons Garden Resort",
+      "name_score": 1.0
+    }
+  ]
+}

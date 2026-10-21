@@ -1,0 +1,38 @@
+{
+  "search_parameters": {
+    "engine": "app_store_search",
+    "q": "budget tracker",
+    "country": "us",
+    "limit": 25
+  },
+  "apps": [
+    {
+      "position": 1,
+      "app_id": "1525179720",
+      "bundle_id": "com.lightByte.Budget",
+      "title": "Budget app - spending tracker",
+      "developer": {
+        "name": "InnerGrow",
+        "id": "1828382777"
+      },
+      "rating": 4.72008,
+      "ratings_count": 16101,
+      "price": {
+        "value": 0.0,
+        "currency": "USD",
+        "text": "Free",
+        "free": true
+      },
+      "primary_genre": "Finance",
+      "version": "1.16.3",
+      "updated": "2026-10-06T22:46:35Z",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/62/0a/b2620a6b-6204-9d11-67ff-2bc74310d2c3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "url": "https://apps.apple.com/us/app/budget-app-spending-tracker/id1525179720?uo=4"
+    }
+  ],
+  "total": 1,
+  "meta": {
+    "source": "app_store",
+    "elapsed_s": 0.112
+  }
+}

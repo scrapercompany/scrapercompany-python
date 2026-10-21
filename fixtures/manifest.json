@@ -1,0 +1,3213 @@
+{
+  "_comment": "AUTO-GENERATED from spec/openapi.json by tools/generate.py. Do not edit by hand.",
+  "spec_version": "1.0.0",
+  "operations": [
+    {
+      "operation_id": "list_markets",
+      "resource": "markets",
+      "python_method": "list",
+      "ts_resource": "markets",
+      "ts_method": "list",
+      "http_method": "GET",
+      "path": "/v1/markets",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {}
+      },
+      "expect_body": null,
+      "expect_query": {},
+      "auto_idempotency": false,
+      "response_fixture": "responses/list_markets.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "search_properties",
+      "resource": "google_hotels",
+      "python_method": "find_property",
+      "ts_resource": "googleHotels",
+      "ts_method": "findProperty",
+      "http_method": "POST",
+      "path": "/v1/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "city": "St George's",
+          "fallback_markets": [
+            "US"
+          ],
+          "limit": 5,
+          "market": "GD",
+          "name": "Blue Horizons Garden Resort",
+          "verify": true,
+          "currency": "USD"
+        }
+      },
+      "expect_body": {
+        "city": "St George's",
+        "fallback_markets": [
+          "US"
+        ],
+        "limit": 5,
+        "market": "GD",
+        "name": "Blue Horizons Garden Resort",
+        "verify": true,
+        "currency": "USD"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/search_properties.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "stored_rates",
+      "resource": "stored_rates",
+      "python_method": "list",
+      "ts_resource": "storedRates",
+      "ts_method": "list",
+      "http_method": "GET",
+      "path": "/v1/rates/stored",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ"
+        }
+      },
+      "expect_body": null,
+      "expect_query": {
+        "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ"
+      },
+      "auto_idempotency": false,
+      "response_fixture": "responses/stored_rates.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "storage_status",
+      "resource": "stored_rates",
+      "python_method": "status",
+      "ts_resource": "storedRates",
+      "ts_method": "status",
+      "http_method": "GET",
+      "path": "/v1/storage/status",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {}
+      },
+      "expect_body": null,
+      "expect_query": {},
+      "auto_idempotency": false,
+      "response_fixture": "responses/storage_status.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "customer_usage",
+      "resource": "account",
+      "python_method": "usage",
+      "ts_resource": "account",
+      "ts_method": "usage",
+      "http_method": "GET",
+      "path": "/v1/usage",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {}
+      },
+      "expect_body": null,
+      "expect_query": {},
+      "auto_idempotency": false,
+      "response_fixture": "responses/customer_usage.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "customer_request_history",
+      "resource": "account",
+      "python_method": "list_requests",
+      "ts_resource": "account",
+      "ts_method": "listRequests",
+      "http_method": "GET",
+      "path": "/v1/requests",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {}
+      },
+      "expect_body": null,
+      "expect_query": {},
+      "auto_idempotency": false,
+      "response_fixture": "responses/customer_request_history.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "customer_request_detail",
+      "resource": "account",
+      "python_method": "get_request",
+      "ts_resource": "account",
+      "ts_method": "getRequest",
+      "http_method": "GET",
+      "path": "/v1/requests/req_0123456789abcdef0123456789abcdef",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [
+          "req_0123456789abcdef0123456789abcdef"
+        ],
+        "params": {}
+      },
+      "expect_body": null,
+      "expect_query": {},
+      "auto_idempotency": false,
+      "response_fixture": "responses/customer_request_detail.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "submit_calendar_job",
+      "resource": "calendar_jobs",
+      "python_method": "submit",
+      "ts_resource": "calendarJobs",
+      "ts_method": "submit",
+      "http_method": "POST",
+      "path": "/v1/jobs",
+      "status": 202,
+      "credits": 8,
+      "variable_credits": true,
+      "call": {
+        "path": [],
+        "params": {
+          "callback_url": "https://example.com/webhooks/scrapercompany",
+          "items": [
+            {
+              "basis": "cheapest",
+              "currency": "USD",
+              "days": 90,
+              "label": "Boston Marriott Copley Place",
+              "market": "US",
+              "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ"
+            }
+          ],
+          "priority": 5
+        }
+      },
+      "expect_body": {
+        "callback_url": "https://example.com/webhooks/scrapercompany",
+        "items": [
+          {
+            "basis": "cheapest",
+            "currency": "USD",
+            "days": 90,
+            "label": "Boston Marriott Copley Place",
+            "market": "US",
+            "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ"
+          }
+        ],
+        "priority": 5
+      },
+      "expect_query": null,
+      "auto_idempotency": true,
+      "response_fixture": "responses/submit_calendar_job.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "get_calendar_job",
+      "resource": "calendar_jobs",
+      "python_method": "get",
+      "ts_resource": "calendarJobs",
+      "ts_method": "get",
+      "http_method": "GET",
+      "path": "/v1/jobs/job_0123456789abcdef0123456789abcdef",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [
+          "job_0123456789abcdef0123456789abcdef"
+        ],
+        "params": {}
+      },
+      "expect_body": null,
+      "expect_query": {},
+      "auto_idempotency": false,
+      "response_fixture": "responses/get_calendar_job.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "google_calendar",
+      "resource": "google_hotels",
+      "python_method": "calendar",
+      "ts_resource": "googleHotels",
+      "ts_method": "calendar",
+      "http_method": "POST",
+      "path": "/v1/calendar",
+      "status": 200,
+      "credits": 8,
+      "variable_credits": true,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "basis": "cheapest",
+          "currency": "USD",
+          "days": 90,
+          "los": 1,
+          "market": "US",
+          "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+          "country": "us",
+          "start": "2026-12-15"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "basis": "cheapest",
+        "currency": "USD",
+        "days": 90,
+        "los": 1,
+        "market": "US",
+        "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "country": "us",
+        "start": "2026-12-15"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_calendar.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "google_stay",
+      "resource": "google_hotels",
+      "python_method": "stay",
+      "ts_resource": "googleHotels",
+      "ts_method": "stay",
+      "http_method": "POST",
+      "path": "/v1/stay",
+      "status": 200,
+      "credits": 5,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2026-12-15",
+          "check_out": "2026-12-18",
+          "currency": "USD",
+          "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+          "market": "US",
+          "country": "us"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2026-12-15",
+        "check_out": "2026-12-18",
+        "currency": "USD",
+        "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "market": "US",
+        "country": "us"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_stay.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "google_offers",
+      "resource": "google_hotels",
+      "python_method": "offers",
+      "ts_resource": "googleHotels",
+      "ts_method": "offers",
+      "http_method": "POST",
+      "path": "/v1/offers",
+      "status": 200,
+      "credits": 10,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2026-12-15",
+          "coverage": 2,
+          "currency": "USD",
+          "device": "iphone",
+          "include_metasearch": false,
+          "nights": 1,
+          "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+          "check_out": "2026-12-16",
+          "market": "US"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2026-12-15",
+        "coverage": 2,
+        "currency": "USD",
+        "device": "iphone",
+        "include_metasearch": false,
+        "nights": 1,
+        "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "check_out": "2026-12-16",
+        "market": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_offers.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "google_room_matrix",
+      "resource": "google_hotels",
+      "python_method": "rooms",
+      "ts_resource": "googleHotels",
+      "ts_method": "rooms",
+      "http_method": "POST",
+      "path": "/v1/rooms",
+      "status": 200,
+      "credits": 5,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2026-12-15",
+          "currency": "USD",
+          "nights": 1,
+          "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+          "market": "US"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2026-12-15",
+        "currency": "USD",
+        "nights": 1,
+        "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "market": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_room_matrix.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "google_news",
+      "resource": "google_search",
+      "python_method": "news",
+      "ts_resource": "googleSearch",
+      "ts_method": "news",
+      "http_method": "POST",
+      "path": "/v1/news",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "Hilton Chicago",
+          "when": "1y",
+          "topic": "business",
+          "gl": "us",
+          "hl": "en"
+        }
+      },
+      "expect_body": {
+        "q": "Hilton Chicago",
+        "when": "1y",
+        "topic": "business",
+        "gl": "us",
+        "hl": "en"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_news.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "bing_search",
+      "resource": "bing",
+      "python_method": "search",
+      "ts_resource": "bing",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/bing/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "count": 10,
+          "q": "Hilton Chicago",
+          "market": "en-US"
+        }
+      },
+      "expect_body": {
+        "count": 10,
+        "q": "Hilton Chicago",
+        "market": "en-US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/bing_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_search",
+      "resource": "google_search",
+      "python_method": "search",
+      "ts_resource": "googleSearch",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/google/search",
+      "status": 200,
+      "credits": 4,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "best time to visit japan",
+          "gl": "us",
+          "hl": "en",
+          "location": "Austin,Texas,United States",
+          "uule": "w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM=",
+          "page": 1,
+          "num": 10,
+          "resolve": false
+        }
+      },
+      "expect_body": {
+        "q": "best time to visit japan",
+        "gl": "us",
+        "hl": "en",
+        "location": "Austin,Texas,United States",
+        "uule": "w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM=",
+        "page": 1,
+        "num": 10,
+        "resolve": false
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_autocomplete",
+      "resource": "google_search",
+      "python_method": "autocomplete",
+      "ts_resource": "googleSearch",
+      "ts_method": "autocomplete",
+      "http_method": "POST",
+      "path": "/v1/google/autocomplete",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "coffee",
+          "client": "chrome",
+          "gl": "us",
+          "hl": "en"
+        }
+      },
+      "expect_body": {
+        "q": "coffee",
+        "client": "chrome",
+        "gl": "us",
+        "hl": "en"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_autocomplete.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_images",
+      "resource": "google_search",
+      "python_method": "images",
+      "ts_resource": "googleSearch",
+      "ts_method": "images",
+      "http_method": "POST",
+      "path": "/v1/google/images",
+      "status": 200,
+      "credits": 3,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "golden retriever",
+          "gl": "us",
+          "hl": "en",
+          "location": "Austin,Texas,United States",
+          "uule": "w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM=",
+          "page": 1
+        }
+      },
+      "expect_body": {
+        "q": "golden retriever",
+        "gl": "us",
+        "hl": "en",
+        "location": "Austin,Texas,United States",
+        "uule": "w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM=",
+        "page": 1
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_images.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_videos",
+      "resource": "google_search",
+      "python_method": "videos",
+      "ts_resource": "googleSearch",
+      "ts_method": "videos",
+      "http_method": "POST",
+      "path": "/v1/google/videos",
+      "status": 200,
+      "credits": 3,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "how to make cold brew",
+          "gl": "us",
+          "hl": "en",
+          "location": "Austin,Texas,United States",
+          "uule": "w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM=",
+          "page": 1,
+          "link": "raw"
+        }
+      },
+      "expect_body": {
+        "q": "how to make cold brew",
+        "gl": "us",
+        "hl": "en",
+        "location": "Austin,Texas,United States",
+        "uule": "w+CAIQICIaQXVzdGluLFRleGFzLFVuaXRlZCBTdGF0ZXM=",
+        "page": 1,
+        "link": "raw"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_videos.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_trends_interest",
+      "resource": "google_trends",
+      "python_method": "interest",
+      "ts_resource": "googleTrends",
+      "ts_method": "interest",
+      "http_method": "POST",
+      "path": "/v1/trends/interest",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "geo": "US",
+          "keyword": "Hilton",
+          "time_range": "today 1-m",
+          "hl": "en-US"
+        }
+      },
+      "expect_body": {
+        "geo": "US",
+        "keyword": "Hilton",
+        "time_range": "today 1-m",
+        "hl": "en-US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_trends_interest.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_trends_related",
+      "resource": "google_trends",
+      "python_method": "related",
+      "ts_resource": "googleTrends",
+      "ts_method": "related",
+      "http_method": "POST",
+      "path": "/v1/trends/related",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "geo": "US",
+          "keyword": "Hilton",
+          "time_range": "today 1-m",
+          "hl": "en-US"
+        }
+      },
+      "expect_body": {
+        "geo": "US",
+        "keyword": "Hilton",
+        "time_range": "today 1-m",
+        "hl": "en-US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_trends_related.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_maps_search",
+      "resource": "google_maps",
+      "python_method": "search",
+      "ts_resource": "googleMaps",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/maps/search",
+      "status": 200,
+      "credits": 3,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "Hilton Chicago",
+          "gl": "us",
+          "hl": "en"
+        }
+      },
+      "expect_body": {
+        "q": "Hilton Chicago",
+        "gl": "us",
+        "hl": "en"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_maps_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_maps_detail",
+      "resource": "google_maps",
+      "python_method": "detail",
+      "ts_resource": "googleMaps",
+      "ts_method": "detail",
+      "http_method": "POST",
+      "path": "/v1/maps/detail",
+      "status": 200,
+      "credits": 3,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "name": "Hilton Chicago",
+          "place_token": "0x880e2c99242c7a2f:0x4de3d4bb09dba1",
+          "gl": "us",
+          "hl": "en"
+        }
+      },
+      "expect_body": {
+        "name": "Hilton Chicago",
+        "place_token": "0x880e2c99242c7a2f:0x4de3d4bb09dba1",
+        "gl": "us",
+        "hl": "en"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_maps_detail.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_jobs_search",
+      "resource": "google_jobs",
+      "python_method": "search",
+      "ts_resource": "googleJobs",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/jobs/search",
+      "status": 200,
+      "credits": 3,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "hotel jobs chicago",
+          "gl": "us",
+          "hl": "en"
+        }
+      },
+      "expect_body": {
+        "q": "hotel jobs chicago",
+        "gl": "us",
+        "hl": "en"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_jobs_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_shopping_search",
+      "resource": "google_shopping",
+      "python_method": "search",
+      "ts_resource": "googleShopping",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/shopping/search",
+      "status": 200,
+      "credits": 3,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "hilton bathrobe",
+          "gl": "us",
+          "hl": "en"
+        }
+      },
+      "expect_body": {
+        "q": "hilton bathrobe",
+        "gl": "us",
+        "hl": "en"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_shopping_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "amazon_search",
+      "resource": "amazon",
+      "python_method": "search",
+      "ts_resource": "amazon",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/amazon/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "bathrobe",
+          "page": 1
+        }
+      },
+      "expect_body": {
+        "q": "bathrobe",
+        "page": 1
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/amazon_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "amazon_reviews",
+      "resource": "amazon",
+      "python_method": "reviews",
+      "ts_resource": "amazon",
+      "ts_method": "reviews",
+      "http_method": "POST",
+      "path": "/v1/amazon/reviews",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "asin": "B084PBWBJR"
+        }
+      },
+      "expect_body": {
+        "asin": "B084PBWBJR"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/amazon_reviews.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "walmart_search",
+      "resource": "walmart",
+      "python_method": "search",
+      "ts_resource": "walmart",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/walmart/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "bathrobe",
+          "page": 1
+        }
+      },
+      "expect_body": {
+        "q": "bathrobe",
+        "page": 1
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/walmart_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "walmart_reviews",
+      "resource": "walmart",
+      "python_method": "reviews",
+      "ts_resource": "walmart",
+      "ts_method": "reviews",
+      "http_method": "POST",
+      "path": "/v1/walmart/reviews",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "item_id": "5255687930",
+          "page": 1,
+          "sort": "relevancy"
+        }
+      },
+      "expect_body": {
+        "item_id": "5255687930",
+        "page": 1,
+        "sort": "relevancy"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/walmart_reviews.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "indeed_jobs",
+      "resource": "indeed",
+      "python_method": "jobs",
+      "ts_resource": "indeed",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/indeed/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "location": "Chicago, IL",
+          "q": "hotel jobs",
+          "page": 1
+        }
+      },
+      "expect_body": {
+        "location": "Chicago, IL",
+        "q": "hotel jobs",
+        "page": 1
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/indeed_jobs.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "trustpilot_reviews",
+      "resource": "trustpilot",
+      "python_method": "reviews",
+      "ts_resource": "trustpilot",
+      "ts_method": "reviews",
+      "http_method": "POST",
+      "path": "/v1/trustpilot/reviews",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "domain": "www.spotify.com",
+          "page": 1
+        }
+      },
+      "expect_body": {
+        "domain": "www.spotify.com",
+        "page": 1
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/trustpilot_reviews.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "g2_reviews",
+      "resource": "g2",
+      "python_method": "reviews",
+      "ts_resource": "g2",
+      "ts_method": "reviews",
+      "http_method": "POST",
+      "path": "/v1/g2/reviews",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "page": 1,
+          "product": "slack"
+        }
+      },
+      "expect_body": {
+        "page": 1,
+        "product": "slack"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/g2_reviews.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "rightmove_search",
+      "resource": "rightmove",
+      "python_method": "search",
+      "ts_resource": "rightmove",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/rightmove/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "location": "London",
+          "location_identifier": "REGION^87490",
+          "page": 1
+        }
+      },
+      "expect_body": {
+        "location": "London",
+        "location_identifier": "REGION^87490",
+        "page": 1
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/rightmove_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "domain_search",
+      "resource": "domain_au",
+      "python_method": "search",
+      "ts_resource": "domainAu",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/domain/search",
+      "status": 200,
+      "credits": 3,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "location": "sydney-nsw-2000",
+          "mode": "sale",
+          "page": 1
+        }
+      },
+      "expect_body": {
+        "location": "sydney-nsw-2000",
+        "mode": "sale",
+        "page": 1
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/domain_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "linkedin_jobs",
+      "resource": "linkedin",
+      "python_method": "jobs",
+      "ts_resource": "linkedin",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/linkedin/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "keywords": "python developer",
+          "location": "United States",
+          "geo_id": "103644278",
+          "page": 1,
+          "posted_within": "week",
+          "easy_apply": false,
+          "under_10_applicants": false,
+          "distance_miles": 25,
+          "company_ids": [
+            "1441"
+          ]
+        }
+      },
+      "expect_body": {
+        "keywords": "python developer",
+        "location": "United States",
+        "geo_id": "103644278",
+        "page": 1,
+        "posted_within": "week",
+        "easy_apply": false,
+        "under_10_applicants": false,
+        "distance_miles": 25,
+        "company_ids": [
+          "1441"
+        ]
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/linkedin_jobs.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "linkedin_job",
+      "resource": "linkedin",
+      "python_method": "job",
+      "ts_resource": "linkedin",
+      "ts_method": "job",
+      "http_method": "POST",
+      "path": "/v1/linkedin/job",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "job_id": "4464227292",
+          "url": "https://www.linkedin.com/jobs/view/4464227292/"
+        }
+      },
+      "expect_body": {
+        "job_id": "4464227292",
+        "url": "https://www.linkedin.com/jobs/view/4464227292/"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/linkedin_job.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_play_app",
+      "resource": "google_play",
+      "python_method": "app",
+      "ts_resource": "googlePlay",
+      "ts_method": "app",
+      "http_method": "POST",
+      "path": "/v1/google_play/app",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "app_id": "com.spotify.music",
+          "gl": "us",
+          "hl": "en"
+        }
+      },
+      "expect_body": {
+        "app_id": "com.spotify.music",
+        "gl": "us",
+        "hl": "en"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_play_app.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_play_reviews",
+      "resource": "google_play",
+      "python_method": "reviews",
+      "ts_resource": "googlePlay",
+      "ts_method": "reviews",
+      "http_method": "POST",
+      "path": "/v1/google_play/reviews",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "app_id": "com.spotify.music",
+          "count": 40,
+          "sort": "newest",
+          "hl": "en",
+          "gl": "us"
+        }
+      },
+      "expect_body": {
+        "app_id": "com.spotify.music",
+        "count": 40,
+        "sort": "newest",
+        "hl": "en",
+        "gl": "us"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_play_reviews.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_play_search",
+      "resource": "google_play",
+      "python_method": "search",
+      "ts_resource": "googlePlay",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/google_play/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "gl": "us",
+          "hl": "en",
+          "q": "budget tracker"
+        }
+      },
+      "expect_body": {
+        "gl": "us",
+        "hl": "en",
+        "q": "budget tracker"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_play_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "app_store_app",
+      "resource": "app_store",
+      "python_method": "app",
+      "ts_resource": "appStore",
+      "ts_method": "app",
+      "http_method": "POST",
+      "path": "/v1/app_store/app",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "app_id": "324684580",
+          "country": "us"
+        }
+      },
+      "expect_body": {
+        "app_id": "324684580",
+        "country": "us"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/app_store_app.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "app_store_reviews",
+      "resource": "app_store",
+      "python_method": "reviews",
+      "ts_resource": "appStore",
+      "ts_method": "reviews",
+      "http_method": "POST",
+      "path": "/v1/app_store/reviews",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "app_id": "324684580",
+          "country": "us",
+          "sort": "most_recent",
+          "offset": 0
+        }
+      },
+      "expect_body": {
+        "app_id": "324684580",
+        "country": "us",
+        "sort": "most_recent",
+        "offset": 0
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/app_store_reviews.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "app_store_search",
+      "resource": "app_store",
+      "python_method": "search",
+      "ts_resource": "appStore",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/app_store/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "country": "us",
+          "limit": 25,
+          "q": "budget tracker"
+        }
+      },
+      "expect_body": {
+        "country": "us",
+        "limit": 25,
+        "q": "budget tracker"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/app_store_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "careers_jobs",
+      "resource": "careers",
+      "python_method": "jobs",
+      "ts_resource": "careers",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/careers/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 50,
+          "q": "engineer",
+          "url": "https://www.figma.com/careers/",
+          "location": "London",
+          "department": "Engineering",
+          "remote_only": false,
+          "include_description": false
+        }
+      },
+      "expect_body": {
+        "limit": 50,
+        "q": "engineer",
+        "url": "https://www.figma.com/careers/",
+        "location": "London",
+        "department": "Engineering",
+        "remote_only": false,
+        "include_description": false
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/careers_jobs.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "careers_detect",
+      "resource": "careers",
+      "python_method": "detect",
+      "ts_resource": "careers",
+      "ts_method": "detect",
+      "http_method": "POST",
+      "path": "/v1/careers/detect",
+      "status": 200,
+      "credits": 1,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "url": "https://linear.app/careers"
+        }
+      },
+      "expect_body": {
+        "url": "https://linear.app/careers"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/careers_detect.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "youtube_search",
+      "resource": "youtube",
+      "python_method": "search",
+      "ts_resource": "youtube",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/youtube/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "python tutorial",
+          "features": [
+            "subtitles"
+          ],
+          "hl": "en",
+          "gl": "US"
+        }
+      },
+      "expect_body": {
+        "q": "python tutorial",
+        "features": [
+          "subtitles"
+        ],
+        "hl": "en",
+        "gl": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/youtube_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "youtube_video",
+      "resource": "youtube",
+      "python_method": "video",
+      "ts_resource": "youtube",
+      "ts_method": "video",
+      "http_method": "POST",
+      "path": "/v1/youtube/video",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "video_id": "8jPQjjsBbIc",
+          "hl": "en",
+          "gl": "US"
+        }
+      },
+      "expect_body": {
+        "video_id": "8jPQjjsBbIc",
+        "hl": "en",
+        "gl": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/youtube_video.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "youtube_transcript",
+      "resource": "youtube",
+      "python_method": "transcript",
+      "ts_resource": "youtube",
+      "ts_method": "transcript",
+      "http_method": "POST",
+      "path": "/v1/youtube/transcript",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "video_id": "8jPQjjsBbIc",
+          "hl": "en",
+          "gl": "US"
+        }
+      },
+      "expect_body": {
+        "video_id": "8jPQjjsBbIc",
+        "hl": "en",
+        "gl": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/youtube_transcript.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "youtube_comments",
+      "resource": "youtube",
+      "python_method": "comments",
+      "ts_resource": "youtube",
+      "ts_method": "comments",
+      "http_method": "POST",
+      "path": "/v1/youtube/comments",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "video_id": "8jPQjjsBbIc",
+          "sort": "top",
+          "hl": "en",
+          "gl": "US"
+        }
+      },
+      "expect_body": {
+        "video_id": "8jPQjjsBbIc",
+        "sort": "top",
+        "hl": "en",
+        "gl": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/youtube_comments.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "youtube_channel",
+      "resource": "youtube",
+      "python_method": "channel",
+      "ts_resource": "youtube",
+      "ts_method": "channel",
+      "http_method": "POST",
+      "path": "/v1/youtube/channel",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "channel": "@TED",
+          "hl": "en",
+          "gl": "US"
+        }
+      },
+      "expect_body": {
+        "channel": "@TED",
+        "hl": "en",
+        "gl": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/youtube_channel.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_hotels_search",
+      "resource": "google_hotels",
+      "python_method": "search",
+      "ts_resource": "googleHotels",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/hotels/search",
+      "status": 200,
+      "credits": 4,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2027-01-21",
+          "check_out": "2027-01-23",
+          "currency": "CAD",
+          "gl": "ca",
+          "hl": "en",
+          "hotel_class": [
+            3,
+            4,
+            5
+          ],
+          "min_rating": 4.0,
+          "price_max": 300,
+          "q": "hotels in Montreal",
+          "sort_by": "relevance",
+          "price_min": 50,
+          "children_ages": [
+            8
+          ],
+          "page_token": "CBI=",
+          "amenities": [
+            6,
+            35
+          ],
+          "property_types": [
+            19
+          ]
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2027-01-21",
+        "check_out": "2027-01-23",
+        "currency": "CAD",
+        "gl": "ca",
+        "hl": "en",
+        "hotel_class": [
+          3,
+          4,
+          5
+        ],
+        "min_rating": 4.0,
+        "price_max": 300,
+        "q": "hotels in Montreal",
+        "sort_by": "relevance",
+        "price_min": 50,
+        "children_ages": [
+          8
+        ],
+        "page_token": "CBI=",
+        "amenities": [
+          6,
+          35
+        ],
+        "property_types": [
+          19
+        ]
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_hotels_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "serp_google_hotels",
+      "resource": "google_hotels",
+      "python_method": "serp_search",
+      "ts_resource": "googleHotels",
+      "ts_method": "serpSearch",
+      "http_method": "POST",
+      "path": "/v1/serp/google_hotels",
+      "status": 200,
+      "credits": 4,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "amenities": "6",
+          "check_in_date": "2027-01-28",
+          "check_out_date": "2027-01-30",
+          "currency": "USD",
+          "engine": "google_hotels",
+          "gl": "us",
+          "hl": "en",
+          "hotel_class": "4,5",
+          "q": "Hotels in Chicago",
+          "rating": 8,
+          "sort_by": "lowest_price",
+          "price_min": 50,
+          "price_max": 300,
+          "children_ages": "8",
+          "property_types": "19",
+          "next_page_token": "CBI="
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "amenities": "6",
+        "check_in_date": "2027-01-28",
+        "check_out_date": "2027-01-30",
+        "currency": "USD",
+        "engine": "google_hotels",
+        "gl": "us",
+        "hl": "en",
+        "hotel_class": "4,5",
+        "q": "Hotels in Chicago",
+        "rating": 8,
+        "sort_by": "lowest_price",
+        "price_min": 50,
+        "price_max": 300,
+        "children_ages": "8",
+        "property_types": "19",
+        "next_page_token": "CBI="
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/serp_google_hotels.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "google_hotels_property_details",
+      "resource": "google_hotels",
+      "python_method": "property_details",
+      "ts_resource": "googleHotels",
+      "ts_method": "propertyDetails",
+      "http_method": "POST",
+      "path": "/v1/hotels/property",
+      "status": 200,
+      "credits": 5,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "currency": "USD",
+          "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+          "gl": "us",
+          "hl": "en"
+        }
+      },
+      "expect_body": {
+        "currency": "USD",
+        "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "gl": "us",
+        "hl": "en"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_hotels_property_details.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_hotels_resolve",
+      "resource": "google_hotels",
+      "python_method": "resolve",
+      "ts_resource": "googleHotels",
+      "ts_method": "resolve",
+      "http_method": "POST",
+      "path": "/v1/hotels/resolve",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "gl": "us",
+          "limit": 3,
+          "q": "Hilton Chicago",
+          "hl": "en",
+          "currency": "USD"
+        }
+      },
+      "expect_body": {
+        "gl": "us",
+        "limit": 3,
+        "q": "Hilton Chicago",
+        "hl": "en",
+        "currency": "USD"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_hotels_resolve.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "google_hotels_reviews",
+      "resource": "google_hotels",
+      "python_method": "reviews",
+      "ts_resource": "googleHotels",
+      "ts_method": "reviews",
+      "http_method": "POST",
+      "path": "/v1/hotels/reviews",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": true,
+      "call": {
+        "path": [],
+        "params": {
+          "pages": 1,
+          "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+          "gl": "us",
+          "hl": "en"
+        }
+      },
+      "expect_body": {
+        "pages": 1,
+        "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "gl": "us",
+        "hl": "en"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/google_hotels_reviews.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "ota_source_matrix",
+      "resource": "ota",
+      "python_method": "sources",
+      "ts_resource": "ota",
+      "ts_method": "sources",
+      "http_method": "GET",
+      "path": "/v1/ota/sources",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {}
+      },
+      "expect_body": null,
+      "expect_query": {},
+      "auto_idempotency": false,
+      "response_fixture": "responses/ota_source_matrix.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "booking_search",
+      "resource": "booking",
+      "python_method": "search",
+      "ts_resource": "booking",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/ota/booking/search",
+      "status": 200,
+      "credits": 4,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "city": "Boston",
+          "limit": 5,
+          "name": "Moxy Boston Downtown"
+        }
+      },
+      "expect_body": {
+        "city": "Boston",
+        "limit": 5,
+        "name": "Moxy Boston Downtown"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/booking_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "booking_calendar",
+      "resource": "booking",
+      "python_method": "calendar",
+      "ts_resource": "booking",
+      "ts_method": "calendar",
+      "http_method": "POST",
+      "path": "/v1/ota/booking",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "country": "us",
+          "currency": "USD",
+          "days": 3,
+          "pagename": "moxy-boston-downtown",
+          "start": "2026-12-15",
+          "rooms": 1,
+          "country_market": "GB"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "country": "us",
+        "currency": "USD",
+        "days": 3,
+        "pagename": "moxy-boston-downtown",
+        "start": "2026-12-15",
+        "rooms": 1,
+        "country_market": "GB"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/booking_calendar.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "hotels_search",
+      "resource": "hotels_com",
+      "python_method": "search",
+      "ts_resource": "hotelsCom",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/ota/hotels/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "city": "Boston",
+          "limit": 5,
+          "market": "US",
+          "name": "Moxy Boston Downtown"
+        }
+      },
+      "expect_body": {
+        "city": "Boston",
+        "limit": 5,
+        "market": "US",
+        "name": "Moxy Boston Downtown"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/hotels_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "hotels_price",
+      "resource": "hotels_com",
+      "python_method": "price",
+      "ts_resource": "hotelsCom",
+      "ts_method": "price",
+      "http_method": "POST",
+      "path": "/v1/ota/hotels",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2027-02-17",
+          "market": "US",
+          "nights": 1,
+          "property_id": "12570",
+          "check_out": "2026-12-16",
+          "country_market": "US"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2027-02-17",
+        "market": "US",
+        "nights": 1,
+        "property_id": "12570",
+        "check_out": "2026-12-16",
+        "country_market": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/hotels_price.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "expedia_search",
+      "resource": "expedia",
+      "python_method": "search",
+      "ts_resource": "expedia",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/ota/expedia/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "city": "Chicago",
+          "limit": 5,
+          "market": "US",
+          "name": "Hilton Chicago"
+        }
+      },
+      "expect_body": {
+        "city": "Chicago",
+        "limit": 5,
+        "market": "US",
+        "name": "Hilton Chicago"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/expedia_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "expedia_rates",
+      "resource": "expedia",
+      "python_method": "rates",
+      "ts_resource": "expedia",
+      "ts_method": "rates",
+      "http_method": "POST",
+      "path": "/v1/ota/expedia",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2027-02-17",
+          "market": "US",
+          "nights": 1,
+          "property_id": "12570",
+          "rooms": true,
+          "check_out": "2027-02-18",
+          "country_market": "US"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2027-02-17",
+        "market": "US",
+        "nights": 1,
+        "property_id": "12570",
+        "rooms": true,
+        "check_out": "2027-02-18",
+        "country_market": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/expedia_rates.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "vrbo_search",
+      "resource": "vrbo",
+      "python_method": "search",
+      "ts_resource": "vrbo",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/ota/vrbo/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2027-02-17",
+          "destination": "South Lake Tahoe, California",
+          "limit": 10,
+          "nights": 3,
+          "check_out": "2027-02-20",
+          "offset": 50,
+          "market": "US"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2027-02-17",
+        "destination": "South Lake Tahoe, California",
+        "limit": 10,
+        "nights": 3,
+        "check_out": "2027-02-20",
+        "offset": 50,
+        "market": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/vrbo_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "vrbo_quote",
+      "resource": "vrbo",
+      "python_method": "quote",
+      "ts_resource": "vrbo",
+      "ts_method": "quote",
+      "http_method": "POST",
+      "path": "/v1/ota/vrbo",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2027-02-17",
+          "nights": 3,
+          "property_id": "122942416",
+          "listing_id": "20218736ha",
+          "check_out": "2027-02-20",
+          "market": "US"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2027-02-17",
+        "nights": 3,
+        "property_id": "122942416",
+        "listing_id": "20218736ha",
+        "check_out": "2027-02-20",
+        "market": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/vrbo_quote.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "vrbo_calendar",
+      "resource": "vrbo",
+      "python_method": "calendar",
+      "ts_resource": "vrbo",
+      "ts_method": "calendar",
+      "http_method": "POST",
+      "path": "/v1/ota/vrbo/calendar",
+      "status": 200,
+      "credits": 3,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "property_id": "122942416",
+          "listing_id": "20218736ha",
+          "url": "https://www.vrbo.com/20218736ha",
+          "start_date": "2027-02-01",
+          "months": 12,
+          "market": "US"
+        }
+      },
+      "expect_body": {
+        "property_id": "122942416",
+        "listing_id": "20218736ha",
+        "url": "https://www.vrbo.com/20218736ha",
+        "start_date": "2027-02-01",
+        "months": 12,
+        "market": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/vrbo_calendar.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "agoda_search",
+      "resource": "agoda",
+      "python_method": "search",
+      "ts_resource": "agoda",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/ota/agoda/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "city": "Boston",
+          "limit": 5,
+          "name": "Moxy Boston Downtown",
+          "origin": "US"
+        }
+      },
+      "expect_body": {
+        "city": "Boston",
+        "limit": 5,
+        "name": "Moxy Boston Downtown",
+        "origin": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/agoda_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "agoda_rooms",
+      "resource": "agoda",
+      "python_method": "rooms",
+      "ts_resource": "agoda",
+      "ts_method": "rooms",
+      "http_method": "POST",
+      "path": "/v1/ota/agoda",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2026-12-15",
+          "currency": "USD",
+          "nights": 1,
+          "property_id": "8795952",
+          "check_out": "2026-12-16",
+          "rooms": 1,
+          "country_market": "GB"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2026-12-15",
+        "currency": "USD",
+        "nights": 1,
+        "property_id": "8795952",
+        "check_out": "2026-12-16",
+        "rooms": 1,
+        "country_market": "GB"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/agoda_rooms.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "tripadvisor_search",
+      "resource": "tripadvisor",
+      "python_method": "search",
+      "ts_resource": "tripadvisor",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/ota/tripadvisor/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "city": "Boston",
+          "limit": 5,
+          "name": "Moxy Boston Downtown",
+          "types": [
+            "hotel",
+            "restaurant",
+            "attraction"
+          ]
+        }
+      },
+      "expect_body": {
+        "city": "Boston",
+        "limit": 5,
+        "name": "Moxy Boston Downtown",
+        "types": [
+          "hotel",
+          "restaurant",
+          "attraction"
+        ]
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/tripadvisor_search.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "tripadvisor_prices",
+      "resource": "tripadvisor",
+      "python_method": "prices",
+      "ts_resource": "tripadvisor",
+      "ts_method": "prices",
+      "http_method": "POST",
+      "path": "/v1/ota/tripadvisor",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2027-01-27",
+          "currency": "USD",
+          "location_id": "17768161",
+          "nights": 2,
+          "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d17768161-Reviews-Moxy_Boston_Downtown-Boston_Massachusetts.html",
+          "name": "Moxy Boston Downtown",
+          "city": "Boston",
+          "check_out": "2027-01-02",
+          "rooms": 1
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2027-01-27",
+        "currency": "USD",
+        "location_id": "17768161",
+        "nights": 2,
+        "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d17768161-Reviews-Moxy_Boston_Downtown-Boston_Massachusetts.html",
+        "name": "Moxy Boston Downtown",
+        "city": "Boston",
+        "check_out": "2027-01-02",
+        "rooms": 1
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/tripadvisor_prices.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "expedia_reviews",
+      "resource": "expedia",
+      "python_method": "reviews",
+      "ts_resource": "expedia",
+      "ts_method": "reviews",
+      "http_method": "POST",
+      "path": "/v1/ota/expedia/reviews",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "property_id": "12570",
+          "size": 10,
+          "start_index": 0,
+          "market": "US"
+        }
+      },
+      "expect_body": {
+        "property_id": "12570",
+        "size": 10,
+        "start_index": 0,
+        "market": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/expedia_reviews.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "hotels_reviews",
+      "resource": "hotels_com",
+      "python_method": "reviews",
+      "ts_resource": "hotelsCom",
+      "ts_method": "reviews",
+      "http_method": "POST",
+      "path": "/v1/ota/hotels/reviews",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "market": "US",
+          "property_id": "12570",
+          "size": 10,
+          "start_index": 0
+        }
+      },
+      "expect_body": {
+        "market": "US",
+        "property_id": "12570",
+        "size": 10,
+        "start_index": 0
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/hotels_reviews.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "tripadvisor_reviews",
+      "resource": "tripadvisor",
+      "python_method": "reviews",
+      "ts_resource": "tripadvisor",
+      "ts_method": "reviews",
+      "http_method": "POST",
+      "path": "/v1/ota/tripadvisor/reviews",
+      "status": 200,
+      "credits": 1,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 10,
+          "location_id": "208453",
+          "offset": 0,
+          "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d17768161-Reviews-Moxy_Boston_Downtown-Boston_Massachusetts.html",
+          "name": "Moxy Boston Downtown",
+          "city": "Boston",
+          "types": [
+            "restaurant"
+          ],
+          "sort": "newest",
+          "ratings": [
+            1,
+            2
+          ],
+          "traveler_types": [
+            "business"
+          ],
+          "keyword": "breakfast",
+          "language": "en"
+        }
+      },
+      "expect_body": {
+        "limit": 10,
+        "location_id": "208453",
+        "offset": 0,
+        "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d17768161-Reviews-Moxy_Boston_Downtown-Boston_Massachusetts.html",
+        "name": "Moxy Boston Downtown",
+        "city": "Boston",
+        "types": [
+          "restaurant"
+        ],
+        "sort": "newest",
+        "ratings": [
+          1,
+          2
+        ],
+        "traveler_types": [
+          "business"
+        ],
+        "keyword": "breakfast",
+        "language": "en"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/tripadvisor_reviews.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "tripadvisor_details",
+      "resource": "tripadvisor",
+      "python_method": "details",
+      "ts_resource": "tripadvisor",
+      "ts_method": "details",
+      "http_method": "POST",
+      "path": "/v1/ota/tripadvisor/details",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "location_id": "17768161",
+          "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d17768161-Reviews-Moxy_Boston_Downtown-Boston_Massachusetts.html",
+          "name": "Moxy Boston Downtown",
+          "city": "Boston",
+          "types": [
+            "attraction"
+          ]
+        }
+      },
+      "expect_body": {
+        "location_id": "17768161",
+        "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d17768161-Reviews-Moxy_Boston_Downtown-Boston_Massachusetts.html",
+        "name": "Moxy Boston Downtown",
+        "city": "Boston",
+        "types": [
+          "attraction"
+        ]
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/tripadvisor_details.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "booking_reviews",
+      "resource": "booking",
+      "python_method": "reviews",
+      "ts_resource": "booking",
+      "ts_method": "reviews",
+      "http_method": "POST",
+      "path": "/v1/ota/booking/reviews",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "country": "us",
+          "limit": 10,
+          "pagename": "newbury-guest-house",
+          "skip": 0,
+          "sort": "MOST_RELEVANT",
+          "text": "clean"
+        }
+      },
+      "expect_body": {
+        "country": "us",
+        "limit": 10,
+        "pagename": "newbury-guest-house",
+        "skip": 0,
+        "sort": "MOST_RELEVANT",
+        "text": "clean"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/booking_reviews.json",
+      "typed_response": false
+    },
+    {
+      "operation_id": "hostelworld_rooms",
+      "resource": "hostelworld",
+      "python_method": "rooms",
+      "ts_resource": "hostelworld",
+      "ts_method": "rooms",
+      "http_method": "POST",
+      "path": "/v1/ota/hostelworld",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "check_in": "2027-01-10",
+          "guests": 1,
+          "nights": 1,
+          "property_id": "88047",
+          "check_out": "2027-01-11"
+        }
+      },
+      "expect_body": {
+        "check_in": "2027-01-10",
+        "guests": 1,
+        "nights": 1,
+        "property_id": "88047",
+        "check_out": "2027-01-11"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/hostelworld_rooms.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "booking_rooms",
+      "resource": "booking",
+      "python_method": "rooms",
+      "ts_resource": "booking",
+      "ts_method": "rooms",
+      "http_method": "POST",
+      "path": "/v1/ota/booking/rooms",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2026-12-15",
+          "country": "us",
+          "currency": "USD",
+          "nights": 1,
+          "pagename": "moxy-boston-downtown",
+          "rooms": 1,
+          "country_market": "GB"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2026-12-15",
+        "country": "us",
+        "currency": "USD",
+        "nights": 1,
+        "pagename": "moxy-boston-downtown",
+        "rooms": 1,
+        "country_market": "GB"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/booking_rooms.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "hotels_rooms",
+      "resource": "hotels_com",
+      "python_method": "rooms",
+      "ts_resource": "hotelsCom",
+      "ts_method": "rooms",
+      "http_method": "POST",
+      "path": "/v1/ota/hotels/rooms",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2027-02-17",
+          "market": "US",
+          "nights": 1,
+          "property_id": "12570"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2027-02-17",
+        "market": "US",
+        "nights": 1,
+        "property_id": "12570"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/hotels_rooms.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "ota_compare",
+      "resource": "ota",
+      "python_method": "compare",
+      "ts_resource": "ota",
+      "ts_method": "compare",
+      "http_method": "POST",
+      "path": "/v1/ota/compare",
+      "status": 200,
+      "credits": 30,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "agoda_property_id": "8795952",
+          "booking_country": "us",
+          "booking_pagename": "moxy-boston-downtown",
+          "check_in": "2026-12-15",
+          "currency": "USD",
+          "nights": 1,
+          "check_out": "2026-12-16",
+          "adults": 2,
+          "hotels_property_id": "38766175",
+          "hotels_market": "US",
+          "expedia_property_id": "38766175",
+          "expedia_market": "US",
+          "agoda_probe_min_stay": false,
+          "country_market": "US"
+        }
+      },
+      "expect_body": {
+        "agoda_property_id": "8795952",
+        "booking_country": "us",
+        "booking_pagename": "moxy-boston-downtown",
+        "check_in": "2026-12-15",
+        "currency": "USD",
+        "nights": 1,
+        "check_out": "2026-12-16",
+        "adults": 2,
+        "hotels_property_id": "38766175",
+        "hotels_market": "US",
+        "expedia_property_id": "38766175",
+        "expedia_market": "US",
+        "agoda_probe_min_stay": false,
+        "country_market": "US"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/ota_compare.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "official_engines",
+      "resource": "official",
+      "python_method": "engines",
+      "ts_resource": "official",
+      "ts_method": "engines",
+      "http_method": "GET",
+      "path": "/v1/official/engines",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {}
+      },
+      "expect_body": null,
+      "expect_query": {},
+      "auto_idempotency": false,
+      "response_fixture": "responses/official_engines.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "official_rates",
+      "resource": "official",
+      "python_method": "rates",
+      "ts_resource": "official",
+      "ts_method": "rates",
+      "http_method": "POST",
+      "path": "/v1/official",
+      "status": 200,
+      "credits": 4,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in": "2027-02-10",
+          "currency": "USD",
+          "nights": 1,
+          "url": "https://www.ihg.com/intercontinental/hotels/us/en/new-york/nychc/hoteldetail",
+          "check_out": "2027-02-11",
+          "rooms": 1,
+          "qualified_rates": [
+            "aaa",
+            "senior"
+          ]
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in": "2027-02-10",
+        "currency": "USD",
+        "nights": 1,
+        "url": "https://www.ihg.com/intercontinental/hotels/us/en/new-york/nychc/hoteldetail",
+        "check_out": "2027-02-11",
+        "rooms": 1,
+        "qualified_rates": [
+          "aaa",
+          "senior"
+        ]
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/official_rates.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "serp_airbnb",
+      "resource": "airbnb",
+      "python_method": "search",
+      "ts_resource": "airbnb",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/serp/airbnb",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "airbnb_domain": "airbnb.ca",
+          "amenities": "wifi,kitchen",
+          "check_in_date": "2026-12-11",
+          "check_out_date": "2026-12-13",
+          "currency": "CAD",
+          "include_taxes": true,
+          "q": "Toronto",
+          "bounding_box": "[[43.72,-79.27],[43.62,-79.49]]",
+          "time_period": "weekend_trip",
+          "children": 1,
+          "infants": 1,
+          "pets": 1,
+          "price_min": 100,
+          "price_max": 500,
+          "type_of_place": "entire_home",
+          "property_types": "house,apartment",
+          "bedrooms": 2,
+          "beds": 2,
+          "bathrooms": 1,
+          "next_page_token": "eyJzZWN0aW9uX29mZnNldCI6MH0="
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "airbnb_domain": "airbnb.ca",
+        "amenities": "wifi,kitchen",
+        "check_in_date": "2026-12-11",
+        "check_out_date": "2026-12-13",
+        "currency": "CAD",
+        "include_taxes": true,
+        "q": "Toronto",
+        "bounding_box": "[[43.72,-79.27],[43.62,-79.49]]",
+        "time_period": "weekend_trip",
+        "children": 1,
+        "infants": 1,
+        "pets": 1,
+        "price_min": 100,
+        "price_max": 500,
+        "type_of_place": "entire_home",
+        "property_types": "house,apartment",
+        "bedrooms": 2,
+        "beds": 2,
+        "bathrooms": 1,
+        "next_page_token": "eyJzZWN0aW9uX29mZnNldCI6MH0="
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/serp_airbnb.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "airbnb_search_get",
+      "resource": "airbnb",
+      "python_method": "search_get",
+      "ts_resource": "airbnb",
+      "ts_method": "searchGet",
+      "http_method": "GET",
+      "path": "/api/v1/search",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "q": "Toronto",
+          "bounding_box": "[[43.72,-79.27],[43.62,-79.49]]",
+          "airbnb_domain": "airbnb.ca",
+          "currency": "CAD",
+          "check_in_date": "2026-12-11",
+          "check_out_date": "2026-12-13",
+          "time_period": "weekend_trip",
+          "adults": 2,
+          "children": 1,
+          "infants": 1,
+          "pets": 1,
+          "price_min": 100,
+          "price_max": 500,
+          "type_of_place": "entire_home",
+          "property_types": "house,apartment",
+          "bedrooms": 2,
+          "beds": 2,
+          "bathrooms": 1,
+          "amenities": "wifi,kitchen",
+          "next_page_token": "eyJzZWN0aW9uX29mZnNldCI6MH0="
+        }
+      },
+      "expect_body": null,
+      "expect_query": {
+        "q": "Toronto",
+        "bounding_box": "[[43.72,-79.27],[43.62,-79.49]]",
+        "airbnb_domain": "airbnb.ca",
+        "currency": "CAD",
+        "check_in_date": "2026-12-11",
+        "check_out_date": "2026-12-13",
+        "time_period": "weekend_trip",
+        "adults": 2,
+        "children": 1,
+        "infants": 1,
+        "pets": 1,
+        "price_min": 100,
+        "price_max": 500,
+        "type_of_place": "entire_home",
+        "property_types": "house,apartment",
+        "bedrooms": 2,
+        "beds": 2,
+        "bathrooms": 1,
+        "amenities": "wifi,kitchen",
+        "next_page_token": "eyJzZWN0aW9uX29mZnNldCI6MH0="
+      },
+      "auto_idempotency": false,
+      "response_fixture": "responses/airbnb_search_get.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "serp_google_hotels_property",
+      "resource": "google_hotels",
+      "python_method": "serp_property",
+      "ts_resource": "googleHotels",
+      "ts_method": "serpProperty",
+      "http_method": "POST",
+      "path": "/v1/serp/google_hotels_property",
+      "status": 200,
+      "credits": 5,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "check_in_date": "2026-12-15",
+          "check_out_date": "2026-12-16",
+          "currency": "USD",
+          "gl": "us",
+          "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+          "property_name": "Hilton Chicago",
+          "sources": [
+            "Booking.com",
+            "Hotels.com",
+            "Agoda",
+            "Official site"
+          ]
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "check_in_date": "2026-12-15",
+        "check_out_date": "2026-12-16",
+        "currency": "USD",
+        "gl": "us",
+        "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "property_name": "Hilton Chicago",
+        "sources": [
+          "Booking.com",
+          "Hotels.com",
+          "Agoda",
+          "Official site"
+        ]
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/serp_google_hotels_property.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "serp_google_hotels_calendar",
+      "resource": "google_hotels",
+      "python_method": "serp_calendar",
+      "ts_resource": "googleHotels",
+      "ts_method": "serpCalendar",
+      "http_method": "POST",
+      "path": "/v1/serp/google_hotels_calendar",
+      "status": 200,
+      "credits": 8,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "currency": "USD",
+          "days": 90,
+          "gl": "us",
+          "los": 1,
+          "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+          "start": "2026-12-15"
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "currency": "USD",
+        "days": 90,
+        "gl": "us",
+        "los": 1,
+        "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "start": "2026-12-15"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/serp_google_hotels_calendar.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "serp_google_flights",
+      "resource": "google_flights",
+      "python_method": "search",
+      "ts_resource": "googleFlights",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/serp/google_flights",
+      "status": 200,
+      "credits": 4,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 1,
+          "arrival": "LAX",
+          "cabin_class": "economy",
+          "currency": "USD",
+          "departure": "JFK",
+          "departure_date": "2027-01-15",
+          "return_date": "2027-01-20",
+          "departure_id": "JFK,EWR",
+          "arrival_id": "/m/05qtj",
+          "children": 0,
+          "infants_in_seat": 0,
+          "infants_on_lap": 0,
+          "hl": "en",
+          "gl": "us",
+          "include_airlines": "AC,UA",
+          "exclude_airlines": "B6",
+          "max_price": 400,
+          "max_duration": 600,
+          "outbound_times": "6,12",
+          "return_times": "14,23",
+          "carry_on_bags": 0,
+          "checked_bags": 0,
+          "exclude_basic_economy": false,
+          "less_emissions": false,
+          "layover_duration": "60,240",
+          "connecting_airports": "ORD,DTW",
+          "exclude_connecting_airports": "YYZ",
+          "sort_by": "top_flights"
+        }
+      },
+      "expect_body": {
+        "adults": 1,
+        "arrival": "LAX",
+        "cabin_class": "economy",
+        "currency": "USD",
+        "departure": "JFK",
+        "departure_date": "2027-01-15",
+        "return_date": "2027-01-20",
+        "departure_id": "JFK,EWR",
+        "arrival_id": "/m/05qtj",
+        "children": 0,
+        "infants_in_seat": 0,
+        "infants_on_lap": 0,
+        "hl": "en",
+        "gl": "us",
+        "include_airlines": "AC,UA",
+        "exclude_airlines": "B6",
+        "max_price": 400,
+        "max_duration": 600,
+        "outbound_times": "6,12",
+        "return_times": "14,23",
+        "carry_on_bags": 0,
+        "checked_bags": 0,
+        "exclude_basic_economy": false,
+        "less_emissions": false,
+        "layover_duration": "60,240",
+        "connecting_airports": "ORD,DTW",
+        "exclude_connecting_airports": "YYZ",
+        "sort_by": "top_flights"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/serp_google_flights.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "serp_google_flights_return",
+      "resource": "google_flights",
+      "python_method": "return_flights",
+      "ts_resource": "googleFlights",
+      "ts_method": "returnFlights",
+      "http_method": "POST",
+      "path": "/v1/serp/google_flights_return",
+      "status": 200,
+      "credits": 4,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "departure_token": "gf1.eNqFUMkKwjAU_Jd3TiGpVqU3TVuhBO1iIhpyEhe09NJWBfHfTRexxS2BlxneMvNygzPYBMEObJkWSYKqQOpHKo0kQbi8Cr3yn4IsD6w4A12rVMmBOtOGVSW4VQ4mNgcGwQax4Dmg7u5k6hF1x5hqPhr2Qf3w0quU29JdW9-NmCb8WbEReFMnCkFWfWMONtBj5C1db8bdq8dEFMRYzBm3AkHJhAnfC_klj0XkL04iDoW_1kttdBuPHY0OiYbbVKN9iYoM7g_hQ347"
+        }
+      },
+      "expect_body": {
+        "departure_token": "gf1.eNqFUMkKwjAU_Jd3TiGpVqU3TVuhBO1iIhpyEhe09NJWBfHfTRexxS2BlxneMvNygzPYBMEObJkWSYKqQOpHKo0kQbi8Cr3yn4IsD6w4A12rVMmBOtOGVSW4VQ4mNgcGwQax4Dmg7u5k6hF1x5hqPhr2Qf3w0quU29JdW9-NmCb8WbEReFMnCkFWfWMONtBj5C1db8bdq8dEFMRYzBm3AkHJhAnfC_klj0XkL04iDoW_1kttdBuPHY0OiYbbVKN9iYoM7g_hQ347"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/serp_google_flights_return.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "serp_google_flights_booking",
+      "resource": "google_flights",
+      "python_method": "booking_options",
+      "ts_resource": "googleFlights",
+      "ts_method": "bookingOptions",
+      "http_method": "POST",
+      "path": "/v1/serp/google_flights_booking",
+      "status": 200,
+      "credits": 5,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "booking_token": "gf1.eNp9T8sKwjAQ_Jc9p5BUqqU3tc0hBm0bE8WQk_hASy9tVRD_3aRVVBSzsJlhZjabK5wgIgi2EOmyKQrUNr-7tEEEaYKwK4Ne-q-m3QFGJ2C9xjgOfLh8sNaC3-zgY7_vEeyRAJ4DuvSH0o3oEjG3nAzCEMyfZXrfIjEIqvabNUQwPuR0kdCpTC6UqzwVWM24DFI1JiOuGM3kuRYqZ_OjEpliK_vo2sakiC3aFxZuSot2DjUV3O6AWl_r"
+        }
+      },
+      "expect_body": {
+        "booking_token": "gf1.eNp9T8sKwjAQ_Jc9p5BUqqU3tc0hBm0bE8WQk_hASy9tVRD_3aRVVBSzsJlhZjabK5wgIgi2EOmyKQrUNr-7tEEEaYKwK4Ne-q-m3QFGJ2C9xjgOfLh8sNaC3-zgY7_vEeyRAJ4DuvSH0o3oEjG3nAzCEMyfZXrfIjEIqvabNUQwPuR0kdCpTC6UqzwVWM24DFI1JiOuGM3kuRYqZ_OjEpliK_vo2sakiC3aFxZuSot2DjUV3O6AWl_r"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/serp_google_flights_booking.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "serp_google_flights_location_search",
+      "resource": "google_flights",
+      "python_method": "locations",
+      "ts_resource": "googleFlights",
+      "ts_method": "locations",
+      "http_method": "POST",
+      "path": "/v1/serp/google_flights_location_search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "gl": "us",
+          "hl": "en",
+          "q": "paris"
+        }
+      },
+      "expect_body": {
+        "gl": "us",
+        "hl": "en",
+        "q": "paris"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/serp_google_flights_location_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "serp_google_flights_calendar",
+      "resource": "google_flights",
+      "python_method": "calendar",
+      "ts_resource": "googleFlights",
+      "ts_method": "calendar",
+      "http_method": "POST",
+      "path": "/v1/serp/google_flights_calendar",
+      "status": 200,
+      "credits": 6,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 1,
+          "arrival": "LAX",
+          "currency": "USD",
+          "date_window_days": 7,
+          "departure": "JFK",
+          "departure_date": "2027-01-15",
+          "return_date": "2027-01-20",
+          "hl": "en",
+          "gl": "us"
+        }
+      },
+      "expect_body": {
+        "adults": 1,
+        "arrival": "LAX",
+        "currency": "USD",
+        "date_window_days": 7,
+        "departure": "JFK",
+        "departure_date": "2027-01-15",
+        "return_date": "2027-01-20",
+        "hl": "en",
+        "gl": "us"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/serp_google_flights_calendar.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "airbnb_calendar",
+      "resource": "airbnb",
+      "python_method": "calendar",
+      "ts_resource": "airbnb",
+      "ts_method": "calendar",
+      "http_method": "POST",
+      "path": "/v1/airbnb/calendar",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": true,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "airbnb_domain": "airbnb.ca",
+          "currency": "CAD",
+          "listing_id": "34397368",
+          "max_price_quotes": 8,
+          "months": 2,
+          "price_nights": "sample",
+          "children": 0,
+          "infants": 0,
+          "pets": 0,
+          "stay_nights": 2,
+          "start_month": 10,
+          "start_year": 2026
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "airbnb_domain": "airbnb.ca",
+        "currency": "CAD",
+        "listing_id": "34397368",
+        "max_price_quotes": 8,
+        "months": 2,
+        "price_nights": "sample",
+        "children": 0,
+        "infants": 0,
+        "pets": 0,
+        "stay_nights": 2,
+        "start_month": 10,
+        "start_year": 2026
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/airbnb_calendar.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "serp_airbnb_property_availability_calendar",
+      "resource": "airbnb",
+      "python_method": "availability_calendar",
+      "ts_resource": "airbnb",
+      "ts_method": "availabilityCalendar",
+      "http_method": "POST",
+      "path": "/v1/serp/airbnb_property_availability_calendar",
+      "status": 200,
+      "credits": 12,
+      "variable_credits": true,
+      "call": {
+        "path": [],
+        "params": {
+          "adults": 2,
+          "airbnb_domain": "airbnb.ca",
+          "currency": "CAD",
+          "max_price_quotes": 6,
+          "months": 2,
+          "price_nights": "sample",
+          "property_id": "34397368",
+          "children": 0,
+          "infants": 0,
+          "pets": 0,
+          "stay_nights": 2,
+          "start_month": 10,
+          "start_year": 2026
+        }
+      },
+      "expect_body": {
+        "adults": 2,
+        "airbnb_domain": "airbnb.ca",
+        "currency": "CAD",
+        "max_price_quotes": 6,
+        "months": 2,
+        "price_nights": "sample",
+        "property_id": "34397368",
+        "children": 0,
+        "infants": 0,
+        "pets": 0,
+        "stay_nights": 2,
+        "start_month": 10,
+        "start_year": 2026
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/serp_airbnb_property_availability_calendar.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "billing_summary",
+      "resource": "account",
+      "python_method": "billing",
+      "ts_resource": "account",
+      "ts_method": "billing",
+      "http_method": "GET",
+      "path": "/v1/billing",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {}
+      },
+      "expect_body": null,
+      "expect_query": {},
+      "auto_idempotency": false,
+      "response_fixture": "responses/billing_summary.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "billing_ledger",
+      "resource": "account",
+      "python_method": "billing_ledger",
+      "ts_resource": "account",
+      "ts_method": "billingLedger",
+      "http_method": "GET",
+      "path": "/v1/billing/ledger",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {}
+      },
+      "expect_body": null,
+      "expect_query": {},
+      "auto_idempotency": false,
+      "response_fixture": "responses/billing_ledger.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "billing_plans",
+      "resource": "account",
+      "python_method": "billing_plans",
+      "ts_resource": "account",
+      "ts_method": "billingPlans",
+      "http_method": "GET",
+      "path": "/v1/billing/plans",
+      "status": 200,
+      "credits": 0,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {}
+      },
+      "expect_body": null,
+      "expect_query": {},
+      "auto_idempotency": false,
+      "response_fixture": "responses/billing_plans.json",
+      "typed_response": true
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "search_parameters": {
+    "engine": "youtube_comments",
+    "video_id": "ix9cRaBkVe0",
+    "sort": "top",
+    "hl": "en",
+    "gl": "US"
+  },
+  "comments": [
+    {
+      "comment_id": "UgytxzyUgymSYxND1FZ4AaABAg",
+      "text": "Learn Python in 1 HOUR ⏱(2024): https://www.youtube.com/watch?v=8KCuHHeC_M0",
+      "published_time": "2 years ago (edited)",
+      "author": {
+        "name": "@BroCodez",
+        "channel_id": "UC4SVo0Ue36XCfOyb5Lh1viQ",
+        "handle": "@BroCodez",
+        "link": "https://www.youtube.com/@BroCodez",
+        "avatar": "https://yt3.ggpht.com/ytc/AIdro_mPFVsxROj1dOtTWc9iNBwDYV4z42Q8LPokBSewiW9pCSg=s88-c-k-c0x00ffffff-no-rj",
+        "is_verified": true,
+        "is_artist": false
+      },
+      "likes_text": "2.6K",
+      "reply_count": 150,
+      "reply_count_text": "150",
+      "reply_level": 0,
+      "is_pinned": true,
+      "pinned_text": "Pinned by @BroCodez",
+      "is_hearted": false,
+      "author_is_creator": true,
+      "replies_page_token": "Eg0SC2l4OWNSYUJrVmUwGAYygwEaUBIaVWd5dHh6eVVn…"
+    },
+    {
+      "comment_id": "UgyASNv3DYG4444sMM54AaABAg",
+      "text": "8th sep 2026 anytime anyone likes it reminds me of the day i started",
+      "published_time": "4 weeks ago",
+      "author": {
+        "name": "@NosashiExplain",
+        "channel_id": "UCJ7JasOncmoE4lTqJ0pzVJA",
+        "handle": "@NosashiExplain",
+        "link": "https://www.youtube.com/@NosashiExplain",
+        "avatar": "https://yt3.ggpht.com/1Rtltipv3LkA7YbKgfonS3NDSFNsKKK3iQykkCn3ZH7Q3W-qacqBqoiVU9SwpTepvGhuNICXDPc=s88-c-k-c0x00ffffff-no-rj",
+        "is_verified": false,
+        "is_artist": false
+      },
+      "likes": 907,
+      "likes_text": "907",
+      "reply_count": 18,
+      "reply_count_text": "18",
+      "reply_level": 0,
+      "is_pinned": false,
+      "is_hearted": false,
+      "author_is_creator": false,
+      "replies_page_token": "Eg0SC2l4OWNSYUJrVmUwGAYygwEaUBIaVWd5QVNOdjNE…"
+    }
+  ],
+  "total_comments": 22676,
+  "total_comments_text": "22,676 Comments",
+  "comments_disabled": false,
+  "next_page_token": "Eg0SC2l4OWNSYUJrVmUwGAYyggMK2AJnZXRfcmFua2Vk…",
+  "meta": {
+    "source": "youtube",
+    "elapsed_s": 0.96
+  }
+}

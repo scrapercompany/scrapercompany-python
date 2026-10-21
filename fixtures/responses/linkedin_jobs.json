@@ -1,0 +1,45 @@
+{
+  "search_parameters": {
+    "engine": "linkedin_jobs",
+    "keywords": "python developer",
+    "location": "United States",
+    "page": 1,
+    "easy_apply": true
+  },
+  "jobs_results": [
+    {
+      "job_id": "4458251161",
+      "title": "Software Engineer, Backend (Partner 16, Partner 18)",
+      "company": "Andreessen Horowitz",
+      "company_url": "https://www.linkedin.com/company/a16z",
+      "company_logo": "https://media.licdn.com/dms/image/v2/D560BAQFs3wvS2NM10g/company-logo_100_100/B56ZaiHxu.GoAc-/0/1746476670161/a16z_logo?e=2147483647&v=beta&t=sAyMO5tlSPsBt9wWt2LdOR6xDalxk5hlNiUZWZRm0xQ",
+      "location": "San Francisco, CA",
+      "posted_at": "2026-10-06",
+      "posted": "17 hours ago",
+      "insights": [
+        "Actively Hiring"
+      ],
+      "link": "https://www.linkedin.com/jobs/view/4458251161/"
+    },
+    {
+      "job_id": "4464227292",
+      "title": "Python Developer",
+      "company": "Synechron",
+      "company_url": "https://www.linkedin.com/company/synechron",
+      "company_logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGU3XDmI-XtZg/company-logo_100_100/B4EZbozLqWHcAU-/0/1747662453848/synechron_logo?e=2147483647&v=beta&t=967JcOKqVUEfAxo-JLDXVLacACGsfj3Itpkbmqz1HrA",
+      "location": "Jersey City, NJ",
+      "posted_at": "2026-09-11",
+      "posted": "3 weeks ago",
+      "insights": [
+        "Actively Hiring +8 benefits"
+      ],
+      "link": "https://www.linkedin.com/jobs/view/4464227292/"
+    }
+  ],
+  "total": 2,
+  "next_page": 2,
+  "meta": {
+    "source": "linkedin",
+    "elapsed_s": 0.47
+  }
+}

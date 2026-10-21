@@ -1,0 +1,91 @@
+{
+  "search_parameters": {
+    "engine": "agoda_property",
+    "property_id": "8795952",
+    "check_in_date": "2026-12-15",
+    "check_out_date": "2026-12-16",
+    "adults": 2,
+    "rooms": 1,
+    "currency": "USD",
+    "tax_breakdown": true
+  },
+  "property": {
+    "property_id": "8795952",
+    "name": "Moxy Boston Downtown",
+    "price_per_night": 527.0,
+    "total": 527.4,
+    "price_before_taxes": 412.0,
+    "taxes_and_fees": 115.4,
+    "strikeout_price": 742.0,
+    "meal_plan": "room_only",
+    "free_cancellation": false,
+    "cancellation_policy": "Non-refundable (Low price!)",
+    "currency": "USD",
+    "tax_inclusive": true,
+    "sold_out": false,
+    "availability": "available",
+    "is_soldout": false,
+    "rooms": [
+      {
+        "name": "Center Stage, Guest room, 1 Queen, City view",
+        "offers": [
+          {
+            "price": 527.0,
+            "currency": "USD",
+            "currency_code": "USD",
+            "price_text": "USD 527",
+            "tax_inclusive": true,
+            "discount": "-29%",
+            "free_cancellation": false,
+            "total": 527.4,
+            "strikeout_price": 742.0,
+            "price_before_taxes": 412.0,
+            "taxes_and_fees": 115.4,
+            "breakfast_included": false,
+            "meal_plan": "room_only",
+            "cancellation_policy": "Non-refundable (Low price!)",
+            "cancellation_policy_code": "365D100P_100P",
+            "pay_later": false,
+            "pay_at_hotel": false,
+            "room_type_id": "3082196",
+            "rate_plan_id": "2844033",
+            "benefits": [
+              "Free WiFi"
+            ],
+            "rate_code": "2844033",
+            "rate_category": "advance_purchase",
+            "rate_category_source": "brand_flag",
+            "refundable": false,
+            "rate_code_scope": "property",
+            "provenance": {
+              "schema_version": 1,
+              "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+              "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+              "observed_at": "2026-08-07T01:23:45.678Z",
+              "source": "agoda",
+              "source_kind": "ota_rate_plan",
+              "source_property_id": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+              "requested_market": "US",
+              "requested_currency": "USD",
+              "returned_currency": "USD",
+              "price_basis": "room_base_before_taxes_and_fees",
+              "derivation": "normalized_upstream"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "source": "agoda",
+    "nights": 1,
+    "elapsed_s": 0.361,
+    "room_types": 5,
+    "offers": 9,
+    "tax_breakdown": true,
+    "comparable_across_markets": true
+  },
+  "point_of_sale": {
+    "egress_market_verified": false
+  }
+}

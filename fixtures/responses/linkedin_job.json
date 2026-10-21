@@ -1,0 +1,45 @@
+{
+  "search_parameters": {
+    "engine": "linkedin_job",
+    "job_id": "4464227292"
+  },
+  "job": {
+    "job_id": "4464227292",
+    "title": "Python Developer",
+    "company": "Synechron",
+    "company_id": "15506",
+    "company_url": "https://www.linkedin.com/company/synechron",
+    "company_logo": "https://media.licdn.com/dms/image/v2/D4E0BAQGU3XDmI-XtZg/company-logo_100_100/B4EZbozLqWHcAU-/0/1747662453848/synechron_logo?e=2147483647&v=beta&t=967JcOKqVUEfAxo-JLDXVLacACGsfj3Itpkbmqz1HrA",
+    "location": "Jersey City, NJ",
+    "posted": "3 weeks ago",
+    "applicants": "Over 200 applicants",
+    "closed": false,
+    "easy_apply": true,
+    "salary": "$110,000.00/yr - $120,000.00/yr",
+    "salary_label": "Synechron provided pay range",
+    "seniority_level": "Mid-Senior level",
+    "employment_type": "Full-time",
+    "industries": "Information Services",
+    "criteria": [
+      {
+        "name": "Seniority level",
+        "value": "Mid-Senior level"
+      },
+      {
+        "name": "Employment type",
+        "value": "Full-time"
+      },
+      {
+        "name": "Industries",
+        "value": "Information Services"
+      }
+    ],
+    "description": "We are\n\nAt Synechron, we believe in the power of digital to transform businesses for the better…",
+    "description_html": "<p><strong><u>We are</u></strong></p><p>At Synechron, we believe in the power of digital to transform businesses for the better…</p>",
+    "link": "https://www.linkedin.com/jobs/view/4464227292/"
+  },
+  "meta": {
+    "source": "linkedin",
+    "elapsed_s": 0.26
+  }
+}

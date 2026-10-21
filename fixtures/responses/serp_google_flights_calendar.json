@@ -1,0 +1,36 @@
+{
+  "departure_airport": "JFK",
+  "arrival_airport": "LAX",
+  "currency": "USD",
+  "adults": 1,
+  "trip_type": "round_trip",
+  "elapsed_s": 1.12,
+  "cheapest_price": 198.0,
+  "coverage": "14/15",
+  "prices": [
+    {
+      "departure_date": "2027-01-08",
+      "return_date": "2027-01-13",
+      "price": 245.0,
+      "currency": "USD",
+      "display_price": "$245",
+      "is_priced": true
+    },
+    {
+      "departure_date": "2027-01-09",
+      "return_date": "2027-01-14",
+      "price": 198.0,
+      "currency": "USD",
+      "display_price": "$198",
+      "is_priced": true
+    },
+    {
+      "departure_date": "2027-01-10",
+      "return_date": "2027-01-15",
+      "price": 223.0,
+      "currency": "USD",
+      "display_price": "$223",
+      "is_priced": true
+    }
+  ]
+}

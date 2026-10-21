@@ -1,0 +1,56 @@
+{
+  "search_parameters": {
+    "engine": "youtube_channel",
+    "channel": "@TED",
+    "hl": "en",
+    "gl": "US"
+  },
+  "channel": {
+    "channel_id": "UCAuUUnT6oDeKwE6v1NGQxug",
+    "title": "TED",
+    "handle": "@TED",
+    "link": "https://www.youtube.com/@TED",
+    "subscribers_text": "27.9M subscribers",
+    "video_count_text": "5.8K videos",
+    "description": "The TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers and doers give the talk of their lives in 18 minutes (or less) — plus originals, podcasts and exclusive content.",
+    "keywords": "TED talks ideas worth spreading technology entertainment design",
+    "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAuUUnT6oDeKwE6v1NGQxug",
+    "is_family_safe": true,
+    "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s160-c-k-c0x00ffffff-no-rj",
+    "banner": "https://yt3.googleusercontent.com/mgi4tXOEErQ-2-TUQISotNllP2DOI2IvpXEImFufQLKixWv2T-mKHv__uH3Nc5_gISGhF3IH=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
+    "links": [
+      {
+        "title": "ted.com/membership",
+        "url": "https://www.ted.com/membership"
+      }
+    ],
+    "more_links_text": "and 2 more links"
+  },
+  "videos": [
+    {
+      "position": 1,
+      "video_id": "RCNO3k4QL5M",
+      "title": "How to Use Tech to Outsmart Dictators | Leopoldo López | TED",
+      "link": "https://www.youtube.com/watch?v=RCNO3k4QL5M",
+      "channel": {
+        "name": "TED",
+        "id": "UCAuUUnT6oDeKwE6v1NGQxug",
+        "handle": "@TED",
+        "link": "https://www.youtube.com/@TED",
+        "thumbnail": "https://yt3.googleusercontent.com/ytc/AIdro_koIFcCOrvh0KThLNOiazAIDu6hcs8bjkGNwe1f6A_OYm8=s160-c-k-c0x00ffffff-no-rj"
+      },
+      "views_text": "61K views",
+      "published_time": "1 day ago",
+      "length": "14:50",
+      "length_seconds": 890,
+      "badges": [],
+      "is_live": false,
+      "thumbnail": "https://i.ytimg.com/vi/RCNO3k4QL5M/hq720_custom_3.jpg?sqp=CKDll9YG-oaymwErCNAFEJQDSFryq4qpAx0IARUAAIhCGAHYAQHiAQoIGBACGAY4AUABuALzGA==&rs=AOn4CLAxLLMDB4J2WrXf-_N4jpz3dltqvw"
+    }
+  ],
+  "next_page_token": "4qmFsgLdCBIYVUNBdVVVblQ2b0RlS3dFNnYxTkdReHVn…",
+  "meta": {
+    "source": "youtube",
+    "elapsed_s": 0.42
+  }
+}

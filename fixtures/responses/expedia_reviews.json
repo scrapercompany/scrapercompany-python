@@ -1,0 +1,56 @@
+{
+  "source": "expedia",
+  "property_id": "12570",
+  "total": 3324,
+  "offset": 0,
+  "limit": 10,
+  "rating_scale": 10.0,
+  "count": 2,
+  "reviews": [
+    {
+      "source": "expedia",
+      "review_id": "6aa5f679b71e666498336ee6",
+      "rating": 10.0,
+      "text": "Great hotel and location!",
+      "date": "2026-09-13",
+      "author": "Rebecca",
+      "management_reply": "Dear Valued Guest, it's wonderful to receive your outstanding rating of Hilton Chicago!",
+      "language": "en_CA",
+      "helpful_votes": 0,
+      "labels": [
+        "Liked: Cleanliness, staff & service, amenities, property conditions & facilities",
+        "Verified review"
+      ],
+      "stay_info": "Stayed 4 nights in Sep 2026"
+    },
+    {
+      "source": "expedia",
+      "review_id": "f2b3a1d0c5e266498336ee7",
+      "rating": 10.0,
+      "text": "Beautiful historic property, comfortable beds.",
+      "date": "2026-08-20",
+      "author": "Jazmin",
+      "language": "en_US",
+      "labels": [
+        "Liked: Cleanliness",
+        "Verified review"
+      ],
+      "stay_info": "Stayed 3 nights in Aug 2026"
+    }
+  ],
+  "provenance": {
+    "schema_version": 1,
+    "observation_id": "rateobs_a82899a8d9caf696390294771befa379",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z",
+    "source": "expedia",
+    "source_kind": "reviews",
+    "source_property_id": "12570",
+    "price_basis": "unknown",
+    "derivation": "upstream"
+  },
+  "elapsed_s": 0.471,
+  "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+  "observed_at": "2026-08-07T01:23:45.678Z",
+  "warnings": []
+}

@@ -1,0 +1,35 @@
+{
+  "search_parameters": {
+    "engine": "google_shopping",
+    "q": "hilton bathrobe"
+  },
+  "shopping_results": [
+    {
+      "title": "Paris Hilton Women Robe Blue Size S/m $92",
+      "price": 39.0,
+      "merchant": "eBay",
+      "product_id": "15138752771170097272",
+      "item_id": "1792340598104035252"
+    },
+    {
+      "title": "Paris Hilton lounge robe",
+      "price": 25.0,
+      "merchant": "Whatnot",
+      "product_id": "15138752771170097273",
+      "item_id": "1792340598104035253"
+    },
+    {
+      "title": "Paris Hilton One Size Fits Most White Polyester Bathrobe",
+      "price": 15.0,
+      "merchant": "eBay",
+      "condition": "Pre-owned",
+      "product_id": "15138752771170097274",
+      "item_id": "1792340598104035254"
+    }
+  ],
+  "total": 3,
+  "meta": {
+    "source": "google_shopping",
+    "elapsed_s": 10.4
+  }
+}

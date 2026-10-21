@@ -1,0 +1,52 @@
+{
+  "search_parameters": {
+    "engine": "expedia_search",
+    "name": "Hilton Chicago",
+    "city": "Chicago",
+    "market": "US",
+    "limit": 5
+  },
+  "search_status": "matched",
+  "recommended_match": {
+    "property_id": "12570",
+    "name": "Hilton Chicago",
+    "city": "Chicago",
+    "address": "720 S Michigan Ave, Chicago, IL",
+    "country": "USA",
+    "url": "https://www.expedia.com/h12570.Hotel-Information",
+    "rank": 0,
+    "score": 1.0,
+    "name_score": 1.0,
+    "identity_score": 1.0,
+    "match_score": 1.0,
+    "confidence": "high",
+    "city_score": 1.0,
+    "winner_reason": "",
+    "coordinates": {
+      "latitude": 41.872505,
+      "longitude": -87.62482
+    }
+  },
+  "warnings": [],
+  "matches": [
+    {
+      "property_id": "12570",
+      "name": "Hilton Chicago",
+      "city": "Chicago",
+      "address": "720 S Michigan Ave, Chicago, IL",
+      "country": "USA",
+      "url": "https://www.expedia.com/h12570.Hotel-Information",
+      "rank": 0,
+      "match_score": 1.0,
+      "confidence": "high"
+    }
+  ],
+  "meta": {
+    "source": "expedia",
+    "matches": 1,
+    "selection_method": "name_city_confidence",
+    "match_threshold": 0.8,
+    "match_margin": 0.12,
+    "elapsed_s": 0.31
+  }
+}

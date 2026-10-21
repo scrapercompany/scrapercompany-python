@@ -1,0 +1,74 @@
+{
+  "search_parameters": {
+    "engine": "app_store_app",
+    "app_id": "324684580",
+    "country": "us"
+  },
+  "app": {
+    "app_id": "324684580",
+    "bundle_id": "com.spotify.client",
+    "title": "Spotify: Music and Podcasts",
+    "url": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580?uo=4",
+    "developer": {
+      "name": "Spotify",
+      "id": "324684583",
+      "url": "https://apps.apple.com/us/developer/spotify/id324684583?uo=4"
+    },
+    "seller": {
+      "name": "Spotify",
+      "url": "https://www.spotify.com/"
+    },
+    "price": {
+      "value": 0.0,
+      "currency": "USD",
+      "text": "Free",
+      "free": true
+    },
+    "rating": 4.772,
+    "ratings_count": 42454826,
+    "current_version_rating": 4.772,
+    "current_version_ratings_count": 42454826,
+    "histogram": {
+      "1": 929581,
+      "2": 367536,
+      "3": 941478,
+      "4": 2975892,
+      "5": 37240339
+    },
+    "version": "9.1.88",
+    "release_notes": "We’re always making changes and improvements to Spotify.…",
+    "released": "2011-07-14T11:22:37Z",
+    "updated": "2026-10-01T15:03:03Z",
+    "size_bytes": 313354240,
+    "minimum_os_version": "16.1",
+    "primary_genre": "Music",
+    "primary_genre_id": "6011",
+    "genres": [
+      "Music",
+      "Entertainment"
+    ],
+    "content_rating": "12+",
+    "advisories": [
+      "Infrequent/Mild Profanity or Crude Humor"
+    ],
+    "description": "With the Spotify app, you can explore an extensive library of music and podcasts for free.…",
+    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/b6/e0/5fb6e0c6-cea6-e107-8d54-8e8fcec573ce/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/ce/05/f3ce0547-690a-b355-b1dd-6b6e91808279/IOS_-_5.5_-_S01_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/392x696bb.png"
+    ],
+    "ipad_screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/15/15/31151525-510a-a212-ea51-e023e7b6351f/IOS_-_Ipad_6th_-_S01_-_EN_-_CA_U005bEnglish__U0028Canada_U0029_U005d.png/552x414bb.png"
+    ],
+    "languages": [
+      "EN",
+      "FR",
+      "DE",
+      "ES",
+      "JA"
+    ]
+  },
+  "meta": {
+    "source": "app_store",
+    "elapsed_s": 0.136
+  }
+}

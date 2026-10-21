@@ -1,0 +1,338 @@
+{
+  "search_parameters": {
+    "engine": "google_hotels_search",
+    "q": "hotels in Montreal",
+    "check_in_date": "2027-01-21",
+    "check_out_date": "2027-01-23",
+    "adults": 2,
+    "currency": "CAD",
+    "gl": "ca",
+    "hl": "en",
+    "sort_by": "relevance"
+  },
+  "search_information": {
+    "total_results": 5778,
+    "entity_match": false,
+    "location": "Montreal",
+    "location_data_id": "0x4cc91a541c64b70d:0x654e3138211fefef",
+    "nights": 2,
+    "returned": 7,
+    "priced": 7,
+    "requested_currency": "CAD",
+    "returned_currency": "CAD",
+    "currency_matches_request": true,
+    "requested_market": "CA",
+    "available_property_types": [
+      {
+        "id": 19,
+        "name": "Bed and breakfasts"
+      },
+      {
+        "id": 18,
+        "name": "Spa hotels"
+      },
+      {
+        "id": 14,
+        "name": "Hostels"
+      }
+    ]
+  },
+  "properties": [
+    {
+      "type": "hotel",
+      "property_token": "ChgImtDg_rW5k8iWARoLL2cvMXRzamQ4NncQAQ",
+      "name": "Radisson Hotel Montreal Airport",
+      "data_id": "0x4cc9178df6e67b8d:0x96904dcb5fd8281a",
+      "description": "Modern lodging with a restaurant & an indoor pool, plus free WiFi & an airport shuttle.",
+      "link": "https://www.choicehotels.com/quebec/montreal/radisson-hotels/cnc37?mc=llgoxxpx",
+      "gps_coordinates": {
+        "latitude": 45.4851544,
+        "longitude": -73.6909316
+      },
+      "country": "CA",
+      "check_in_time": "3:00 PM",
+      "check_out_time": "11:00 AM",
+      "hotel_class": "4-star hotel",
+      "extracted_hotel_class": 4,
+      "rating": 3.5,
+      "reviews": 2535,
+      "reviews_histogram": {
+        "1": 443,
+        "2": 220,
+        "3": 396,
+        "4": 674,
+        "5": 802
+      },
+      "location_rating": 3.1,
+      "proximity_to_things_to_do_rating": 3.2,
+      "proximity_to_restaurants_rating": 2.8,
+      "proximity_to_transit_rating": 2.5,
+      "airport_access_rating": 4.6,
+      "reviews_breakdown": [
+        {
+          "name": "Fitness",
+          "description": "Fitness",
+          "total": 199,
+          "positive": 119,
+          "neutral": 13,
+          "negative": 67
+        },
+        {
+          "name": "Pool",
+          "description": "Pool",
+          "total": 107,
+          "positive": 78,
+          "neutral": 7,
+          "negative": 22
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Pools",
+        "Hot tub",
+        "Air conditioning"
+      ],
+      "amenity_codes": [
+        [
+          1,
+          165
+        ],
+        [
+          1,
+          29
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0lycQOr7G_2oWSLSEpBlBBfN0wY5jwgISonycKD0xeg__AHXxCEpS3XqlR9IcD1alML-r6P2EvsCMBx_Lt3KN8sOYNRZU4Jouiz7gc8JcjOskWyeb7HyYDCnqD1bR4L-24cbbvm9TvXHm=s150-w92-h150-n-k-no",
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0lycQOr7G_2oWSLSEpBlBBfN0wY5jwgISonycKD0xeg__AHXxCEpS3XqlR9IcD1alML-r6P2EvsCMBx_Lt3KN8sOYNRZU4Jouiz7gc8JcjOskWyeb7HyYDCnqD1bR4L-24cbbvm9TvXHm=s287-w287-h192-n-k-no-v1",
+          "original": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0lycQOr7G_2oWSLSEpBlBBfN0wY5jwgISonycKD0xeg__AHXxCEpS3XqlR9IcD1alML-r6P2EvsCMBx_Lt3KN8sOYNRZU4Jouiz7gc8JcjOskWyeb7HyYDCnqD1bR4L-24cbbvm9TvXHm=s10000"
+        }
+      ],
+      "nearby_places": [
+        {
+          "name": "Côte-de-Liesse / No 6400",
+          "category_code": 2,
+          "transportations": [
+            {
+              "type": "Walking",
+              "type_code": 2,
+              "duration": "2 min"
+            }
+          ]
+        }
+      ],
+      "deal": "27% less than usual",
+      "deal_description": "Great Deal",
+      "deal_kind": "below_usual_price",
+      "rate": {
+        "currency": "CAD",
+        "check_in": "2027-01-21",
+        "check_out": "2027-01-23",
+        "nights": 2,
+        "price_per_night": "$121",
+        "price_per_night_before_taxes": "$102",
+        "extracted_price_per_night": 121.0,
+        "extracted_price_per_night_before_taxes": 101.67969,
+        "total_price": "$242",
+        "total_price_before_taxes": "$203",
+        "base": 203.35938,
+        "taxes": 38.640625,
+        "fees": 0.0,
+        "total": 242.0,
+        "before_taxes": 203.36,
+        "from_display_text": false
+      },
+      "provenance": {
+        "schema_version": 1,
+        "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+        "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+        "observed_at": "2026-09-30T22:46:08.123Z",
+        "source": "google_hotels_search",
+        "source_kind": "search_listing",
+        "source_property_id": "ChgImtDg_rW5k8iWARoLL2cvMXRzamQ4NncQAQ",
+        "requested_market": "CA",
+        "requested_currency": "CAD",
+        "returned_currency": "CAD",
+        "price_basis": "stay_total_including_taxes_and_fees",
+        "derivation": "normalized_upstream"
+      }
+    },
+    {
+      "type": "vacation_rental",
+      "property_token": "ChkQzZioqLvP4IUiGg0vZy8xMXpjZmhoMzJwEAI",
+      "name": "HoMa Loft 206 – Bright, Modern & Easy Parking",
+      "link": "https://www.host-me.ca/properties/69e924482b031c00122c840e",
+      "gps_coordinates": {
+        "latitude": 45.54264831542969,
+        "longitude": -73.53958129882812
+      },
+      "country": "CA",
+      "check_in_time": "4:00 PM",
+      "check_out_time": "10:00 AM",
+      "location_rating": 2.9,
+      "proximity_to_restaurants_rating": 2.5,
+      "airport_access_rating": 3.9,
+      "amenities": [
+        "Air conditioning",
+        "Kid-friendly",
+        "Heating",
+        "Ironing board",
+        "Kitchen",
+        "Microwave"
+      ],
+      "excluded_amenities": [
+        "No balcony",
+        "No crib",
+        "No elevator"
+      ],
+      "essential_info": [
+        "Entire apartment",
+        "Sleeps 2",
+        "1 bedroom",
+        "1 bathroom"
+      ],
+      "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW39AJ5sNUqWYbyQkdBH2YHq7dV63MGIYm0DnOBPevzdmKuKVhPt19sLNF1TWMEzHBW2kN-KopL4tXsF2coEPixiQxcAV6aM2SWxYoWA73riNVMyRVNI3QHt-96hRHLb5couboHdgW6G-tN6pu_pOwPJZdNGqL_RGKM9UOM7G9cUNeoBDdsqXM6hNg=s150-w92-h150-n-k-no",
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW39AJ5sNUqWYbyQkdBH2YHq7dV63MGIYm0DnOBPevzdmKuKVhPt19sLNF1TWMEzHBW2kN-KopL4tXsF2coEPixiQxcAV6aM2SWxYoWA73riNVMyRVNI3QHt-96hRHLb5couboHdgW6G-tN6pu_pOwPJZdNGqL_RGKM9UOM7G9cUNeoBDdsqXM6hNg=s287-w287-h192-n-k-no-v1",
+          "original": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW39AJ5sNUqWYbyQkdBH2YHq7dV63MGIYm0DnOBPevzdmKuKVhPt19sLNF1TWMEzHBW2kN-KopL4tXsF2coEPixiQxcAV6aM2SWxYoWA73riNVMyRVNI3QHt-96hRHLb5couboHdgW6G-tN6pu_pOwPJZdNGqL_RGKM9UOM7G9cUNeoBDdsqXM6hNg=s10000"
+        }
+      ],
+      "nearby_places": [
+        {
+          "name": "Montréal-Pierre Elliott Trudeau International Airport",
+          "category_code": 3,
+          "transportations": [
+            {
+              "type": "Taxi",
+              "type_code": 0,
+              "duration": "35 min"
+            },
+            {
+              "type": "Public transport",
+              "type_code": 3,
+              "duration": "1 hr 30 min"
+            }
+          ]
+        }
+      ],
+      "rate": {
+        "currency": "CAD",
+        "check_in": "2027-01-21",
+        "check_out": "2027-01-23",
+        "nights": 2,
+        "price_per_night": "$152",
+        "price_per_night_before_taxes": "$138",
+        "extracted_price_per_night": 152.34,
+        "extracted_price_per_night_before_taxes": 138.49,
+        "total_price": "$305",
+        "total_price_before_taxes": "$277",
+        "base": 185.0,
+        "taxes": 27.70375,
+        "fees": 91.98,
+        "total": 304.68378,
+        "before_taxes": 276.98,
+        "from_display_text": false
+      },
+      "sources": [
+        {
+          "source": "host-me",
+          "raw_source": "host-me",
+          "displayed_prices": [
+            "$138",
+            "$152"
+          ],
+          "partner_id": "420480647",
+          "logo": "//www.gstatic.com/travel-hotels/branding/icon_default.png",
+          "price_per_night": "$152",
+          "price_per_night_before_taxes": "$138",
+          "extracted_price_per_night": 152.0,
+          "extracted_price_per_night_before_taxes": 138.0,
+          "has_free_cancellation": true,
+          "free_cancellation_until": "Oct 16",
+          "free_cancellation_time": "4:00 PM",
+          "is_featured": true
+        }
+      ],
+      "provenance": {
+        "schema_version": 1,
+        "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+        "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+        "observed_at": "2026-09-30T22:46:08.123Z",
+        "source": "google_hotels_search",
+        "source_kind": "search_listing",
+        "source_property_id": "ChkQzZioqLvP4IUiGg0vZy8xMXpjZmhoMzJwEAI",
+        "requested_market": "CA",
+        "requested_currency": "CAD",
+        "returned_currency": "CAD",
+        "price_basis": "stay_total_including_taxes_and_fees",
+        "derivation": "normalized_upstream"
+      }
+    }
+  ],
+  "brands": [
+    {
+      "id": 33,
+      "title": "Accor Live Limitless",
+      "children": [
+        {
+          "id": 8,
+          "title": "Fairmont Hotels and Resorts"
+        },
+        {
+          "id": 47,
+          "title": "Novotel"
+        },
+        {
+          "id": 84,
+          "title": "Sofitel"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Best Western International",
+      "children": [
+        {
+          "id": 155,
+          "title": "Best Western"
+        },
+        {
+          "id": 104,
+          "title": "Best Western Plus"
+        }
+      ]
+    }
+  ],
+  "pagination": {
+    "records_from": 1,
+    "records_to": 20,
+    "next_page_token": "CBI="
+  },
+  "warnings": [
+    "prices were not verified as seen from CA; they may differ from what a local visitor sees"
+  ],
+  "meta": {
+    "elapsed_s": 1.89,
+    "skipped_records": 0
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "nights": 3,
+  "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+  "rate": 2492.73,
+  "rate_base": 2492.73,
+  "rate_before_taxes_with_fees": 2567.73,
+  "rate_total": 3053.03,
+  "tax": 485.3,
+  "fees": 75,
+  "currency": "USD",
+  "market": "US",
+  "rates_include_tax": false,
+  "adults": 2,
+  "los": 3,
+  "stay_date": "2026-12-15",
+  "implied_tax_rate": 0.1947,
+  "provenance": {
+    "schema_version": 1,
+    "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z",
+    "source": "google_hotels_calendar",
+    "source_kind": "calendar",
+    "source_property_id": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+    "requested_market": "US",
+    "requested_currency": "USD",
+    "returned_currency": "USD",
+    "price_basis": "room_base_before_taxes_and_fees",
+    "derivation": "normalized_upstream"
+  }
+}

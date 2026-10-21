@@ -1,0 +1,84 @@
+{
+  "search_parameters": {
+    "engine": "vrbo_property",
+    "property_id": "122942416",
+    "check_in_date": "2027-02-17",
+    "check_out_date": "2027-02-20",
+    "adults": 2,
+    "market": "US",
+    "currency": "USD"
+  },
+  "property": {
+    "property_id": "122942416",
+    "total": 1386.0,
+    "price_per_night": 462.0,
+    "basis": "cheapest_offer",
+    "total_text": "$1,386 for 3 nights",
+    "nightly_text": "$462",
+    "fees_included": true,
+    "currency": "USD",
+    "currency_verified": true,
+    "available": true,
+    "availability": "available",
+    "is_soldout": false,
+    "payment_model": "PAY_LATER_WITH_DEPOSIT",
+    "provenance": {
+      "schema_version": 1,
+      "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+      "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+      "observed_at": "2026-08-07T01:23:45.678Z",
+      "source": "vrbo",
+      "source_kind": "ota_offer",
+      "source_property_id": "122942416",
+      "requested_market": "US",
+      "requested_currency": "USD",
+      "returned_currency": "USD",
+      "price_basis": "stay_headline",
+      "derivation": "upstream"
+    }
+  },
+  "offers": [
+    {
+      "plan_id": "0000f7528ddb0787463c9be9506a3b5eceb0",
+      "room_type_id": "122942416",
+      "total": 1386.0,
+      "nightly": 462.0,
+      "currency": "USD",
+      "total_text": "$1,386 for 3 nights",
+      "nightly_text": "$462",
+      "fees_included": true,
+      "payment_model": "PAY_LATER_WITH_DEPOSIT",
+      "hotel_collect": true,
+      "member_only": false,
+      "inventory_type": "VRBO",
+      "business_model": "HOTEL_COLLECT",
+      "messages": [
+        "Reserve now, pay deposit",
+        "Your dates are available"
+      ],
+      "provenance": {
+        "schema_version": 1,
+        "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+        "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+        "observed_at": "2026-08-07T01:23:45.678Z",
+        "source": "vrbo",
+        "source_kind": "ota_rate_plan",
+        "source_property_id": "122942416",
+        "requested_market": "US",
+        "requested_currency": "USD",
+        "returned_currency": "USD",
+        "price_basis": "stay_total_fees_included",
+        "derivation": "upstream",
+        "upstream_rate_id": "0000f7528ddb0787463c9be9506a3b5eceb0"
+      }
+    }
+  ],
+  "meta": {
+    "source": "vrbo",
+    "nights": 3,
+    "listing_resolved": false,
+    "elapsed_s": 0.44,
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z"
+  }
+}

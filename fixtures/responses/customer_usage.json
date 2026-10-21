@@ -1,0 +1,54 @@
+{
+  "key": {
+    "name": "example-production",
+    "prefix": "sk_example1",
+    "rate_limit_per_min": 600,
+    "role": "customer"
+  },
+  "period": {
+    "name": "30d",
+    "start": "2026-07-11T19:00:00+00:00",
+    "end": "2026-08-10T19:00:00+00:00"
+  },
+  "totals": {
+    "requests": 1842,
+    "successful": 1804,
+    "errors": 38,
+    "rate_limited": 2,
+    "response_bytes": 18742311,
+    "avg_duration_ms": 482,
+    "p95_duration_ms": 2210
+  },
+  "by_status": [
+    {
+      "status": 200,
+      "requests": 1804
+    },
+    {
+      "status": 422,
+      "requests": 36
+    },
+    {
+      "status": 429,
+      "requests": 2
+    }
+  ],
+  "by_endpoint": [
+    {
+      "method": "POST",
+      "path": "/v1/calendar",
+      "requests": 1290,
+      "errors": 12,
+      "avg_duration_ms": 391,
+      "p95_duration_ms": 884
+    }
+  ],
+  "by_day": [
+    {
+      "date": "2026-08-10",
+      "requests": 74,
+      "errors": 1,
+      "response_bytes": 812204
+    }
+  ]
+}

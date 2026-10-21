@@ -1,0 +1,22 @@
+{
+  "markets": [
+    {
+      "code": "US",
+      "currency": "USD",
+      "label": "United States",
+      "rates_include_tax": false
+    },
+    {
+      "code": "CA",
+      "currency": "CAD",
+      "label": "Canada",
+      "rates_include_tax": false
+    },
+    {
+      "code": "MX",
+      "currency": "MXN",
+      "label": "Mexico",
+      "rates_include_tax": false
+    }
+  ]
+}

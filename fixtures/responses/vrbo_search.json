@@ -1,0 +1,53 @@
+{
+  "search_parameters": {
+    "engine": "vrbo_search",
+    "destination": "South Lake Tahoe, California",
+    "check_in_date": "2027-02-17",
+    "check_out_date": "2027-02-20",
+    "adults": 2,
+    "market": "US",
+    "currency": "USD",
+    "limit": 10
+  },
+  "summary": {
+    "matched_properties": 359,
+    "results_heading": "Search results showing 359 properties in South Lake Tahoe, California"
+  },
+  "listings": [
+    {
+      "property_id": "122942416",
+      "listing_id": "20218736ha",
+      "name": "Tahoe Keys Sunset Reflections",
+      "summary": "House · 4 bedrooms · 4 Queen Beds",
+      "url": "https://www.vrbo.com/20218736ha",
+      "nightly": 462.0,
+      "total": 1386.0,
+      "currency": "USD",
+      "nightly_text": "$462",
+      "total_text": "$1,386 for 3 nights",
+      "fees_included": true,
+      "rank": 0,
+      "provenance": {
+        "schema_version": 1,
+        "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+        "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+        "observed_at": "2026-08-07T01:23:45.678Z",
+        "source": "vrbo",
+        "source_kind": "ota_search_listing",
+        "source_property_id": "122942416",
+        "requested_market": "US",
+        "requested_currency": "USD",
+        "returned_currency": "USD",
+        "price_basis": "stay_total_fees_included",
+        "derivation": "upstream"
+      }
+    }
+  ],
+  "meta": {
+    "source": "vrbo",
+    "listings": 1,
+    "elapsed_s": 0.58,
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z"
+  }
+}

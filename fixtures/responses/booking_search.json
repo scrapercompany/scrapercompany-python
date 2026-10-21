@@ -1,0 +1,42 @@
+{
+  "search_parameters": {
+    "engine": "booking_search",
+    "name": "Moxy Boston Downtown",
+    "city": "Boston",
+    "limit": 5
+  },
+  "search_status": "matched",
+  "recommended_match": {
+    "pagename": "moxy-boston-downtown",
+    "country": "us",
+    "name": "Moxy Boston Downtown",
+    "url": "https://www.booking.com/hotel/us/moxy-boston-downtown.html",
+    "rank": 0,
+    "name_score": 1.0,
+    "identity_score": 1.0,
+    "match_score": 1.0,
+    "confidence": "high"
+  },
+  "warnings": [],
+  "matches": [
+    {
+      "pagename": "moxy-boston-downtown",
+      "country": "us",
+      "name": "Moxy Boston Downtown",
+      "url": "https://www.booking.com/hotel/us/moxy-boston-downtown.html",
+      "rank": 0,
+      "name_score": 1.0,
+      "identity_score": 1.0,
+      "match_score": 1.0,
+      "confidence": "high"
+    }
+  ],
+  "meta": {
+    "source": "booking",
+    "matches": 1,
+    "selection_method": "name_city_confidence",
+    "match_threshold": 0.8,
+    "match_margin": 0.12,
+    "elapsed_s": 1.214
+  }
+}

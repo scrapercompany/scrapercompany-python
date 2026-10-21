@@ -1,0 +1,47 @@
+{
+  "search_parameters": {
+    "engine": "walmart_reviews",
+    "item_id": "5255687930",
+    "page": 1,
+    "sort": "relevancy"
+  },
+  "total": 2484,
+  "summary": {
+    "average": 4.4,
+    "total": 2484,
+    "counts": {
+      "1": 180,
+      "2": 74,
+      "3": 148,
+      "4": 296,
+      "5": 1786
+    },
+    "percentages": {
+      "1": 8,
+      "2": 3,
+      "3": 6,
+      "4": 11,
+      "5": 72
+    },
+    "recommended_pct": 81
+  },
+  "reviews": [
+    {
+      "source": "walmart",
+      "review_id": "20669430",
+      "rating": 5.0,
+      "title": "Comfortable Robe",
+      "text": "This robe is absolutely beautiful and so comfortable.",
+      "date": "2025-03-15",
+      "author": "Rhoda",
+      "labels": [
+        "Verified Purchase"
+      ]
+    }
+  ],
+  "next_page": "sort=relevancy&page=2",
+  "meta": {
+    "source": "walmart",
+    "elapsed_s": 1.102
+  }
+}

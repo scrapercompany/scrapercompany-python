@@ -1,0 +1,51 @@
+{
+  "search_parameters": {
+    "engine": "google_play_search",
+    "q": "spotify",
+    "hl": "en",
+    "gl": "us"
+  },
+  "apps": [
+    {
+      "position": 1,
+      "app_id": "com.spotify.music",
+      "title": "Spotify: Music and Podcasts",
+      "developer": "Spotify AB",
+      "rating": 4.3473244,
+      "price": {
+        "value": 0.0,
+        "currency": "USD",
+        "free": true
+      },
+      "genre": "Music & Audio",
+      "installs": "1,000,000,000+",
+      "description": "With the Spotify music and podcast app, you can play millions of songs…",
+      "icon": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA",
+      "link": "https://play.google.com/store/apps/details?id=com.spotify.music",
+      "featured": true
+    },
+    {
+      "position": 2,
+      "app_id": "com.spotify.tv.android",
+      "title": "Spotify: Music & Podcasts",
+      "developer": "Spotify AB",
+      "rating": 3.9170985,
+      "price": {
+        "value": 0.0,
+        "currency": "USD",
+        "free": true
+      },
+      "genre": "Music & Audio",
+      "installs": "100,000,000+",
+      "description": "Turn on the TV, turn up the moment and listen to music and podcasts for free.…",
+      "icon": "https://play-lh.googleusercontent.com/7ghCqs4kKYrQpTECddnejlSeAXgpdiiKlIghuDR869MpF5msXdPsd3gqjC6lstD_NfJkmP0LAUJTty7UACcrLw",
+      "link": "https://play.google.com/store/apps/details?id=com.spotify.tv.android",
+      "featured": false
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "google_play",
+    "elapsed_s": 0.42
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "source": "google_hotels",
+  "source_property_id": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+  "count": 1,
+  "last_observed_at": "2026-08-07 03:08:24.123+00",
+  "last_success_at": "2026-08-07 03:08:25.456+00",
+  "age_seconds": 42,
+  "freshness": "fresh",
+  "rates": [
+    {
+      "property_name": "Hilton Chicago",
+      "stay_date": "2026-11-08",
+      "occupancy_key": "adults=2",
+      "los": 1,
+      "rate": 332.01,
+      "rate_base": 307.01,
+      "rate_before_taxes_with_fees": 332.01,
+      "rate_total": 399.48,
+      "tax": 67.47,
+      "fees": 25.0,
+      "currency": "USD",
+      "market": "US",
+      "rates_include_tax": false,
+      "observed_at": "2026-08-07 03:08:24.123+00",
+      "last_changed_at": "2026-08-07 03:08:24.123+00",
+      "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+      "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+      "provenance": {
+        "schema_version": 1,
+        "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+        "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+        "observed_at": "2026-08-07T01:23:45.678Z",
+        "source": "google_hotels_calendar",
+        "source_kind": "calendar",
+        "source_property_id": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "requested_market": "US",
+        "requested_currency": "USD",
+        "returned_currency": "USD",
+        "price_basis": "room_base_before_taxes_and_fees",
+        "derivation": "normalized_upstream"
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "search_parameters": {
+    "engine": "rightmove_search",
+    "location_identifier": "REGION^87490"
+  },
+  "listings": [
+    {
+      "property_id": "93325452",
+      "address": "Tregunter Road, Chelsea, SW10",
+      "price": 1850000,
+      "price_text": "£1,850,000",
+      "currency": "GBP",
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "property_type": "Apartment",
+      "summary": "Example summary",
+      "latitude": 51.48644,
+      "longitude": -0.186874,
+      "url": "https://www.rightmove.co.uk/properties/93325452"
+    }
+  ],
+  "total": 1,
+  "meta": {
+    "source": "rightmove",
+    "elapsed_s": 1.1
+  }
+}

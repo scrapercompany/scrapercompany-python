@@ -1,0 +1,66 @@
+{
+  "search_parameters": {
+    "engine": "careers_jobs",
+    "url": "https://www.figma.com/careers/",
+    "q": "engineer",
+    "remote_only": false,
+    "include_description": false,
+    "limit": 2
+  },
+  "company": {
+    "name": "Figma",
+    "ats": "greenhouse",
+    "board": "figma",
+    "board_url": "https://boards.greenhouse.io/figma"
+  },
+  "jobs": [
+    {
+      "job_id": "6201407004",
+      "title": "Data Platform Engineer",
+      "department": "Engineering",
+      "locations": [
+        "San Francisco, CA • New York, NY • United States"
+      ],
+      "posted_at": "2026-09-21T12:13:46-04:00",
+      "updated_at": "2026-09-21T16:21:17-04:00",
+      "url": "https://boards.greenhouse.io/figma/jobs/6201407004?gh_jid=6201407004",
+      "compensation": {
+        "min": 153000.0,
+        "max": 376000.0,
+        "currency": "USD",
+        "text": "Annual Base Salary Range:"
+      },
+      "ats": "greenhouse"
+    },
+    {
+      "job_id": "6158162004",
+      "title": "Forward Deployed Engineer",
+      "department": "Engineering",
+      "locations": [
+        "San Francisco, CA • New York, NY • United States"
+      ],
+      "posted_at": "2026-08-25T17:42:20-04:00",
+      "updated_at": "2026-08-27T13:21:25-04:00",
+      "url": "https://boards.greenhouse.io/figma/jobs/6158162004?gh_jid=6158162004",
+      "compensation": {
+        "min": 153000.0,
+        "max": 376000.0,
+        "currency": "USD",
+        "text": "Annual Base Salary Range:"
+      },
+      "ats": "greenhouse"
+    }
+  ],
+  "total": 155,
+  "returned": 2,
+  "truncated": true,
+  "meta": {
+    "source": "greenhouse",
+    "upstream_requests": 1,
+    "elapsed_s": 0.512,
+    "scanned": 155,
+    "matched": 31,
+    "detected_by": "page",
+    "pages_fetched": 1
+  }
+}

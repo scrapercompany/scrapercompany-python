@@ -1,0 +1,17 @@
+{
+  "search_parameters": {
+    "engine": "careers_detect",
+    "url": "https://linear.app/careers"
+  },
+  "company": {
+    "ats": "ashby",
+    "board": "Linear",
+    "board_url": "https://jobs.ashbyhq.com/Linear"
+  },
+  "detected_by": "page",
+  "candidates": [],
+  "meta": {
+    "pages_fetched": 1,
+    "elapsed_s": 0.214
+  }
+}

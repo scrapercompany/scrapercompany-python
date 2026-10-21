@@ -1,0 +1,50 @@
+{
+  "type": "hotel",
+  "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+  "name": "Hilton Chicago",
+  "data_id": "0x880e2c99242c7a2f:0x4de3d4bb09dba1",
+  "description": "Modern lodging with a restaurant & an indoor pool.",
+  "gps_coordinates": {
+    "latitude": 41.8722592,
+    "longitude": -87.624696
+  },
+  "country": "US",
+  "address": "720 S Michigan Ave, Chicago, IL 60605, United States",
+  "phone": "+1 312-922-4400",
+  "check_in_time": "3:00 PM",
+  "check_out_time": "11:00 AM",
+  "hotel_class": "3-star hotel",
+  "extracted_hotel_class": 3,
+  "rating": 4.3,
+  "reviews": 10999,
+  "reviews_histogram": {
+    "1": 596,
+    "2": 428,
+    "3": 880,
+    "4": 2607,
+    "5": 6488
+  },
+  "reviews_breakdown": [],
+  "amenities": [
+    "Free Wi-Fi",
+    "Indoor pool"
+  ],
+  "amenity_codes": [
+    [
+      1,
+      165
+    ]
+  ],
+  "excluded_amenities": [],
+  "essential_info": [],
+  "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/REDACTED",
+  "images": [],
+  "nearby_places": [],
+  "rate": {
+    "currency": "USD",
+    "check_in": "2027-01-26",
+    "check_out": "2027-01-27",
+    "nights": 1,
+    "from_display_text": false
+  }
+}

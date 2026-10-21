@@ -1,0 +1,24 @@
+{
+  "search_parameters": {
+    "engine": "domain_search",
+    "location": "sydney-nsw-2000"
+  },
+  "listings": [
+    {
+      "listing_id": "2019522695",
+      "address": "1 Alfred Street, Sydney",
+      "price_text": "Contact Agent",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "parking": 1,
+      "property_type": "Apartment",
+      "url": "https://www.domain.com.au/1-alfred-street-sydney-nsw-2000-2019522695"
+    }
+  ],
+  "total": 1,
+  "total_pages": 49,
+  "meta": {
+    "source": "domain",
+    "elapsed_s": 21.0
+  }
+}

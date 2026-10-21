@@ -1,0 +1,27 @@
+{
+  "search_parameters": {
+    "engine": "g2_reviews",
+    "product": "slack",
+    "page": 1
+  },
+  "product": {
+    "name": "Slack",
+    "rating": 4.5,
+    "ratings_count": 33100
+  },
+  "reviews": [
+    {
+      "source": "g2",
+      "rating": 5.0,
+      "title": "Great for teams",
+      "text": "Keeps everyone in sync.",
+      "date": "2026-09-01",
+      "author": "Example Author"
+    }
+  ],
+  "total": 1,
+  "meta": {
+    "source": "g2",
+    "elapsed_s": 0.0
+  }
+}

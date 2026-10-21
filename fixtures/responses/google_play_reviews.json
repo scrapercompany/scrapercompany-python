@@ -1,0 +1,46 @@
+{
+  "search_parameters": {
+    "engine": "google_play_reviews",
+    "app_id": "com.spotify.music",
+    "sort": "most_relevant",
+    "count": 40,
+    "hl": "en",
+    "gl": "us"
+  },
+  "reviews": [
+    {
+      "review_id": "ad1d9be2-0959-4e98-8229-ee3ee4d9df0e",
+      "author": {
+        "name": "Reviewer A",
+        "avatar": "https://play-lh.googleusercontent.com/a-/EXAMPLE-AVATAR"
+      },
+      "rating": 3,
+      "text": "I love music, it's the only thing that keeps me focused…",
+      "date": "2026-04-10T00:04:24Z",
+      "thumbs_up": 58,
+      "app_version": "9.1.36.1948",
+      "developer_reply": {
+        "text": "Hi. We'll pass this on to the ads team…",
+        "date": "2026-04-10T11:17:33Z"
+      }
+    },
+    {
+      "review_id": "0bfaa654-1b56-41a0-8d27-dca2c9cb48cf",
+      "author": {
+        "name": "Reviewer B",
+        "avatar": "https://play-lh.googleusercontent.com/a-/EXAMPLE-AVATAR"
+      },
+      "rating": 4,
+      "text": "So they finally gave the option to disable smart shuffle…",
+      "date": "2026-04-13T18:17:36Z",
+      "thumbs_up": 67,
+      "app_version": "9.1.36.1948"
+    }
+  ],
+  "total": 2,
+  "next_page_token": "CsEXAMPLE-next-page-token",
+  "meta": {
+    "source": "google_play",
+    "elapsed_s": 0.31
+  }
+}

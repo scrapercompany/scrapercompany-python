@@ -1,0 +1,43 @@
+{
+  "search_parameters": {
+    "engine": "google_search",
+    "q": "best time to visit japan",
+    "page": 1
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Best Time to Visit Japan: Seasons, Months, Weather & Events",
+      "link": "https://www.google.com/goto?url=CAESeQHrOzAVJE8lGsYKYT",
+      "display_url": "https://en.japantravel.com › Culture",
+      "source": "Japan Travel",
+      "snippet": "Mar 25, 2026 — If we're going by popular opinion, spring (March to May) is the best time to visit Japan…"
+    },
+    {
+      "position": 2,
+      "title": "The Best Time to Visit Japan",
+      "link": "https://www.google.com/goto?url=CAESdAHrOzAVksx1otYJyS",
+      "display_url": "https://www.japan-guide.com › travel-essentials",
+      "source": "japan-guide.com",
+      "snippet": "The best time to visit Japan is in spring (March to May) for cherry blossoms, or autumn (October to November) for foliage…"
+    }
+  ],
+  "people_also_ask": [
+    "Is $5000 enough for a week in Japan?",
+    "What is the cheapest month to go to Japan?",
+    "What month is best for cherry blossoms in Japan?",
+    "What is Japan's rainy season?"
+  ],
+  "related_searches": [
+    "Best time to visit Japan reddit",
+    "Cheapest time to visit Japan"
+  ],
+  "ai_overview": "Spring: Cherry Blossoms (March – May)\nHighlights: Mild temperatures (45–70°F) and famous cherry blossoms (sakura) peaking in late March to early April.\nDrawbacks: Extremely crowded and expensive.",
+  "ai_overview_sources": [],
+  "total": 2,
+  "meta": {
+    "source": "google_search",
+    "elapsed_s": 8.2,
+    "rendered": true
+  }
+}

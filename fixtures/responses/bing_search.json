@@ -1,0 +1,35 @@
+{
+  "search_parameters": {
+    "engine": "bing_search",
+    "q": "Hilton Chicago",
+    "first": 1,
+    "market": "en-US"
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Hotels by Hilton - Book the Best Rates Across All Brands",
+      "url": "https://www.hilton.com/en/",
+      "snippet": "Explore Hilton's portfolio of hotels and distinct brands across the globe. Book directly for the best rates during your next stay. Expect …",
+      "display_url": "https://www.hilton.com"
+    },
+    {
+      "position": 2,
+      "title": "Hilton Chicago, IL - Hotel Overview, Reviews & Rates",
+      "url": "https://www.hilton.com/en/hotels/chichhx-hilton-chicago/",
+      "snippet": "Stay at Hilton Chicago, a landmark hotel on Michigan Avenue with direct access to McCormick Place…",
+      "display_url": "https://www.hilton.com › en › hotels"
+    }
+  ],
+  "related_searches": [
+    {
+      "query": "hilton chicago magnificent mile",
+      "link": "/search?q=hilton+chicago+magnificent+mile"
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "bing_search",
+    "elapsed_s": 0.388
+  }
+}

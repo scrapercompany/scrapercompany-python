@@ -1,0 +1,22 @@
+# Python
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+*.egg-info/
+python/dist/
+python/build/
+
+# TypeScript
+node_modules/
+typescript/dist/
+typescript/*.tgz
+typescript/test/__readme_check__.ts
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/

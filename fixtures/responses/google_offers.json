@@ -1,0 +1,114 @@
+{
+  "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+  "check_in": "2026-12-15",
+  "check_out": "2026-12-16",
+  "nights": 1,
+  "adults": 2,
+  "device": "iphone",
+  "coverage": 2,
+  "currency": "USD",
+  "currency_matches_request": true,
+  "rates_include_tax": false,
+  "requested_market": "US",
+  "egress_market": "US",
+  "egress_geo_locked_ok": true,
+  "price_insights_market_verified": true,
+  "lowest_price_per_night": 303.67,
+  "rooms_total": 173,
+  "carried_room_detail": true,
+  "renders": 1,
+  "name": "Hilton Chicago",
+  "hotel_class": "4-star hotel",
+  "hotel_class_stars": 4,
+  "rating": 4.3,
+  "reviews": 10686,
+  "deal": "25% less than usual",
+  "has_deal": true,
+  "deal_description": "Great Deal",
+  "price_insights": {
+    "lowest_price": "$304",
+    "price_level": "typical",
+    "typical_price_range": {
+      "low_price": "$304",
+      "high_price": "$521"
+    }
+  },
+  "sources": [
+    "Official site",
+    "Booking.com",
+    "Expedia",
+    "Hotels.com"
+  ],
+  "missing_sources": [],
+  "refundable_offers": 2,
+  "elapsed_s": 1.14,
+  "warnings": [],
+  "offers": [
+    {
+      "source": "Official site",
+      "raw_source": "Hilton Chicago",
+      "is_official": true,
+      "nights": 1,
+      "currency": "USD",
+      "price_per_night": 499.44,
+      "price_per_night_before_taxes": 420.05,
+      "tax": 79.39,
+      "total": 499.44,
+      "has_free_cancellation": true,
+      "free_cancellation_until": "2026-12-11",
+      "free_cancellation_time": "23:59",
+      "room_id": "rate-plan-42",
+      "rate_plan_id": "rate-plan-42",
+      "provenance": {
+        "schema_version": 1,
+        "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+        "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+        "observed_at": "2026-08-07T01:23:45.678Z",
+        "source": "google_hotels_property_offers",
+        "source_kind": "offer",
+        "source_property_id": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "requested_market": "US",
+        "requested_currency": "USD",
+        "returned_currency": "USD",
+        "price_basis": "room_base_before_taxes_and_fees",
+        "derivation": "normalized_upstream"
+      },
+      "rooms": [
+        {
+          "name": "1 KING BED",
+          "description": "1 bed",
+          "beds": 1,
+          "is_suite": false,
+          "price_before_taxes": 420.06,
+          "price_total": 499.45,
+          "has_free_cancellation": true,
+          "free_cancellation_until": "2026-12-11",
+          "free_cancellation_time": "23:59",
+          "link": "https://www.google.com/aclk?...",
+          "thumbnail": "https://lh3.googleusercontent.com/...",
+          "rate_plans": [
+            {
+              "price_before_taxes": 420.06,
+              "price_total": 499.45,
+              "link": "https://www.google.com/aclk?...",
+              "free_cancellation_until": "2026-12-11",
+              "free_cancellation_time": "23:59",
+              "refundable": true,
+              "rate_category": "unknown"
+            },
+            {
+              "price_before_taxes": 455.06,
+              "price_total": 541.1,
+              "link": "https://www.google.com/aclk?...",
+              "free_cancellation_until": "2026-12-11",
+              "free_cancellation_time": "23:59",
+              "refundable": true,
+              "meal_plan": "breakfast",
+              "rate_category": "unknown"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

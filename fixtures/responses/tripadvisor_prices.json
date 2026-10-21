@@ -1,0 +1,105 @@
+{
+  "search_parameters": {
+    "engine": "tripadvisor_property",
+    "location_id": "17768161",
+    "check_in_date": "2027-01-27",
+    "check_out_date": "2027-01-31",
+    "nights": 4,
+    "adults": 2,
+    "rooms": 1,
+    "currency": "USD"
+  },
+  "property": {
+    "location_id": "17768161",
+    "hotel_id": "17768161",
+    "price_per_night": 337.0,
+    "total": 1348.0,
+    "lead_price": 1348.0,
+    "lead_price_is": "stay",
+    "pricing_mode": "BASE_PLUS_FEES_FULL_STAY",
+    "currency": "USD",
+    "requested_currency": "USD",
+    "currency_verified": true,
+    "complete": true,
+    "availability": "available",
+    "is_soldout": false,
+    "provider_statuses": {
+      "AVAILABLE": 3,
+      "UNAVAILABLE": 1
+    },
+    "provenance": {
+      "schema_version": 1,
+      "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+      "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+      "observed_at": "2026-08-07T01:23:45.678Z",
+      "source": "tripadvisor",
+      "source_kind": "metasearch",
+      "source_property_id": "17768161",
+      "requested_currency": "USD",
+      "returned_currency": "USD",
+      "price_basis": "nightly_before_taxes_including_fees",
+      "derivation": "stay_price_divided_by_nights"
+    }
+  },
+  "offers": [
+    {
+      "provider": "Booking.com",
+      "provider_name": "Booking.com",
+      "location_id": "17768161",
+      "check_in": "2027-01-27",
+      "check_out": "2027-01-31",
+      "price": 1700.0,
+      "price_value": 1700.0,
+      "price_text": "$1,700",
+      "price_is": "stay",
+      "pricing_mode": "BASE_PLUS_FEES_FULL_STAY",
+      "taxes_included": false,
+      "nightly": 425.0,
+      "nightly_derived": true,
+      "total": 1980.0,
+      "total_text": "$1,980",
+      "currency": "USD",
+      "price_currency": "USD",
+      "is_member_rate": false,
+      "room_plan": "",
+      "offer_type": "chevron",
+      "provenance": {
+        "schema_version": 1,
+        "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+        "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+        "observed_at": "2026-08-07T01:23:45.678Z",
+        "source": "tripadvisor",
+        "source_kind": "metasearch",
+        "source_property_id": "17768161",
+        "requested_currency": "USD",
+        "returned_currency": "USD",
+        "price_basis": "stay_before_taxes_including_fees",
+        "derivation": "parsed_display_price"
+      }
+    }
+  ],
+  "meta": {
+    "source": "tripadvisor",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z",
+    "nights": 4,
+    "elapsed_s": 5.836,
+    "offers": 11,
+    "polls": 6,
+    "warnings": []
+  },
+  "resolved": {
+    "location_id": "17768161",
+    "input": "Moxy Boston Downtown",
+    "input_kind": "name",
+    "geo_id": "60745",
+    "type": "hotel",
+    "name": "Moxy Boston Downtown",
+    "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d17768161-Reviews-Moxy_Boston_Downtown-Boston_Massachusetts.html",
+    "match": {
+      "confidence": "high",
+      "match_score": 0.97,
+      "city": "Boston, Massachusetts"
+    }
+  }
+}

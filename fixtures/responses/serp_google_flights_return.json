@@ -1,0 +1,145 @@
+{
+  "departure_airport": "CDG",
+  "arrival_airport": "YUL",
+  "departure_date": "2027-02-11",
+  "currency": "USD",
+  "adults": 1,
+  "itineraries": [
+    {
+      "legs": [
+        {
+          "segments": [
+            {
+              "departure_airport": "CDG",
+              "arrival_airport": "ZRH",
+              "departure_time": "2026-11-11T07:15:00",
+              "arrival_time": "2026-11-11T08:35:00",
+              "airline": "SWISS",
+              "airline_code": "LX",
+              "flight_number": "LX 647",
+              "duration_minutes": 80,
+              "aircraft": "Airbus A320",
+              "cabin_class": "economy",
+              "departure_airport_name": "Aéroport de Paris-Charles de Gaulle",
+              "arrival_airport_name": "Zurich Airport",
+              "ticket_also_sold_by": [],
+              "legroom": "29 in",
+              "legroom_category": "below_average",
+              "overnight": false,
+              "red_eye": false,
+              "often_delayed_by_over_30_min": false,
+              "carbon_emissions_kg": 62,
+              "extensions": [
+                "Below average legroom (29 in)",
+                "Carbon emissions estimate: 62 kg"
+              ],
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+            },
+            {
+              "departure_airport": "ZRH",
+              "arrival_airport": "YUL",
+              "departure_time": "2026-11-11T12:40:00",
+              "arrival_time": "2026-11-11T15:10:00",
+              "airline": "SWISS",
+              "airline_code": "LX",
+              "flight_number": "LX 86",
+              "duration_minutes": 510,
+              "aircraft": "Airbus A330",
+              "cabin_class": "economy",
+              "departure_airport_name": "Zurich Airport",
+              "arrival_airport_name": "Montréal-Pierre Elliott Trudeau International Airport",
+              "ticket_also_sold_by": [
+                "AC 6821"
+              ],
+              "legroom": "31 in",
+              "legroom_category": "average",
+              "overnight": false,
+              "red_eye": false,
+              "often_delayed_by_over_30_min": true,
+              "carbon_emissions_kg": 351,
+              "extensions": [
+                "Average legroom (31 in)",
+                "Wi-Fi for a fee",
+                "On-demand video",
+                "Carbon emissions estimate: 351 kg"
+              ],
+              "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+            }
+          ],
+          "departure_airport": "CDG",
+          "arrival_airport": "YUL",
+          "duration_minutes": 835,
+          "stops": 1,
+          "layover_airports": [
+            "ZRH"
+          ],
+          "is_direct": false,
+          "layovers": [
+            {
+              "duration_minutes": 245,
+              "airport": "ZRH",
+              "airport_name": "Zurich Airport",
+              "city": "Zürich",
+              "departure_airport": "ZRH",
+              "change_of_airport": false,
+              "overnight": false
+            }
+          ],
+          "airlines": [
+            "SWISS"
+          ],
+          "departure_time": "2026-11-11T07:15:00",
+          "arrival_time": "2026-11-11T15:10:00"
+        }
+      ],
+      "price": 527.0,
+      "currency": "USD",
+      "display_price": "$527",
+      "booking_token": "gf1.eNp9T8sKwjAQ_Jc9p5BUqqU3tc0hBm0bE8WQk_hASy9tVRD_3aRVVBSzsJlhZjabK5wgIgi2EOmyKQrUNr-7tEEEaYKwK4Ne-q-m3QFGJ2C9xjgOfLh8sNaC3-zgY7_vEeyRAJ4DuvSH0o3oEjG3nAzCEMyfZXrfIjEIqvabNUQwPuR0kdCpTC6UqzwVWM24DFI1JiOuGM3kuRYqZ_OjEpliK_vo2sakiC3aFxZuSot2DjUV3O6AWl_r",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI2LTExLTA0Ih8KA1lVTBIKMjAyNi0xMS0wNBoDQ0RHKgJBQzIDODc0ag...",
+      "carbon_emissions_kg": 413,
+      "carbon_emissions_comparison": "6% higher than typical",
+      "trip_type": "round_trip",
+      "total_stops": 1,
+      "is_direct": false,
+      "google_flights_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI2LTExLTA0Ih8KA1lVTBIKMjAyNi0xMS0wNBoDQ0RHKgJBQzIDODc0ag...",
+      "group": "other",
+      "price_exact": 526.18,
+      "carbon_emissions": {
+        "this_flight": 413000,
+        "typical_for_this_route": 390000,
+        "difference_percent": 6
+      },
+      "total_duration_minutes": 835,
+      "carry_on_bags_included": 1,
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LX.png"
+    }
+  ],
+  "elapsed_s": 0.543,
+  "cheapest_price": 527.0,
+  "trip_type": "round_trip",
+  "leg_index": 1,
+  "legs_total": 2,
+  "itinerary_count": 16,
+  "best_count": 0,
+  "airlines_available": [
+    {
+      "code": "ONEWORLD",
+      "name": "Oneworld",
+      "type": "alliance"
+    },
+    {
+      "code": "SKYTEAM",
+      "name": "SkyTeam",
+      "type": "alliance"
+    },
+    {
+      "code": "STAR_ALLIANCE",
+      "name": "Star Alliance",
+      "type": "alliance"
+    }
+  ],
+  "google_flights_url": "https://www.google.com/travel/flights/search?tfs=CBwQAho_EgoyMDI2LTExLTA0Ih8KA1lVTBIKMjAyNi0xMS0wNBoDQ0RHKgJBQzIDODc0agcIARIDWVVMcgcIARIDQ0RHGh4SCjIwMjYtMTEtMTFqBwgBEgNDREdyBwgBEgNZVUxAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD",
+  "source": "rpc",
+  "return_date": "2027-02-11"
+}

@@ -1,0 +1,133 @@
+{
+  "search_parameters": {
+    "engine": "tripadvisor_details",
+    "location_id": "535627"
+  },
+  "details": {
+    "location_id": "535627",
+    "type": "restaurant",
+    "name": "Neptune Oyster",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g60745-d535627-Reviews-Neptune_Oyster-Boston_Massachusetts.html",
+    "address": "63 Salem St Ste 1, Boston, MA 02113",
+    "address_parts": {
+      "street1": "63 Salem St",
+      "street2": "Ste 1",
+      "city": "Boston",
+      "state": "MA",
+      "country": "United States",
+      "postalcode": "02113"
+    },
+    "coordinates": {
+      "latitude": 42.36327,
+      "longitude": -71.05601
+    },
+    "timezone": "America/New_York",
+    "rating": 4.4,
+    "review_count": 2149,
+    "ranking": {
+      "text": "#74 of 3,095 places to eat in Boston",
+      "position": 74,
+      "of": 3095,
+      "category": "restaurant",
+      "geo": "Boston",
+      "geo_id": "60745"
+    },
+    "category": "Restaurant",
+    "subcategories": [
+      "Sit down"
+    ],
+    "cuisines": [
+      "American",
+      "Seafood"
+    ],
+    "dietary_restrictions": [],
+    "tags": [],
+    "amenities": [],
+    "awards": [],
+    "price_range": "$21 - $60",
+    "phone": "+1 617-742-3474",
+    "website": "https://www.neptuneoyster.com/",
+    "hours": {
+      "week_ranges": [
+        [
+          {
+            "open_time": 660,
+            "close_time": 1290
+          }
+        ]
+      ],
+      "timezone": "America/New_York"
+    },
+    "neighborhoods": [
+      "North End"
+    ],
+    "geo_hierarchy": [
+      {
+        "name": "Boston",
+        "location_id": "60745",
+        "level": "City"
+      },
+      {
+        "name": "Massachusetts",
+        "location_id": "28942",
+        "level": "State"
+      }
+    ],
+    "is_closed": false,
+    "photo": {
+      "id": "418174987",
+      "url": "https://media-cdn.tripadvisor.com/media/photo-o/18/ec/d8/0b/lobster-roll-and-fries.jpg",
+      "width": 5016,
+      "height": 3344,
+      "caption": "Lobster roll and fries"
+    },
+    "rating_breakdown": {
+      "5": 1388,
+      "4": 442,
+      "3": 150,
+      "2": 68,
+      "1": 101
+    },
+    "sub_ratings": {
+      "value": 2.89,
+      "service": 2.9,
+      "food": 4.33,
+      "atmosphere": 3.11
+    },
+    "sub_ratings_basis": {
+      "method": "average over the newest reviews that rated them",
+      "sample_reviews": 20,
+      "reviews_with_sub_ratings": 10
+    },
+    "photos": [
+      {
+        "id": "418174987",
+        "url": "https://media-cdn.tripadvisor.com/media/photo-o/18/ec/d8/0b/lobster-roll-and-fries.jpg",
+        "width": 5016,
+        "height": 3344,
+        "caption": "Lobster roll and fries"
+      },
+      {
+        "id": "886762059",
+        "url": "https://dynamic-media-cdn.tripadvisor.com/media/v2/photo-o/34/da/ea/4b/image.jpg?w=4284&h=5712&s=1",
+        "width": 4284,
+        "height": 5712,
+        "review_id": "1081190873"
+      }
+    ]
+  },
+  "warnings": [],
+  "meta": {
+    "source": "tripadvisor",
+    "upstream_requests": 4,
+    "elapsed_s": 0.701
+  },
+  "resolved": {
+    "location_id": "535627",
+    "input": "https://www.tripadvisor.com/Restaurant_Review-g60745-d535627-Reviews-Neptune_Oyster-Boston_Massachusetts.html",
+    "input_kind": "url",
+    "geo_id": "60745",
+    "type": "restaurant",
+    "url": "https://www.tripadvisor.com/Restaurant_Review-g60745-d535627-Reviews-Neptune_Oyster-Boston_Massachusetts.html"
+  }
+}

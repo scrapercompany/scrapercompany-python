@@ -1,0 +1,35 @@
+{
+  "search_parameters": {
+    "engine": "google_trends_interest",
+    "keyword": "Hilton",
+    "geo": "US",
+    "time_range": "today 1-m"
+  },
+  "series": [
+    {
+      "points": [
+        {
+          "date": "2026-09-01",
+          "value": 41
+        },
+        {
+          "date": "2026-09-02",
+          "value": 38
+        },
+        {
+          "date": "2026-09-03",
+          "value": 47
+        },
+        {
+          "date": "2026-09-04",
+          "value": 52
+        }
+      ]
+    }
+  ],
+  "total": 4,
+  "meta": {
+    "source": "google_trends",
+    "elapsed_s": 0.612
+  }
+}

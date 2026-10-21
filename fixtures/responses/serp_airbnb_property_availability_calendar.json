@@ -1,0 +1,116 @@
+{
+  "search_metadata": {
+    "id": "search_5b0f8c1d2e3a4f5061728394",
+    "status": "Success",
+    "created_at": "2026-09-30T22:48:15+00:00",
+    "request_time_taken": 3.61,
+    "parsing_time_taken": 0.001,
+    "total_time_taken": 1.46,
+    "request_url": "https://www.airbnb.ca/rooms/34397368",
+    "collection_id": "ratecol_c328ca4cf9a747448dc64c2e80f86e25",
+    "observed_at": "2026-09-30T22:48:15.032Z",
+    "upstream_requests": 7
+  },
+  "search_parameters": {
+    "engine": "airbnb_property_availability_calendar",
+    "airbnb_domain": "airbnb.ca",
+    "property_id": "34397368",
+    "start_month": 10,
+    "start_year": 2026,
+    "months": 2,
+    "currency": "CAD",
+    "adults": 2,
+    "price_nights": "sample",
+    "max_price_quotes": 6
+  },
+  "months": [
+    {
+      "year": 2026,
+      "month": 10,
+      "days": [
+        {
+          "date": "2027-01-13",
+          "is_available": true,
+          "is_available_for_checkin": true,
+          "is_available_for_checkout": true,
+          "is_bookable": true,
+          "min_nights": 2,
+          "max_nights": 27,
+          "price_status": "not_sampled"
+        },
+        {
+          "date": "2027-01-14",
+          "is_available": true,
+          "is_available_for_checkin": true,
+          "is_available_for_checkout": true,
+          "is_bookable": true,
+          "min_nights": 2,
+          "max_nights": 27,
+          "price_status": "priced",
+          "price": {
+            "check_in_date": "2027-01-14",
+            "check_out_date": "2027-01-16",
+            "currency": "CAD",
+            "price_per_night": "$178.00 CAD",
+            "extracted_price_per_night": 178.0,
+            "total_price": "$424 CAD",
+            "extracted_total_price": 424,
+            "qualifier": "for 2 nights",
+            "extracted_qualifier": 2,
+            "price_per_qualifier": "2 nights x $178.00 CAD",
+            "extracted_price_per_qualifier": 178.0,
+            "total_with_taxes": "$423.64 CAD",
+            "extracted_total_with_taxes": 423.64,
+            "breakdown": [
+              {
+                "description": "2 nights x $178.00 CAD",
+                "price": "$356.00 CAD",
+                "extracted_price": 356.0
+              },
+              {
+                "description": "Taxes",
+                "price": "$67.64 CAD",
+                "extracted_price": 67.64
+              },
+              {
+                "description": "Total",
+                "price": "$423.64 CAD",
+                "extracted_price": 423.64
+              }
+            ],
+            "provenance": {
+              "schema_version": 1,
+              "observation_id": "rateobs_9e60ad832506e113550acd2fe556ad55",
+              "collection_id": "ratecol_c328ca4cf9a747448dc64c2e80f86e25",
+              "observed_at": "2026-09-30T22:48:15.032Z",
+              "source": "airbnb",
+              "source_kind": "vacation_rental_stay_quote",
+              "source_property_id": "34397368",
+              "requested_market": "airbnb.ca",
+              "requested_currency": "CAD",
+              "returned_currency": "CAD",
+              "price_basis": "nightly_all_in_before_taxes",
+              "derivation": "airbnb_stay_average_nightly"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "price_summary": {
+    "days": 61,
+    "available": 35,
+    "available_for_checkin": 31,
+    "bookable": 34,
+    "priced": 6,
+    "min_price_per_night": 169.5,
+    "max_price_per_night": 178.0,
+    "median_price_per_night": 178.0,
+    "price_status": {
+      "check_in_not_allowed": 4,
+      "not_sampled": 25,
+      "priced": 6,
+      "unavailable": 26
+    }
+  }
+}

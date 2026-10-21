@@ -1,0 +1,27 @@
+{
+  "search_parameters": {
+    "engine": "google_maps_detail",
+    "place_token": "0x880e2c99242c7a2f:0x4de3d4bb09dba1",
+    "name": "Hilton Chicago",
+    "gl": "us",
+    "hl": "en"
+  },
+  "place": {
+    "place_token": "0x880e2c99242c7a2f:0x4de3d4bb09dba1",
+    "name": "Hilton Chicago",
+    "address": "720 S Michigan Ave, Chicago, IL 60605",
+    "gps_coordinates": {
+      "latitude": 41.872259199999995,
+      "longitude": -87.624696
+    },
+    "rating": 4.3,
+    "reviews": 10999,
+    "phone": "(312) 922-4400",
+    "website": "https://www.hilton.com/en/hotels/chichhh-hilton-chicago/",
+    "category": "Hotel"
+  },
+  "meta": {
+    "source": "google_maps",
+    "elapsed_s": 0.664
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "refreshjob_0123456789abcdef0123456789abcdef",
+  "job_id": "refreshjob_0123456789abcdef0123456789abcdef",
+  "poll_url": "/v1/jobs/refreshjob_0123456789abcdef0123456789abcdef",
+  "status": "queued",
+  "priority": 5,
+  "callback_url": "https://example.com/webhooks/scrapercompany",
+  "callback_status": "pending",
+  "callback_attempts": 0,
+  "result_summary": {},
+  "items_total": 1,
+  "items_succeeded": 0,
+  "items_failed": 0,
+  "created_at": "2026-08-10T14:05:00Z",
+  "updated_at": "2026-08-10T14:05:00Z",
+  "items": [
+    {
+      "id": "refreshitem_0123456789abcdef0123456789abcdef",
+      "item_index": 0,
+      "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+      "label": "Boston Marriott Copley Place",
+      "status": "queued",
+      "request": {
+        "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "label": "Boston Marriott Copley Place",
+        "market": "US",
+        "currency": "USD",
+        "days": 90,
+        "adults": 2,
+        "los": 1,
+        "basis": "cheapest",
+        "is_hostel": false,
+        "probe_min_stay": true,
+        "verify_sources": 0
+      },
+      "attempts": 0,
+      "updated_at": "2026-08-10T14:05:00Z"
+    }
+  ]
+}

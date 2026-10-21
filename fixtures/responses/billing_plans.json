@@ -1,0 +1,38 @@
+{
+  "plans": [
+    {
+      "code": "free",
+      "name": "Free",
+      "monthly_credits": 1000,
+      "price_usd": 0,
+      "concurrency": 2
+    },
+    {
+      "code": "starter",
+      "name": "Starter",
+      "monthly_credits": 50000,
+      "price_usd": 49,
+      "concurrency": 10
+    }
+  ],
+  "costs": [
+    {
+      "method": "POST",
+      "path": "/v1/calendar",
+      "credits": 5
+    },
+    {
+      "method": "POST",
+      "path": "/v1/ota/compare",
+      "credits": 20
+    }
+  ],
+  "free": [
+    "GET /v1/billing",
+    "GET /v1/usage"
+  ],
+  "notes": [
+    "Failed, blocked and empty results are not charged."
+  ],
+  "mode": "shadow"
+}

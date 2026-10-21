@@ -1,0 +1,63 @@
+{
+  "search_parameters": {
+    "engine": "google_images",
+    "q": "golden retriever",
+    "page": 1,
+    "gl": "us",
+    "hl": "en"
+  },
+  "images": [
+    {
+      "position": 1,
+      "title": "Golden Retriever: Pros, Cons & Diet Guide | Ollie",
+      "source": {
+        "name": "Ollie Blog",
+        "link": "https://blog.ollie.com/breed-deets-golden-retriever/"
+      },
+      "original": {
+        "link": "https://blog.ollie.com/wp-content/uploads/250506_Livingroom_SHOT-10_0173_FR-scaled.jpg",
+        "width": 2560,
+        "height": 1707
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe1mLcW_M8xRI0J5UcnG6soPw9kd8XQOgz7Y4sOLFZoA&s=10",
+      "domain": "blog.ollie.com",
+      "image_id": "eYoKU9jW-eRT6M",
+      "size": "522KB"
+    },
+    {
+      "position": 2,
+      "title": "Golden Retriever - Wikipedia",
+      "source": {
+        "name": "Wikipedia",
+        "link": "https://en.wikipedia.org/wiki/Golden_Retriever"
+      },
+      "original": {
+        "link": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_Retriever_Dukedestiny01_drvd.jpg",
+        "width": 652,
+        "height": 515
+      },
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_example&s=10",
+      "domain": "en.wikipedia.org",
+      "image_id": "Xb3mJ1kq0yZ9QM"
+    }
+  ],
+  "suggestions": [
+    {
+      "title": "Puppy",
+      "link": "https://www.google.com/search?q=golden+retriever+puppy&udm=2",
+      "q": "golden retriever puppy"
+    }
+  ],
+  "related_searches": [
+    {
+      "query": "baby golden retriever",
+      "link": "https://www.google.com/search?udm=2&q=baby+golden+retriever"
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "google_images",
+    "elapsed_s": 4.5,
+    "rendered": true
+  }
+}

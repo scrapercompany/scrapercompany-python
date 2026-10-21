@@ -1,0 +1,75 @@
+{
+  "search_parameters": {
+    "engine": "youtube_transcripts",
+    "video_id": "8jPQjjsBbIc",
+    "hl": "en",
+    "gl": "US"
+  },
+  "video": {
+    "video_id": "8jPQjjsBbIc",
+    "title": "How to stay calm when you know you'll be stressed | Daniel Levitin | TED",
+    "channel_id": "UCAuUUnT6oDeKwE6v1NGQxug",
+    "author": "TED",
+    "length_seconds": 740
+  },
+  "language": {
+    "code": "en",
+    "name": "English",
+    "kind": "manual",
+    "translatable": true,
+    "is_default": true
+  },
+  "available_languages": [
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "kind": "manual",
+      "translatable": true,
+      "is_default": false
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "kind": "manual",
+      "translatable": true,
+      "is_default": true
+    },
+    {
+      "code": "en",
+      "name": "English (auto-generated)",
+      "kind": "asr",
+      "translatable": true,
+      "is_default": false
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "kind": "manual",
+      "translatable": true,
+      "is_default": false
+    }
+  ],
+  "segments": [
+    {
+      "start_s": 13.24,
+      "duration_s": 2.56,
+      "text": "A few years ago, I broke into my own house."
+    },
+    {
+      "start_s": 16.88,
+      "duration_s": 1.216,
+      "text": "I had just driven home,"
+    },
+    {
+      "start_s": 18.12,
+      "duration_s": 2.536,
+      "text": "it was around midnight in the dead of Montreal winter,"
+    }
+  ],
+  "text": "A few years ago, I broke into my own house. I had just driven home, it was around midnight in the dead of Montreal winter,",
+  "meta": {
+    "source": "youtube",
+    "client": "IOS",
+    "elapsed_s": 0.44
+  }
+}

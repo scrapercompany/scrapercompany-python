@@ -1,0 +1,32 @@
+{
+  "search_parameters": {
+    "engine": "amazon_reviews",
+    "asin": "B084PBWBJR"
+  },
+  "total_ratings": 13206,
+  "histogram": {
+    "5": 78,
+    "4": 11,
+    "3": 6,
+    "2": 2,
+    "1": 3
+  },
+  "reviews": [
+    {
+      "source": "amazon",
+      "rating": 5.0,
+      "title": "Soft and comfy!!",
+      "text": "Thick, soft, cozy, comfy, warm, good length, good quality, absorbent. Would purchase again.",
+      "date": "2026-06-21",
+      "author": "Ms. G.",
+      "helpful_votes": 3,
+      "labels": [
+        "Verified Purchase"
+      ]
+    }
+  ],
+  "meta": {
+    "source": "amazon",
+    "elapsed_s": 8.9
+  }
+}

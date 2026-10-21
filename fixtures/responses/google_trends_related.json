@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "google_trends_related",
+    "keyword": "Hilton",
+    "geo": "US",
+    "time_range": "today 1-m"
+  },
+  "top": [
+    {
+      "query": "hilton honors",
+      "kind": "top",
+      "value": 100,
+      "breakout": false
+    },
+    {
+      "query": "hilton head",
+      "kind": "top",
+      "value": 87,
+      "breakout": false
+    }
+  ],
+  "rising": [
+    {
+      "query": "hilton giveaway 2026",
+      "kind": "rising",
+      "value": 300,
+      "breakout": false
+    },
+    {
+      "query": "hilton points exploit",
+      "kind": "rising",
+      "breakout": true
+    }
+  ],
+  "meta": {
+    "source": "google_trends",
+    "elapsed_s": 0.538
+  }
+}

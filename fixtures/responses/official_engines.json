@@ -1,0 +1,153 @@
+{
+  "extractable": {
+    "accor": {
+      "cost_s": 0.5
+    },
+    "bookassist": {
+      "cost_s": 1.5
+    },
+    "bookcore": {
+      "cost_s": 1.0
+    },
+    "channex": {
+      "cost_s": 0.5
+    },
+    "brand_choice": {
+      "browser": "every query",
+      "cost_s": 9.0
+    },
+    "derbysoft": {
+      "browser": "every query",
+      "cost_s": 7.0
+    },
+    "evt": {
+      "browser": "every query",
+      "cost_s": 8.0
+    },
+    "guestline": {
+      "cost_s": 0.5
+    },
+    "hostaway": {
+      "cost_s": 0.8
+    },
+    "brand_hilton": {
+      "browser": "every query",
+      "cost_s": 8.0
+    },
+    "brand_ihg": {
+      "cost_s": 1.0
+    },
+    "ibex": {
+      "cost_s": 5.0
+    },
+    "ireshotels": {
+      "cost_s": 1.0
+    },
+    "cloudbeds": {
+      "cost_s": 1.5
+    },
+    "d_edge": {
+      "browser": "book-secure.com only",
+      "cost_s": 8.0
+    },
+    "siteminder": {
+      "cost_s": 0.2
+    },
+    "seekda": {
+      "cost_s": 1.0
+    },
+    "minor": {
+      "cost_s": 1.0
+    },
+    "oaks": {
+      "browser": "once per session (SynXis-hosted properties)",
+      "cost_s": 2.0
+    },
+    "netaffinity": {
+      "cost_s": 4.5
+    },
+    "newbook": {
+      "cost_s": 5.0
+    },
+    "omnibees": {
+      "cost_s": 1.5
+    },
+    "phobs": {
+      "cost_s": 3.0
+    },
+    "pointa": {
+      "cost_s": 1.0
+    },
+    "profitroom": {
+      "cost_s": 2.5
+    },
+    "mirai": {
+      "cost_s": 1.2
+    },
+    "simplebooking": {
+      "cost_s": 1.0
+    },
+    "resnexus": {
+      "browser": "every query",
+      "cost_s": 7.0
+    },
+    "ihotelier": {
+      "browser": "once per token (hours)",
+      "cost_s": 0.3
+    },
+    "innroad": {
+      "browser": "once per session",
+      "cost_s": 1.5
+    },
+    "langham": {
+      "cost_s": 1.0
+    },
+    "marriott": {
+      "browser": "once per session",
+      "cost_s": 1.5
+    },
+    "mews": {
+      "cost_s": 1.5
+    },
+    "rmscloud": {
+      "cost_s": 1.0
+    },
+    "roommaster": {
+      "cost_s": 0.6
+    },
+    "resly": {
+      "cost_s": 1.5
+    },
+    "thinkreservations": {
+      "cost_s": 0.5
+    },
+    "tripla": {
+      "cost_s": 4.5
+    },
+    "synxis": {
+      "browser": "once per session",
+      "cost_s": 0.7
+    },
+    "webhotelier": {
+      "cost_s": 0.5
+    },
+    "webrezpro": {
+      "browser": "once per session",
+      "cost_s": 1.0
+    },
+    "witbooking": {
+      "cost_s": 1.2
+    },
+    "brand_wyndham": {
+      "browser": "fallback only",
+      "cost_s": 1.5
+    },
+    "radisson": {
+      "cost_s": 1.5
+    }
+  },
+  "identified_only": [],
+  "retired": [
+    "bookingcom_bs"
+  ]
+}

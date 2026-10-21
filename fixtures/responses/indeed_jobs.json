@@ -1,0 +1,59 @@
+{
+  "search_parameters": {
+    "engine": "indeed_jobs",
+    "q": "hotel jobs",
+    "location": "Chicago, IL",
+    "page": 1
+  },
+  "jobs_results": [
+    {
+      "jobkey": "8f0ec6e87b6ba389",
+      "title": "Front Desk Agent",
+      "company": "Marriott International, Inc",
+      "location": "Chicago, IL 60616",
+      "salary": {
+        "text": "$27.87 an hour",
+        "min": 27.87,
+        "max": 27.87,
+        "period": "HOURLY"
+      },
+      "posted": "6 days ago",
+      "created": "2026-09-25",
+      "company_rating": 4.0,
+      "company_review_count": 26245,
+      "job_types": [],
+      "remote": false,
+      "sponsored": false,
+      "link": "https://www.indeed.com/rc/clk?jk=8f0ec6e87b6ba389",
+      "snippet": "Process all guest check-ins by confirming reservations, assigning room…"
+    },
+    {
+      "jobkey": "e3479bc018d43229",
+      "title": "Housekeeping Attendant",
+      "company": "Sonesta International Hotels",
+      "location": "Chicago, IL",
+      "salary": {
+        "text": "$21.00 an hour",
+        "min": 21.0,
+        "max": 21.0,
+        "period": "HOURLY"
+      },
+      "posted": "1 day ago",
+      "created": "2026-09-30",
+      "company_rating": 4.1,
+      "company_review_count": 402,
+      "job_types": [
+        "PART_TIME"
+      ],
+      "remote": false,
+      "sponsored": false,
+      "link": "https://www.indeed.com/rc/clk?jk=e3479bc018d43229",
+      "snippet": "Clean guest rooms and public areas."
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "indeed",
+    "elapsed_s": 1.488
+  }
+}

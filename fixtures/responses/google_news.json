@@ -1,0 +1,37 @@
+{
+  "search_parameters": {
+    "engine": "google_news",
+    "q": "Hilton Chicago",
+    "gl": "US",
+    "hl": "en"
+  },
+  "news_results": [
+    {
+      "position": 1,
+      "title": "Sleep in history: Inside Hilton Chicago, the city's grandest hotel",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTFVQSS1SaXdVWjNMdUR6WWk1SUk5LTdFSm44bW1xOEtTMko3bDJ0ZlBfaEY0eUlSWGZUV2tOTUZxWmU5Rzg2RVRRQ2RzR243UnJ4UEwwMFR5MzRiSEtnOEFWa2I0M0ZoU1lzYlpBNVhWRHl2d2JqanZrM2xsRkNxag?oc=5",
+      "story_token": "CBMigAFBVV95cUxOTFVQSS1SaXdVWjNMdUR6WWk1SUk5LTdFSm44bW1xOEtTMko3bDJ0ZlBfaEY0eUlSWGZUV2tOTUZxWmU5Rzg2RVRRQ2RzR243UnJ4UEwwMFR5MzRiSEtnOEFWa2I0M0ZoU1lzYlpBNVhWRHl2d2JqanZrM2xsRkNxag",
+      "published": "2025-10-31T07:00:00Z",
+      "source": {
+        "name": "Time Out Worldwide",
+        "url": "https://www.timeout.com"
+      }
+    },
+    {
+      "position": 2,
+      "title": "Second story title from the same feed",
+      "link": "https://news.google.com/rss/articles/CBMiWhFDQUlRQUNvZENodHljRjlvT25SZmJHOVBVMHh0VTJkSlNsa3lMVmMxZVMxMWVtYxAB?oc=5",
+      "story_token": "CBMiWhFDQUlRQUNvZENodHljRjlvT25SZmJHOVBVMHh0VTJkSlNsa3lMVmMxZVMxMWVtYxAB",
+      "published": "2026-09-28T22:45:10Z",
+      "source": {
+        "name": "Chicago Tribune",
+        "url": "https://www.chicagotribune.com"
+      }
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "google_news",
+    "elapsed_s": 0.412
+  }
+}

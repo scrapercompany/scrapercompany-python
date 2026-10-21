@@ -1,0 +1,54 @@
+{
+  "source": "google",
+  "property_id": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+  "offset": 0,
+  "limit": 10,
+  "next_page_token": "CjEIARIpCgoAP7_LACnN____EhAgaDet6skqGaNbIqMAAAAAGgn92PwCYGHGd2UYACIA:10",
+  "count": 3,
+  "reviews": [
+    {
+      "source": "google",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25SZmJHOVBVMHh0VTJkSlNsa3lMVmMxZVMxMWVtYxAB",
+      "rating": 3.0,
+      "text": "We stayed here for one night during a trip to Chicago, and overall, the hotel served its purpose, but I don't think we'd book here again.",
+      "date": "a month ago",
+      "author": "Amber S",
+      "management_reply": "Dear Amber, thank you for choosing us for your stay.",
+      "provider": "Google"
+    },
+    {
+      "source": "google",
+      "review_id": "ChdDSUhNMG9nS0VQLXBpdUc4aE5peXZ3RRAB",
+      "rating": 4.0,
+      "text": "It is a magnificent old building with spacious rooms.",
+      "date": "4 weeks ago",
+      "author": "adflanagan13",
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g35805-d87590-r1075812531",
+      "provider": "Tripadvisor"
+    },
+    {
+      "source": "google",
+      "review_id": "ChdDSUhNMG9nS0VJYVBqUG1LMGJmZzBnRRAB",
+      "rating": 9.0,
+      "text": "The location, having access to the pool and fitness center, was just lovely.",
+      "date": "5 months ago",
+      "author": "Ronald",
+      "provider": "Priceline"
+    }
+  ],
+  "provenance": {
+    "schema_version": 1,
+    "observation_id": "rateobs_8f50b2f3b88e0febb991e092d618a98b",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z",
+    "source": "google",
+    "source_kind": "reviews",
+    "source_property_id": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+    "price_basis": "unknown",
+    "derivation": "upstream"
+  },
+  "elapsed_s": 0.388,
+  "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+  "observed_at": "2026-08-07T01:23:45.678Z",
+  "warnings": []
+}

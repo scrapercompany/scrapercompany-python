@@ -1,0 +1,99 @@
+{
+  "source": "tripadvisor",
+  "property_id": "208453",
+  "total": 9023,
+  "offset": 0,
+  "limit": 500,
+  "rating_scale": 5.0,
+  "count": 500,
+  "pages_fetched": 25,
+  "warnings": [],
+  "reviews": [
+    {
+      "source": "tripadvisor",
+      "review_id": "1079997723",
+      "rating": 5.0,
+      "title": "Hilton times square fab hotel",
+      "text": "if you are coming to New York hilton times square is the best for location . large spacious rooms great service , friendly staff , highly recommend",
+      "date": "2026-09-30",
+      "author": "Sue B",
+      "trip_type": "FAMILY",
+      "stay_date": "2026-09",
+      "management_reply": "Dear Gayatri, it's a privilege to learn about your memorable stay with us!",
+      "language": "en",
+      "helpful_votes": 0,
+      "url": "/ShowUserReviews-g60763-d208453-r1079997723-Hilton_New_York_Times_Square-New_York_City_New_York.html",
+      "submitted_at": "2026-09-30T14:02:11.120Z",
+      "reviewer": {
+        "id": "B48511BF476A489410637C11C2E7C9F9",
+        "username": "sueb",
+        "profile_url": "https://www.tripadvisor.com/Profile/sueb",
+        "verified": false,
+        "contributions": 12,
+        "helpful_votes": 3,
+        "hometown": "Leeds, United Kingdom"
+      },
+      "sub_ratings": {
+        "value": 4,
+        "rooms": 5,
+        "location": 5,
+        "cleanliness": 5,
+        "service": 5,
+        "sleep_quality": 4
+      },
+      "photos": [
+        {
+          "id": "888100222",
+          "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/ef/55/7e/caption.jpg?w=3024&h=4032&s=1",
+          "url_template": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/34/ef/55/7e/caption.jpg?w={width}&h={height}&s=1",
+          "width": 3024,
+          "height": 4032
+        }
+      ],
+      "photo_count": 1,
+      "machine_translated": false,
+      "original_language": "en",
+      "tips": [
+        "Ask for a high floor facing Broadway."
+      ],
+      "pinned": false,
+      "management_reply_role": "Guest Relations"
+    },
+    {
+      "source": "tripadvisor",
+      "review_id": "1076579565",
+      "rating": 4.0,
+      "title": "Good location",
+      "text": "Rooms were comfortable, staff friendly.",
+      "date": "2026-09-28",
+      "author": "Nina",
+      "trip_type": "BUSINESS",
+      "stay_date": "2026-09",
+      "language": "en",
+      "helpful_votes": 2,
+      "url": "/ShowUserReviews-g60763-d208453-r1076579565-Hilton_New_York_Times_Square-New_York_City_New_York.html"
+    }
+  ],
+  "provenance": {
+    "schema_version": 1,
+    "observation_id": "rateobs_f6eb31f7144bb7dc40e0ceefa63b306d",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z",
+    "source": "tripadvisor",
+    "source_kind": "reviews",
+    "source_property_id": "208453",
+    "price_basis": "unknown",
+    "derivation": "upstream"
+  },
+  "resolved": {
+    "location_id": "208453",
+    "input": "https://www.tripadvisor.com/Hotel_Review-g60763-d208453-Reviews-Hilton_New_York_Times_Square-New_York_City_New_York.html",
+    "input_kind": "url",
+    "geo_id": "60763",
+    "type": "hotel",
+    "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d208453-Reviews-Hilton_New_York_Times_Square-New_York_City_New_York.html"
+  },
+  "elapsed_s": 0.412,
+  "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+  "observed_at": "2026-08-07T01:23:45.678Z"
+}

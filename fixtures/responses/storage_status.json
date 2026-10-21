@@ -1,0 +1,26 @@
+{
+  "database": {
+    "tables": {
+      "properties": 4,
+      "property_source_identifiers": 4,
+      "scrape_runs": 3,
+      "rate_current": 51,
+      "rate_history": 76,
+      "refresh_jobs": 8,
+      "refresh_job_items": 12,
+      "request_history": 1842
+    },
+    "latest_run": {
+      "run_id": "scraperun_0123456789abcdef0123456789abcdef",
+      "status": "succeeded",
+      "rows_written": 51,
+      "rows_changed": 6,
+      "rows_removed": 1,
+      "finished_at": "2026-08-07 03:08:25.456+00"
+    }
+  },
+  "r2_configured": true,
+  "shared_cache_configured": true,
+  "worker_archiving_enabled": true,
+  "worker_persistence_enabled": true
+}

@@ -1,0 +1,68 @@
+{
+  "search_parameters": {
+    "engine": "booking_calendar",
+    "pagename": "moxy-boston-downtown",
+    "country": "us",
+    "start_date": "2026-12-15",
+    "days": 3,
+    "currency": "USD",
+    "adults": 2,
+    "rooms": 1,
+    "country_market": "GB"
+  },
+  "property": {
+    "pagename": "moxy-boston-downtown",
+    "hotel_id": 5375786
+  },
+  "point_of_sale": {
+    "country_market": "GB",
+    "egress_market": "GB",
+    "egress_market_verified": true
+  },
+  "calendar": [
+    {
+      "stay_date": "2026-12-15",
+      "available": true,
+      "availability": "available",
+      "is_soldout": false,
+      "price": 453.0,
+      "currency": "USD",
+      "min_length_of_stay": 1,
+      "provenance": {
+        "schema_version": 1,
+        "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+        "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+        "observed_at": "2026-08-07T01:23:45.678Z",
+        "source": "booking_com",
+        "source_kind": "ota_calendar",
+        "source_property_id": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "requested_market": "US",
+        "requested_currency": "USD",
+        "returned_currency": "USD",
+        "price_basis": "room_base_before_taxes_and_fees",
+        "derivation": "normalized_upstream"
+      }
+    },
+    {
+      "stay_date": "2026-12-16",
+      "available": false,
+      "availability": "sold_out",
+      "is_soldout": true,
+      "currency": "USD",
+      "min_length_of_stay": 1
+    }
+  ],
+  "unavailable_dates": [
+    "2026-12-16",
+    "2026-12-17"
+  ],
+  "meta": {
+    "source": "booking",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z",
+    "calls": 1,
+    "elapsed_s": 2.147,
+    "dates": 3,
+    "priced": 1
+  }
+}
