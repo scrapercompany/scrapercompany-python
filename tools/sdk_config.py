@@ -125,7 +125,7 @@ OPERATIONS: dict[str, tuple] = {
     "vrbo_calendar": ("vrbo", "calendar", "vrbo-calendar"),
     # Official sites and cross-source
     "official_rates": ("official", "rates", "official"),
-    "official_engines": ("official", "engines", "official-engines"),
+    "official_engines": ("official", "engines", "official"),
     "ota_compare": ("ota", "compare", "ota-compare"),
     "ota_source_matrix": ("ota", "sources", "ota-sources"),
     # Calendar batch jobs

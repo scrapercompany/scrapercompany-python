@@ -2604,7 +2604,7 @@ class Official:
 
         Credits: 0 (failed requests are free)
 
-        Reference: https://scrapercompany.com/docs/reference/official-engines
+        Reference: https://scrapercompany.com/docs/reference/official
         """
         return self._client.request("GET", "/v1/official/engines")
 
@@ -7291,7 +7291,7 @@ class AsyncOfficial:
 
         Credits: 0 (failed requests are free)
 
-        Reference: https://scrapercompany.com/docs/reference/official-engines
+        Reference: https://scrapercompany.com/docs/reference/official
         """
         return await self._client.request("GET", "/v1/official/engines")
 
