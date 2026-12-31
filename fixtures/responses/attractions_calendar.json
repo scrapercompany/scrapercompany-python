@@ -2,8 +2,8 @@
   "search_parameters": {
     "engine": "/v1/attractions/calendar",
     "park": "parc-asterix",
-    "start_date": "2027-05-13",
-    "end_date": "2027-05-19"
+    "start_date": "2027-05-14",
+    "end_date": "2027-05-20"
   },
   "park": {
     "id": "parc-asterix",
@@ -17,7 +17,7 @@
   },
   "calendar": [
     {
-      "date": "2027-05-13",
+      "date": "2027-05-14",
       "status": "open",
       "price": 49.0,
       "currency": "EUR",
@@ -30,11 +30,6 @@
           "product_id": "TPAD1BIN0391"
         }
       ]
-    },
-    {
-      "date": "2027-05-14",
-      "status": "unavailable",
-      "tickets": []
     },
     {
       "date": "2027-05-15",
@@ -58,6 +53,11 @@
     },
     {
       "date": "2027-05-19",
+      "status": "unavailable",
+      "tickets": []
+    },
+    {
+      "date": "2027-05-20",
       "status": "open",
       "price": 59.0,
       "currency": "EUR",
@@ -80,8 +80,8 @@
     "min_price": 49.0,
     "max_price": 59.0,
     "cheapest_dates": [
-      "2027-05-13",
-      "2027-05-19"
+      "2027-05-14",
+      "2027-05-20"
     ]
   },
   "meta": {

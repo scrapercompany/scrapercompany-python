@@ -2,8 +2,8 @@
   "source": "booking",
   "search_parameters": {
     "query": "New York",
-    "check_in": "2027-06-19",
-    "check_out": "2027-06-21",
+    "check_in": "2027-06-20",
+    "check_out": "2027-06-22",
     "nights": 2,
     "adults": 2,
     "children_ages": [],

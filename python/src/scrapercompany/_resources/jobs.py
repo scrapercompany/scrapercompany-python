@@ -689,6 +689,122 @@ class Dice:
         return self._client.request("POST", "/v1/dice/job", json=_drop_none(body))
 
 
+class Himalayas:
+    """Himalayas Remote Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def jobs(
+        self,
+        *,
+        query: Optional[str] = None,
+        location: Optional[str] = None,
+        seniority: Optional[str] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.HimalayasJobsResponse]":
+        """Browse and filter 120,000+ remote jobs with salaries and timezone restrictions on Himalayas.
+
+        Fetch remote job listings from Himalayas.app with offset pagination and
+        location/seniority filters.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/himalayas-jobs
+
+        Args:
+            query: Optional title, company, or category keyword filter applied to the page.
+            location: Optional country/region substring filter on location restrictions (e.g. 'United States',
+                'Europe').
+            seniority: Optional seniority filter (e.g. 'Senior', 'Mid-level', 'Entry-level').
+            offset: Zero-based offset for pagination (multiples of 20). (default 0, 0..100000)
+            limit: Maximum jobs to return per page (1-20). (default 20, 1..20)
+        """
+        body = {
+            "query": query,
+            "location": location,
+            "seniority": seniority,
+            "offset": offset,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/himalayas/jobs", json=_drop_none(body))
+
+
+class HiringCafe:
+    """Hiring.Cafe Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def jobs(
+        self,
+        *,
+        query: str,
+        workplace_type: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.HiringCafeJobsResponse]":
+        """Search cross-ATS company career-site jobs with salaries and funding data on Hiring.Cafe.
+
+        Search jobs indexed across 40+ ATS platforms on Hiring.Cafe by keyword and workplace
+        type.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/hiring-cafe-jobs
+
+        Args:
+            query: Job title, skill, or keyword to search across 40+ ATS platforms (e.g. 'python', 'machine
+                learning', 'account executive').
+            workplace_type: Optional workplace filter: 'remote', 'hybrid', or 'onsite'.
+            limit: Maximum job listings to return (1-100). (default 50, 1..100)
+        """
+        body = {
+            "query": query,
+            "workplace_type": workplace_type,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/hiring_cafe/jobs", json=_drop_none(body))
+
+
+class Jobicy:
+    """Jobicy Remote Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def jobs(
+        self,
+        *,
+        tag: Optional[str] = None,
+        geo: Optional[str] = None,
+        industry: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.JobicyJobsResponse]":
+        """Search remote jobs with annual salaries, regions and industries on Jobicy.
+
+        Search remote jobs on Jobicy by keyword tag, geographic region, and industry.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/jobicy-jobs
+
+        Args:
+            tag: Skill or role keyword tag (e.g. `python`, `react`, `devops`, `marketing`).
+            geo: Region slug (e.g. `usa`, `europe`, `uk`, `canada`, `apac`, `latam`, `anywhere`).
+            industry: Industry slug (e.g. `dev`, `engineering`, `data-science`, `design`, `marketing`,
+                `finance`).
+            limit: Maximum remote jobs to return (1-50). (default 25, 1..50)
+        """
+        body = {
+            "tag": tag,
+            "geo": geo,
+            "industry": industry,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/jobicy/jobs", json=_drop_none(body))
+
+
 class Naukri:
     """Naukri Jobs: https://scrapercompany.com/apis"""
 
@@ -781,6 +897,158 @@ class Naukri:
             "url": url,
         }
         return self._client.request("POST", "/v1/naukri/job", json=_drop_none(body))
+
+
+class Naukrigulf:
+    """Naukrigulf Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def jobs(
+        self,
+        *,
+        keywords: Optional[str] = None,
+        location: Optional[str] = None,
+        experience: Optional[int] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.NaukriGulfJobsResponse]":
+        """Search Middle East / Gulf jobs (UAE, Saudi Arabia, Qatar, Kuwait) on Naukrigulf.
+
+        Search Naukrigulf jobs by keyword, Gulf city/country, and experience years.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/naukrigulf-jobs
+
+        Args:
+            keywords: Job role or skill keywords (e.g. `python`, `finance manager`, `civil engineer`).
+            location: Gulf city or country (e.g. `dubai`, `riyadh`, `abu dhabi`, `doha`, `uae`, `saudi
+                arabia`).
+            experience: Optional years of experience filter (0-40).
+            offset: Zero-based pagination offset. (default 0, 0..20000)
+            limit: Jobs per page (1-50). (default 25, 1..50)
+        """
+        body = {
+            "keywords": keywords,
+            "location": location,
+            "experience": experience,
+            "offset": offset,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/naukrigulf/jobs", json=_drop_none(body))
+
+
+class Reed:
+    """Reed UK Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def jobs(
+        self,
+        *,
+        query: str,
+        location: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+        salary_from: Optional[int] = None,
+        salary_to: Optional[int] = None,
+        remote: Optional[bool] = None,
+    ) -> "ApiResponse[t.ReedJobsResponse]":
+        """Search UK job listings with salaries on Reed.co.uk.
+
+        Search UK job listings on Reed.co.uk by keyword, location, salary range, and remote
+        filter.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/reed-jobs
+
+        Args:
+            query: Job title, skill, or keyword to search on Reed.co.uk (e.g. 'python', 'accountant',
+                'nurse').
+            location: Optional UK city, county, or postcode (e.g. 'london', 'manchester', 'edinburgh').
+            page: Result page number (1-50). (default 1, 1..50)
+            limit: Maximum jobs to return per page (1-50). (default 25, 1..50)
+            salary_from: Optional minimum annual salary in GBP.
+            salary_to: Optional maximum annual salary in GBP.
+            remote: When true, filter for work-from-home / remote UK roles. (default false)
+        """
+        body = {
+            "query": query,
+            "location": location,
+            "page": page,
+            "limit": limit,
+            "salary_from": salary_from,
+            "salary_to": salary_to,
+            "remote": remote,
+        }
+        return self._client.request("POST", "/v1/reed/jobs", json=_drop_none(body))
+
+    def job(
+        self,
+        *,
+        job_id_or_url: str,
+    ) -> "ApiResponse[t.ReedJobResponse]":
+        """Fetch full UK job details from Reed.co.uk by job ID or URL.
+
+        Fetch complete job description, employer, salary, contract type, and location from
+        Reed.co.uk.
+
+        Credits: 2 per job detail lookup (missing jobs and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/reed-job
+
+        Args:
+            job_id_or_url: Numeric Reed job ID (e.g. '57612163') or full reed.co.uk job URL.
+        """
+        body = {
+            "job_id_or_url": job_id_or_url,
+        }
+        return self._client.request("POST", "/v1/reed/job", json=_drop_none(body))
+
+
+class Remoteok:
+    """RemoteOK Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def jobs(
+        self,
+        *,
+        query: Optional[str] = None,
+        tag: Optional[str] = None,
+        company: Optional[str] = None,
+        min_salary: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.RemoteOkJobsResponse]":
+        """Search remote tech and startup jobs with USD salaries and tags on RemoteOK.
+
+        Search live remote tech jobs from RemoteOK by keyword, skill tag, company, and minimum
+        salary.
+
+        Credits: 2 per search (empty results and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/remoteok-jobs
+
+        Args:
+            query: Optional job title, skill, or company keyword.
+            tag: Optional RemoteOK skill tag (e.g. 'python', 'devops', 'react', 'ai', 'design').
+            company: Optional company name substring filter.
+            min_salary: Optional minimum USD annual salary filter.
+            limit: Maximum jobs to return (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "tag": tag,
+            "company": company,
+            "min_salary": min_salary,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/remoteok/jobs", json=_drop_none(body))
 
 
 class Remotive:
@@ -1129,6 +1397,132 @@ class Upwork:
             "url": url,
         }
         return self._client.request("POST", "/v1/upwork/job", json=_drop_none(body))
+
+
+class WelcomeToTheJungle:
+    """Welcome to the Jungle: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def jobs(
+        self,
+        *,
+        query: Optional[str] = None,
+        country_code: Optional[str] = None,
+        contract_type: Optional[str] = None,
+        remote: Optional[str] = None,
+        language: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.WttjJobsResponse]":
+        """Search European & US startup/tech jobs on Welcome to the Jungle with salaries and remote policies.
+
+        Search Welcome to the Jungle jobs by keyword, country code, contract type, remote
+        policy, and language.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/wttj-jobs
+
+        Args:
+            query: Job title, skill, or company keyword (e.g. `python`, `product manager`, `data
+                engineer`).
+            country_code: Optional 2-letter ISO country code (e.g. `FR`, `US`, `GB`, `DE`, `ES`).
+            contract_type: Optional contract filter: `full_time`, `part_time`, `internship`, `apprenticeship`,
+                `freelance`, `temporary`.
+            remote: Optional remote policy filter: `fulltime`, `partial`, `punctual`, `no`.
+            language: Index locale: `en`, `fr`, `es`, `cs`, or `sk`. (default 'en')
+            page: 1-based page number. (default 1, 1..50)
+            limit: Jobs per page (1-50). (default 25, 1..50)
+        """
+        body = {
+            "query": query,
+            "country_code": country_code,
+            "contract_type": contract_type,
+            "remote": remote,
+            "language": language,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/wttj/jobs", json=_drop_none(body))
+
+
+class Wellfound:
+    """Wellfound Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def jobs(
+        self,
+        *,
+        role: Optional[str] = None,
+        location: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.WellfoundJobsResponse]":
+        """Search startup jobs, salaries, equity and company badges on Wellfound.
+
+        Search public startup job listings on Wellfound by role and optional location.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/wellfound-jobs
+
+        Args:
+            role: Wellfound role name or slug (e.g. 'software-engineer', 'product-manager', 'data-
+                scientist'). (default 'software-engineer')
+            location: Optional city or region name/slug (e.g. 'san-francisco', 'new-york', 'london'). Omit for
+                remote/global listings.
+            page: Result page number (1-50). (default 1, 1..50)
+            limit: Maximum jobs to return per page (1-100). (default 50, 1..100)
+        """
+        body = {
+            "role": role,
+            "location": location,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/wellfound/jobs", json=_drop_none(body))
+
+
+class Xing:
+    """Xing Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def jobs(
+        self,
+        *,
+        keywords: str,
+        location: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.XingJobsResponse]":
+        """Search DACH jobs (Germany, Austria, Switzerland) with EUR salary estimates on Xing.
+
+        Search German, Austrian, and Swiss job listings on Xing by keyword and city.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/xing-jobs
+
+        Args:
+            keywords: Job title, skill, or keyword to search on Xing (e.g. 'python', 'devops', 'product
+                manager').
+            location: Optional DACH city or region (e.g. 'Berlin', 'München', 'Zürich', 'Wien').
+            page: Result page number (1-50). (default 1, 1..50)
+            limit: Maximum jobs to return per page (1-50). (default 25, 1..50)
+        """
+        body = {
+            "keywords": keywords,
+            "location": location,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/xing/jobs", json=_drop_none(body))
 
 
 class AsyncGoogleJobs:
@@ -1797,6 +2191,122 @@ class AsyncDice:
         return await self._client.request("POST", "/v1/dice/job", json=_drop_none(body))
 
 
+class AsyncHimalayas:
+    """Himalayas Remote Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def jobs(
+        self,
+        *,
+        query: Optional[str] = None,
+        location: Optional[str] = None,
+        seniority: Optional[str] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.HimalayasJobsResponse]":
+        """Browse and filter 120,000+ remote jobs with salaries and timezone restrictions on Himalayas.
+
+        Fetch remote job listings from Himalayas.app with offset pagination and
+        location/seniority filters.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/himalayas-jobs
+
+        Args:
+            query: Optional title, company, or category keyword filter applied to the page.
+            location: Optional country/region substring filter on location restrictions (e.g. 'United States',
+                'Europe').
+            seniority: Optional seniority filter (e.g. 'Senior', 'Mid-level', 'Entry-level').
+            offset: Zero-based offset for pagination (multiples of 20). (default 0, 0..100000)
+            limit: Maximum jobs to return per page (1-20). (default 20, 1..20)
+        """
+        body = {
+            "query": query,
+            "location": location,
+            "seniority": seniority,
+            "offset": offset,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/himalayas/jobs", json=_drop_none(body))
+
+
+class AsyncHiringCafe:
+    """Hiring.Cafe Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def jobs(
+        self,
+        *,
+        query: str,
+        workplace_type: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.HiringCafeJobsResponse]":
+        """Search cross-ATS company career-site jobs with salaries and funding data on Hiring.Cafe.
+
+        Search jobs indexed across 40+ ATS platforms on Hiring.Cafe by keyword and workplace
+        type.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/hiring-cafe-jobs
+
+        Args:
+            query: Job title, skill, or keyword to search across 40+ ATS platforms (e.g. 'python', 'machine
+                learning', 'account executive').
+            workplace_type: Optional workplace filter: 'remote', 'hybrid', or 'onsite'.
+            limit: Maximum job listings to return (1-100). (default 50, 1..100)
+        """
+        body = {
+            "query": query,
+            "workplace_type": workplace_type,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/hiring_cafe/jobs", json=_drop_none(body))
+
+
+class AsyncJobicy:
+    """Jobicy Remote Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def jobs(
+        self,
+        *,
+        tag: Optional[str] = None,
+        geo: Optional[str] = None,
+        industry: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.JobicyJobsResponse]":
+        """Search remote jobs with annual salaries, regions and industries on Jobicy.
+
+        Search remote jobs on Jobicy by keyword tag, geographic region, and industry.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/jobicy-jobs
+
+        Args:
+            tag: Skill or role keyword tag (e.g. `python`, `react`, `devops`, `marketing`).
+            geo: Region slug (e.g. `usa`, `europe`, `uk`, `canada`, `apac`, `latam`, `anywhere`).
+            industry: Industry slug (e.g. `dev`, `engineering`, `data-science`, `design`, `marketing`,
+                `finance`).
+            limit: Maximum remote jobs to return (1-50). (default 25, 1..50)
+        """
+        body = {
+            "tag": tag,
+            "geo": geo,
+            "industry": industry,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/jobicy/jobs", json=_drop_none(body))
+
+
 class AsyncNaukri:
     """Naukri Jobs: https://scrapercompany.com/apis"""
 
@@ -1889,6 +2399,158 @@ class AsyncNaukri:
             "url": url,
         }
         return await self._client.request("POST", "/v1/naukri/job", json=_drop_none(body))
+
+
+class AsyncNaukrigulf:
+    """Naukrigulf Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def jobs(
+        self,
+        *,
+        keywords: Optional[str] = None,
+        location: Optional[str] = None,
+        experience: Optional[int] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.NaukriGulfJobsResponse]":
+        """Search Middle East / Gulf jobs (UAE, Saudi Arabia, Qatar, Kuwait) on Naukrigulf.
+
+        Search Naukrigulf jobs by keyword, Gulf city/country, and experience years.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/naukrigulf-jobs
+
+        Args:
+            keywords: Job role or skill keywords (e.g. `python`, `finance manager`, `civil engineer`).
+            location: Gulf city or country (e.g. `dubai`, `riyadh`, `abu dhabi`, `doha`, `uae`, `saudi
+                arabia`).
+            experience: Optional years of experience filter (0-40).
+            offset: Zero-based pagination offset. (default 0, 0..20000)
+            limit: Jobs per page (1-50). (default 25, 1..50)
+        """
+        body = {
+            "keywords": keywords,
+            "location": location,
+            "experience": experience,
+            "offset": offset,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/naukrigulf/jobs", json=_drop_none(body))
+
+
+class AsyncReed:
+    """Reed UK Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def jobs(
+        self,
+        *,
+        query: str,
+        location: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+        salary_from: Optional[int] = None,
+        salary_to: Optional[int] = None,
+        remote: Optional[bool] = None,
+    ) -> "ApiResponse[t.ReedJobsResponse]":
+        """Search UK job listings with salaries on Reed.co.uk.
+
+        Search UK job listings on Reed.co.uk by keyword, location, salary range, and remote
+        filter.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/reed-jobs
+
+        Args:
+            query: Job title, skill, or keyword to search on Reed.co.uk (e.g. 'python', 'accountant',
+                'nurse').
+            location: Optional UK city, county, or postcode (e.g. 'london', 'manchester', 'edinburgh').
+            page: Result page number (1-50). (default 1, 1..50)
+            limit: Maximum jobs to return per page (1-50). (default 25, 1..50)
+            salary_from: Optional minimum annual salary in GBP.
+            salary_to: Optional maximum annual salary in GBP.
+            remote: When true, filter for work-from-home / remote UK roles. (default false)
+        """
+        body = {
+            "query": query,
+            "location": location,
+            "page": page,
+            "limit": limit,
+            "salary_from": salary_from,
+            "salary_to": salary_to,
+            "remote": remote,
+        }
+        return await self._client.request("POST", "/v1/reed/jobs", json=_drop_none(body))
+
+    async def job(
+        self,
+        *,
+        job_id_or_url: str,
+    ) -> "ApiResponse[t.ReedJobResponse]":
+        """Fetch full UK job details from Reed.co.uk by job ID or URL.
+
+        Fetch complete job description, employer, salary, contract type, and location from
+        Reed.co.uk.
+
+        Credits: 2 per job detail lookup (missing jobs and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/reed-job
+
+        Args:
+            job_id_or_url: Numeric Reed job ID (e.g. '57612163') or full reed.co.uk job URL.
+        """
+        body = {
+            "job_id_or_url": job_id_or_url,
+        }
+        return await self._client.request("POST", "/v1/reed/job", json=_drop_none(body))
+
+
+class AsyncRemoteok:
+    """RemoteOK Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def jobs(
+        self,
+        *,
+        query: Optional[str] = None,
+        tag: Optional[str] = None,
+        company: Optional[str] = None,
+        min_salary: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.RemoteOkJobsResponse]":
+        """Search remote tech and startup jobs with USD salaries and tags on RemoteOK.
+
+        Search live remote tech jobs from RemoteOK by keyword, skill tag, company, and minimum
+        salary.
+
+        Credits: 2 per search (empty results and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/remoteok-jobs
+
+        Args:
+            query: Optional job title, skill, or company keyword.
+            tag: Optional RemoteOK skill tag (e.g. 'python', 'devops', 'react', 'ai', 'design').
+            company: Optional company name substring filter.
+            min_salary: Optional minimum USD annual salary filter.
+            limit: Maximum jobs to return (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "tag": tag,
+            "company": company,
+            "min_salary": min_salary,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/remoteok/jobs", json=_drop_none(body))
 
 
 class AsyncRemotive:
@@ -2237,3 +2899,129 @@ class AsyncUpwork:
             "url": url,
         }
         return await self._client.request("POST", "/v1/upwork/job", json=_drop_none(body))
+
+
+class AsyncWelcomeToTheJungle:
+    """Welcome to the Jungle: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def jobs(
+        self,
+        *,
+        query: Optional[str] = None,
+        country_code: Optional[str] = None,
+        contract_type: Optional[str] = None,
+        remote: Optional[str] = None,
+        language: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.WttjJobsResponse]":
+        """Search European & US startup/tech jobs on Welcome to the Jungle with salaries and remote policies.
+
+        Search Welcome to the Jungle jobs by keyword, country code, contract type, remote
+        policy, and language.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/wttj-jobs
+
+        Args:
+            query: Job title, skill, or company keyword (e.g. `python`, `product manager`, `data
+                engineer`).
+            country_code: Optional 2-letter ISO country code (e.g. `FR`, `US`, `GB`, `DE`, `ES`).
+            contract_type: Optional contract filter: `full_time`, `part_time`, `internship`, `apprenticeship`,
+                `freelance`, `temporary`.
+            remote: Optional remote policy filter: `fulltime`, `partial`, `punctual`, `no`.
+            language: Index locale: `en`, `fr`, `es`, `cs`, or `sk`. (default 'en')
+            page: 1-based page number. (default 1, 1..50)
+            limit: Jobs per page (1-50). (default 25, 1..50)
+        """
+        body = {
+            "query": query,
+            "country_code": country_code,
+            "contract_type": contract_type,
+            "remote": remote,
+            "language": language,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/wttj/jobs", json=_drop_none(body))
+
+
+class AsyncWellfound:
+    """Wellfound Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def jobs(
+        self,
+        *,
+        role: Optional[str] = None,
+        location: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.WellfoundJobsResponse]":
+        """Search startup jobs, salaries, equity and company badges on Wellfound.
+
+        Search public startup job listings on Wellfound by role and optional location.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/wellfound-jobs
+
+        Args:
+            role: Wellfound role name or slug (e.g. 'software-engineer', 'product-manager', 'data-
+                scientist'). (default 'software-engineer')
+            location: Optional city or region name/slug (e.g. 'san-francisco', 'new-york', 'london'). Omit for
+                remote/global listings.
+            page: Result page number (1-50). (default 1, 1..50)
+            limit: Maximum jobs to return per page (1-100). (default 50, 1..100)
+        """
+        body = {
+            "role": role,
+            "location": location,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/wellfound/jobs", json=_drop_none(body))
+
+
+class AsyncXing:
+    """Xing Jobs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def jobs(
+        self,
+        *,
+        keywords: str,
+        location: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.XingJobsResponse]":
+        """Search DACH jobs (Germany, Austria, Switzerland) with EUR salary estimates on Xing.
+
+        Search German, Austrian, and Swiss job listings on Xing by keyword and city.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/xing-jobs
+
+        Args:
+            keywords: Job title, skill, or keyword to search on Xing (e.g. 'python', 'devops', 'product
+                manager').
+            location: Optional DACH city or region (e.g. 'Berlin', 'München', 'Zürich', 'Wien').
+            page: Result page number (1-50). (default 1, 1..50)
+            limit: Maximum jobs to return per page (1-50). (default 25, 1..50)
+        """
+        body = {
+            "keywords": keywords,
+            "location": location,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/xing/jobs", json=_drop_none(body))

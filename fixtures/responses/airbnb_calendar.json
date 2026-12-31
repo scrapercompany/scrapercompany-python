@@ -39,7 +39,7 @@
   },
   "days": [
     {
-      "date": "2027-04-21",
+      "date": "2027-04-22",
       "available": false,
       "available_for_checkin": false,
       "available_for_checkout": false,
@@ -51,7 +51,7 @@
       "price_status": "unavailable"
     },
     {
-      "date": "2027-04-25",
+      "date": "2027-04-26",
       "available": true,
       "available_for_checkin": true,
       "available_for_checkout": true,
@@ -64,8 +64,8 @@
       "price": {
         "price_per_night": 178.0,
         "currency": "CAD",
-        "check_in": "2027-04-25",
-        "check_out": "2027-04-27",
+        "check_in": "2027-04-26",
+        "check_out": "2027-04-28",
         "nights": 2,
         "accommodation": 356.0,
         "taxes": 67.64,
@@ -112,7 +112,7 @@
       }
     },
     {
-      "date": "2027-04-26",
+      "date": "2027-04-27",
       "available": true,
       "available_for_checkin": true,
       "available_for_checkout": true,

@@ -229,6 +229,62 @@ class Coingecko:
         return self._client.request("POST", "/v1/coingecko/coin", json=_drop_none(body))
 
 
+class Coinpaprika:
+    """CoinPaprika Crypto: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def tickers(
+        self,
+        *,
+        quotes: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.CoinPaprikaTickersResponse]":
+        """Fetch top cryptocurrency tickers with market cap, 24h volume, beta and ATH stats.
+
+        Fetch live CoinPaprika market tickers with supply, ATH drawdown, and multi-period
+        percentage changes.
+
+        Credits: 2 per tickers page (empty results and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/coinpaprika-tickers
+
+        Args:
+            quotes: Quote currency code (e.g. 'USD', 'EUR', 'BTC'). (default 'USD')
+            limit: Number of top-ranked tickers to return (1-250). (default 50, 1..250)
+        """
+        body = {
+            "quotes": quotes,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/coinpaprika/tickers", json=_drop_none(body))
+
+    def search(
+        self,
+        *,
+        query: str,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.CoinPaprikaSearchResponse]":
+        """Search cryptocurrencies and exchanges on CoinPaprika.
+
+        Search CoinPaprika coins and exchanges by keyword or ticker symbol.
+
+        Credits: 2 per search (empty results and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/coinpaprika-search
+
+        Args:
+            query: Coin name, ticker symbol, or exchange name (e.g. 'bitcoin', 'sol', 'binance').
+            limit: Maximum matches per entity type (1-100). (default 20, 1..100)
+        """
+        body = {
+            "query": query,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/coinpaprika/search", json=_drop_none(body))
+
+
 class Compliance:
     """Compliance: https://scrapercompany.com/apis"""
 
@@ -536,6 +592,49 @@ class EarningsCalendar:
         return self._client.request("POST", "/v1/markets/earnings_calendar", json=_drop_none(body))
 
 
+class Fdic:
+    """FDIC US Banks: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def institutions(
+        self,
+        *,
+        query: Optional[str] = None,
+        state: Optional[str] = None,
+        cert: Optional[int] = None,
+        active_only: Optional[bool] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.FdicInstitutionsResponse]":
+        """Search FDIC-insured US banks with assets, deposits, ROA/ROE, branches and CERT IDs.
+
+        Search official FDIC BankFind US bank records sorted by total assets.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/fdic-institutions
+
+        Args:
+            query: Bank name or keyword search (e.g. `JPMorgan`, `Community Bank`).
+            state: 2-letter US state abbreviation (e.g. `NY`, `CA`, `TX`, `FL`).
+            cert: Exact FDIC Certificate Number (e.g. `628` for JPMorgan Chase Bank).
+            active_only: When true, return only currently active FDIC-insured banks. (default true)
+            offset: Zero-based pagination offset. (default 0, 0..100000)
+            limit: Banks per page (1-100), sorted by total assets descending. (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "state": state,
+            "cert": cert,
+            "active_only": active_only,
+            "offset": offset,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/fdic/institutions", json=_drop_none(body))
+
+
 class Finance:
     """Finance: https://scrapercompany.com/apis"""
 
@@ -657,6 +756,72 @@ class Finviz:
             "news_limit": news_limit,
         }
         return self._client.request("POST", "/v1/finviz/quote", json=_drop_none(body))
+
+
+class Geckoterminal:
+    """GeckoTerminal DEX: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def trending(
+        self,
+        *,
+        network: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.GeckoTerminalTrendingResponse]":
+        """Fetch trending on-chain DEX pools across 200+ blockchains with liquidity, volume and price change.
+
+        Fetch trending DEX pools globally or on a specific blockchain network (Solana, Ethereum,
+        Base, Arbitrum).
+
+        Credits: 2 per trending pools page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/geckoterminal-trending
+
+        Args:
+            network: Optional GeckoTerminal chain slug (e.g. `solana`, `eth`, `base`, `arbitrum`, `bsc`).
+                Omit for all chains.
+            page: 1-based page number (1-10). (default 1, 1..10)
+            limit: Pools per page (1-20). (default 20, 1..20)
+        """
+        body = {
+            "network": network,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/geckoterminal/trending", json=_drop_none(body))
+
+    def search(
+        self,
+        *,
+        query: str,
+        network: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.GeckoTerminalSearchResponse]":
+        """Search on-chain DEX pools by token symbol, name or contract address.
+
+        Search DEX liquidity pools on GeckoTerminal by token symbol, name, or address.
+
+        Credits: 2 per pool search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/geckoterminal-search
+
+        Args:
+            query: Token symbol, name, or contract/pool address (e.g. `BONK`, `PEPE`, `WETH`).
+            network: Optional chain slug filter (e.g. `solana`, `eth`, `base`, `arbitrum`).
+            page: 1-based page number (1-10). (default 1, 1..10)
+            limit: Pools per page (1-20). (default 20, 1..20)
+        """
+        body = {
+            "query": query,
+            "network": network,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/geckoterminal/search", json=_drop_none(body))
 
 
 class SecEdgar:
@@ -1455,6 +1620,62 @@ class AsyncCoingecko:
         return await self._client.request("POST", "/v1/coingecko/coin", json=_drop_none(body))
 
 
+class AsyncCoinpaprika:
+    """CoinPaprika Crypto: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def tickers(
+        self,
+        *,
+        quotes: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.CoinPaprikaTickersResponse]":
+        """Fetch top cryptocurrency tickers with market cap, 24h volume, beta and ATH stats.
+
+        Fetch live CoinPaprika market tickers with supply, ATH drawdown, and multi-period
+        percentage changes.
+
+        Credits: 2 per tickers page (empty results and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/coinpaprika-tickers
+
+        Args:
+            quotes: Quote currency code (e.g. 'USD', 'EUR', 'BTC'). (default 'USD')
+            limit: Number of top-ranked tickers to return (1-250). (default 50, 1..250)
+        """
+        body = {
+            "quotes": quotes,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/coinpaprika/tickers", json=_drop_none(body))
+
+    async def search(
+        self,
+        *,
+        query: str,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.CoinPaprikaSearchResponse]":
+        """Search cryptocurrencies and exchanges on CoinPaprika.
+
+        Search CoinPaprika coins and exchanges by keyword or ticker symbol.
+
+        Credits: 2 per search (empty results and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/coinpaprika-search
+
+        Args:
+            query: Coin name, ticker symbol, or exchange name (e.g. 'bitcoin', 'sol', 'binance').
+            limit: Maximum matches per entity type (1-100). (default 20, 1..100)
+        """
+        body = {
+            "query": query,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/coinpaprika/search", json=_drop_none(body))
+
+
 class AsyncCompliance:
     """Compliance: https://scrapercompany.com/apis"""
 
@@ -1762,6 +1983,49 @@ class AsyncEarningsCalendar:
         return await self._client.request("POST", "/v1/markets/earnings_calendar", json=_drop_none(body))
 
 
+class AsyncFdic:
+    """FDIC US Banks: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def institutions(
+        self,
+        *,
+        query: Optional[str] = None,
+        state: Optional[str] = None,
+        cert: Optional[int] = None,
+        active_only: Optional[bool] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.FdicInstitutionsResponse]":
+        """Search FDIC-insured US banks with assets, deposits, ROA/ROE, branches and CERT IDs.
+
+        Search official FDIC BankFind US bank records sorted by total assets.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/fdic-institutions
+
+        Args:
+            query: Bank name or keyword search (e.g. `JPMorgan`, `Community Bank`).
+            state: 2-letter US state abbreviation (e.g. `NY`, `CA`, `TX`, `FL`).
+            cert: Exact FDIC Certificate Number (e.g. `628` for JPMorgan Chase Bank).
+            active_only: When true, return only currently active FDIC-insured banks. (default true)
+            offset: Zero-based pagination offset. (default 0, 0..100000)
+            limit: Banks per page (1-100), sorted by total assets descending. (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "state": state,
+            "cert": cert,
+            "active_only": active_only,
+            "offset": offset,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/fdic/institutions", json=_drop_none(body))
+
+
 class AsyncFinance:
     """Finance: https://scrapercompany.com/apis"""
 
@@ -1883,6 +2147,72 @@ class AsyncFinviz:
             "news_limit": news_limit,
         }
         return await self._client.request("POST", "/v1/finviz/quote", json=_drop_none(body))
+
+
+class AsyncGeckoterminal:
+    """GeckoTerminal DEX: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def trending(
+        self,
+        *,
+        network: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.GeckoTerminalTrendingResponse]":
+        """Fetch trending on-chain DEX pools across 200+ blockchains with liquidity, volume and price change.
+
+        Fetch trending DEX pools globally or on a specific blockchain network (Solana, Ethereum,
+        Base, Arbitrum).
+
+        Credits: 2 per trending pools page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/geckoterminal-trending
+
+        Args:
+            network: Optional GeckoTerminal chain slug (e.g. `solana`, `eth`, `base`, `arbitrum`, `bsc`).
+                Omit for all chains.
+            page: 1-based page number (1-10). (default 1, 1..10)
+            limit: Pools per page (1-20). (default 20, 1..20)
+        """
+        body = {
+            "network": network,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/geckoterminal/trending", json=_drop_none(body))
+
+    async def search(
+        self,
+        *,
+        query: str,
+        network: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.GeckoTerminalSearchResponse]":
+        """Search on-chain DEX pools by token symbol, name or contract address.
+
+        Search DEX liquidity pools on GeckoTerminal by token symbol, name, or address.
+
+        Credits: 2 per pool search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/geckoterminal-search
+
+        Args:
+            query: Token symbol, name, or contract/pool address (e.g. `BONK`, `PEPE`, `WETH`).
+            network: Optional chain slug filter (e.g. `solana`, `eth`, `base`, `arbitrum`).
+            page: 1-based page number (1-10). (default 1, 1..10)
+            limit: Pools per page (1-20). (default 20, 1..20)
+        """
+        body = {
+            "query": query,
+            "network": network,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/geckoterminal/search", json=_drop_none(body))
 
 
 class AsyncSecEdgar:

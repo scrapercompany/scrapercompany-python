@@ -1,0 +1,30 @@
+{
+  "search_parameters": {
+    "engine": "/v1/us_real_estate_agents/search",
+    "state": "NY",
+    "name": "Smith",
+    "limit": 25
+  },
+  "state": "NY",
+  "supported_states": [
+    "NY",
+    "CO",
+    "CA",
+    "CT"
+  ],
+  "count": 1,
+  "agents": [
+    {
+      "state_registry": "NY",
+      "license_number": "10301214815",
+      "license_type": "ASSOCIATE BROKER",
+      "status": "Active",
+      "name": "SMITH JANEEN M",
+      "brokerage": "COLDWELL BANKER REALTY",
+      "city": "WHITE PLAINS",
+      "state": "NY",
+      "postal_code": "10605",
+      "expiration_date": "2028-09-05"
+    }
+  ]
+}

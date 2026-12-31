@@ -1,0 +1,26 @@
+{
+  "search_parameters": {
+    "engine": "/v1/transfermarkt/search",
+    "query": "Haaland",
+    "limit": 10
+  },
+  "total_hits": 14,
+  "count": 1,
+  "players": [
+    {
+      "player_id": "418560",
+      "name": "Erling Haaland",
+      "position": "CF",
+      "club": "Manchester City",
+      "club_id": "281",
+      "age": 26,
+      "nationalities": [
+        "Norway"
+      ],
+      "market_value": "€220.00M",
+      "agent": "Rafaela Pimenta",
+      "portrait_url": "https://img.a.transfermarkt.technology/portrait/small/418560.jpg",
+      "url": "https://www.transfermarkt.com/erling-haaland/profil/spieler/418560"
+    }
+  ]
+}

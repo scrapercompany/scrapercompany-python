@@ -1,0 +1,49 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ycombinator/companies",
+    "query": "ai",
+    "is_hiring": true,
+    "page": 1,
+    "limit": 25
+  },
+  "total_companies": 3423,
+  "page": 1,
+  "total_pages": 137,
+  "has_more": true,
+  "count": 1,
+  "companies": [
+    {
+      "id": 38754,
+      "name": "Aikido Technologies",
+      "slug": "aikido-technologies",
+      "url": "https://www.ycombinator.com/companies/aikido-technologies",
+      "website": "https://www.aikidotechnologies.com",
+      "one_liner": "Offshore compute hubs, powered by the wind",
+      "long_description": "Building clean offshore compute infrastructure.",
+      "batch": "Fall 2026",
+      "status": "Active",
+      "stage": "Early",
+      "industry": "Industrials",
+      "subindustry": "Industrials -> Energy",
+      "industries": [
+        "Industrials",
+        "Energy"
+      ],
+      "tags": [
+        "Energy",
+        "Cloud Computing",
+        "AI"
+      ],
+      "team_size": 5,
+      "locations": "San Francisco, CA, USA; Remote",
+      "regions": [
+        "United States of America",
+        "Remote"
+      ],
+      "is_hiring": true,
+      "top_company": false,
+      "nonprofit": false,
+      "logo_url": "https://bookface-images.s3.amazonaws.com/small_logos/example.png"
+    }
+  ]
+}

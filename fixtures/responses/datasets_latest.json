@@ -3,8 +3,8 @@
   "stats": {
     "items": 3905,
     "observations": 3905,
-    "first_day": "2027-05-15",
-    "last_day": "2027-05-15",
+    "first_day": "2027-05-16",
+    "last_day": "2027-05-16",
     "built_at": "2026-11-03T04:17:40+00:00"
   },
   "rows": [
@@ -24,8 +24,8 @@
       "cache_write_usd_per_1m": 1.25,
       "long_context_input_usd_per_1m": 2.0,
       "source": "openrouter",
-      "value_since": "2027-05-15",
-      "last_seen": "2027-05-15"
+      "value_since": "2027-05-16",
+      "last_seen": "2027-05-16"
     }
   ]
 }

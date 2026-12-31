@@ -1,0 +1,42 @@
+{
+  "search_parameters": {
+    "engine": "/v1/fotocasa/search",
+    "location": "madrid",
+    "operation": "buy",
+    "property_type": "home",
+    "page": 1,
+    "limit": 30
+  },
+  "total_results": 13669,
+  "page": 1,
+  "has_more": true,
+  "count": 1,
+  "properties": [
+    {
+      "property_id": 190374410,
+      "price_eur": 1080000,
+      "surface_sqm": 101,
+      "rooms": 2,
+      "bathrooms": 2,
+      "floor": 3,
+      "has_elevator": true,
+      "has_air_conditioner": true,
+      "province": "Madrid",
+      "city": "Madrid Capital",
+      "district": "Chamberí",
+      "neighborhood": "Almagro",
+      "zip_code": "28010",
+      "latitude": 40.4371,
+      "longitude": -3.693382,
+      "agency_name": "Savills Madrid",
+      "agency_phone": "+34661976950",
+      "is_new_construction": false,
+      "published_at": "2026-12-15T13:19:40.873Z",
+      "description": "Exclusivo piso exterior en pleno Almagro con garaje, piscina y portero 24h.",
+      "photos": [
+        "https://static.fotocasa.es/images/ads/af8c6d5a.jpg"
+      ],
+      "url": "https://www.fotocasa.es/es/comprar/vivienda/madrid-capital/190374410/d"
+    }
+  ]
+}

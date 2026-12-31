@@ -2,12 +2,12 @@
   "search_parameters": {
     "engine": "/v1/resy/availability",
     "venue_id": 85342,
-    "day": "2027-06-26",
+    "day": "2027-06-27",
     "party_size": 2
   },
   "venue_id": 85342,
   "venue_name": "Crazy Pizza",
-  "day": "2027-06-26",
+  "day": "2027-06-27",
   "party_size": 2,
   "slots": [
     {

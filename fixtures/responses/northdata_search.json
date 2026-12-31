@@ -1,0 +1,17 @@
+{
+  "search_parameters": {
+    "engine": "/v1/northdata/search",
+    "query": "SAP",
+    "limit": 20
+  },
+  "count": 1,
+  "companies": [
+    {
+      "name": "SAP 1 Sàrl",
+      "display_title": "SAP 1 Sàrl, Boisgervilly, France",
+      "location": "Boisgervilly, France",
+      "register_id": "Siren 809975485",
+      "url": "https://www.northdata.com/SAP%201%20S%C3%A0rl,%20Boisgervilly/Siren%20809975485"
+    }
+  ]
+}

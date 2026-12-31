@@ -10,8 +10,8 @@
     "modality": "text+image+file->text",
     "context_tokens": 1050000,
     "max_output_tokens": 128000,
-    "last_seen": "2027-05-15",
-    "first_seen": "2027-05-15"
+    "last_seen": "2027-05-16",
+    "first_seen": "2027-05-16"
   },
   "history": [
     {

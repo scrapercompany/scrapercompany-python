@@ -1,0 +1,37 @@
+{
+  "search_parameters": {
+    "engine": "/v1/cms_hospitals/search",
+    "state": "NY",
+    "offset": 0,
+    "limit": 25
+  },
+  "total_hospitals": 193,
+  "offset": 0,
+  "next_offset": 25,
+  "has_more": true,
+  "count": 1,
+  "hospitals": [
+    {
+      "facility_id": "330005",
+      "name": "KALEIDA HEALTH",
+      "address": "100 HIGH STREET",
+      "city": "BUFFALO",
+      "state": "NY",
+      "zip_code": "14210",
+      "county": "ERIE",
+      "phone": "(716) 859-8620",
+      "hospital_type": "Acute Care Hospitals",
+      "ownership": "Voluntary non-profit - Private",
+      "emergency_services": true,
+      "birthing_friendly": true,
+      "overall_rating": 3,
+      "mortality_better": 1,
+      "mortality_worse": 1,
+      "safety_better": 3,
+      "safety_worse": 1,
+      "readmission_better": 2,
+      "readmission_worse": 0,
+      "medicare_url": "https://www.medicare.gov/care-compare/details/hospital/330005"
+    }
+  ]
+}

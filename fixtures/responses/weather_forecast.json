@@ -77,7 +77,7 @@
   ],
   "daily": [
     {
-      "date": "2027-05-14",
+      "date": "2027-05-15",
       "hours_covered": 1,
       "temperature_max": 16.1,
       "temperature_min": 16.1,
@@ -87,7 +87,7 @@
       "condition": "mostly_clear"
     },
     {
-      "date": "2027-05-15",
+      "date": "2027-05-16",
       "hours_covered": 24,
       "temperature_max": 20.0,
       "temperature_min": 11.7,

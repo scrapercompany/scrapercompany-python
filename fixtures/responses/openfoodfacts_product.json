@@ -1,0 +1,42 @@
+{
+  "search_parameters": {
+    "engine": "/v1/openfoodfacts/product",
+    "barcode": "3017620422003"
+  },
+  "product": {
+    "barcode": "3017620422003",
+    "name": "Nutella",
+    "brands": "Ferrero, Nutella",
+    "quantity": "400 g",
+    "countries": "Belgium, France, Germany",
+    "stores": "Carrefour, Walmart",
+    "packaging": "Glass jar, Plastic lid",
+    "nutriscore_grade": "e",
+    "nova_group": 4,
+    "ecoscore_grade": "f",
+    "categories": [
+      "breakfasts",
+      "spreads",
+      "chocolate-spreads",
+      "hazelnut-spreads"
+    ],
+    "allergens": [
+      "milk",
+      "nuts",
+      "soybeans"
+    ],
+    "ingredients_text": "sugar, palm oil, HAZELNUTS (13%), skimmed MILK powder (8.7%), low-fat cocoa (7.4%).",
+    "nutrition_per_100g": {
+      "energy_kcal": 539.0,
+      "fat_g": 30.9,
+      "saturated_fat_g": 10.6,
+      "carbohydrates_g": 57.5,
+      "sugars_g": 56.3,
+      "fiber_g": 3.4,
+      "proteins_g": 6.3,
+      "salt_g": 0.107
+    },
+    "image_url": "https://images.openfoodfacts.org/images/products/301/762/042/2003/front_en.879.400.jpg",
+    "url": "https://world.openfoodfacts.org/product/3017620422003"
+  }
+}

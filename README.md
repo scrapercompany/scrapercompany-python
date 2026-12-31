@@ -4,7 +4,7 @@
 
 The official Python client for the [ScraperCompany API](https://scrapercompany.com): live hotel rates from Google Hotels, Booking.com, Expedia, Hotels.com, Agoda, Tripadvisor, Airbnb and Vrbo, Google Flights itineraries, guest reviews and hotels' own direct booking-engine rates, plus Google Search, Maps and Trends, jobs, retail, app-store, YouTube, review-site and real-estate data, as JSON.
 
-Sync and async clients, typed end to end, covering all **598 operations across 222 modular resources** in the [OpenAPI spec](https://scrapercompany.com/openapi.json). Every response reports the credits it used, errors are typed per HTTP status, and 429/5xx responses are retried with exponential backoff. Includes credit guardrails (`on_charge`, `max_credits`), async job polling (`wait_for_job`), zero-dep `to_csv`/`to_jsonl` helpers, and 1-line drop-in compatibility shims for **SerpApi** (`scrapercompany.compat.serpapi`) and **Firecrawl** (`scrapercompany.compat.firecrawl`).
+Sync and async clients, typed end to end, covering all **639 operations across 253 modular resources** in the [OpenAPI spec](https://scrapercompany.com/openapi.json). Every response reports the credits it used, errors are typed per HTTP status, and 429/5xx responses are retried with exponential backoff. Includes credit guardrails (`on_charge`, `max_credits`), async job polling (`wait_for_job`), zero-dep `to_csv`/`to_jsonl` helpers, and 1-line drop-in compatibility shims for **SerpApi** (`scrapercompany.compat.serpapi`) and **Firecrawl** (`scrapercompany.compat.firecrawl`).
 
 ## Install
 

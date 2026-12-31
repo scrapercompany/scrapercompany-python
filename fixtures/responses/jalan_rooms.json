@@ -2,8 +2,8 @@
   "search_parameters": {
     "engine": "/v1/ota/jalan",
     "hotel_no": "389255",
-    "check_in_date": "2027-05-31",
-    "check_out_date": "2027-06-02",
+    "check_in_date": "2027-06-01",
+    "check_out_date": "2027-06-03",
     "adults": 2
   },
   "property": {

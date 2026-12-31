@@ -226,6 +226,144 @@ class Arxiv:
         return self._client.request("POST", "/v1/arxiv/paper", json=_drop_none(body))
 
 
+class Clinicaltrials:
+    """ClinicalTrials.gov: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        condition: Optional[str] = None,
+        intervention: Optional[str] = None,
+        sponsor: Optional[str] = None,
+        status: Optional[str] = None,
+        location: Optional[str] = None,
+        page_token: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.ClinicalTrialsSearchResponse]":
+        """Search 500,000+ clinical trials by condition, drug/intervention, sponsor and status.
+
+        Search ClinicalTrials.gov v2 studies with sponsor, phase, enrollment, conditions, and
+        completion dates.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/clinicaltrials-search
+
+        Args:
+            condition: Disease or medical condition (e.g. `diabetes`, `lung cancer`, `obesity`).
+            intervention: Drug, therapy, device, or intervention name (e.g. `semaglutide`, `pembrolizumab`).
+            sponsor: Lead sponsor or pharmaceutical company (e.g. `Pfizer`, `Eli Lilly`, `Novartis`).
+            status: Recruitment status filter: `RECRUITING`, `NOT_YET_RECRUITING`, `ACTIVE_NOT_RECRUITING`,
+                `COMPLETED`, `TERMINATED`.
+            location: Trial site city, state, or country (e.g. `Boston`, `United States`).
+            page_token: Cursor token returned by `next_page_token` to fetch the next page.
+            limit: Studies per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "condition": condition,
+            "intervention": intervention,
+            "sponsor": sponsor,
+            "status": status,
+            "location": location,
+            "page_token": page_token,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/clinicaltrials/search", json=_drop_none(body))
+
+    def study(
+        self,
+        *,
+        nct_id: str,
+    ) -> "ApiResponse[t.ClinicalTrialsStudyResponse]":
+        """Fetch one ClinicalTrials.gov study record by NCT ID.
+
+        Fetch full protocol summary, eligibility, interventions, sponsor, and status for one NCT
+        study.
+
+        Credits: 2 per study lookup (unknown NCT IDs and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/clinicaltrials-study
+
+        Args:
+            nct_id: ClinicalTrials.gov NCT identifier or study URL (e.g. `NCT04280705`).
+        """
+        body = {
+            "nct_id": nct_id,
+        }
+        return self._client.request("POST", "/v1/clinicaltrials/study", json=_drop_none(body))
+
+
+class Crossref:
+    """CrossRef DOIs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        work_type: Optional[str] = None,
+        from_year: Optional[int] = None,
+        sort: Optional[str] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.CrossRefSearchResponse]":
+        """Search 160M+ scholarly works and DOIs with citation counts, authors, journals and funders.
+
+        Search CrossRef scholarly articles, conference papers, and books by keyword, type, and
+        year.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/crossref-search
+
+        Args:
+            query: Bibliographic search keywords, title, or author (e.g. `CRISPR gene editing`).
+            work_type: Optional CrossRef type filter (e.g. `journal-article`, `proceedings-article`, `book-
+                chapter`, `posted-content`).
+            from_year: Optional minimum publication year (e.g. `2022`).
+            sort: Sort field: `relevance`, `is-referenced-by-count`, `published`, `updated`, or
+                `deposited`. (default 'relevance')
+            offset: Zero-based pagination offset. (default 0, 0..10000)
+            limit: Works per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "work_type": work_type,
+            "from_year": from_year,
+            "sort": sort,
+            "offset": offset,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/crossref/search", json=_drop_none(body))
+
+    def doi(
+        self,
+        *,
+        doi: str,
+    ) -> "ApiResponse[t.CrossRefDoiResponse]":
+        """Look up complete bibliographic metadata and citation counts for one DOI.
+
+        Fetch complete CrossRef bibliographic metadata, authors, citations, funders, and
+        licenses by DOI.
+
+        Credits: 2 per DOI lookup (unknown DOIs and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/crossref-doi
+
+        Args:
+            doi: Digital Object Identifier (e.g. `10.1038/nature14539`) or `doi.org/...` URL.
+        """
+        body = {
+            "doi": doi,
+        }
+        return self._client.request("POST", "/v1/crossref/doi", json=_drop_none(body))
+
+
 class DockerHub:
     """Docker Hub: https://scrapercompany.com/apis"""
 
@@ -314,6 +452,52 @@ class Email:
             "email_or_domain": email_or_domain,
         }
         return self._client.request("POST", "/v1/email/disposable", json=_drop_none(body))
+
+
+class FirefoxAddons:
+    """Firefox Add-ons: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        addon_type: Optional[str] = None,
+        category: Optional[str] = None,
+        sort: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.FirefoxAddonsSearchResponse]":
+        """Search 40,000+ Firefox extensions with daily active users, ratings, authors and support links.
+
+        Search the official Mozilla Firefox Add-ons directory by keyword, type, category, and
+        sort order.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/firefox-addons-search
+
+        Args:
+            query: Extension keyword (e.g. `adblock`, `password`, `vpn`, `ai`).
+            addon_type: Add-on type: `extension`, `statictheme`, `dictionary`, or `language`. (default
+                'extension')
+            category: Optional AMO category slug (e.g. `privacy-security`, `web-development`, `shopping`).
+            sort: Sort order: `users`, `relevance`, `rating`, `hotness`, `downloads`, `updated`, or
+                `created`. (default 'users')
+            page: 1-based page number. (default 1, 1..100)
+            limit: Add-ons per page (1-50). (default 25, 1..50)
+        """
+        body = {
+            "query": query,
+            "addon_type": addon_type,
+            "category": category,
+            "sort": sort,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/firefox_addons/search", json=_drop_none(body))
 
 
 class Geo:
@@ -725,6 +909,79 @@ class HackerNews:
             "username": username,
         }
         return self._client.request("POST", "/v1/hacker_news/user", json=_drop_none(body))
+
+
+class Huggingface:
+    """Hugging Face Hub: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def models(
+        self,
+        *,
+        query: Optional[str] = None,
+        pipeline_tag: Optional[str] = None,
+        author: Optional[str] = None,
+        sort: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.HuggingFaceModelsResponse]":
+        """Search 1M+ AI models on Hugging Face Hub with downloads, likes, pipeline tags and trending scores.
+
+        Search open-source AI models on Hugging Face Hub by keyword, task pipeline, author, and
+        sort order.
+
+        Credits: 2 per models search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/huggingface-models
+
+        Args:
+            query: Search keyword or model family (e.g. `llama`, `qwen`, `whisper`, `flux`).
+            pipeline_tag: Task pipeline filter (e.g. `text-generation`, `feature-extraction`, `text-to-image`).
+            author: Organization or user namespace (e.g. `meta-llama`, `Qwen`, `openai`).
+            sort: Sort metric: `downloads`, `likes`, `lastModified`, or `trendingScore`. (default
+                'downloads')
+            limit: Maximum models to return (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "pipeline_tag": pipeline_tag,
+            "author": author,
+            "sort": sort,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/huggingface/models", json=_drop_none(body))
+
+    def datasets(
+        self,
+        *,
+        query: Optional[str] = None,
+        author: Optional[str] = None,
+        sort: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.HuggingFaceDatasetsResponse]":
+        """Search open-source AI datasets on Hugging Face Hub with downloads, likes and tags.
+
+        Search AI datasets on Hugging Face Hub by keyword, author, and sort order.
+
+        Credits: 2 per datasets search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/huggingface-datasets
+
+        Args:
+            query: Dataset search keyword (e.g. `fineweb`, `gsm8k`, `code`, `medical`).
+            author: Organization or user namespace (e.g. `HuggingFaceFW`, `allenai`).
+            sort: Sort metric: `downloads`, `likes`, `lastModified`, or `trendingScore`. (default
+                'downloads')
+            limit: Maximum datasets to return (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "author": author,
+            "sort": sort,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/huggingface/datasets", json=_drop_none(body))
 
 
 class Nominatim:
@@ -1799,6 +2056,47 @@ class Wikipedia:
         return self._client.request("POST", "/v1/wikipedia/article", json=_drop_none(body))
 
 
+class Wordpress:
+    """WordPress Plugins: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def plugins(
+        self,
+        *,
+        query: Optional[str] = None,
+        browse: Optional[str] = None,
+        tag: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.WordPressPluginsResponse]":
+        """Search 60,000+ WordPress.org plugins with active installs, ratings, authors and support metrics.
+
+        Search or browse the official WordPress.org Plugin Directory.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/wordpress-plugins
+
+        Args:
+            query: Plugin search keyword (e.g. `woocommerce`, `seo`, `analytics`).
+            browse: Browse feed when `query`/`tag` omitted: `popular`, `featured`, `new`, `updated`, `top-
+                rated`.
+            tag: WordPress.org plugin tag slug (e.g. `ecommerce`, `ai`, `security`).
+            page: 1-based page number. (default 1, 1..100)
+            limit: Plugins per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "browse": browse,
+            "tag": tag,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/wordpress/plugins", json=_drop_none(body))
+
+
 class AsyncArchive:
     """Internet Archive: https://scrapercompany.com/apis"""
 
@@ -2002,6 +2300,144 @@ class AsyncArxiv:
         return await self._client.request("POST", "/v1/arxiv/paper", json=_drop_none(body))
 
 
+class AsyncClinicaltrials:
+    """ClinicalTrials.gov: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        condition: Optional[str] = None,
+        intervention: Optional[str] = None,
+        sponsor: Optional[str] = None,
+        status: Optional[str] = None,
+        location: Optional[str] = None,
+        page_token: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.ClinicalTrialsSearchResponse]":
+        """Search 500,000+ clinical trials by condition, drug/intervention, sponsor and status.
+
+        Search ClinicalTrials.gov v2 studies with sponsor, phase, enrollment, conditions, and
+        completion dates.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/clinicaltrials-search
+
+        Args:
+            condition: Disease or medical condition (e.g. `diabetes`, `lung cancer`, `obesity`).
+            intervention: Drug, therapy, device, or intervention name (e.g. `semaglutide`, `pembrolizumab`).
+            sponsor: Lead sponsor or pharmaceutical company (e.g. `Pfizer`, `Eli Lilly`, `Novartis`).
+            status: Recruitment status filter: `RECRUITING`, `NOT_YET_RECRUITING`, `ACTIVE_NOT_RECRUITING`,
+                `COMPLETED`, `TERMINATED`.
+            location: Trial site city, state, or country (e.g. `Boston`, `United States`).
+            page_token: Cursor token returned by `next_page_token` to fetch the next page.
+            limit: Studies per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "condition": condition,
+            "intervention": intervention,
+            "sponsor": sponsor,
+            "status": status,
+            "location": location,
+            "page_token": page_token,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/clinicaltrials/search", json=_drop_none(body))
+
+    async def study(
+        self,
+        *,
+        nct_id: str,
+    ) -> "ApiResponse[t.ClinicalTrialsStudyResponse]":
+        """Fetch one ClinicalTrials.gov study record by NCT ID.
+
+        Fetch full protocol summary, eligibility, interventions, sponsor, and status for one NCT
+        study.
+
+        Credits: 2 per study lookup (unknown NCT IDs and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/clinicaltrials-study
+
+        Args:
+            nct_id: ClinicalTrials.gov NCT identifier or study URL (e.g. `NCT04280705`).
+        """
+        body = {
+            "nct_id": nct_id,
+        }
+        return await self._client.request("POST", "/v1/clinicaltrials/study", json=_drop_none(body))
+
+
+class AsyncCrossref:
+    """CrossRef DOIs: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        work_type: Optional[str] = None,
+        from_year: Optional[int] = None,
+        sort: Optional[str] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.CrossRefSearchResponse]":
+        """Search 160M+ scholarly works and DOIs with citation counts, authors, journals and funders.
+
+        Search CrossRef scholarly articles, conference papers, and books by keyword, type, and
+        year.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/crossref-search
+
+        Args:
+            query: Bibliographic search keywords, title, or author (e.g. `CRISPR gene editing`).
+            work_type: Optional CrossRef type filter (e.g. `journal-article`, `proceedings-article`, `book-
+                chapter`, `posted-content`).
+            from_year: Optional minimum publication year (e.g. `2022`).
+            sort: Sort field: `relevance`, `is-referenced-by-count`, `published`, `updated`, or
+                `deposited`. (default 'relevance')
+            offset: Zero-based pagination offset. (default 0, 0..10000)
+            limit: Works per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "work_type": work_type,
+            "from_year": from_year,
+            "sort": sort,
+            "offset": offset,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/crossref/search", json=_drop_none(body))
+
+    async def doi(
+        self,
+        *,
+        doi: str,
+    ) -> "ApiResponse[t.CrossRefDoiResponse]":
+        """Look up complete bibliographic metadata and citation counts for one DOI.
+
+        Fetch complete CrossRef bibliographic metadata, authors, citations, funders, and
+        licenses by DOI.
+
+        Credits: 2 per DOI lookup (unknown DOIs and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/crossref-doi
+
+        Args:
+            doi: Digital Object Identifier (e.g. `10.1038/nature14539`) or `doi.org/...` URL.
+        """
+        body = {
+            "doi": doi,
+        }
+        return await self._client.request("POST", "/v1/crossref/doi", json=_drop_none(body))
+
+
 class AsyncDockerHub:
     """Docker Hub: https://scrapercompany.com/apis"""
 
@@ -2090,6 +2526,52 @@ class AsyncEmail:
             "email_or_domain": email_or_domain,
         }
         return await self._client.request("POST", "/v1/email/disposable", json=_drop_none(body))
+
+
+class AsyncFirefoxAddons:
+    """Firefox Add-ons: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        addon_type: Optional[str] = None,
+        category: Optional[str] = None,
+        sort: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.FirefoxAddonsSearchResponse]":
+        """Search 40,000+ Firefox extensions with daily active users, ratings, authors and support links.
+
+        Search the official Mozilla Firefox Add-ons directory by keyword, type, category, and
+        sort order.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/firefox-addons-search
+
+        Args:
+            query: Extension keyword (e.g. `adblock`, `password`, `vpn`, `ai`).
+            addon_type: Add-on type: `extension`, `statictheme`, `dictionary`, or `language`. (default
+                'extension')
+            category: Optional AMO category slug (e.g. `privacy-security`, `web-development`, `shopping`).
+            sort: Sort order: `users`, `relevance`, `rating`, `hotness`, `downloads`, `updated`, or
+                `created`. (default 'users')
+            page: 1-based page number. (default 1, 1..100)
+            limit: Add-ons per page (1-50). (default 25, 1..50)
+        """
+        body = {
+            "query": query,
+            "addon_type": addon_type,
+            "category": category,
+            "sort": sort,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/firefox_addons/search", json=_drop_none(body))
 
 
 class AsyncGeo:
@@ -2501,6 +2983,79 @@ class AsyncHackerNews:
             "username": username,
         }
         return await self._client.request("POST", "/v1/hacker_news/user", json=_drop_none(body))
+
+
+class AsyncHuggingface:
+    """Hugging Face Hub: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def models(
+        self,
+        *,
+        query: Optional[str] = None,
+        pipeline_tag: Optional[str] = None,
+        author: Optional[str] = None,
+        sort: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.HuggingFaceModelsResponse]":
+        """Search 1M+ AI models on Hugging Face Hub with downloads, likes, pipeline tags and trending scores.
+
+        Search open-source AI models on Hugging Face Hub by keyword, task pipeline, author, and
+        sort order.
+
+        Credits: 2 per models search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/huggingface-models
+
+        Args:
+            query: Search keyword or model family (e.g. `llama`, `qwen`, `whisper`, `flux`).
+            pipeline_tag: Task pipeline filter (e.g. `text-generation`, `feature-extraction`, `text-to-image`).
+            author: Organization or user namespace (e.g. `meta-llama`, `Qwen`, `openai`).
+            sort: Sort metric: `downloads`, `likes`, `lastModified`, or `trendingScore`. (default
+                'downloads')
+            limit: Maximum models to return (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "pipeline_tag": pipeline_tag,
+            "author": author,
+            "sort": sort,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/huggingface/models", json=_drop_none(body))
+
+    async def datasets(
+        self,
+        *,
+        query: Optional[str] = None,
+        author: Optional[str] = None,
+        sort: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.HuggingFaceDatasetsResponse]":
+        """Search open-source AI datasets on Hugging Face Hub with downloads, likes and tags.
+
+        Search AI datasets on Hugging Face Hub by keyword, author, and sort order.
+
+        Credits: 2 per datasets search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/huggingface-datasets
+
+        Args:
+            query: Dataset search keyword (e.g. `fineweb`, `gsm8k`, `code`, `medical`).
+            author: Organization or user namespace (e.g. `HuggingFaceFW`, `allenai`).
+            sort: Sort metric: `downloads`, `likes`, `lastModified`, or `trendingScore`. (default
+                'downloads')
+            limit: Maximum datasets to return (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "author": author,
+            "sort": sort,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/huggingface/datasets", json=_drop_none(body))
 
 
 class AsyncNominatim:
@@ -3573,3 +4128,44 @@ class AsyncWikipedia:
             "language": language,
         }
         return await self._client.request("POST", "/v1/wikipedia/article", json=_drop_none(body))
+
+
+class AsyncWordpress:
+    """WordPress Plugins: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def plugins(
+        self,
+        *,
+        query: Optional[str] = None,
+        browse: Optional[str] = None,
+        tag: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.WordPressPluginsResponse]":
+        """Search 60,000+ WordPress.org plugins with active installs, ratings, authors and support metrics.
+
+        Search or browse the official WordPress.org Plugin Directory.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/wordpress-plugins
+
+        Args:
+            query: Plugin search keyword (e.g. `woocommerce`, `seo`, `analytics`).
+            browse: Browse feed when `query`/`tag` omitted: `popular`, `featured`, `new`, `updated`, `top-
+                rated`.
+            tag: WordPress.org plugin tag slug (e.g. `ecommerce`, `ai`, `security`).
+            page: 1-based page number. (default 1, 1..100)
+            limit: Plugins per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "browse": browse,
+            "tag": tag,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/wordpress/plugins", json=_drop_none(body))

@@ -501,8 +501,8 @@
             },
             {
               "body": {
-                "check_in": "2027-03-26",
-                "check_out": "2027-03-28",
+                "check_in": "2027-03-27",
+                "check_out": "2027-03-29",
                 "currency": "USD",
                 "market": "US",
                 "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ"
@@ -535,8 +535,8 @@
           },
           {
             "body": {
-              "check_in": "2027-03-26",
-              "check_out": "2027-03-28",
+              "check_in": "2027-03-27",
+              "check_out": "2027-03-29",
               "currency": "USD",
               "market": "US",
               "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ"
@@ -968,7 +968,7 @@
           "market": "US",
           "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
           "country": "us",
-          "start": "2027-03-26"
+          "start": "2027-03-27"
         }
       },
       "expect_body": {
@@ -980,7 +980,7 @@
         "market": "US",
         "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
         "country": "us",
-        "start": "2027-03-26"
+        "start": "2027-03-27"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -1002,8 +1002,8 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-03-26",
-          "check_out": "2027-03-29",
+          "check_in": "2027-03-27",
+          "check_out": "2027-03-30",
           "currency": "USD",
           "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
           "market": "US",
@@ -1012,8 +1012,8 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-03-26",
-        "check_out": "2027-03-29",
+        "check_in": "2027-03-27",
+        "check_out": "2027-03-30",
         "currency": "USD",
         "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
         "market": "US",
@@ -1039,27 +1039,27 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-03-26",
+          "check_in": "2027-03-27",
           "coverage": 2,
           "currency": "USD",
           "device": "iphone",
           "include_metasearch": false,
           "nights": 1,
           "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
-          "check_out": "2027-03-27",
+          "check_out": "2027-03-28",
           "market": "US"
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-03-26",
+        "check_in": "2027-03-27",
         "coverage": 2,
         "currency": "USD",
         "device": "iphone",
         "include_metasearch": false,
         "nights": 1,
         "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
-        "check_out": "2027-03-27",
+        "check_out": "2027-03-28",
         "market": "US"
       },
       "expect_query": null,
@@ -1082,21 +1082,21 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-03-26",
+          "check_in": "2027-03-27",
           "currency": "USD",
           "nights": 1,
           "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
-          "check_out": "2027-03-27",
+          "check_out": "2027-03-28",
           "market": "US"
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-03-26",
+        "check_in": "2027-03-27",
         "currency": "USD",
         "nights": 1,
         "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
-        "check_out": "2027-03-27",
+        "check_out": "2027-03-28",
         "market": "US"
       },
       "expect_query": null,
@@ -1998,14 +1998,14 @@
           "city": "Toronto",
           "limit": 20,
           "source": "eventbrite",
-          "start_date": "2027-05-27"
+          "start_date": "2027-05-28"
         }
       },
       "expect_body": {
         "city": "Toronto",
         "limit": 20,
         "source": "eventbrite",
-        "start_date": "2027-05-27"
+        "start_date": "2027-05-28"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -2110,15 +2110,15 @@
         "path": [],
         "params": {
           "area_id": 13,
-          "date_from": "2027-06-12",
-          "date_to": "2027-06-18",
+          "date_from": "2027-06-13",
+          "date_to": "2027-06-19",
           "page_size": 20
         }
       },
       "expect_body": {
         "area_id": 13,
-        "date_from": "2027-06-12",
-        "date_to": "2027-06-18",
+        "date_from": "2027-06-13",
+        "date_to": "2027-06-19",
         "page_size": 20
       },
       "expect_query": null,
@@ -2195,13 +2195,13 @@
         "path": [],
         "params": {
           "per_page": 20,
-          "start_date": "2027-06-12",
+          "start_date": "2027-06-13",
           "state": "NY"
         }
       },
       "expect_body": {
         "per_page": 20,
-        "start_date": "2027-06-12",
+        "start_date": "2027-06-13",
         "state": "NY"
       },
       "expect_query": null,
@@ -2223,12 +2223,12 @@
       "call": {
         "path": [],
         "params": {
-          "date_start": "2027-05-27",
+          "date_start": "2027-05-28",
           "league": "nfl"
         }
       },
       "expect_body": {
-        "date_start": "2027-05-27",
+        "date_start": "2027-05-28",
         "league": "nfl"
       },
       "expect_query": null,
@@ -2252,13 +2252,13 @@
         "params": {
           "city": "1",
           "country": "de",
-          "date": "2027-06-26"
+          "date": "2027-06-27"
         }
       },
       "expect_body": {
         "city": "1",
         "country": "de",
-        "date": "2027-06-26"
+        "date": "2027-06-27"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -2305,13 +2305,13 @@
         "path": [],
         "params": {
           "city": "Sydney",
-          "date": "2027-06-26",
+          "date": "2027-06-27",
           "site": "au"
         }
       },
       "expect_body": {
         "city": "Sydney",
-        "date": "2027-06-26",
+        "date": "2027-06-27",
         "site": "au"
       },
       "expect_query": null,
@@ -4044,11 +4044,11 @@
       "call": {
         "path": [],
         "params": {
-          "url": "https://www.dice.com/job-detail/a3854345-7791-4a5e-bbf1-fc310cd7b845"
+          "url": "https://www.dice.com/job-detail/e5b649c7-e605-4e6c-b1d9-1f96fa93b43c"
         }
       },
       "expect_body": {
-        "url": "https://www.dice.com/job-detail/a3854345-7791-4a5e-bbf1-fc310cd7b845"
+        "url": "https://www.dice.com/job-detail/e5b649c7-e605-4e6c-b1d9-1f96fa93b43c"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -4279,11 +4279,11 @@
       "call": {
         "path": [],
         "params": {
-          "url": "https://www.bayt.com/en/uae/jobs/application-lead-5514243/"
+          "url": "https://www.bayt.com/en/uae/jobs/system-analyst-5521576/"
         }
       },
       "expect_body": {
-        "url": "https://www.bayt.com/en/uae/jobs/application-lead-5514243/"
+        "url": "https://www.bayt.com/en/uae/jobs/system-analyst-5521576/"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -4792,11 +4792,11 @@
       "call": {
         "path": [],
         "params": {
-          "url": "https://www.properati.com.ar/detalle/14032-32-a1f2-b2418e5c7ec5-1a21dbb-a002-736c"
+          "url": "https://www.properati.com.ar/detalle/14032-32-dbd9-29e8900ada8-1a0f917-a58f-75f7"
         }
       },
       "expect_body": {
-        "url": "https://www.properati.com.ar/detalle/14032-32-a1f2-b2418e5c7ec5-1a21dbb-a002-736c"
+        "url": "https://www.properati.com.ar/detalle/14032-32-dbd9-29e8900ada8-1a0f917-a58f-75f7"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -4850,11 +4850,11 @@
       "call": {
         "path": [],
         "params": {
-          "publication_number": "418722-2016"
+          "publication_number": "370737-2026"
         }
       },
       "expect_body": {
-        "publication_number": "418722-2016"
+        "publication_number": "370737-2026"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -7113,16 +7113,16 @@
         "path": [],
         "params": {
           "currency": "EUR",
-          "departure_from": "2027-07-22",
-          "departure_to": "2027-08-01",
+          "departure_from": "2027-07-23",
+          "departure_to": "2027-08-02",
           "limit": 20,
           "origin": "STN"
         }
       },
       "expect_body": {
         "currency": "EUR",
-        "departure_from": "2027-07-22",
-        "departure_to": "2027-08-01",
+        "departure_from": "2027-07-23",
+        "departure_to": "2027-08-02",
         "limit": 20,
         "origin": "STN"
       },
@@ -7146,22 +7146,22 @@
         "path": [],
         "params": {
           "currency": "EUR",
-          "departure_from": "2027-07-22",
-          "departure_to": "2027-08-01",
+          "departure_from": "2027-07-23",
+          "departure_to": "2027-08-02",
           "limit": 20,
           "origin": "STN",
-          "return_from": "2027-07-27",
-          "return_to": "2027-08-06"
+          "return_from": "2027-07-28",
+          "return_to": "2027-08-07"
         }
       },
       "expect_body": {
         "currency": "EUR",
-        "departure_from": "2027-07-22",
-        "departure_to": "2027-08-01",
+        "departure_from": "2027-07-23",
+        "departure_to": "2027-08-02",
         "limit": 20,
         "origin": "STN",
-        "return_from": "2027-07-27",
-        "return_to": "2027-08-06"
+        "return_from": "2027-07-28",
+        "return_to": "2027-08-07"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -7213,7 +7213,7 @@
         "params": {
           "adults": 1,
           "currency": "EUR",
-          "departure_date": "2027-07-27",
+          "departure_date": "2027-07-28",
           "from_city": "Berlin",
           "to_city": "Munich"
         }
@@ -7221,7 +7221,7 @@
       "expect_body": {
         "adults": 1,
         "currency": "EUR",
-        "departure_date": "2027-07-27",
+        "departure_date": "2027-07-28",
         "from_city": "Berlin",
         "to_city": "Munich"
       },
@@ -7820,6 +7820,549 @@
       "auto_idempotency": false,
       "response_fixture": "responses/remotive_jobs.json",
       "typed_response": false
+    },
+    {
+      "operation_id": "wellfound_jobs",
+      "resource": "wellfound",
+      "python_method": "jobs",
+      "ts_resource": "wellfound",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/wellfound/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "location": "san-francisco",
+          "page": 1,
+          "role": "software-engineer"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "location": "san-francisco",
+        "page": 1,
+        "role": "software-engineer"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/wellfound_jobs.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "reed_jobs",
+      "resource": "reed",
+      "python_method": "jobs",
+      "ts_resource": "reed",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/reed/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "location": "london",
+          "page": 1,
+          "query": "python"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "location": "london",
+        "page": 1,
+        "query": "python"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/reed_jobs.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "reed_job",
+      "resource": "reed",
+      "python_method": "job",
+      "ts_resource": "reed",
+      "ts_method": "job",
+      "http_method": "POST",
+      "path": "/v1/reed/job",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "job_id_or_url": "57612163"
+        }
+      },
+      "expect_body": {
+        "job_id_or_url": "57612163"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/reed_job.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "transfermarkt_search",
+      "resource": "transfermarkt",
+      "python_method": "search",
+      "ts_resource": "transfermarkt",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/transfermarkt/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 10,
+          "query": "Haaland"
+        }
+      },
+      "expect_body": {
+        "limit": 10,
+        "query": "Haaland"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/transfermarkt_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "transfermarkt_player",
+      "resource": "transfermarkt",
+      "python_method": "player",
+      "ts_resource": "transfermarkt",
+      "ts_method": "player",
+      "http_method": "POST",
+      "path": "/v1/transfermarkt/player",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "player_id_or_url": "418560"
+        }
+      },
+      "expect_body": {
+        "player_id_or_url": "418560"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/transfermarkt_player.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "us_congress_disclosures",
+      "resource": "us_congress",
+      "python_method": "disclosures",
+      "ts_resource": "usCongress",
+      "ts_method": "disclosures",
+      "http_method": "POST",
+      "path": "/v1/us_congress/disclosures",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "filing_type": "P",
+          "limit": 25,
+          "year": 2026,
+          "query": "Pelosi",
+          "state": "CA"
+        }
+      },
+      "expect_body": {
+        "filing_type": "P",
+        "limit": 25,
+        "year": 2026,
+        "query": "Pelosi",
+        "state": "CA"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/us_congress_disclosures.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "hiring_cafe_jobs",
+      "resource": "hiring_cafe",
+      "python_method": "jobs",
+      "ts_resource": "hiringCafe",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/hiring_cafe/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "query": "python",
+          "workplace_type": "remote"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "query": "python",
+        "workplace_type": "remote"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/hiring_cafe_jobs.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "xing_jobs",
+      "resource": "xing",
+      "python_method": "jobs",
+      "ts_resource": "xing",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/xing/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "keywords": "python",
+          "limit": 25,
+          "location": "Berlin",
+          "page": 1
+        }
+      },
+      "expect_body": {
+        "keywords": "python",
+        "limit": 25,
+        "location": "Berlin",
+        "page": 1
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/xing_jobs.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "espn_scoreboard",
+      "resource": "espn",
+      "python_method": "scoreboard",
+      "ts_resource": "espn",
+      "ts_method": "scoreboard",
+      "http_method": "POST",
+      "path": "/v1/espn/scoreboard",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "league": "nba",
+          "limit": 25,
+          "sport": "basketball"
+        }
+      },
+      "expect_body": {
+        "league": "nba",
+        "limit": 25,
+        "sport": "basketball"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/espn_scoreboard.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "espn_standings",
+      "resource": "espn",
+      "python_method": "standings",
+      "ts_resource": "espn",
+      "ts_method": "standings",
+      "http_method": "POST",
+      "path": "/v1/espn/standings",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "league": "epl"
+        }
+      },
+      "expect_body": {
+        "league": "epl"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/espn_standings.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "espn_news",
+      "resource": "espn",
+      "python_method": "news",
+      "ts_resource": "espn",
+      "ts_method": "news",
+      "http_method": "POST",
+      "path": "/v1/espn/news",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "league": "atp",
+          "limit": 15
+        }
+      },
+      "expect_body": {
+        "league": "atp",
+        "limit": 15
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/espn_news.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "otodom_search",
+      "resource": "otodom",
+      "python_method": "search",
+      "ts_resource": "otodom",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/otodom/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 36,
+          "location": "warszawa",
+          "page": 1,
+          "property_type": "apartment",
+          "transaction": "buy"
+        }
+      },
+      "expect_body": {
+        "limit": 36,
+        "location": "warszawa",
+        "page": 1,
+        "property_type": "apartment",
+        "transaction": "buy"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/otodom_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "northdata_search",
+      "resource": "northdata",
+      "python_method": "search",
+      "ts_resource": "northdata",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/northdata/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 20,
+          "query": "SAP"
+        }
+      },
+      "expect_body": {
+        "limit": 20,
+        "query": "SAP"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/northdata_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "ycombinator_companies",
+      "resource": "ycombinator",
+      "python_method": "companies",
+      "ts_resource": "ycombinator",
+      "ts_method": "companies",
+      "http_method": "POST",
+      "path": "/v1/ycombinator/companies",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "is_hiring": true,
+          "limit": 25,
+          "page": 1,
+          "query": "ai"
+        }
+      },
+      "expect_body": {
+        "is_hiring": true,
+        "limit": 25,
+        "page": 1,
+        "query": "ai"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/ycombinator_companies.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "kickstarter_search",
+      "resource": "kickstarter",
+      "python_method": "search",
+      "ts_resource": "kickstarter",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/kickstarter/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 12,
+          "page": 1,
+          "query": "smartwatch",
+          "sort": "magic"
+        }
+      },
+      "expect_body": {
+        "limit": 12,
+        "page": 1,
+        "query": "smartwatch",
+        "sort": "magic"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/kickstarter_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "remoteok_jobs",
+      "resource": "remoteok",
+      "python_method": "jobs",
+      "ts_resource": "remoteok",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/remoteok/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "query": "python"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "query": "python"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/remoteok_jobs.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "himalayas_jobs",
+      "resource": "himalayas",
+      "python_method": "jobs",
+      "ts_resource": "himalayas",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/himalayas/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 20,
+          "offset": 0
+        }
+      },
+      "expect_body": {
+        "limit": 20,
+        "offset": 0
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/himalayas_jobs.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "coinpaprika_tickers",
+      "resource": "coinpaprika",
+      "python_method": "tickers",
+      "ts_resource": "coinpaprika",
+      "ts_method": "tickers",
+      "http_method": "POST",
+      "path": "/v1/coinpaprika/tickers",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "quotes": "USD"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "quotes": "USD"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/coinpaprika_tickers.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "coinpaprika_search",
+      "resource": "coinpaprika",
+      "python_method": "search",
+      "ts_resource": "coinpaprika",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/coinpaprika/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 10,
+          "query": "bitcoin"
+        }
+      },
+      "expect_body": {
+        "limit": 10,
+        "query": "bitcoin"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/coinpaprika_search.json",
+      "typed_response": true
     },
     {
       "operation_id": "anilist_search",
@@ -9526,6 +10069,78 @@
       "typed_response": false
     },
     {
+      "operation_id": "us_attorneys_search",
+      "resource": "us_attorneys",
+      "python_method": "search",
+      "ts_resource": "usAttorneys",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/us_attorneys/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "last_name": "Smith",
+          "limit": 25,
+          "state": "NY",
+          "first_name": "John",
+          "city": "New York",
+          "firm": "Skadden",
+          "bar_number": "6384036"
+        }
+      },
+      "expect_body": {
+        "last_name": "Smith",
+        "limit": 25,
+        "state": "NY",
+        "first_name": "John",
+        "city": "New York",
+        "firm": "Skadden",
+        "bar_number": "6384036"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/us_attorneys_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "us_real_estate_agents_search",
+      "resource": "us_real_estate_agents",
+      "python_method": "search",
+      "ts_resource": "usRealEstateAgents",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/us_real_estate_agents/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "name": "Smith",
+          "state": "NY",
+          "city": "Beverly Hills",
+          "brokerage": "Coldwell Banker",
+          "license_number": "02101119"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "name": "Smith",
+        "state": "NY",
+        "city": "Beverly Hills",
+        "brokerage": "Coldwell Banker",
+        "license_number": "02101119"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/us_real_estate_agents_search.json",
+      "typed_response": true
+    },
+    {
       "operation_id": "draftkings_slates",
       "resource": "draftkings",
       "python_method": "slates",
@@ -10080,6 +10695,596 @@
       "auto_idempotency": false,
       "response_fixture": "responses/goodreads_book.json",
       "typed_response": false
+    },
+    {
+      "operation_id": "clinicaltrials_search",
+      "resource": "clinicaltrials",
+      "python_method": "search",
+      "ts_resource": "clinicaltrials",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/clinicaltrials/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "condition": "diabetes",
+          "limit": 25,
+          "status": "RECRUITING"
+        }
+      },
+      "expect_body": {
+        "condition": "diabetes",
+        "limit": 25,
+        "status": "RECRUITING"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/clinicaltrials_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "clinicaltrials_study",
+      "resource": "clinicaltrials",
+      "python_method": "study",
+      "ts_resource": "clinicaltrials",
+      "ts_method": "study",
+      "http_method": "POST",
+      "path": "/v1/clinicaltrials/study",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "nct_id": "NCT04280705"
+        }
+      },
+      "expect_body": {
+        "nct_id": "NCT04280705"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/clinicaltrials_study.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "fdic_institutions",
+      "resource": "fdic",
+      "python_method": "institutions",
+      "ts_resource": "fdic",
+      "ts_method": "institutions",
+      "http_method": "POST",
+      "path": "/v1/fdic/institutions",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "active_only": true,
+          "limit": 25,
+          "state": "NY"
+        }
+      },
+      "expect_body": {
+        "active_only": true,
+        "limit": 25,
+        "state": "NY"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/fdic_institutions.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "wordpress_plugins",
+      "resource": "wordpress",
+      "python_method": "plugins",
+      "ts_resource": "wordpress",
+      "ts_method": "plugins",
+      "http_method": "POST",
+      "path": "/v1/wordpress/plugins",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "page": 1,
+          "query": "seo"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "page": 1,
+        "query": "seo"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/wordpress_plugins.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "huggingface_models",
+      "resource": "huggingface",
+      "python_method": "models",
+      "ts_resource": "huggingface",
+      "ts_method": "models",
+      "http_method": "POST",
+      "path": "/v1/huggingface/models",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "pipeline_tag": "text-generation",
+          "query": "llama",
+          "sort": "downloads"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "pipeline_tag": "text-generation",
+        "query": "llama",
+        "sort": "downloads"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/huggingface_models.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "huggingface_datasets",
+      "resource": "huggingface",
+      "python_method": "datasets",
+      "ts_resource": "huggingface",
+      "ts_method": "datasets",
+      "http_method": "POST",
+      "path": "/v1/huggingface/datasets",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "query": "fineweb",
+          "sort": "downloads"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "query": "fineweb",
+        "sort": "downloads"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/huggingface_datasets.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "jobicy_jobs",
+      "resource": "jobicy",
+      "python_method": "jobs",
+      "ts_resource": "jobicy",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/jobicy/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "geo": "usa",
+          "limit": 25,
+          "tag": "python"
+        }
+      },
+      "expect_body": {
+        "geo": "usa",
+        "limit": 25,
+        "tag": "python"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/jobicy_jobs.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "openfoodfacts_search",
+      "resource": "open_food_facts",
+      "python_method": "search",
+      "ts_resource": "openFoodFacts",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/openfoodfacts/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "page": 1,
+          "query": "nutella"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "page": 1,
+        "query": "nutella"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/openfoodfacts_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "openfoodfacts_product",
+      "resource": "open_food_facts",
+      "python_method": "product",
+      "ts_resource": "openFoodFacts",
+      "ts_method": "product",
+      "http_method": "POST",
+      "path": "/v1/openfoodfacts/product",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "barcode": "3017620422003"
+        }
+      },
+      "expect_body": {
+        "barcode": "3017620422003"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/openfoodfacts_product.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "geckoterminal_trending",
+      "resource": "geckoterminal",
+      "python_method": "trending",
+      "ts_resource": "geckoterminal",
+      "ts_method": "trending",
+      "http_method": "POST",
+      "path": "/v1/geckoterminal/trending",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 20,
+          "network": "solana",
+          "page": 1
+        }
+      },
+      "expect_body": {
+        "limit": 20,
+        "network": "solana",
+        "page": 1
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/geckoterminal_trending.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "geckoterminal_search",
+      "resource": "geckoterminal",
+      "python_method": "search",
+      "ts_resource": "geckoterminal",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/geckoterminal/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 20,
+          "network": "solana",
+          "page": 1,
+          "query": "BONK"
+        }
+      },
+      "expect_body": {
+        "limit": 20,
+        "network": "solana",
+        "page": 1,
+        "query": "BONK"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/geckoterminal_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "cms_hospitals_search",
+      "resource": "cms_hospitals",
+      "python_method": "search",
+      "ts_resource": "cmsHospitals",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/cms_hospitals/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "offset": 0,
+          "state": "NY"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "offset": 0,
+        "state": "NY"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/cms_hospitals_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "crossref_search",
+      "resource": "crossref",
+      "python_method": "search",
+      "ts_resource": "crossref",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/crossref/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "from_year": 2020,
+          "limit": 25,
+          "query": "transformer neural network",
+          "sort": "is-referenced-by-count"
+        }
+      },
+      "expect_body": {
+        "from_year": 2020,
+        "limit": 25,
+        "query": "transformer neural network",
+        "sort": "is-referenced-by-count"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/crossref_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "crossref_doi",
+      "resource": "crossref",
+      "python_method": "doi",
+      "ts_resource": "crossref",
+      "ts_method": "doi",
+      "http_method": "POST",
+      "path": "/v1/crossref/doi",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "doi": "10.1038/nature14539"
+        }
+      },
+      "expect_body": {
+        "doi": "10.1038/nature14539"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/crossref_doi.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "firefox_addons_search",
+      "resource": "firefox_addons",
+      "python_method": "search",
+      "ts_resource": "firefoxAddons",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/firefox_addons/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "addon_type": "extension",
+          "limit": 25,
+          "page": 1,
+          "query": "adblock",
+          "sort": "users"
+        }
+      },
+      "expect_body": {
+        "addon_type": "extension",
+        "limit": 25,
+        "page": 1,
+        "query": "adblock",
+        "sort": "users"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/firefox_addons_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "wttj_jobs",
+      "resource": "welcome_to_the_jungle",
+      "python_method": "jobs",
+      "ts_resource": "welcomeToTheJungle",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/wttj/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "country_code": "FR",
+          "limit": 25,
+          "page": 1,
+          "query": "python"
+        }
+      },
+      "expect_body": {
+        "country_code": "FR",
+        "limit": 25,
+        "page": 1,
+        "query": "python"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/wttj_jobs.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "kleinanzeigen_search",
+      "resource": "kleinanzeigen",
+      "python_method": "search",
+      "ts_resource": "kleinanzeigen",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/kleinanzeigen/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 25,
+          "max_price": 800,
+          "min_price": 100,
+          "page": 1,
+          "query": "iphone"
+        }
+      },
+      "expect_body": {
+        "limit": 25,
+        "max_price": 800,
+        "min_price": 100,
+        "page": 1,
+        "query": "iphone"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/kleinanzeigen_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "naukrigulf_jobs",
+      "resource": "naukrigulf",
+      "python_method": "jobs",
+      "ts_resource": "naukrigulf",
+      "ts_method": "jobs",
+      "http_method": "POST",
+      "path": "/v1/naukrigulf/jobs",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "keywords": "python",
+          "limit": 25,
+          "location": "dubai",
+          "offset": 0
+        }
+      },
+      "expect_body": {
+        "keywords": "python",
+        "limit": 25,
+        "location": "dubai",
+        "offset": 0
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/naukrigulf_jobs.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "fotocasa_search",
+      "resource": "fotocasa",
+      "python_method": "search",
+      "ts_resource": "fotocasa",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/fotocasa/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "limit": 30,
+          "location": "madrid",
+          "operation": "buy",
+          "page": 1
+        }
+      },
+      "expect_body": {
+        "limit": 30,
+        "location": "madrid",
+        "operation": "buy",
+        "page": 1
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/fotocasa_search.json",
+      "typed_response": true
+    },
+    {
+      "operation_id": "subito_search",
+      "resource": "subito",
+      "python_method": "search",
+      "ts_resource": "subito",
+      "ts_method": "search",
+      "http_method": "POST",
+      "path": "/v1/subito/search",
+      "status": 200,
+      "credits": 2,
+      "variable_credits": false,
+      "call": {
+        "path": [],
+        "params": {
+          "ad_type": "s",
+          "limit": 30,
+          "offset": 0,
+          "query": "iphone"
+        }
+      },
+      "expect_body": {
+        "ad_type": "s",
+        "limit": 30,
+        "offset": 0,
+        "query": "iphone"
+      },
+      "expect_query": null,
+      "auto_idempotency": false,
+      "response_fixture": "responses/subito_search.json",
+      "typed_response": true
     },
     {
       "operation_id": "flightstats_airport",
@@ -11861,12 +13066,12 @@
       "call": {
         "path": [],
         "params": {
-          "day": "2027-05-09",
+          "day": "2027-08-11",
           "limit": 3
         }
       },
       "expect_body": {
-        "day": "2027-05-09",
+        "day": "2027-08-11",
         "limit": 3
       },
       "expect_query": null,
@@ -11971,13 +13176,13 @@
       "call": {
         "path": [],
         "params": {
-          "store": "allbirds.com",
+          "store": "brooklinen.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
-        "store": "allbirds.com",
+        "store": "brooklinen.com",
         "market": "US",
         "locale": "en"
       },
@@ -12059,14 +13264,14 @@
         "path": [],
         "params": {
           "limit": 50,
-          "store": "allbirds.com",
+          "store": "brooklinen.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
         "limit": 50,
-        "store": "allbirds.com",
+        "store": "brooklinen.com",
         "market": "US",
         "locale": "en"
       },
@@ -12156,16 +13361,16 @@
         "path": [],
         "params": {
           "mode": "suggest",
-          "q": "shoe",
-          "store": "allbirds.com",
+          "q": "lip",
+          "store": "colourpop.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
         "mode": "suggest",
-        "q": "shoe",
-        "store": "allbirds.com",
+        "q": "lip",
+        "store": "colourpop.com",
         "market": "US",
         "locale": "en"
       },
@@ -12189,14 +13394,14 @@
         "path": [],
         "params": {
           "limit": 50,
-          "store": "allbirds.com",
+          "store": "brooklinen.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
         "limit": 50,
-        "store": "allbirds.com",
+        "store": "brooklinen.com",
         "market": "US",
         "locale": "en"
       },
@@ -12220,14 +13425,14 @@
         "path": [],
         "params": {
           "limit": 50,
-          "store": "allbirds.com",
+          "store": "brooklinen.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
         "limit": 50,
-        "store": "allbirds.com",
+        "store": "brooklinen.com",
         "market": "US",
         "locale": "en"
       },
@@ -12251,14 +13456,14 @@
         "path": [],
         "params": {
           "limit": 50,
-          "store": "allbirds.com",
+          "store": "brooklinen.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
         "limit": 50,
-        "store": "allbirds.com",
+        "store": "brooklinen.com",
         "market": "US",
         "locale": "en"
       },
@@ -12377,14 +13582,14 @@
         "path": [],
         "params": {
           "limit": 50,
-          "store": "allbirds.com",
+          "store": "brooklinen.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
         "limit": 50,
-        "store": "allbirds.com",
+        "store": "brooklinen.com",
         "market": "US",
         "locale": "en"
       },
@@ -12407,17 +13612,17 @@
       "call": {
         "path": [],
         "params": {
-          "collection": "mens",
+          "collection": "bath-1",
           "limit": 50,
-          "store": "allbirds.com",
+          "store": "brooklinen.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
-        "collection": "mens",
+        "collection": "bath-1",
         "limit": 50,
-        "store": "allbirds.com",
+        "store": "brooklinen.com",
         "market": "US",
         "locale": "en"
       },
@@ -12440,15 +13645,15 @@
       "call": {
         "path": [],
         "params": {
-          "q": "shoe",
-          "store": "allbirds.com",
+          "q": "lip",
+          "store": "colourpop.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
-        "q": "shoe",
-        "store": "allbirds.com",
+        "q": "lip",
+        "store": "colourpop.com",
         "market": "US",
         "locale": "en"
       },
@@ -12471,13 +13676,13 @@
       "call": {
         "path": [],
         "params": {
-          "store": "allbirds.com",
+          "store": "kith.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
-        "store": "allbirds.com",
+        "store": "kith.com",
         "market": "US",
         "locale": "en"
       },
@@ -12501,14 +13706,14 @@
         "path": [],
         "params": {
           "max_pages": 1,
-          "store": "allbirds.com",
+          "store": "colourpop.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
         "max_pages": 1,
-        "store": "allbirds.com",
+        "store": "colourpop.com",
         "market": "US",
         "locale": "en"
       },
@@ -12531,13 +13736,13 @@
       "call": {
         "path": [],
         "params": {
-          "store": "allbirds.com",
+          "store": "brooklinen.com",
           "market": "US",
           "locale": "en"
         }
       },
       "expect_body": {
-        "store": "allbirds.com",
+        "store": "brooklinen.com",
         "market": "US",
         "locale": "en"
       },
@@ -13187,11 +14392,11 @@
       "call": {
         "path": [],
         "params": {
-          "url": "https://www.crexi.com/properties/2669123/texas-golfinity"
+          "url": "https://www.crexi.com/properties/2770900/texas-freestanding-medical-office-never-occupied-facility-prime-austin-location"
         }
       },
       "expect_body": {
-        "url": "https://www.crexi.com/properties/2669123/texas-golfinity"
+        "url": "https://www.crexi.com/properties/2770900/texas-freestanding-medical-office-never-occupied-facility-prime-austin-location"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -13322,7 +14527,7 @@
       "call": {
         "path": [],
         "params": {
-          "day": "2027-06-26",
+          "day": "2027-06-27",
           "latitude": 40.7128,
           "longitude": -74.006,
           "party_size": 2,
@@ -13331,7 +14536,7 @@
         }
       },
       "expect_body": {
-        "day": "2027-06-26",
+        "day": "2027-06-27",
         "latitude": 40.7128,
         "longitude": -74.006,
         "party_size": 2,
@@ -13386,13 +14591,13 @@
       "call": {
         "path": [],
         "params": {
-          "day": "2027-06-26",
+          "day": "2027-06-27",
           "party_size": 2,
           "venue_id": 85342
         }
       },
       "expect_body": {
-        "day": "2027-06-26",
+        "day": "2027-06-27",
         "party_size": 2,
         "venue_id": 85342
       },
@@ -15122,8 +16327,8 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-05-02",
-          "check_out": "2027-05-04",
+          "check_in": "2027-05-03",
+          "check_out": "2027-05-05",
           "currency": "CAD",
           "gl": "ca",
           "hl": "en",
@@ -15152,8 +16357,8 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-05-02",
-        "check_out": "2027-05-04",
+        "check_in": "2027-05-03",
+        "check_out": "2027-05-05",
         "currency": "CAD",
         "gl": "ca",
         "hl": "en",
@@ -15200,8 +16405,8 @@
         "params": {
           "adults": 2,
           "amenities": "6",
-          "check_in_date": "2027-05-09",
-          "check_out_date": "2027-05-11",
+          "check_in_date": "2027-05-10",
+          "check_out_date": "2027-05-12",
           "currency": "USD",
           "engine": "google_hotels",
           "gl": "us",
@@ -15220,8 +16425,8 @@
       "expect_body": {
         "adults": 2,
         "amenities": "6",
-        "check_in_date": "2027-05-09",
-        "check_out_date": "2027-05-11",
+        "check_in_date": "2027-05-10",
+        "check_out_date": "2027-05-12",
         "currency": "USD",
         "engine": "google_hotels",
         "gl": "us",
@@ -15401,7 +16606,7 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-06-19",
+          "check_in": "2027-06-20",
           "currency": "EUR",
           "limit": 25,
           "min_review_score": 8,
@@ -15414,7 +16619,7 @@
           "dest_id": -2167973,
           "dest_type": "city",
           "url": "https://www.booking.com/searchresults.html?ss=Lisbon&checkin=2026-12-08&checkout=2026-12-10&group_adults=2",
-          "check_out": "2027-06-21",
+          "check_out": "2027-06-22",
           "children_ages": [
             7
           ],
@@ -15434,7 +16639,7 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-06-19",
+        "check_in": "2027-06-20",
         "currency": "EUR",
         "limit": 25,
         "min_review_score": 8,
@@ -15447,7 +16652,7 @@
         "dest_id": -2167973,
         "dest_type": "city",
         "url": "https://www.booking.com/searchresults.html?ss=Lisbon&checkin=2026-12-08&checkout=2026-12-10&group_adults=2",
-        "check_out": "2027-06-21",
+        "check_out": "2027-06-22",
         "children_ages": [
           7
         ],
@@ -15488,7 +16693,7 @@
           "currency": "USD",
           "days": 3,
           "pagename": "moxy-boston-downtown",
-          "start": "2027-03-26",
+          "start": "2027-03-27",
           "children_ages": [
             7
           ],
@@ -15503,7 +16708,7 @@
         "currency": "USD",
         "days": 3,
         "pagename": "moxy-boston-downtown",
-        "start": "2027-03-26",
+        "start": "2027-03-27",
         "children_ages": [
           7
         ],
@@ -15562,11 +16767,11 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-05-29",
+          "check_in": "2027-05-30",
           "market": "US",
           "nights": 1,
           "property_id": "12570",
-          "check_out": "2027-03-27",
+          "check_out": "2027-03-28",
           "children_ages": [
             7
           ],
@@ -15575,11 +16780,11 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-05-29",
+        "check_in": "2027-05-30",
         "market": "US",
         "nights": 1,
         "property_id": "12570",
-        "check_out": "2027-03-27",
+        "check_out": "2027-03-28",
         "children_ages": [
           7
         ],
@@ -15636,12 +16841,12 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-05-29",
+          "check_in": "2027-05-30",
           "market": "US",
           "nights": 1,
           "property_id": "12570",
           "rooms": true,
-          "check_out": "2027-05-30",
+          "check_out": "2027-05-31",
           "children_ages": [
             7
           ],
@@ -15650,12 +16855,12 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-05-29",
+        "check_in": "2027-05-30",
         "market": "US",
         "nights": 1,
         "property_id": "12570",
         "rooms": true,
-        "check_out": "2027-05-30",
+        "check_out": "2027-05-31",
         "children_ages": [
           7
         ],
@@ -15681,11 +16886,11 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-05-29",
+          "check_in": "2027-05-30",
           "destination": "South Lake Tahoe, California",
           "limit": 10,
           "nights": 3,
-          "check_out": "2027-06-01",
+          "check_out": "2027-06-02",
           "children_ages": [
             7
           ],
@@ -15695,11 +16900,11 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-05-29",
+        "check_in": "2027-05-30",
         "destination": "South Lake Tahoe, California",
         "limit": 10,
         "nights": 3,
-        "check_out": "2027-06-01",
+        "check_out": "2027-06-02",
         "children_ages": [
           7
         ],
@@ -15726,12 +16931,12 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-05-29",
+          "check_in": "2027-05-30",
           "nights": 3,
           "property_id": "122942416",
           "listing_id": "20218736ha",
           "url": "https://www.stayz.com.au/holiday-rental/p9210340",
-          "check_out": "2027-06-01",
+          "check_out": "2027-06-02",
           "children_ages": [
             7
           ],
@@ -15740,12 +16945,12 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-05-29",
+        "check_in": "2027-05-30",
         "nights": 3,
         "property_id": "122942416",
         "listing_id": "20218736ha",
         "url": "https://www.stayz.com.au/holiday-rental/p9210340",
-        "check_out": "2027-06-01",
+        "check_out": "2027-06-02",
         "children_ages": [
           7
         ],
@@ -15773,7 +16978,7 @@
           "property_id": "122942416",
           "listing_id": "20218736ha",
           "url": "https://www.vrbo.com/20218736ha",
-          "start_date": "2027-05-13",
+          "start_date": "2027-05-14",
           "months": 12,
           "market": "US"
         }
@@ -15782,7 +16987,7 @@
         "property_id": "122942416",
         "listing_id": "20218736ha",
         "url": "https://www.vrbo.com/20218736ha",
-        "start_date": "2027-05-13",
+        "start_date": "2027-05-14",
         "months": 12,
         "market": "US"
       },
@@ -15837,11 +17042,11 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-03-26",
+          "check_in": "2027-03-27",
           "currency": "USD",
           "nights": 1,
           "property_id": "8795952",
-          "check_out": "2027-03-27",
+          "check_out": "2027-03-28",
           "children_ages": [
             7
           ],
@@ -15851,11 +17056,11 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-03-26",
+        "check_in": "2027-03-27",
         "currency": "USD",
         "nights": 1,
         "property_id": "8795952",
-        "check_out": "2027-03-27",
+        "check_out": "2027-03-28",
         "children_ages": [
           7
         ],
@@ -15921,27 +17126,27 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-05-08",
+          "check_in": "2027-05-09",
           "currency": "USD",
           "location_id": "17768161",
           "nights": 2,
           "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d17768161-Reviews-Moxy_Boston_Downtown-Boston_Massachusetts.html",
           "name": "Moxy Boston Downtown",
           "city": "Boston",
-          "check_out": "2027-04-13",
+          "check_out": "2027-04-14",
           "rooms": 1
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-05-08",
+        "check_in": "2027-05-09",
         "currency": "USD",
         "location_id": "17768161",
         "nights": 2,
         "url": "https://www.tripadvisor.com/Hotel_Review-g60745-d17768161-Reviews-Moxy_Boston_Downtown-Boston_Massachusetts.html",
         "name": "Moxy Boston Downtown",
         "city": "Boston",
-        "check_out": "2027-04-13",
+        "check_out": "2027-04-14",
         "rooms": 1
       },
       "expect_query": null,
@@ -15964,13 +17169,13 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-06-12",
+          "check_in": "2027-06-13",
           "hotel_id": "12715",
           "nights": 2,
           "url": "https://www.trivago.com/en-US/oar/hotel-the-savoy-london?search=100-12715",
           "name": "The Savoy",
           "city": "London",
-          "check_out": "2027-06-14",
+          "check_out": "2027-06-15",
           "rooms": 1,
           "market": "US",
           "currency": "USD"
@@ -15978,13 +17183,13 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-06-12",
+        "check_in": "2027-06-13",
         "hotel_id": "12715",
         "nights": 2,
         "url": "https://www.trivago.com/en-US/oar/hotel-the-savoy-london?search=100-12715",
         "name": "The Savoy",
         "city": "London",
-        "check_out": "2027-06-14",
+        "check_out": "2027-06-15",
         "rooms": 1,
         "market": "US",
         "currency": "USD"
@@ -16009,26 +17214,26 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-06-12",
+          "check_in": "2027-06-13",
           "nights": 2,
           "url": "https://www.zenhotels.com/hotel/united_kingdom/london/mid7801627/the_savoy_a_fairmont_managed_hotel/",
           "hotel": "the_savoy_a_fairmont_managed_hotel",
           "name": "The Savoy",
           "city": "London",
-          "check_out": "2027-06-14",
+          "check_out": "2027-06-15",
           "rooms": 1,
           "currency": "USD"
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-06-12",
+        "check_in": "2027-06-13",
         "nights": 2,
         "url": "https://www.zenhotels.com/hotel/united_kingdom/london/mid7801627/the_savoy_a_fairmont_managed_hotel/",
         "hotel": "the_savoy_a_fairmont_managed_hotel",
         "name": "The Savoy",
         "city": "London",
-        "check_out": "2027-06-14",
+        "check_out": "2027-06-15",
         "rooms": 1,
         "currency": "USD"
       },
@@ -16052,18 +17257,18 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-06-12",
+          "check_in": "2027-06-13",
           "nights": 2,
           "stay": "3000998",
-          "check_out": "2027-06-14"
+          "check_out": "2027-06-15"
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-06-12",
+        "check_in": "2027-06-13",
         "nights": 2,
         "stay": "3000998",
-        "check_out": "2027-06-14"
+        "check_out": "2027-06-15"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -16085,20 +17290,20 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-06-12",
+          "check_in": "2027-06-13",
           "hotel": "https://www.lastminute.com/hotels/united-kingdom/london/one-aldwych_hid-134218",
           "nights": 2,
           "destination": "TOR-5370",
-          "check_out": "2027-06-14"
+          "check_out": "2027-06-15"
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-06-12",
+        "check_in": "2027-06-13",
         "hotel": "https://www.lastminute.com/hotels/united-kingdom/london/one-aldwych_hid-134218",
         "nights": 2,
         "destination": "TOR-5370",
-        "check_out": "2027-06-14"
+        "check_out": "2027-06-15"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -16316,19 +17521,19 @@
       "call": {
         "path": [],
         "params": {
-          "check_in": "2027-04-21",
+          "check_in": "2027-04-22",
           "guests": 1,
           "nights": 1,
           "property_id": "88047",
-          "check_out": "2027-04-22"
+          "check_out": "2027-04-23"
         }
       },
       "expect_body": {
-        "check_in": "2027-04-21",
+        "check_in": "2027-04-22",
         "guests": 1,
         "nights": 1,
         "property_id": "88047",
-        "check_out": "2027-04-22"
+        "check_out": "2027-04-23"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -16350,18 +17555,18 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-05-31",
+          "check_in": "2027-06-01",
           "hotel_no": "74637",
           "nights": 2,
-          "check_out": "2027-06-02"
+          "check_out": "2027-06-03"
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-05-31",
+        "check_in": "2027-06-01",
         "hotel_no": "74637",
         "nights": 2,
-        "check_out": "2027-06-02"
+        "check_out": "2027-06-03"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -16383,18 +17588,18 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-05-31",
+          "check_in": "2027-06-01",
           "hotel_no": "389255",
           "nights": 2,
-          "check_out": "2027-06-02"
+          "check_out": "2027-06-03"
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-05-31",
+        "check_in": "2027-06-01",
         "hotel_no": "389255",
         "nights": 2,
-        "check_out": "2027-06-02"
+        "check_out": "2027-06-03"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -16416,18 +17621,18 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-06-12",
+          "check_in": "2027-06-13",
           "hotel_no": "00000065",
           "nights": 2,
-          "check_out": "2027-06-02"
+          "check_out": "2027-06-03"
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-06-12",
+        "check_in": "2027-06-13",
         "hotel_no": "00000065",
         "nights": 2,
-        "check_out": "2027-06-02"
+        "check_out": "2027-06-03"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -16449,18 +17654,18 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-06-12",
+          "check_in": "2027-06-13",
           "hotel_no": "00000065",
           "nights": 2,
-          "check_out": "2027-06-02"
+          "check_out": "2027-06-03"
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-06-12",
+        "check_in": "2027-06-13",
         "hotel_no": "00000065",
         "nights": 2,
-        "check_out": "2027-06-02"
+        "check_out": "2027-06-03"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -16482,7 +17687,7 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-03-26",
+          "check_in": "2027-03-27",
           "country": "us",
           "currency": "USD",
           "nights": 1,
@@ -16497,7 +17702,7 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-03-26",
+        "check_in": "2027-03-27",
         "country": "us",
         "currency": "USD",
         "nights": 1,
@@ -16535,7 +17740,7 @@
           "days": 7,
           "nights": 1,
           "pagename": "avenir-montmartre",
-          "start": "2027-06-25",
+          "start": "2027-06-26",
           "children_ages": [
             7
           ],
@@ -16550,7 +17755,7 @@
         "days": 7,
         "nights": 1,
         "pagename": "avenir-montmartre",
-        "start": "2027-06-25",
+        "start": "2027-06-26",
         "children_ages": [
           7
         ],
@@ -16576,7 +17781,7 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-05-29",
+          "check_in": "2027-05-30",
           "market": "US",
           "nights": 1,
           "property_id": "12570",
@@ -16587,7 +17792,7 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-05-29",
+        "check_in": "2027-05-30",
         "market": "US",
         "nights": 1,
         "property_id": "12570",
@@ -16617,10 +17822,10 @@
           "agoda_property_id": "8795952",
           "booking_country": "us",
           "booking_pagename": "moxy-boston-downtown",
-          "check_in": "2027-03-26",
+          "check_in": "2027-03-27",
           "currency": "USD",
           "nights": 1,
-          "check_out": "2027-03-27",
+          "check_out": "2027-03-28",
           "adults": 2,
           "children_ages": [
             7
@@ -16637,10 +17842,10 @@
         "agoda_property_id": "8795952",
         "booking_country": "us",
         "booking_pagename": "moxy-boston-downtown",
-        "check_in": "2027-03-26",
+        "check_in": "2027-03-27",
         "currency": "USD",
         "nights": 1,
-        "check_out": "2027-03-27",
+        "check_out": "2027-03-28",
         "adults": 2,
         "children_ages": [
           7
@@ -16846,26 +18051,26 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-06-21",
+          "check_in": "2027-06-22",
           "city_id": "549",
           "currency": "USD",
           "hotel_id": "2138139",
           "nights": 2,
           "url": "https://www.trip.com/hotels/detail/?hotelId=2138139",
-          "check_out": "2027-06-23",
+          "check_out": "2027-06-24",
           "children": 0,
           "rooms": 1
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-06-21",
+        "check_in": "2027-06-22",
         "city_id": "549",
         "currency": "USD",
         "hotel_id": "2138139",
         "nights": 2,
         "url": "https://www.trip.com/hotels/detail/?hotelId=2138139",
-        "check_out": "2027-06-23",
+        "check_out": "2027-06-24",
         "children": 0,
         "rooms": 1
       },
@@ -16889,26 +18094,26 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-06-21",
+          "check_in": "2027-06-22",
           "city": "Chicago",
           "currency": "USD",
           "limit": 12,
           "nights": 2,
           "city_id": "549",
-          "check_out": "2027-06-23",
+          "check_out": "2027-06-24",
           "children": 0,
           "rooms": 1
         }
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-06-21",
+        "check_in": "2027-06-22",
         "city": "Chicago",
         "currency": "USD",
         "limit": 12,
         "nights": 2,
         "city_id": "549",
-        "check_out": "2027-06-23",
+        "check_out": "2027-06-24",
         "children": 0,
         "rooms": 1
       },
@@ -17101,11 +18306,11 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in": "2027-05-22",
+          "check_in": "2027-05-23",
           "currency": "USD",
           "nights": 1,
           "url": "https://www.ihg.com/intercontinental/hotels/us/en/new-york/nychc/hoteldetail",
-          "check_out": "2027-05-23",
+          "check_out": "2027-05-24",
           "rooms": 1,
           "qualified_rates": [
             "aaa",
@@ -17116,11 +18321,11 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in": "2027-05-22",
+        "check_in": "2027-05-23",
         "currency": "USD",
         "nights": 1,
         "url": "https://www.ihg.com/intercontinental/hotels/us/en/new-york/nychc/hoteldetail",
-        "check_out": "2027-05-23",
+        "check_out": "2027-05-24",
         "rooms": 1,
         "qualified_rates": [
           "aaa",
@@ -17150,8 +18355,8 @@
           "adults": 2,
           "airbnb_domain": "airbnb.ca",
           "amenities": "wifi,kitchen",
-          "check_in_date": "2027-03-22",
-          "check_out_date": "2027-03-24",
+          "check_in_date": "2027-03-23",
+          "check_out_date": "2027-03-25",
           "currency": "CAD",
           "include_taxes": true,
           "q": "Toronto",
@@ -17174,8 +18379,8 @@
         "adults": 2,
         "airbnb_domain": "airbnb.ca",
         "amenities": "wifi,kitchen",
-        "check_in_date": "2027-03-22",
-        "check_out_date": "2027-03-24",
+        "check_in_date": "2027-03-23",
+        "check_out_date": "2027-03-25",
         "currency": "CAD",
         "include_taxes": true,
         "q": "Toronto",
@@ -17216,8 +18421,8 @@
           "bounding_box": "[[43.72,-79.27],[43.62,-79.49]]",
           "airbnb_domain": "airbnb.ca",
           "currency": "CAD",
-          "check_in_date": "2027-03-22",
-          "check_out_date": "2027-03-24",
+          "check_in_date": "2027-03-23",
+          "check_out_date": "2027-03-25",
           "time_period": "weekend_trip",
           "adults": 2,
           "children": 1,
@@ -17240,8 +18445,8 @@
         "bounding_box": "[[43.72,-79.27],[43.62,-79.49]]",
         "airbnb_domain": "airbnb.ca",
         "currency": "CAD",
-        "check_in_date": "2027-03-22",
-        "check_out_date": "2027-03-24",
+        "check_in_date": "2027-03-23",
+        "check_out_date": "2027-03-25",
         "time_period": "weekend_trip",
         "adults": 2,
         "children": 1,
@@ -17276,8 +18481,8 @@
         "path": [],
         "params": {
           "adults": 2,
-          "check_in_date": "2027-03-26",
-          "check_out_date": "2027-03-27",
+          "check_in_date": "2027-03-27",
+          "check_out_date": "2027-03-28",
           "currency": "USD",
           "gl": "us",
           "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
@@ -17293,8 +18498,8 @@
       },
       "expect_body": {
         "adults": 2,
-        "check_in_date": "2027-03-26",
-        "check_out_date": "2027-03-27",
+        "check_in_date": "2027-03-27",
+        "check_out_date": "2027-03-28",
         "currency": "USD",
         "gl": "us",
         "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
@@ -17332,7 +18537,7 @@
           "gl": "us",
           "los": 1,
           "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
-          "start": "2027-03-26"
+          "start": "2027-03-27"
         }
       },
       "expect_body": {
@@ -17342,7 +18547,7 @@
         "gl": "us",
         "los": 1,
         "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
-        "start": "2027-03-26"
+        "start": "2027-03-27"
       },
       "expect_query": null,
       "auto_idempotency": false,
@@ -17368,8 +18573,8 @@
           "cabin_class": "economy",
           "currency": "USD",
           "departure": "JFK",
-          "departure_date": "2027-04-26",
-          "return_date": "2027-05-01",
+          "departure_date": "2027-04-27",
+          "return_date": "2027-05-02",
           "departure_id": "JFK,EWR",
           "arrival_id": "/m/05qtj",
           "children": 0,
@@ -17399,8 +18604,8 @@
         "cabin_class": "economy",
         "currency": "USD",
         "departure": "JFK",
-        "departure_date": "2027-04-26",
-        "return_date": "2027-05-01",
+        "departure_date": "2027-04-27",
+        "return_date": "2027-05-02",
         "departure_id": "JFK,EWR",
         "arrival_id": "/m/05qtj",
         "children": 0,
@@ -17526,8 +18731,8 @@
           "currency": "USD",
           "date_window_days": 7,
           "departure": "JFK",
-          "departure_date": "2027-04-26",
-          "return_date": "2027-05-01",
+          "departure_date": "2027-04-27",
+          "return_date": "2027-05-02",
           "hl": "en",
           "gl": "us"
         }
@@ -17538,8 +18743,8 @@
         "currency": "USD",
         "date_window_days": 7,
         "departure": "JFK",
-        "departure_date": "2027-04-26",
-        "return_date": "2027-05-01",
+        "departure_date": "2027-04-27",
+        "return_date": "2027-05-02",
         "hl": "en",
         "gl": "us"
       },
@@ -17607,10 +18812,10 @@
         "params": {
           "adults": 1,
           "currencyCode": "USD",
-          "departureDate": "2027-08-22",
+          "departureDate": "2027-08-23",
           "destinationLocationCode": "LAX",
           "originLocationCode": "JFK",
-          "returnDate": "2027-08-27",
+          "returnDate": "2027-08-28",
           "children": 0,
           "infants": 0,
           "travelClass": "ECONOMY",
@@ -17621,10 +18826,10 @@
       "expect_body": {
         "adults": 1,
         "currencyCode": "USD",
-        "departureDate": "2027-08-22",
+        "departureDate": "2027-08-23",
         "destinationLocationCode": "LAX",
         "originLocationCode": "JFK",
-        "returnDate": "2027-08-27",
+        "returnDate": "2027-08-28",
         "children": 0,
         "infants": 0,
         "travelClass": "ECONOMY",
@@ -17651,7 +18856,7 @@
         "path": [],
         "params": {
           "currencyCode": "USD",
-          "departureDate": "2027-08-22",
+          "departureDate": "2027-08-23",
           "destination": "LAX",
           "duration": 5,
           "origin": "JFK",
@@ -17661,7 +18866,7 @@
       },
       "expect_body": {
         "currencyCode": "USD",
-        "departureDate": "2027-08-22",
+        "departureDate": "2027-08-23",
         "destination": "LAX",
         "duration": 5,
         "origin": "JFK",
@@ -17688,7 +18893,7 @@
         "path": [],
         "params": {
           "currencyCode": "USD",
-          "departureDate": "2027-08-22",
+          "departureDate": "2027-08-23",
           "destinationIataCode": "LAX",
           "oneWay": true,
           "originIataCode": "JFK"
@@ -17696,7 +18901,7 @@
       },
       "expect_body": {
         "currencyCode": "USD",
-        "departureDate": "2027-08-22",
+        "departureDate": "2027-08-23",
         "destinationIataCode": "LAX",
         "oneWay": true,
         "originIataCode": "JFK"

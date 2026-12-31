@@ -1,0 +1,42 @@
+{
+  "search_parameters": {
+    "engine": "/v1/otodom/search",
+    "transaction": "sprzedaz",
+    "property_type": "mieszkanie",
+    "location": "mazowieckie/warszawa",
+    "page": 1,
+    "limit": 36
+  },
+  "source_url": "https://www.otodom.pl/pl/wyniki/sprzedaz/mieszkanie/mazowieckie/warszawa",
+  "total_items": 20006,
+  "total_pages": 556,
+  "page": 1,
+  "has_more": true,
+  "count": 1,
+  "listings": [
+    {
+      "listing_id": 68691089,
+      "title": "Mokotów / Wierzbno | 2 pokoje po remoncie | metro 5 min",
+      "estate": "FLAT",
+      "transaction": "SELL",
+      "price": 929000,
+      "currency": "PLN",
+      "price_per_sqm": 18505.98,
+      "area_sqm": 50.2,
+      "rooms": "TWO",
+      "floor": "FOURTH",
+      "street": "ul. Oskara Kolberga",
+      "district": "Mokotów",
+      "city": "Warszawa",
+      "voivodeship": "mazowieckie",
+      "agency_name": "Example Nieruchomości",
+      "is_private_owner": false,
+      "is_promoted": true,
+      "date_created": "2026-12-20 10:15:00",
+      "images": [
+        "https://ireland.apollo.olxcdn.com/v1/files/sample/image"
+      ],
+      "url": "https://www.otodom.pl/pl/oferta/mokotow-wierzbno-ID4EdGN"
+    }
+  ]
+}

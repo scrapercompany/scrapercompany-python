@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/xing/jobs",
+    "keywords": "python",
+    "location": "Berlin",
+    "page": 1,
+    "limit": 25
+  },
+  "source_url": "https://www.xing.com/jobs/search?keywords=python&location=Berlin",
+  "page": 1,
+  "count": 1,
+  "jobs": [
+    {
+      "job_id": "156675213.cbf7ea",
+      "slug": "berlin-python-developer-financial-services-all-genders-156675213",
+      "title": "Python Developer Financial Services (all genders)",
+      "company_name": "Exxeta",
+      "company_logo": "https://www.xing.com/imagecache/public/logo96.png",
+      "city": "Berlin",
+      "locations": [
+        "Berlin"
+      ],
+      "employment_type": "Full-time",
+      "salary_currency": "EUR",
+      "salary_min": 59000,
+      "salary_max": 86000,
+      "salary_median": 76000,
+      "refreshed_at": "2026-12-23T08:32:26Z",
+      "active_until": "2027-01-22T21:35:50Z",
+      "top_job": false,
+      "url": "https://www.xing.com/jobs/berlin-python-developer-financial-services-all-genders-156675213"
+    }
+  ]
+}

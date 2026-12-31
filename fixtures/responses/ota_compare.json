@@ -1,8 +1,8 @@
 {
   "search_parameters": {
     "engine": "/v1/ota/compare",
-    "check_in_date": "2027-03-26",
-    "check_out_date": "2027-03-27",
+    "check_in_date": "2027-03-27",
+    "check_out_date": "2027-03-28",
     "adults": 2,
     "currency": "USD",
     "booking_pagename": "moxy-boston-downtown",

@@ -1,6 +1,6 @@
 """Official Python client for the ScraperCompany API (https://scrapercompany.com).
 
-598+ structured data endpoints: web scraping, Google Search/Maps/Trends/Hotels/Flights,
+639 structured data endpoints: web scraping, Google Search/Maps/Trends/Hotels/Flights,
 OTAs (Booking.com, Expedia, Hotels.com, Agoda, Tripadvisor, Airbnb, Vrbo), e-commerce
 (Amazon, Walmart, Shopify), real estate (Zillow, Redfin), social media, jobs, finance,
 company registries, datasets and async jobs, as typed JSON.

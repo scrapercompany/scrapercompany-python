@@ -1,0 +1,52 @@
+{
+  "search_parameters": {
+    "engine": "/v1/wttj/jobs",
+    "query": "python",
+    "country_code": "FR",
+    "language": "en",
+    "page": 1,
+    "limit": 25
+  },
+  "total_jobs": 6672,
+  "total_pages": 40,
+  "page": 1,
+  "has_more": true,
+  "count": 1,
+  "jobs": [
+    {
+      "job_id": "1958201",
+      "title": "Senior Python Backend Engineer",
+      "slug": "senior-python-backend-engineer_paris",
+      "company_name": "Alan",
+      "company_slug": "alan",
+      "company_employees": 650,
+      "company_creation_year": 2016,
+      "company_summary": "Health insurance and preventive healthcare partner in Europe.",
+      "company_logo": "https://cdn-images.welcometothejungle.com/alan-logo.png",
+      "contract_type": "full_time",
+      "remote": "partial",
+      "salary_min": 65000,
+      "salary_max": 85000,
+      "salary_currency": "EUR",
+      "salary_period": "yearly",
+      "experience_min_years": 5.0,
+      "education_level": "bac_5",
+      "language": "en",
+      "offices": [
+        {
+          "city": "Paris",
+          "state": "Ile-de-France",
+          "country": "France",
+          "country_code": "FR"
+        }
+      ],
+      "sectors": [
+        "InsurTech",
+        "HealthTech"
+      ],
+      "summary": "Build scalable Python APIs powering millions of European healthcare members.",
+      "published_at": "2026-12-23T10:11:11Z",
+      "url": "https://www.welcometothejungle.com/en/companies/alan/jobs/senior-python-backend-engineer_paris"
+    }
+  ]
+}

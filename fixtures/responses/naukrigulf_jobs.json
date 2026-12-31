@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/naukrigulf/jobs",
+    "keywords": "python",
+    "location": "dubai",
+    "offset": 0,
+    "limit": 25
+  },
+  "total_jobs": 231,
+  "offset": 0,
+  "next_offset": 25,
+  "has_more": true,
+  "count": 1,
+  "jobs": [
+    {
+      "job_id": "051026501253",
+      "title": "Senior Python Engineer (Backend and Data)",
+      "company_name": "GSSTech Group",
+      "company_id": "40003815",
+      "company_logo": "https://static.naukimg.com/ni/nipjp/40003815/40003815.gif",
+      "location": "Dubai - United Arab Emirates",
+      "experience_min_years": 5,
+      "experience_max_years": 10,
+      "vacancies": 1,
+      "is_top_employer": false,
+      "is_featured_employer": false,
+      "is_premium": false,
+      "description_snippet": "Develop and maintain RESTful APIs, manage databases, and build ETL pipelines.",
+      "keywords": "Senior Python Engineer (Backend and Data)",
+      "posted_at": "2026-12-20T00:00:00+00:00",
+      "url": "https://www.naukrigulf.com/senior-python-engineer-jobs-in-dubai-uae-in-gsstech-group-5-to-10-years-n-cd-40003815-jid-051026501253"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/us_attorneys/search",
+    "state": "NY",
+    "last_name": "Smith",
+    "limit": 25
+  },
+  "state": "NY",
+  "supported_states": [
+    "CA",
+    "FL",
+    "NY",
+    "TX",
+    "PA"
+  ],
+  "count": 1,
+  "attorneys": [
+    {
+      "state_registry": "NY",
+      "bar_number": "6384036",
+      "name": "DILLON MICHAEL SMITH",
+      "first_name": "DILLON",
+      "last_name": "SMITH",
+      "status": "Currently registered",
+      "firm": "CROWELL & MORING LLP",
+      "city": "WASHINGTON",
+      "state": "DC",
+      "postal_code": "20001",
+      "phone": "(202) 624-2512",
+      "year_admitted": "2026",
+      "law_school": "University of Pennsylvania"
+    }
+  ]
+}

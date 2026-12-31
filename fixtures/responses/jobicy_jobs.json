@@ -1,0 +1,35 @@
+{
+  "search_parameters": {
+    "engine": "/v1/jobicy/jobs",
+    "tag": "python",
+    "geo": "usa",
+    "limit": 25
+  },
+  "total_jobs": 25,
+  "count": 1,
+  "jobs": [
+    {
+      "job_id": 154820,
+      "title": "Senior Python Data Engineer",
+      "company_name": "CloudScale Labs",
+      "company_logo": "https://jobicy.com/data/server-nyc0409/images/jobs/cloudscale.png",
+      "geo": "USA",
+      "industry": [
+        "Engineering",
+        "Data Science"
+      ],
+      "job_type": [
+        "full-time"
+      ],
+      "level": "Senior",
+      "salary_min": 145000,
+      "salary_max": 185000,
+      "salary_currency": "USD",
+      "salary_period": "yearly",
+      "published_at": "2026-11-28 16:00:00",
+      "expires_at": "2026-12-28 16:00:00",
+      "excerpt": "Build resilient distributed Python ETL pipelines and real-time analytics APIs.",
+      "url": "https://jobicy.com/jobs/154820-senior-python-data-engineer"
+    }
+  ]
+}

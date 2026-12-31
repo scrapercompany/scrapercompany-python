@@ -14,7 +14,7 @@
       "price": 241,
       "currency": "CAD",
       "trip_type": "one_way",
-      "departure_date": "2027-06-12",
+      "departure_date": "2027-06-13",
       "direct": false,
       "origin": {
         "entity_id": "95673353",
@@ -31,7 +31,7 @@
       "price": 249,
       "currency": "CAD",
       "trip_type": "one_way",
-      "departure_date": "2027-06-20",
+      "departure_date": "2027-06-21",
       "direct": true,
       "origin": {
         "entity_id": "95673353",

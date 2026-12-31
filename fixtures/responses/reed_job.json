@@ -1,0 +1,44 @@
+{
+  "search_parameters": {
+    "engine": "/v1/reed/job",
+    "job_id": "57612163"
+  },
+  "job": {
+    "job_id": 57612163,
+    "title": "Senior Python Engineer",
+    "employer_name": "Teleleo Limited",
+    "employer_id": 703377,
+    "location": "London",
+    "region": "South East England",
+    "county": "London",
+    "postcode": "W6",
+    "country": "United Kingdom",
+    "remote": false,
+    "working_option": "onSite",
+    "salary_display": "£90,000 per annum",
+    "salary_from": 90000,
+    "salary_to": 90000,
+    "salary_from_per_annum": 90000,
+    "salary_to_per_annum": 90000,
+    "contract_type": "Permanent",
+    "full_time": true,
+    "part_time": false,
+    "permanent": true,
+    "contract": false,
+    "temp": false,
+    "easy_apply": true,
+    "sponsorship_requirement": "offersSponsorship",
+    "sector": "Applications",
+    "parent_sector": "Engineering",
+    "breadcrumbs": [
+      "Information Technology",
+      "Engineering"
+    ],
+    "created_date": "2026-11-25T14:43:23.523",
+    "updated_date": "2026-12-05T14:47:16.733",
+    "expiry_date": "2027-01-06T23:59:59",
+    "is_live": true,
+    "description": "We are expanding our engineering team in London...",
+    "url": "https://www.reed.co.uk/jobs/job/57612163"
+  }
+}

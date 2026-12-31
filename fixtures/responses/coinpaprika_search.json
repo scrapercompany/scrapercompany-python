@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "engine": "/v1/coinpaprika/search",
+    "query": "bitcoin",
+    "limit": 10
+  },
+  "count": 1,
+  "coins": [
+    {
+      "id": "btc-bitcoin",
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "rank": 1,
+      "is_active": true,
+      "type": "coin"
+    }
+  ],
+  "exchanges": [
+    {
+      "id": "binance",
+      "name": "Binance",
+      "rank": 1
+    }
+  ]
+}

@@ -10,7 +10,7 @@ First release.
 
 ### Added
 - `ScraperCompany` and `AsyncScraperCompany` clients covering every operation in the ScraperCompany OpenAPI
-  spec (87 operations): Google Hotels, Google Flights, Booking.com, Expedia, Hotels.com, Agoda, Tripadvisor,
+  spec (639 operations): Google Hotels, Google Flights, Booking.com, Expedia, Hotels.com, Agoda, Tripadvisor,
   Hostelworld, Airbnb, Vrbo, hotel reviews, official-site direct rates, OTA comparison, calendar batch jobs,
   Google Search/Maps/Trends, jobs, retail, app stores, YouTube, usage and billing.
 - `ApiResponse` with `data`, `credits_charged`, `credits_remaining`, `request_id`, `status_code`, `headers`

@@ -69,8 +69,8 @@
         "in_stock": true,
         "limited_quantity": false,
         "free_shipping": false,
-        "delivery_start": "2027-05-29",
-        "delivery_end": "2027-05-29"
+        "delivery_start": "2027-05-30",
+        "delivery_end": "2027-05-30"
       },
       {
         "option": "delivery",
@@ -81,8 +81,8 @@
         "in_stock": true,
         "limited_quantity": false,
         "free_shipping": false,
-        "delivery_start": "2027-05-29",
-        "delivery_end": "2027-05-29"
+        "delivery_start": "2027-05-30",
+        "delivery_end": "2027-05-30"
       }
     ]
   },

@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/espn/standings",
+    "sport": "soccer",
+    "league": "eng.1"
+  },
+  "league_name": "English Premier League",
+  "count": 1,
+  "groups": [
+    {
+      "group": "English Premier League",
+      "entries": [
+        {
+          "team_id": "364",
+          "team_name": "Liverpool",
+          "abbreviation": "LIV",
+          "rank": "1",
+          "wins": "13",
+          "losses": "1",
+          "ties": "3",
+          "points": "42",
+          "games_played": "17",
+          "point_differential": "+24",
+          "record": "13-3-1"
+        }
+      ]
+    }
+  ]
+}

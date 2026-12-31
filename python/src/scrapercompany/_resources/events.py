@@ -123,6 +123,102 @@ class Draftkings:
         return self._client.request("POST", "/v1/draftkings/salaries", json=_drop_none(body))
 
 
+class Espn:
+    """ESPN Sports: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def scoreboard(
+        self,
+        *,
+        league: str,
+        sport: Optional[str] = None,
+        dates: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.EspnScoreboardResponse]":
+        """Fetch live or scheduled scores and match results from ESPN (ATP/WTA Tennis, NBA, NFL, EPL, UCL & more).
+
+        Fetch ESPN scoreboard events, competitors, scores, linescores, and betting odds for any
+        supported league.
+
+        Credits: 2 per scoreboard request (empty scoreboards and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/espn-scoreboard
+
+        Args:
+            league: League alias ('atp', 'wta', 'nba', 'nfl', 'mlb', 'nhl', 'epl', 'ucl', 'laliga',
+                'bundesliga', 'mls', 'ufc', 'f1') or ESPN league slug ('eng.1', 'uefa.champions').
+            sport: Optional ESPN sport slug ('tennis', 'basketball', 'football', 'baseball', 'hockey',
+                'soccer', 'mma'). Inferred automatically for built-in league aliases.
+            dates: Optional date filter in YYYYMMDD or YYYY-MM-DD format (e.g. '20261224').
+            limit: Maximum events/matches to return (1-200). (default 50, 1..200)
+        """
+        body = {
+            "league": league,
+            "sport": sport,
+            "dates": dates,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/espn/scoreboard", json=_drop_none(body))
+
+    def standings(
+        self,
+        *,
+        league: str,
+        sport: Optional[str] = None,
+        season: Optional[int] = None,
+    ) -> "ApiResponse[t.EspnStandingsResponse]":
+        """Fetch league standings tables from ESPN (NBA, NFL, MLB, NHL, EPL, La Liga, MLS & more).
+
+        Fetch conference/division standings, records, points, and differentials from ESPN.
+
+        Credits: 2 per standings request (empty standings and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/espn-standings
+
+        Args:
+            league: League alias ('epl', 'nba', 'nfl', 'mlb', 'nhl', 'laliga', 'bundesliga', 'seriea',
+                'mls') or ESPN league slug.
+            sport: Optional ESPN sport slug; inferred automatically for built-in aliases.
+            season: Optional season year (e.g. 2026).
+        """
+        body = {
+            "league": league,
+            "sport": sport,
+            "season": season,
+        }
+        return self._client.request("POST", "/v1/espn/standings", json=_drop_none(body))
+
+    def news(
+        self,
+        *,
+        league: str,
+        sport: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.EspnNewsResponse]":
+        """Fetch latest sports news headlines and articles from ESPN for any league.
+
+        Fetch latest ESPN news headlines, summaries, publish timestamps, and URLs for a league.
+
+        Credits: 2 per news page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/espn-news
+
+        Args:
+            league: League alias ('atp', 'wta', 'nba', 'nfl', 'epl', 'ucl', 'ufc', 'f1') or ESPN league
+                slug.
+            sport: Optional ESPN sport slug; inferred automatically for built-in aliases.
+            limit: Maximum news articles to return (1-50). (default 25, 1..50)
+        """
+        body = {
+            "league": league,
+            "sport": sport,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/espn/news", json=_drop_none(body))
+
+
 class Events:
     """Events: https://scrapercompany.com/apis"""
 
@@ -990,6 +1086,61 @@ class Odds:
         return self._client.request("POST", "/v1/odds/compare", json=_drop_none(body))
 
 
+class Transfermarkt:
+    """Transfermarkt: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        query: str,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.TransfermarktSearchResponse]":
+        """Search football players and market valuations on Transfermarkt.
+
+        Search football players on Transfermarkt by name, returning clubs, ages, positions, and
+        market values.
+
+        Credits: 2 per search (empty results and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/transfermarkt-search
+
+        Args:
+            query: Player name to search on Transfermarkt (e.g. 'Haaland', 'Messi', 'Mbappe').
+            limit: Maximum player matches to return (1-50). (default 25, 1..50)
+        """
+        body = {
+            "query": query,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/transfermarkt/search", json=_drop_none(body))
+
+    def player(
+        self,
+        *,
+        player_id_or_url: str,
+    ) -> "ApiResponse[t.TransfermarktPlayerResponse]":
+        """Fetch a football player's full profile and market value on Transfermarkt.
+
+        Fetch player bio, club, contract expiry, agent, nationality, and market valuation from
+        Transfermarkt.
+
+        Credits: 2 per player profile (unknown players and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/transfermarkt-player
+
+        Args:
+            player_id_or_url: Numeric Transfermarkt player ID (e.g. '418560') or full transfermarkt.com player profile
+                URL.
+        """
+        body = {
+            "player_id_or_url": player_id_or_url,
+        }
+        return self._client.request("POST", "/v1/transfermarkt/player", json=_drop_none(body))
+
+
 class AsyncDraftkings:
     """DraftKings: https://scrapercompany.com/apis"""
 
@@ -1088,6 +1239,102 @@ class AsyncDraftkings:
             "limit": limit,
         }
         return await self._client.request("POST", "/v1/draftkings/salaries", json=_drop_none(body))
+
+
+class AsyncEspn:
+    """ESPN Sports: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def scoreboard(
+        self,
+        *,
+        league: str,
+        sport: Optional[str] = None,
+        dates: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.EspnScoreboardResponse]":
+        """Fetch live or scheduled scores and match results from ESPN (ATP/WTA Tennis, NBA, NFL, EPL, UCL & more).
+
+        Fetch ESPN scoreboard events, competitors, scores, linescores, and betting odds for any
+        supported league.
+
+        Credits: 2 per scoreboard request (empty scoreboards and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/espn-scoreboard
+
+        Args:
+            league: League alias ('atp', 'wta', 'nba', 'nfl', 'mlb', 'nhl', 'epl', 'ucl', 'laliga',
+                'bundesliga', 'mls', 'ufc', 'f1') or ESPN league slug ('eng.1', 'uefa.champions').
+            sport: Optional ESPN sport slug ('tennis', 'basketball', 'football', 'baseball', 'hockey',
+                'soccer', 'mma'). Inferred automatically for built-in league aliases.
+            dates: Optional date filter in YYYYMMDD or YYYY-MM-DD format (e.g. '20261224').
+            limit: Maximum events/matches to return (1-200). (default 50, 1..200)
+        """
+        body = {
+            "league": league,
+            "sport": sport,
+            "dates": dates,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/espn/scoreboard", json=_drop_none(body))
+
+    async def standings(
+        self,
+        *,
+        league: str,
+        sport: Optional[str] = None,
+        season: Optional[int] = None,
+    ) -> "ApiResponse[t.EspnStandingsResponse]":
+        """Fetch league standings tables from ESPN (NBA, NFL, MLB, NHL, EPL, La Liga, MLS & more).
+
+        Fetch conference/division standings, records, points, and differentials from ESPN.
+
+        Credits: 2 per standings request (empty standings and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/espn-standings
+
+        Args:
+            league: League alias ('epl', 'nba', 'nfl', 'mlb', 'nhl', 'laliga', 'bundesliga', 'seriea',
+                'mls') or ESPN league slug.
+            sport: Optional ESPN sport slug; inferred automatically for built-in aliases.
+            season: Optional season year (e.g. 2026).
+        """
+        body = {
+            "league": league,
+            "sport": sport,
+            "season": season,
+        }
+        return await self._client.request("POST", "/v1/espn/standings", json=_drop_none(body))
+
+    async def news(
+        self,
+        *,
+        league: str,
+        sport: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.EspnNewsResponse]":
+        """Fetch latest sports news headlines and articles from ESPN for any league.
+
+        Fetch latest ESPN news headlines, summaries, publish timestamps, and URLs for a league.
+
+        Credits: 2 per news page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/espn-news
+
+        Args:
+            league: League alias ('atp', 'wta', 'nba', 'nfl', 'epl', 'ucl', 'ufc', 'f1') or ESPN league
+                slug.
+            sport: Optional ESPN sport slug; inferred automatically for built-in aliases.
+            limit: Maximum news articles to return (1-50). (default 25, 1..50)
+        """
+        body = {
+            "league": league,
+            "sport": sport,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/espn/news", json=_drop_none(body))
 
 
 class AsyncEvents:
@@ -1955,3 +2202,58 @@ class AsyncOdds:
             "limit": limit,
         }
         return await self._client.request("POST", "/v1/odds/compare", json=_drop_none(body))
+
+
+class AsyncTransfermarkt:
+    """Transfermarkt: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        query: str,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.TransfermarktSearchResponse]":
+        """Search football players and market valuations on Transfermarkt.
+
+        Search football players on Transfermarkt by name, returning clubs, ages, positions, and
+        market values.
+
+        Credits: 2 per search (empty results and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/transfermarkt-search
+
+        Args:
+            query: Player name to search on Transfermarkt (e.g. 'Haaland', 'Messi', 'Mbappe').
+            limit: Maximum player matches to return (1-50). (default 25, 1..50)
+        """
+        body = {
+            "query": query,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/transfermarkt/search", json=_drop_none(body))
+
+    async def player(
+        self,
+        *,
+        player_id_or_url: str,
+    ) -> "ApiResponse[t.TransfermarktPlayerResponse]":
+        """Fetch a football player's full profile and market value on Transfermarkt.
+
+        Fetch player bio, club, contract expiry, agent, nationality, and market valuation from
+        Transfermarkt.
+
+        Credits: 2 per player profile (unknown players and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/transfermarkt-player
+
+        Args:
+            player_id_or_url: Numeric Transfermarkt player ID (e.g. '418560') or full transfermarkt.com player profile
+                URL.
+        """
+        body = {
+            "player_id_or_url": player_id_or_url,
+        }
+        return await self._client.request("POST", "/v1/transfermarkt/player", json=_drop_none(body))

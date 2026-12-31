@@ -1,0 +1,48 @@
+{
+  "search_parameters": {
+    "engine": "/v1/wellfound/jobs",
+    "role": "software-engineer",
+    "location": "san-francisco",
+    "page": 1,
+    "limit": 25
+  },
+  "source_url": "https://wellfound.com/role/l/software-engineer/san-francisco",
+  "total_jobs": 1420,
+  "total_startups": 612,
+  "page": 1,
+  "page_count": 31,
+  "has_more": true,
+  "count": 1,
+  "jobs": [
+    {
+      "job_id": "4627146",
+      "title": "Software Engineer",
+      "primary_role": "Software Engineer",
+      "compensation": "$150k - $180k • 0.1% - 0.5%",
+      "job_type": "full-time",
+      "remote": false,
+      "remote_kind": "ONSITE",
+      "locations": [
+        "San Francisco"
+      ],
+      "accepted_remote_locations": [],
+      "years_experience_min": 3,
+      "years_experience_max": 7,
+      "ats_source": "Ashby",
+      "posted_at": "2026-12-20T00:00:00Z",
+      "url": "https://wellfound.com/jobs/4627146-software-engineer",
+      "company_id": "11166372",
+      "company_name": "Petual",
+      "company_slug": "petual-1",
+      "company_url": "https://wellfound.com/company/petual-1",
+      "company_size": "SIZE_11_50",
+      "company_high_concept": "The AI workforce for enterprise audit and compliance",
+      "company_logo_url": "https://photos.wellfound.com/startups/i/11166372-medium_jpg.jpg",
+      "company_badges": [
+        "Actively Hiring",
+        "Top Investors",
+        "Growing Fast"
+      ]
+    }
+  ]
+}

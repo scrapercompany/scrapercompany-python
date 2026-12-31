@@ -2,8 +2,8 @@
   "search_parameters": {
     "engine": "/v1/ryanair/oneway",
     "origin": "STN",
-    "departure_from": "2027-07-22",
-    "departure_to": "2027-08-01",
+    "departure_from": "2027-07-23",
+    "departure_to": "2027-08-02",
     "currency": "EUR",
     "limit": 20
   },
@@ -20,8 +20,8 @@
         "arrival_iata": "AAR",
         "arrival_airport": "Aarhus",
         "arrival_country": "Denmark",
-        "departure_date": "2027-07-23T07:05:00",
-        "arrival_date": "2027-07-23T09:45:00",
+        "departure_date": "2027-07-24T07:05:00",
+        "arrival_date": "2027-07-24T09:45:00",
         "flight_number": "FR712",
         "price": 15.99,
         "currency": "EUR"

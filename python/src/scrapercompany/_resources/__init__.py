@@ -27,14 +27,14 @@ if TYPE_CHECKING:
     from .travel import GoogleHotels, AsyncGoogleHotels, GoogleFlights, AsyncGoogleFlights, Booking, AsyncBooking, Expedia, AsyncExpedia, HotelsCom, AsyncHotelsCom, Agoda, AsyncAgoda, Tripadvisor, AsyncTripadvisor, Hostelworld, AsyncHostelworld, Airbnb, AsyncAirbnb, Vrbo, AsyncVrbo, Official, AsyncOfficial, Ota, AsyncOta, CalendarJobs, AsyncCalendarJobs, Amadeus, AsyncAmadeus, Attractions, AsyncAttractions, Aviation, AsyncAviation, CarRental, AsyncCarRental, Cruisemapper, AsyncCruisemapper, Flightstats, AsyncFlightstats, Flixbus, AsyncFlixbus, Getyourguide, AsyncGetyourguide, Ikyu, AsyncIkyu, Jalan, AsyncJalan, Klook, AsyncKlook, Lastminute, AsyncLastminute, Maritime, AsyncMaritime, Opentable, AsyncOpentable, Rakuten, AsyncRakuten, Ryanair, AsyncRyanair, Skyscanner, AsyncSkyscanner, Tiqets, AsyncTiqets, Tripcom, AsyncTripcom, Trivago, AsyncTrivago, Viator, AsyncViator, YahooTravel, AsyncYahooTravel, Yanolja, AsyncYanolja, Zenhotels, AsyncZenhotels
     from .web import WebScraping, AsyncWebScraping, Screenshots, AsyncScreenshots
     from .search import GoogleSearch, AsyncGoogleSearch, Bing, AsyncBing, GoogleMaps, AsyncGoogleMaps, GoogleTrends, AsyncGoogleTrends, GoogleShopping, AsyncGoogleShopping, Duckduckgo, AsyncDuckduckgo, GoogleAds, AsyncGoogleAds, Keywords, AsyncKeywords, LinkedinAds, AsyncLinkedinAds, MetaAds, AsyncMetaAds, Naver, AsyncNaver, Similarweb, AsyncSimilarweb, Yahoo, AsyncYahoo
-    from .ecommerce import Amazon, AsyncAmazon, Walmart, AsyncWalmart, Shopify, AsyncShopify, GooglePlay, AsyncGooglePlay, AppStore, AsyncAppStore, Alibaba1688, AsyncAlibaba1688, Autoscout24, AsyncAutoscout24, Autotrader, AsyncAutotrader, Cargurus, AsyncCargurus, Craigslist, AsyncCraigslist, Ebay, AsyncEbay, Etsy, AsyncEtsy, Homedepot, AsyncHomedepot, Idealo, AsyncIdealo, Karrot, AsyncKarrot, Kijiji, AsyncKijiji, Pricecharting, AsyncPricecharting, Recalls, AsyncRecalls, Resy, AsyncResy, Reverb, AsyncReverb, Target, AsyncTarget, Tcgplayer, AsyncTcgplayer, Ubereats, AsyncUbereats, Vinted, AsyncVinted, Zalando, AsyncZalando
+    from .ecommerce import Amazon, AsyncAmazon, Walmart, AsyncWalmart, Shopify, AsyncShopify, GooglePlay, AsyncGooglePlay, AppStore, AsyncAppStore, Alibaba1688, AsyncAlibaba1688, Autoscout24, AsyncAutoscout24, Autotrader, AsyncAutotrader, Cargurus, AsyncCargurus, Craigslist, AsyncCraigslist, Ebay, AsyncEbay, Etsy, AsyncEtsy, Homedepot, AsyncHomedepot, Idealo, AsyncIdealo, Karrot, AsyncKarrot, Kickstarter, AsyncKickstarter, Kijiji, AsyncKijiji, Kleinanzeigen, AsyncKleinanzeigen, OpenFoodFacts, AsyncOpenFoodFacts, Pricecharting, AsyncPricecharting, Recalls, AsyncRecalls, Resy, AsyncResy, Reverb, AsyncReverb, Subito, AsyncSubito, Target, AsyncTarget, Tcgplayer, AsyncTcgplayer, Ubereats, AsyncUbereats, Vinted, AsyncVinted, Zalando, AsyncZalando
     from .social import Youtube, AsyncYoutube, Anilist, AsyncAnilist, Bilibili, AsyncBilibili, Bluesky, AsyncBluesky, Dribbble, AsyncDribbble, FacebookPages, AsyncFacebookPages, GeniusMusic, AsyncGeniusMusic, Goodreads, AsyncGoodreads, Instagram, AsyncInstagram, Kick, AsyncKick, Letterboxd, AsyncLetterboxd, Linktree, AsyncLinktree, Pexels, AsyncPexels, Pinterest, AsyncPinterest, Podcasts, AsyncPodcasts, Snapchat, AsyncSnapchat, Soundcloud, AsyncSoundcloud, Spotify, AsyncSpotify, Steam, AsyncSteam, Substack, AsyncSubstack, Telegram, AsyncTelegram, Threads, AsyncThreads, Tiktok, AsyncTiktok, TruthSocial, AsyncTruthSocial, Twitch, AsyncTwitch, X, AsyncX, Zalo, AsyncZalo
-    from .jobs import GoogleJobs, AsyncGoogleJobs, Linkedin, AsyncLinkedin, Indeed, AsyncIndeed, Careers, AsyncCareers, Arbeitnow, AsyncArbeitnow, Bayt, AsyncBayt, Dice, AsyncDice, Naukri, AsyncNaukri, Remotive, AsyncRemotive, Seek, AsyncSeek, Stepstone, AsyncStepstone, Upwork, AsyncUpwork
-    from .real_estate import Zillow, AsyncZillow, Redfin, AsyncRedfin, Realtor, AsyncRealtor, Crexi, AsyncCrexi, Streeteasy, AsyncStreeteasy, Apartments, AsyncApartments, Domain, AsyncDomain, Onthemarket, AsyncOnthemarket, Properati, AsyncProperati, Rightmove, AsyncRightmove, Zoopla, AsyncZoopla
-    from .events import Draftkings, AsyncDraftkings, Events, AsyncEvents, FacebookEvents, AsyncFacebookEvents, Meetup, AsyncMeetup, Odds, AsyncOdds
-    from .finance import Banking, AsyncBanking, Coingecko, AsyncCoingecko, Compliance, AsyncCompliance, CryptoPerpetuals, AsyncCryptoPerpetuals, Defillama, AsyncDefillama, Dexscreener, AsyncDexscreener, EarningsCalendar, AsyncEarningsCalendar, Finance, AsyncFinance, Finviz, AsyncFinviz, SecEdgar, AsyncSecEdgar, Tax, AsyncTax, UsTreasury, AsyncUsTreasury, WorldBank, AsyncWorldBank, YahooFinance, AsyncYahooFinance
-    from .business import Bbb, AsyncBbb, BrazilCnpj, AsyncBrazilCnpj, BusinessesForSale, AsyncBusinessesForSale, CaliforniaBar, AsyncCaliforniaBar, Capterra, AsyncCapterra, Cfpb, AsyncCfpb, Clutch, AsyncClutch, CodeViolations, AsyncCodeViolations, Comexstat, AsyncComexstat, CompaniesHouse, AsyncCompaniesHouse, CompanyEnrichment, AsyncCompanyEnrichment, Corporate, AsyncCorporate, Domains, AsyncDomains, EmailVerifier, AsyncEmailVerifier, EpaEcho, AsyncEpaEcho, EstoniaCompanies, AsyncEstoniaCompanies, EuTed, AsyncEuTed, FacebookMarketplace, AsyncFacebookMarketplace, FederalRegister, AsyncFederalRegister, FloridaBar, AsyncFloridaBar, FloridaSunbiz, AsyncFloridaSunbiz, FloridaUcc, AsyncFloridaUcc, FmcsaCarriers, AsyncFmcsaCarriers, FranceCompanies, AsyncFranceCompanies, FranceRge, AsyncFranceRge, G2, AsyncG2, GleifLei, AsyncGleifLei, GrantsGov, AsyncGrantsGov, GreeceGemi, AsyncGreeceGemi, Importyeti, AsyncImportyeti, Nhtsa, AsyncNhtsa, NorwayBrreg, AsyncNorwayBrreg, Npi, AsyncNpi, Openvc, AsyncOpenvc, People, AsyncPeople, PortugalCompanies, AsyncPortugalCompanies, SingaporeAcra, AsyncSingaporeAcra, SwitzerlandZefix, AsyncSwitzerlandZefix, Thomasnet, AsyncThomasnet, Trustpilot, AsyncTrustpilot, UkCharities, AsyncUkCharities, UkContracts, AsyncUkContracts, UsEntities, AsyncUsEntities, UsLicenses, AsyncUsLicenses, UsNonprofits, AsyncUsNonprofits, UsPermits, AsyncUsPermits, Usaspending, AsyncUsaspending, WebsiteContacts, AsyncWebsiteContacts
-    from .developer import Archive, AsyncArchive, Arxiv, AsyncArxiv, DockerHub, AsyncDockerHub, Email, AsyncEmail, Geo, AsyncGeo, Github, AsyncGithub, HackerNews, AsyncHackerNews, Nominatim, AsyncNominatim, Npm, AsyncNpm, Nuget, AsyncNuget, Nvd, AsyncNvd, Nws, AsyncNws, Openalex, AsyncOpenalex, Orcid, AsyncOrcid, Packagist, AsyncPackagist, Pubmed, AsyncPubmed, Reference, AsyncReference, StackExchange, AsyncStackExchange, TechStack, AsyncTechStack, Telecom, AsyncTelecom, VscodeMarketplace, AsyncVscodeMarketplace, Weather, AsyncWeather, Wikipedia, AsyncWikipedia
+    from .jobs import GoogleJobs, AsyncGoogleJobs, Linkedin, AsyncLinkedin, Indeed, AsyncIndeed, Careers, AsyncCareers, Arbeitnow, AsyncArbeitnow, Bayt, AsyncBayt, Dice, AsyncDice, Himalayas, AsyncHimalayas, HiringCafe, AsyncHiringCafe, Jobicy, AsyncJobicy, Naukri, AsyncNaukri, Naukrigulf, AsyncNaukrigulf, Reed, AsyncReed, Remoteok, AsyncRemoteok, Remotive, AsyncRemotive, Seek, AsyncSeek, Stepstone, AsyncStepstone, Upwork, AsyncUpwork, WelcomeToTheJungle, AsyncWelcomeToTheJungle, Wellfound, AsyncWellfound, Xing, AsyncXing
+    from .real_estate import Zillow, AsyncZillow, Redfin, AsyncRedfin, Realtor, AsyncRealtor, Crexi, AsyncCrexi, Streeteasy, AsyncStreeteasy, Apartments, AsyncApartments, Domain, AsyncDomain, Fotocasa, AsyncFotocasa, Onthemarket, AsyncOnthemarket, Otodom, AsyncOtodom, Properati, AsyncProperati, Rightmove, AsyncRightmove, UsRealEstateAgents, AsyncUsRealEstateAgents, Zoopla, AsyncZoopla
+    from .events import Draftkings, AsyncDraftkings, Espn, AsyncEspn, Events, AsyncEvents, FacebookEvents, AsyncFacebookEvents, Meetup, AsyncMeetup, Odds, AsyncOdds, Transfermarkt, AsyncTransfermarkt
+    from .finance import Banking, AsyncBanking, Coingecko, AsyncCoingecko, Coinpaprika, AsyncCoinpaprika, Compliance, AsyncCompliance, CryptoPerpetuals, AsyncCryptoPerpetuals, Defillama, AsyncDefillama, Dexscreener, AsyncDexscreener, EarningsCalendar, AsyncEarningsCalendar, Fdic, AsyncFdic, Finance, AsyncFinance, Finviz, AsyncFinviz, Geckoterminal, AsyncGeckoterminal, SecEdgar, AsyncSecEdgar, Tax, AsyncTax, UsTreasury, AsyncUsTreasury, WorldBank, AsyncWorldBank, YahooFinance, AsyncYahooFinance
+    from .business import Bbb, AsyncBbb, BrazilCnpj, AsyncBrazilCnpj, BusinessesForSale, AsyncBusinessesForSale, CaliforniaBar, AsyncCaliforniaBar, Capterra, AsyncCapterra, Cfpb, AsyncCfpb, Clutch, AsyncClutch, CmsHospitals, AsyncCmsHospitals, CodeViolations, AsyncCodeViolations, Comexstat, AsyncComexstat, CompaniesHouse, AsyncCompaniesHouse, CompanyEnrichment, AsyncCompanyEnrichment, Corporate, AsyncCorporate, Domains, AsyncDomains, EmailVerifier, AsyncEmailVerifier, EpaEcho, AsyncEpaEcho, EstoniaCompanies, AsyncEstoniaCompanies, EuTed, AsyncEuTed, FacebookMarketplace, AsyncFacebookMarketplace, FederalRegister, AsyncFederalRegister, FloridaBar, AsyncFloridaBar, FloridaSunbiz, AsyncFloridaSunbiz, FloridaUcc, AsyncFloridaUcc, FmcsaCarriers, AsyncFmcsaCarriers, FranceCompanies, AsyncFranceCompanies, FranceRge, AsyncFranceRge, G2, AsyncG2, GleifLei, AsyncGleifLei, GrantsGov, AsyncGrantsGov, GreeceGemi, AsyncGreeceGemi, Importyeti, AsyncImportyeti, Nhtsa, AsyncNhtsa, Northdata, AsyncNorthdata, NorwayBrreg, AsyncNorwayBrreg, Npi, AsyncNpi, Openvc, AsyncOpenvc, People, AsyncPeople, PortugalCompanies, AsyncPortugalCompanies, SingaporeAcra, AsyncSingaporeAcra, SwitzerlandZefix, AsyncSwitzerlandZefix, Thomasnet, AsyncThomasnet, Trustpilot, AsyncTrustpilot, UkCharities, AsyncUkCharities, UkContracts, AsyncUkContracts, UsAttorneys, AsyncUsAttorneys, UsCongress, AsyncUsCongress, UsEntities, AsyncUsEntities, UsLicenses, AsyncUsLicenses, UsNonprofits, AsyncUsNonprofits, UsPermits, AsyncUsPermits, Usaspending, AsyncUsaspending, WebsiteContacts, AsyncWebsiteContacts, Ycombinator, AsyncYcombinator
+    from .developer import Archive, AsyncArchive, Arxiv, AsyncArxiv, Clinicaltrials, AsyncClinicaltrials, Crossref, AsyncCrossref, DockerHub, AsyncDockerHub, Email, AsyncEmail, FirefoxAddons, AsyncFirefoxAddons, Geo, AsyncGeo, Github, AsyncGithub, HackerNews, AsyncHackerNews, Huggingface, AsyncHuggingface, Nominatim, AsyncNominatim, Npm, AsyncNpm, Nuget, AsyncNuget, Nvd, AsyncNvd, Nws, AsyncNws, Openalex, AsyncOpenalex, Orcid, AsyncOrcid, Packagist, AsyncPackagist, Pubmed, AsyncPubmed, Reference, AsyncReference, StackExchange, AsyncStackExchange, TechStack, AsyncTechStack, Telecom, AsyncTelecom, VscodeMarketplace, AsyncVscodeMarketplace, Weather, AsyncWeather, Wikipedia, AsyncWikipedia, Wordpress, AsyncWordpress
     from .data import Datasets, AsyncDatasets, AsyncJobs, AsyncAsyncJobs, Markets, AsyncMarkets, Account, AsyncAccount, StoredRates, AsyncStoredRates
 
 
@@ -382,9 +382,24 @@ class SyncResources:
         return Karrot(self._resource_client)
 
     @cached_property
+    def kickstarter(self) -> Kickstarter:
+        from .ecommerce import Kickstarter
+        return Kickstarter(self._resource_client)
+
+    @cached_property
     def kijiji(self) -> Kijiji:
         from .ecommerce import Kijiji
         return Kijiji(self._resource_client)
+
+    @cached_property
+    def kleinanzeigen(self) -> Kleinanzeigen:
+        from .ecommerce import Kleinanzeigen
+        return Kleinanzeigen(self._resource_client)
+
+    @cached_property
+    def open_food_facts(self) -> OpenFoodFacts:
+        from .ecommerce import OpenFoodFacts
+        return OpenFoodFacts(self._resource_client)
 
     @cached_property
     def pricecharting(self) -> Pricecharting:
@@ -405,6 +420,11 @@ class SyncResources:
     def reverb(self) -> Reverb:
         from .ecommerce import Reverb
         return Reverb(self._resource_client)
+
+    @cached_property
+    def subito(self) -> Subito:
+        from .ecommerce import Subito
+        return Subito(self._resource_client)
 
     @cached_property
     def target(self) -> Target:
@@ -602,9 +622,39 @@ class SyncResources:
         return Dice(self._resource_client)
 
     @cached_property
+    def himalayas(self) -> Himalayas:
+        from .jobs import Himalayas
+        return Himalayas(self._resource_client)
+
+    @cached_property
+    def hiring_cafe(self) -> HiringCafe:
+        from .jobs import HiringCafe
+        return HiringCafe(self._resource_client)
+
+    @cached_property
+    def jobicy(self) -> Jobicy:
+        from .jobs import Jobicy
+        return Jobicy(self._resource_client)
+
+    @cached_property
     def naukri(self) -> Naukri:
         from .jobs import Naukri
         return Naukri(self._resource_client)
+
+    @cached_property
+    def naukrigulf(self) -> Naukrigulf:
+        from .jobs import Naukrigulf
+        return Naukrigulf(self._resource_client)
+
+    @cached_property
+    def reed(self) -> Reed:
+        from .jobs import Reed
+        return Reed(self._resource_client)
+
+    @cached_property
+    def remoteok(self) -> Remoteok:
+        from .jobs import Remoteok
+        return Remoteok(self._resource_client)
 
     @cached_property
     def remotive(self) -> Remotive:
@@ -625,6 +675,21 @@ class SyncResources:
     def upwork(self) -> Upwork:
         from .jobs import Upwork
         return Upwork(self._resource_client)
+
+    @cached_property
+    def welcome_to_the_jungle(self) -> WelcomeToTheJungle:
+        from .jobs import WelcomeToTheJungle
+        return WelcomeToTheJungle(self._resource_client)
+
+    @cached_property
+    def wellfound(self) -> Wellfound:
+        from .jobs import Wellfound
+        return Wellfound(self._resource_client)
+
+    @cached_property
+    def xing(self) -> Xing:
+        from .jobs import Xing
+        return Xing(self._resource_client)
 
     @cached_property
     def zillow(self) -> Zillow:
@@ -662,9 +727,19 @@ class SyncResources:
         return Domain(self._resource_client)
 
     @cached_property
+    def fotocasa(self) -> Fotocasa:
+        from .real_estate import Fotocasa
+        return Fotocasa(self._resource_client)
+
+    @cached_property
     def onthemarket(self) -> Onthemarket:
         from .real_estate import Onthemarket
         return Onthemarket(self._resource_client)
+
+    @cached_property
+    def otodom(self) -> Otodom:
+        from .real_estate import Otodom
+        return Otodom(self._resource_client)
 
     @cached_property
     def properati(self) -> Properati:
@@ -677,6 +752,11 @@ class SyncResources:
         return Rightmove(self._resource_client)
 
     @cached_property
+    def us_real_estate_agents(self) -> UsRealEstateAgents:
+        from .real_estate import UsRealEstateAgents
+        return UsRealEstateAgents(self._resource_client)
+
+    @cached_property
     def zoopla(self) -> Zoopla:
         from .real_estate import Zoopla
         return Zoopla(self._resource_client)
@@ -685,6 +765,11 @@ class SyncResources:
     def draftkings(self) -> Draftkings:
         from .events import Draftkings
         return Draftkings(self._resource_client)
+
+    @cached_property
+    def espn(self) -> Espn:
+        from .events import Espn
+        return Espn(self._resource_client)
 
     @cached_property
     def events(self) -> Events:
@@ -707,6 +792,11 @@ class SyncResources:
         return Odds(self._resource_client)
 
     @cached_property
+    def transfermarkt(self) -> Transfermarkt:
+        from .events import Transfermarkt
+        return Transfermarkt(self._resource_client)
+
+    @cached_property
     def banking(self) -> Banking:
         from .finance import Banking
         return Banking(self._resource_client)
@@ -715,6 +805,11 @@ class SyncResources:
     def coingecko(self) -> Coingecko:
         from .finance import Coingecko
         return Coingecko(self._resource_client)
+
+    @cached_property
+    def coinpaprika(self) -> Coinpaprika:
+        from .finance import Coinpaprika
+        return Coinpaprika(self._resource_client)
 
     @cached_property
     def compliance(self) -> Compliance:
@@ -742,6 +837,11 @@ class SyncResources:
         return EarningsCalendar(self._resource_client)
 
     @cached_property
+    def fdic(self) -> Fdic:
+        from .finance import Fdic
+        return Fdic(self._resource_client)
+
+    @cached_property
     def finance(self) -> Finance:
         from .finance import Finance
         return Finance(self._resource_client)
@@ -750,6 +850,11 @@ class SyncResources:
     def finviz(self) -> Finviz:
         from .finance import Finviz
         return Finviz(self._resource_client)
+
+    @cached_property
+    def geckoterminal(self) -> Geckoterminal:
+        from .finance import Geckoterminal
+        return Geckoterminal(self._resource_client)
 
     @cached_property
     def sec_edgar(self) -> SecEdgar:
@@ -810,6 +915,11 @@ class SyncResources:
     def clutch(self) -> Clutch:
         from .business import Clutch
         return Clutch(self._resource_client)
+
+    @cached_property
+    def cms_hospitals(self) -> CmsHospitals:
+        from .business import CmsHospitals
+        return CmsHospitals(self._resource_client)
 
     @cached_property
     def code_violations(self) -> CodeViolations:
@@ -932,6 +1042,11 @@ class SyncResources:
         return Nhtsa(self._resource_client)
 
     @cached_property
+    def northdata(self) -> Northdata:
+        from .business import Northdata
+        return Northdata(self._resource_client)
+
+    @cached_property
     def norway_brreg(self) -> NorwayBrreg:
         from .business import NorwayBrreg
         return NorwayBrreg(self._resource_client)
@@ -987,6 +1102,16 @@ class SyncResources:
         return UkContracts(self._resource_client)
 
     @cached_property
+    def us_attorneys(self) -> UsAttorneys:
+        from .business import UsAttorneys
+        return UsAttorneys(self._resource_client)
+
+    @cached_property
+    def us_congress(self) -> UsCongress:
+        from .business import UsCongress
+        return UsCongress(self._resource_client)
+
+    @cached_property
     def us_entities(self) -> UsEntities:
         from .business import UsEntities
         return UsEntities(self._resource_client)
@@ -1017,6 +1142,11 @@ class SyncResources:
         return WebsiteContacts(self._resource_client)
 
     @cached_property
+    def ycombinator(self) -> Ycombinator:
+        from .business import Ycombinator
+        return Ycombinator(self._resource_client)
+
+    @cached_property
     def archive(self) -> Archive:
         from .developer import Archive
         return Archive(self._resource_client)
@@ -1027,6 +1157,16 @@ class SyncResources:
         return Arxiv(self._resource_client)
 
     @cached_property
+    def clinicaltrials(self) -> Clinicaltrials:
+        from .developer import Clinicaltrials
+        return Clinicaltrials(self._resource_client)
+
+    @cached_property
+    def crossref(self) -> Crossref:
+        from .developer import Crossref
+        return Crossref(self._resource_client)
+
+    @cached_property
     def docker_hub(self) -> DockerHub:
         from .developer import DockerHub
         return DockerHub(self._resource_client)
@@ -1035,6 +1175,11 @@ class SyncResources:
     def email(self) -> Email:
         from .developer import Email
         return Email(self._resource_client)
+
+    @cached_property
+    def firefox_addons(self) -> FirefoxAddons:
+        from .developer import FirefoxAddons
+        return FirefoxAddons(self._resource_client)
 
     @cached_property
     def geo(self) -> Geo:
@@ -1050,6 +1195,11 @@ class SyncResources:
     def hacker_news(self) -> HackerNews:
         from .developer import HackerNews
         return HackerNews(self._resource_client)
+
+    @cached_property
+    def huggingface(self) -> Huggingface:
+        from .developer import Huggingface
+        return Huggingface(self._resource_client)
 
     @cached_property
     def nominatim(self) -> Nominatim:
@@ -1130,6 +1280,11 @@ class SyncResources:
     def wikipedia(self) -> Wikipedia:
         from .developer import Wikipedia
         return Wikipedia(self._resource_client)
+
+    @cached_property
+    def wordpress(self) -> Wordpress:
+        from .developer import Wordpress
+        return Wordpress(self._resource_client)
 
     @cached_property
     def datasets(self) -> Datasets:
@@ -1501,9 +1656,24 @@ class AsyncResources:
         return AsyncKarrot(self._resource_client)
 
     @cached_property
+    def kickstarter(self) -> AsyncKickstarter:
+        from .ecommerce import AsyncKickstarter
+        return AsyncKickstarter(self._resource_client)
+
+    @cached_property
     def kijiji(self) -> AsyncKijiji:
         from .ecommerce import AsyncKijiji
         return AsyncKijiji(self._resource_client)
+
+    @cached_property
+    def kleinanzeigen(self) -> AsyncKleinanzeigen:
+        from .ecommerce import AsyncKleinanzeigen
+        return AsyncKleinanzeigen(self._resource_client)
+
+    @cached_property
+    def open_food_facts(self) -> AsyncOpenFoodFacts:
+        from .ecommerce import AsyncOpenFoodFacts
+        return AsyncOpenFoodFacts(self._resource_client)
 
     @cached_property
     def pricecharting(self) -> AsyncPricecharting:
@@ -1524,6 +1694,11 @@ class AsyncResources:
     def reverb(self) -> AsyncReverb:
         from .ecommerce import AsyncReverb
         return AsyncReverb(self._resource_client)
+
+    @cached_property
+    def subito(self) -> AsyncSubito:
+        from .ecommerce import AsyncSubito
+        return AsyncSubito(self._resource_client)
 
     @cached_property
     def target(self) -> AsyncTarget:
@@ -1721,9 +1896,39 @@ class AsyncResources:
         return AsyncDice(self._resource_client)
 
     @cached_property
+    def himalayas(self) -> AsyncHimalayas:
+        from .jobs import AsyncHimalayas
+        return AsyncHimalayas(self._resource_client)
+
+    @cached_property
+    def hiring_cafe(self) -> AsyncHiringCafe:
+        from .jobs import AsyncHiringCafe
+        return AsyncHiringCafe(self._resource_client)
+
+    @cached_property
+    def jobicy(self) -> AsyncJobicy:
+        from .jobs import AsyncJobicy
+        return AsyncJobicy(self._resource_client)
+
+    @cached_property
     def naukri(self) -> AsyncNaukri:
         from .jobs import AsyncNaukri
         return AsyncNaukri(self._resource_client)
+
+    @cached_property
+    def naukrigulf(self) -> AsyncNaukrigulf:
+        from .jobs import AsyncNaukrigulf
+        return AsyncNaukrigulf(self._resource_client)
+
+    @cached_property
+    def reed(self) -> AsyncReed:
+        from .jobs import AsyncReed
+        return AsyncReed(self._resource_client)
+
+    @cached_property
+    def remoteok(self) -> AsyncRemoteok:
+        from .jobs import AsyncRemoteok
+        return AsyncRemoteok(self._resource_client)
 
     @cached_property
     def remotive(self) -> AsyncRemotive:
@@ -1744,6 +1949,21 @@ class AsyncResources:
     def upwork(self) -> AsyncUpwork:
         from .jobs import AsyncUpwork
         return AsyncUpwork(self._resource_client)
+
+    @cached_property
+    def welcome_to_the_jungle(self) -> AsyncWelcomeToTheJungle:
+        from .jobs import AsyncWelcomeToTheJungle
+        return AsyncWelcomeToTheJungle(self._resource_client)
+
+    @cached_property
+    def wellfound(self) -> AsyncWellfound:
+        from .jobs import AsyncWellfound
+        return AsyncWellfound(self._resource_client)
+
+    @cached_property
+    def xing(self) -> AsyncXing:
+        from .jobs import AsyncXing
+        return AsyncXing(self._resource_client)
 
     @cached_property
     def zillow(self) -> AsyncZillow:
@@ -1781,9 +2001,19 @@ class AsyncResources:
         return AsyncDomain(self._resource_client)
 
     @cached_property
+    def fotocasa(self) -> AsyncFotocasa:
+        from .real_estate import AsyncFotocasa
+        return AsyncFotocasa(self._resource_client)
+
+    @cached_property
     def onthemarket(self) -> AsyncOnthemarket:
         from .real_estate import AsyncOnthemarket
         return AsyncOnthemarket(self._resource_client)
+
+    @cached_property
+    def otodom(self) -> AsyncOtodom:
+        from .real_estate import AsyncOtodom
+        return AsyncOtodom(self._resource_client)
 
     @cached_property
     def properati(self) -> AsyncProperati:
@@ -1796,6 +2026,11 @@ class AsyncResources:
         return AsyncRightmove(self._resource_client)
 
     @cached_property
+    def us_real_estate_agents(self) -> AsyncUsRealEstateAgents:
+        from .real_estate import AsyncUsRealEstateAgents
+        return AsyncUsRealEstateAgents(self._resource_client)
+
+    @cached_property
     def zoopla(self) -> AsyncZoopla:
         from .real_estate import AsyncZoopla
         return AsyncZoopla(self._resource_client)
@@ -1804,6 +2039,11 @@ class AsyncResources:
     def draftkings(self) -> AsyncDraftkings:
         from .events import AsyncDraftkings
         return AsyncDraftkings(self._resource_client)
+
+    @cached_property
+    def espn(self) -> AsyncEspn:
+        from .events import AsyncEspn
+        return AsyncEspn(self._resource_client)
 
     @cached_property
     def events(self) -> AsyncEvents:
@@ -1826,6 +2066,11 @@ class AsyncResources:
         return AsyncOdds(self._resource_client)
 
     @cached_property
+    def transfermarkt(self) -> AsyncTransfermarkt:
+        from .events import AsyncTransfermarkt
+        return AsyncTransfermarkt(self._resource_client)
+
+    @cached_property
     def banking(self) -> AsyncBanking:
         from .finance import AsyncBanking
         return AsyncBanking(self._resource_client)
@@ -1834,6 +2079,11 @@ class AsyncResources:
     def coingecko(self) -> AsyncCoingecko:
         from .finance import AsyncCoingecko
         return AsyncCoingecko(self._resource_client)
+
+    @cached_property
+    def coinpaprika(self) -> AsyncCoinpaprika:
+        from .finance import AsyncCoinpaprika
+        return AsyncCoinpaprika(self._resource_client)
 
     @cached_property
     def compliance(self) -> AsyncCompliance:
@@ -1861,6 +2111,11 @@ class AsyncResources:
         return AsyncEarningsCalendar(self._resource_client)
 
     @cached_property
+    def fdic(self) -> AsyncFdic:
+        from .finance import AsyncFdic
+        return AsyncFdic(self._resource_client)
+
+    @cached_property
     def finance(self) -> AsyncFinance:
         from .finance import AsyncFinance
         return AsyncFinance(self._resource_client)
@@ -1869,6 +2124,11 @@ class AsyncResources:
     def finviz(self) -> AsyncFinviz:
         from .finance import AsyncFinviz
         return AsyncFinviz(self._resource_client)
+
+    @cached_property
+    def geckoterminal(self) -> AsyncGeckoterminal:
+        from .finance import AsyncGeckoterminal
+        return AsyncGeckoterminal(self._resource_client)
 
     @cached_property
     def sec_edgar(self) -> AsyncSecEdgar:
@@ -1929,6 +2189,11 @@ class AsyncResources:
     def clutch(self) -> AsyncClutch:
         from .business import AsyncClutch
         return AsyncClutch(self._resource_client)
+
+    @cached_property
+    def cms_hospitals(self) -> AsyncCmsHospitals:
+        from .business import AsyncCmsHospitals
+        return AsyncCmsHospitals(self._resource_client)
 
     @cached_property
     def code_violations(self) -> AsyncCodeViolations:
@@ -2051,6 +2316,11 @@ class AsyncResources:
         return AsyncNhtsa(self._resource_client)
 
     @cached_property
+    def northdata(self) -> AsyncNorthdata:
+        from .business import AsyncNorthdata
+        return AsyncNorthdata(self._resource_client)
+
+    @cached_property
     def norway_brreg(self) -> AsyncNorwayBrreg:
         from .business import AsyncNorwayBrreg
         return AsyncNorwayBrreg(self._resource_client)
@@ -2106,6 +2376,16 @@ class AsyncResources:
         return AsyncUkContracts(self._resource_client)
 
     @cached_property
+    def us_attorneys(self) -> AsyncUsAttorneys:
+        from .business import AsyncUsAttorneys
+        return AsyncUsAttorneys(self._resource_client)
+
+    @cached_property
+    def us_congress(self) -> AsyncUsCongress:
+        from .business import AsyncUsCongress
+        return AsyncUsCongress(self._resource_client)
+
+    @cached_property
     def us_entities(self) -> AsyncUsEntities:
         from .business import AsyncUsEntities
         return AsyncUsEntities(self._resource_client)
@@ -2136,6 +2416,11 @@ class AsyncResources:
         return AsyncWebsiteContacts(self._resource_client)
 
     @cached_property
+    def ycombinator(self) -> AsyncYcombinator:
+        from .business import AsyncYcombinator
+        return AsyncYcombinator(self._resource_client)
+
+    @cached_property
     def archive(self) -> AsyncArchive:
         from .developer import AsyncArchive
         return AsyncArchive(self._resource_client)
@@ -2146,6 +2431,16 @@ class AsyncResources:
         return AsyncArxiv(self._resource_client)
 
     @cached_property
+    def clinicaltrials(self) -> AsyncClinicaltrials:
+        from .developer import AsyncClinicaltrials
+        return AsyncClinicaltrials(self._resource_client)
+
+    @cached_property
+    def crossref(self) -> AsyncCrossref:
+        from .developer import AsyncCrossref
+        return AsyncCrossref(self._resource_client)
+
+    @cached_property
     def docker_hub(self) -> AsyncDockerHub:
         from .developer import AsyncDockerHub
         return AsyncDockerHub(self._resource_client)
@@ -2154,6 +2449,11 @@ class AsyncResources:
     def email(self) -> AsyncEmail:
         from .developer import AsyncEmail
         return AsyncEmail(self._resource_client)
+
+    @cached_property
+    def firefox_addons(self) -> AsyncFirefoxAddons:
+        from .developer import AsyncFirefoxAddons
+        return AsyncFirefoxAddons(self._resource_client)
 
     @cached_property
     def geo(self) -> AsyncGeo:
@@ -2169,6 +2469,11 @@ class AsyncResources:
     def hacker_news(self) -> AsyncHackerNews:
         from .developer import AsyncHackerNews
         return AsyncHackerNews(self._resource_client)
+
+    @cached_property
+    def huggingface(self) -> AsyncHuggingface:
+        from .developer import AsyncHuggingface
+        return AsyncHuggingface(self._resource_client)
 
     @cached_property
     def nominatim(self) -> AsyncNominatim:
@@ -2249,6 +2554,11 @@ class AsyncResources:
     def wikipedia(self) -> AsyncWikipedia:
         from .developer import AsyncWikipedia
         return AsyncWikipedia(self._resource_client)
+
+    @cached_property
+    def wordpress(self) -> AsyncWordpress:
+        from .developer import AsyncWordpress
+        return AsyncWordpress(self._resource_client)
 
     @cached_property
     def datasets(self) -> AsyncDatasets:

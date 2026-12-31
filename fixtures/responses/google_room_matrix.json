@@ -2,8 +2,8 @@
   "search_parameters": {
     "engine": "/v1/rooms",
     "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
-    "check_in_date": "2027-06-20",
-    "check_out_date": "2027-06-21",
+    "check_in_date": "2027-06-21",
+    "check_out_date": "2027-06-22",
     "nights": 1,
     "rooms": 1,
     "price_scope": "per_room",

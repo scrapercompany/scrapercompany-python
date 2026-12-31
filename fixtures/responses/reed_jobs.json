@@ -1,0 +1,37 @@
+{
+  "search_parameters": {
+    "engine": "/v1/reed/jobs",
+    "query": "python",
+    "location": "london",
+    "page": 1,
+    "limit": 25
+  },
+  "source_url": "https://www.reed.co.uk/jobs/python-jobs-in-london",
+  "total_jobs": 1153,
+  "page": 1,
+  "has_more": true,
+  "count": 1,
+  "jobs": [
+    {
+      "job_id": 57690792,
+      "title": "Python Developer",
+      "employer_name": "Example Tech Ltd",
+      "employer_id": 703377,
+      "location": "London",
+      "county": "London",
+      "salary_description": "£75,000 - £90,000 per annum",
+      "salary_from": 75000,
+      "salary_to": 90000,
+      "full_time": true,
+      "part_time": false,
+      "working_option": "hybrid",
+      "easy_apply": true,
+      "uk_only": true,
+      "date_created": "2026-12-16T14:03:26.807",
+      "date_updated": "2026-12-24T14:17:17.203",
+      "expiry_date": "2027-01-16T23:59:59",
+      "snippet": "Mid-Level Software Engineer (Python, TypeScript, AWS)...",
+      "url": "https://www.reed.co.uk/jobs/python-developer/57690792"
+    }
+  ]
+}

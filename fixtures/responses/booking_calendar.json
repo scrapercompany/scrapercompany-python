@@ -3,7 +3,7 @@
     "engine": "/v1/ota/booking",
     "pagename": "moxy-boston-downtown",
     "country": "us",
-    "start_date": "2027-03-26",
+    "start_date": "2027-03-27",
     "days": 3,
     "currency": "USD",
     "adults": 2,
@@ -19,7 +19,7 @@
   },
   "calendar": [
     {
-      "stay_date": "2027-03-26",
+      "stay_date": "2027-03-27",
       "available": true,
       "availability": "available",
       "is_soldout": false,
@@ -42,7 +42,7 @@
       }
     },
     {
-      "stay_date": "2027-03-27",
+      "stay_date": "2027-03-28",
       "available": false,
       "availability": "sold_out",
       "is_soldout": true,
@@ -51,8 +51,8 @@
     }
   ],
   "unavailable_dates": [
-    "2027-03-27",
-    "2027-03-28"
+    "2027-03-28",
+    "2027-03-29"
   ],
   "meta": {
     "source": "booking",

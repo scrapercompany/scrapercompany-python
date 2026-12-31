@@ -2,8 +2,8 @@
   "search_parameters": {
     "engine": "/v1/ota/expedia",
     "property_id": "12570",
-    "check_in_date": "2027-05-29",
-    "check_out_date": "2027-05-30",
+    "check_in_date": "2027-05-30",
+    "check_out_date": "2027-05-31",
     "adults": 2,
     "market": "US",
     "currency": "USD",

@@ -29,7 +29,7 @@
       "month": 10,
       "days": [
         {
-          "date": "2027-04-24",
+          "date": "2027-04-25",
           "is_available": true,
           "is_available_for_checkin": true,
           "is_available_for_checkout": true,
@@ -39,7 +39,7 @@
           "price_status": "not_sampled"
         },
         {
-          "date": "2027-04-25",
+          "date": "2027-04-26",
           "is_available": true,
           "is_available_for_checkin": true,
           "is_available_for_checkout": true,
@@ -48,8 +48,8 @@
           "max_nights": 27,
           "price_status": "priced",
           "price": {
-            "check_in_date": "2027-04-25",
-            "check_out_date": "2027-04-27",
+            "check_in_date": "2027-04-26",
+            "check_out_date": "2027-04-28",
             "currency": "CAD",
             "price_per_night": "$178.00 CAD",
             "extracted_price_per_night": 178.0,

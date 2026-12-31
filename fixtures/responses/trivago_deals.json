@@ -2,8 +2,8 @@
   "search_parameters": {
     "engine": "/v1/ota/trivago",
     "hotel_id": 12715,
-    "check_in_date": "2027-06-12",
-    "check_out_date": "2027-06-14",
+    "check_in_date": "2027-06-13",
+    "check_out_date": "2027-06-15",
     "nights": 2,
     "adults": 2,
     "rooms": 1,

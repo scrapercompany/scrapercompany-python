@@ -1,0 +1,45 @@
+{
+  "search_parameters": {
+    "engine": "/v1/crossref/search",
+    "query": "deep learning",
+    "work_type": "journal-article",
+    "from_year": 2015,
+    "sort": "is-referenced-by-count",
+    "offset": 0,
+    "limit": 25
+  },
+  "total_results": 482910,
+  "offset": 0,
+  "next_offset": 25,
+  "has_more": true,
+  "count": 1,
+  "works": [
+    {
+      "doi": "10.1038/nature14539",
+      "title": "Deep learning",
+      "authors": [
+        "Yann LeCun",
+        "Yoshua Bengio",
+        "Geoffrey Hinton"
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "journal": "Nature",
+      "work_type": "journal-article",
+      "published_year": 2015,
+      "cited_by_count": 64210,
+      "references_count": 100,
+      "issn": [
+        "0028-0836",
+        "1476-4687"
+      ],
+      "isbn": [],
+      "funders": [
+        "National Science Foundation"
+      ],
+      "license_urls": [
+        "https://www.springernature.com/gp/researchers/text-and-data-mining"
+      ],
+      "url": "https://doi.org/10.1038/nature14539"
+    }
+  ]
+}

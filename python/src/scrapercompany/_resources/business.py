@@ -574,6 +574,53 @@ class Clutch:
         return self._client.request("POST", "/v1/clutch/reviews", json=_drop_none(body))
 
 
+class CmsHospitals:
+    """CMS US Hospitals: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        state: Optional[str] = None,
+        city: Optional[str] = None,
+        hospital_type: Optional[str] = None,
+        overall_rating: Optional[int] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.CmsHospitalsSearchResponse]":
+        """Search 5,400+ US Medicare hospitals with phones, star ratings, ownership and quality metrics.
+
+        Search official US CMS Hospital General Information records by state, name, city, type,
+        and rating.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/cms-hospitals-search
+
+        Args:
+            query: Hospital name keyword (e.g. `Mayo`, `Mount Sinai`, `Memorial`).
+            state: 2-letter US state abbreviation (e.g. `NY`, `CA`, `TX`, `FL`).
+            city: Optional US city filter (e.g. `Boston`, `Chicago`).
+            hospital_type: Optional facility type filter (e.g. `Acute Care`, `Critical Access`, `Childrens`).
+            overall_rating: Optional CMS Overall Star Rating filter (1-5).
+            offset: Zero-based pagination offset. (default 0, 0..20000)
+            limit: Hospitals per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "state": state,
+            "city": city,
+            "hospital_type": hospital_type,
+            "overall_rating": overall_rating,
+            "offset": offset,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/cms_hospitals/search", json=_drop_none(body))
+
+
 class CodeViolations:
     """Code Violations: https://scrapercompany.com/apis"""
 
@@ -1229,7 +1276,7 @@ class EuTed:
         Reference: https://scrapercompany.com/docs/reference/eu-ted-notice
 
         Args:
-            publication_number: EU TED publication number (e.g. '418722-2016') or ted.europa.eu notice URL.
+            publication_number: EU TED publication number (e.g. '370737-2026') or ted.europa.eu notice URL.
         """
         body = {
             "publication_number": publication_number,
@@ -2251,6 +2298,38 @@ class Nhtsa:
         return self._client.request("POST", "/v1/nhtsa/complaints", json=_drop_none(body))
 
 
+class Northdata:
+    """North Data EU Companies: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        query: str,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.NorthDataSearchResponse]":
+        """Search European companies, register numbers and locations on North Data.
+
+        Search European companies across DE, FR, AT, CH, BE, UK, and more on North Data.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/northdata-search
+
+        Args:
+            query: Company name, city, or register number to search on North Data (e.g. 'SAP', 'Siemens',
+                'HRB 719915').
+            limit: Maximum company matches to return (1-50). (default 25, 1..50)
+        """
+        body = {
+            "query": query,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/northdata/search", json=_drop_none(body))
+
+
 class NorwayBrreg:
     """Norway Companies (BRREG): https://scrapercompany.com/apis"""
 
@@ -2986,6 +3065,99 @@ class UkContracts:
         return self._client.request("POST", "/v1/uk_contracts/notice", json=_drop_none(body))
 
 
+class UsAttorneys:
+    """US Attorneys: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        state: Union[Literal["CA", "FL", "NY", "TX", "PA", "OH", "NC", "CO"], str],
+        last_name: Optional[str] = None,
+        first_name: Optional[str] = None,
+        city: Optional[str] = None,
+        firm: Optional[str] = None,
+        bar_number: Optional[str] = None,
+        limit: Optional[int] = None,
+        offset: Optional[int] = None,
+    ) -> "ApiResponse[t.UsAttorneysSearchResponse]":
+        """Search US licensed attorneys across CA, FL, NY, TX, PA, OH, NC, and CO state bars.
+
+        Search official US state bar and court registries by state, name, city, firm, or bar
+        number.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/us-attorneys-search
+
+        Args:
+            state: Two-letter US state code: CA, FL, NY, TX, PA, OH, NC, or CO.
+            last_name: Attorney last name.
+            first_name: Attorney first name.
+            city: Practice city.
+            firm: Law firm or employer name (NY).
+            bar_number: State bar / registration number.
+            limit: Maximum attorneys to return (1-200). (default 25, 1..200)
+            offset: Pagination offset (NY, FL, PA). (default 0, 0..10000)
+        """
+        body = {
+            "state": state,
+            "last_name": last_name,
+            "first_name": first_name,
+            "city": city,
+            "firm": firm,
+            "bar_number": bar_number,
+            "limit": limit,
+            "offset": offset,
+        }
+        return self._client.request("POST", "/v1/us_attorneys/search", json=_drop_none(body))
+
+
+class UsCongress:
+    """US Congress Disclosures: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def disclosures(
+        self,
+        *,
+        year: Optional[int] = None,
+        query: Optional[str] = None,
+        state: Optional[str] = None,
+        filing_type: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.UsCongressDisclosuresResponse]":
+        """Search US House financial disclosures and congressional stock trade (PTR) filings.
+
+        Search official US House Clerk financial disclosure filings and Periodic Transaction
+        Reports (stock trades).
+
+        Credits: 2 per search (empty results and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/us-congress-disclosures
+
+        Args:
+            year: Filing year (2014-present). Defaults to the current calendar year.
+            query: Optional member name substring filter (first or last name, case-insensitive).
+            state: Optional 2-letter US state code (e.g. 'CA', 'TX') or full district code (e.g. 'CA11',
+                'MO04').
+            filing_type: Optional filing type code: 'P' (Periodic Transaction Report / stock trades), 'O'
+                (Annual), 'A' (Amendment), 'C' (Candidate), 'W'/'X' (Extension), 'T' (Termination).
+            limit: Maximum filings to return (1-250). (default 50, 1..250)
+        """
+        body = {
+            "year": year,
+            "query": query,
+            "state": state,
+            "filing_type": filing_type,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/us_congress/disclosures", json=_drop_none(body))
+
+
 class UsEntities:
     """US Entities: https://scrapercompany.com/apis"""
 
@@ -3244,6 +3416,55 @@ class WebsiteContacts:
             "max_phones": max_phones,
         }
         return self._client.request("POST", "/v1/contacts/extract", json=_drop_none(body))
+
+
+class Ycombinator:
+    """Y Combinator Directory: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def companies(
+        self,
+        *,
+        query: Optional[str] = None,
+        batch: Optional[str] = None,
+        industry: Optional[str] = None,
+        is_hiring: Optional[bool] = None,
+        top_company: Optional[bool] = None,
+        status: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.YCombinatorCompaniesResponse]":
+        """Search Y Combinator startups by keyword, batch, industry, hiring status and stage.
+
+        Search 5,000+ Y Combinator companies via YC's live directory index.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/ycombinator-companies
+
+        Args:
+            query: Optional search keyword (e.g. 'ai', 'fintech', 'developer tools').
+            batch: Optional YC batch filter (e.g. 'Fall 2026', 'Summer 2025', 'W24', 'S23').
+            industry: Optional YC industry facet (e.g. 'B2B', 'Fintech', 'Healthcare', 'Consumer').
+            is_hiring: Filter to YC startups currently hiring (true/false).
+            top_company: Filter to YC Top Companies (true/false).
+            status: Optional company status ('Active', 'Public', 'Acquired', 'Inactive').
+            page: Result page number (1-100). (default 1, 1..100)
+            limit: Maximum YC companies to return per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "batch": batch,
+            "industry": industry,
+            "is_hiring": is_hiring,
+            "top_company": top_company,
+            "status": status,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/ycombinator/companies", json=_drop_none(body))
 
 
 class AsyncBbb:
@@ -3795,6 +4016,53 @@ class AsyncClutch:
             "page": page,
         }
         return await self._client.request("POST", "/v1/clutch/reviews", json=_drop_none(body))
+
+
+class AsyncCmsHospitals:
+    """CMS US Hospitals: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        state: Optional[str] = None,
+        city: Optional[str] = None,
+        hospital_type: Optional[str] = None,
+        overall_rating: Optional[int] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.CmsHospitalsSearchResponse]":
+        """Search 5,400+ US Medicare hospitals with phones, star ratings, ownership and quality metrics.
+
+        Search official US CMS Hospital General Information records by state, name, city, type,
+        and rating.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/cms-hospitals-search
+
+        Args:
+            query: Hospital name keyword (e.g. `Mayo`, `Mount Sinai`, `Memorial`).
+            state: 2-letter US state abbreviation (e.g. `NY`, `CA`, `TX`, `FL`).
+            city: Optional US city filter (e.g. `Boston`, `Chicago`).
+            hospital_type: Optional facility type filter (e.g. `Acute Care`, `Critical Access`, `Childrens`).
+            overall_rating: Optional CMS Overall Star Rating filter (1-5).
+            offset: Zero-based pagination offset. (default 0, 0..20000)
+            limit: Hospitals per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "state": state,
+            "city": city,
+            "hospital_type": hospital_type,
+            "overall_rating": overall_rating,
+            "offset": offset,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/cms_hospitals/search", json=_drop_none(body))
 
 
 class AsyncCodeViolations:
@@ -4452,7 +4720,7 @@ class AsyncEuTed:
         Reference: https://scrapercompany.com/docs/reference/eu-ted-notice
 
         Args:
-            publication_number: EU TED publication number (e.g. '418722-2016') or ted.europa.eu notice URL.
+            publication_number: EU TED publication number (e.g. '370737-2026') or ted.europa.eu notice URL.
         """
         body = {
             "publication_number": publication_number,
@@ -5474,6 +5742,38 @@ class AsyncNhtsa:
         return await self._client.request("POST", "/v1/nhtsa/complaints", json=_drop_none(body))
 
 
+class AsyncNorthdata:
+    """North Data EU Companies: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        query: str,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.NorthDataSearchResponse]":
+        """Search European companies, register numbers and locations on North Data.
+
+        Search European companies across DE, FR, AT, CH, BE, UK, and more on North Data.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/northdata-search
+
+        Args:
+            query: Company name, city, or register number to search on North Data (e.g. 'SAP', 'Siemens',
+                'HRB 719915').
+            limit: Maximum company matches to return (1-50). (default 25, 1..50)
+        """
+        body = {
+            "query": query,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/northdata/search", json=_drop_none(body))
+
+
 class AsyncNorwayBrreg:
     """Norway Companies (BRREG): https://scrapercompany.com/apis"""
 
@@ -6209,6 +6509,99 @@ class AsyncUkContracts:
         return await self._client.request("POST", "/v1/uk_contracts/notice", json=_drop_none(body))
 
 
+class AsyncUsAttorneys:
+    """US Attorneys: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        state: Union[Literal["CA", "FL", "NY", "TX", "PA", "OH", "NC", "CO"], str],
+        last_name: Optional[str] = None,
+        first_name: Optional[str] = None,
+        city: Optional[str] = None,
+        firm: Optional[str] = None,
+        bar_number: Optional[str] = None,
+        limit: Optional[int] = None,
+        offset: Optional[int] = None,
+    ) -> "ApiResponse[t.UsAttorneysSearchResponse]":
+        """Search US licensed attorneys across CA, FL, NY, TX, PA, OH, NC, and CO state bars.
+
+        Search official US state bar and court registries by state, name, city, firm, or bar
+        number.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/us-attorneys-search
+
+        Args:
+            state: Two-letter US state code: CA, FL, NY, TX, PA, OH, NC, or CO.
+            last_name: Attorney last name.
+            first_name: Attorney first name.
+            city: Practice city.
+            firm: Law firm or employer name (NY).
+            bar_number: State bar / registration number.
+            limit: Maximum attorneys to return (1-200). (default 25, 1..200)
+            offset: Pagination offset (NY, FL, PA). (default 0, 0..10000)
+        """
+        body = {
+            "state": state,
+            "last_name": last_name,
+            "first_name": first_name,
+            "city": city,
+            "firm": firm,
+            "bar_number": bar_number,
+            "limit": limit,
+            "offset": offset,
+        }
+        return await self._client.request("POST", "/v1/us_attorneys/search", json=_drop_none(body))
+
+
+class AsyncUsCongress:
+    """US Congress Disclosures: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def disclosures(
+        self,
+        *,
+        year: Optional[int] = None,
+        query: Optional[str] = None,
+        state: Optional[str] = None,
+        filing_type: Optional[str] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.UsCongressDisclosuresResponse]":
+        """Search US House financial disclosures and congressional stock trade (PTR) filings.
+
+        Search official US House Clerk financial disclosure filings and Periodic Transaction
+        Reports (stock trades).
+
+        Credits: 2 per search (empty results and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/us-congress-disclosures
+
+        Args:
+            year: Filing year (2014-present). Defaults to the current calendar year.
+            query: Optional member name substring filter (first or last name, case-insensitive).
+            state: Optional 2-letter US state code (e.g. 'CA', 'TX') or full district code (e.g. 'CA11',
+                'MO04').
+            filing_type: Optional filing type code: 'P' (Periodic Transaction Report / stock trades), 'O'
+                (Annual), 'A' (Amendment), 'C' (Candidate), 'W'/'X' (Extension), 'T' (Termination).
+            limit: Maximum filings to return (1-250). (default 50, 1..250)
+        """
+        body = {
+            "year": year,
+            "query": query,
+            "state": state,
+            "filing_type": filing_type,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/us_congress/disclosures", json=_drop_none(body))
+
+
 class AsyncUsEntities:
     """US Entities: https://scrapercompany.com/apis"""
 
@@ -6467,3 +6860,52 @@ class AsyncWebsiteContacts:
             "max_phones": max_phones,
         }
         return await self._client.request("POST", "/v1/contacts/extract", json=_drop_none(body))
+
+
+class AsyncYcombinator:
+    """Y Combinator Directory: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def companies(
+        self,
+        *,
+        query: Optional[str] = None,
+        batch: Optional[str] = None,
+        industry: Optional[str] = None,
+        is_hiring: Optional[bool] = None,
+        top_company: Optional[bool] = None,
+        status: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.YCombinatorCompaniesResponse]":
+        """Search Y Combinator startups by keyword, batch, industry, hiring status and stage.
+
+        Search 5,000+ Y Combinator companies via YC's live directory index.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/ycombinator-companies
+
+        Args:
+            query: Optional search keyword (e.g. 'ai', 'fintech', 'developer tools').
+            batch: Optional YC batch filter (e.g. 'Fall 2026', 'Summer 2025', 'W24', 'S23').
+            industry: Optional YC industry facet (e.g. 'B2B', 'Fintech', 'Healthcare', 'Consumer').
+            is_hiring: Filter to YC startups currently hiring (true/false).
+            top_company: Filter to YC Top Companies (true/false).
+            status: Optional company status ('Active', 'Public', 'Acquired', 'Inactive').
+            page: Result page number (1-100). (default 1, 1..100)
+            limit: Maximum YC companies to return per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "batch": batch,
+            "industry": industry,
+            "is_hiring": is_hiring,
+            "top_company": top_company,
+            "status": status,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/ycombinator/companies", json=_drop_none(body))

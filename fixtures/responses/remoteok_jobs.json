@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/remoteok/jobs",
+    "query": "python",
+    "limit": 25
+  },
+  "total_matched": 18,
+  "count": 1,
+  "jobs": [
+    {
+      "job_id": "1139502",
+      "title": "Senior Python Infrastructure Engineer",
+      "company_name": "CrowdStrike",
+      "company_logo": "https://remoteok.com/assets/img/jobs/example.png",
+      "location": "US Only",
+      "salary_min": 150000,
+      "salary_max": 190000,
+      "tags": [
+        "python",
+        "devops"
+      ],
+      "verified": true,
+      "posted_at": "2026-12-24T04:40:22+00:00",
+      "url": "https://remoteok.com/remote-jobs/1139502",
+      "apply_url": "https://remoteok.com/l/1139502",
+      "description_snippet": "Build distributed security telemetry pipelines in Python."
+    }
+  ]
+}

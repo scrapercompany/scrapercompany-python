@@ -1,0 +1,21 @@
+{
+  "search_parameters": {
+    "engine": "/v1/espn/news",
+    "sport": "tennis",
+    "league": "atp",
+    "limit": 15
+  },
+  "count": 1,
+  "articles": [
+    {
+      "id": "espn-43000123",
+      "headline": "ATP Finals preview and rankings outlook",
+      "description": "Key storylines heading into the ATP season finale.",
+      "published": "2026-12-24T12:00:00Z",
+      "last_modified": "2026-12-24T12:15:00Z",
+      "byline": "ESPN News Services",
+      "image_url": "https://a.espncdn.com/photo/sample.jpg",
+      "url": "https://www.espn.com/tennis/story/_/id/43000123"
+    }
+  ]
+}

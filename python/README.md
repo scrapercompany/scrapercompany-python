@@ -2,7 +2,7 @@
 
 `scrapercompany` is the official Python client for the [ScraperCompany API](https://scrapercompany.com). One API key returns live hotel rates from [Google Hotels](https://scrapercompany.com/google-hotels-api), [Booking.com](https://scrapercompany.com/booking-com-api), [Expedia](https://scrapercompany.com/expedia-api), [Hotels.com](https://scrapercompany.com/hotels-com-api), [Agoda](https://scrapercompany.com/agoda-api), [Tripadvisor](https://scrapercompany.com/tripadvisor-api), [Airbnb](https://scrapercompany.com/airbnb-api) and [Vrbo](https://scrapercompany.com/vrbo-api), [Google Flights](https://scrapercompany.com/google-flights-api) itineraries, [guest reviews](https://scrapercompany.com/hotel-reviews-api) and hotels' own [direct booking-engine rates](https://scrapercompany.com/hotel-direct-rates-api), as JSON. The same key also reaches Google Search, Maps and Trends, jobs, e-commerce, YouTube and app-store data.
 
-- **Full 598-operation coverage** across 222 modular, lazily instantiated resources.
+- **Full 639-operation coverage** across 253 modular, lazily instantiated resources.
 - **Sync and async** clients with the same methods (`ScraperCompany`, `AsyncScraperCompany`).
 - **Typed**: every method has keyword-only, documented parameters, and responses are `TypedDict` models generated from the [OpenAPI spec](https://scrapercompany.com/openapi.json). Ships `py.typed`.
 - **Credits & guardrails**: `res.credits_charged` / `res.credits_remaining`, `on_charge` callback, and `max_credits` budget caps.
@@ -95,7 +95,7 @@ Every endpoint of the [API reference](https://scrapercompany.com/docs/reference)
 <!-- BEGIN:methods -->
 <!-- AUTO-GENERATED from spec/openapi.json by tools/generate.py. Do not edit by hand. -->
 
-Covers all **598 operations** across **222 resources** in `spec/openapi.json`. Credits are per successful call; failed calls (4xx/5xx) and empty result pages are free. `+` means the cost grows with options (see the reference page).
+Covers all **639 operations** across **253 resources** in `spec/openapi.json`. Credits are per successful call; failed calls (4xx/5xx) and empty result pages are free. `+` means the cost grows with options (see the reference page).
 
 <details open>
 <summary><strong>Hotels, flights, rentals and travel</strong> (109 methods across 37 resources)</summary>
@@ -276,7 +276,7 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 </details>
 
 <details>
-<summary><strong>E-commerce, retail and marketplaces</strong> (74 methods across 25 resources)</summary>
+<summary><strong>E-commerce, retail and marketplaces</strong> (79 methods across 29 resources)</summary>
 
 | Method | Endpoint | Credits | Page |
 |---|---|---|---|
@@ -337,7 +337,11 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.idealo.search()` | `POST /v1/retail/idealo/search` | 13 | [/apis](https://scrapercompany.com/apis) |
 | `client.idealo.offers()` | `POST /v1/retail/idealo/offers` | 13 | [/apis](https://scrapercompany.com/apis) |
 | `client.karrot.search()` | `POST /v1/karrot/search` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.kickstarter.search()` | `POST /v1/kickstarter/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.kijiji.search()` | `POST /v1/kijiji/search` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.kleinanzeigen.search()` | `POST /v1/kleinanzeigen/search` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.open_food_facts.search()` | `POST /v1/openfoodfacts/search` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.open_food_facts.product()` | `POST /v1/openfoodfacts/product` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.pricecharting.search()` | `POST /v1/pricecharting/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.recalls.search()` | `POST /v1/recalls/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.resy.search()` | `POST /v1/resy/search` | 2 | [/apis](https://scrapercompany.com/apis) |
@@ -345,6 +349,7 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.resy.availability()` | `POST /v1/resy/availability` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.reverb.search()` | `POST /v1/reverb/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.reverb.listing()` | `POST /v1/reverb/listing` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.subito.search()` | `POST /v1/subito/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.target.search()` | `POST /v1/retail/target/search` | 6 | [/apis](https://scrapercompany.com/apis) |
 | `client.target.stores()` | `POST /v1/retail/target/stores` | 1 | [/apis](https://scrapercompany.com/apis) |
 | `client.target.product()` | `POST /v1/retail/target/product` | 3 | [/apis](https://scrapercompany.com/apis) |
@@ -451,7 +456,7 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 </details>
 
 <details>
-<summary><strong>Jobs and careers</strong> (24 methods across 12 resources)</summary>
+<summary><strong>Jobs and careers</strong> (34 methods across 21 resources)</summary>
 
 | Method | Endpoint | Credits | Page |
 |---|---|---|---|
@@ -470,8 +475,15 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.bayt.job()` | `POST /v1/bayt/job` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.dice.jobs()` | `POST /v1/dice/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.dice.job()` | `POST /v1/dice/job` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.himalayas.jobs()` | `POST /v1/himalayas/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.hiring_cafe.jobs()` | `POST /v1/hiring_cafe/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.jobicy.jobs()` | `POST /v1/jobicy/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.naukri.jobs()` | `POST /v1/naukri/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.naukri.job()` | `POST /v1/naukri/job` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.naukrigulf.jobs()` | `POST /v1/naukrigulf/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.reed.jobs()` | `POST /v1/reed/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.reed.job()` | `POST /v1/reed/job` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.remoteok.jobs()` | `POST /v1/remoteok/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.remotive.jobs()` | `POST /v1/remotive/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.seek.jobs()` | `POST /v1/seek/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.seek.job()` | `POST /v1/seek/job` | 2 | [/apis](https://scrapercompany.com/apis) |
@@ -479,11 +491,14 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.stepstone.job()` | `POST /v1/stepstone/job` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.upwork.jobs()` | `POST /v1/upwork/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.upwork.job()` | `POST /v1/upwork/job` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.welcome_to_the_jungle.jobs()` | `POST /v1/wttj/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.wellfound.jobs()` | `POST /v1/wellfound/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.xing.jobs()` | `POST /v1/xing/jobs` | 2 | [/apis](https://scrapercompany.com/apis) |
 
 </details>
 
 <details>
-<summary><strong>Real estate</strong> (21 methods across 11 resources)</summary>
+<summary><strong>Real estate</strong> (24 methods across 14 resources)</summary>
 
 | Method | Endpoint | Credits | Page |
 |---|---|---|---|
@@ -503,22 +518,28 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.apartments.property()` | `POST /v1/apartments/property` | 5 | [/apis](https://scrapercompany.com/apis) |
 | `client.domain.locations()` | `POST /v1/domain/locations` | 1 | [/apis](https://scrapercompany.com/apis) |
 | `client.domain.search()` | `POST /v1/domain/search` | 3 | [/apis](https://scrapercompany.com/apis) |
+| `client.fotocasa.search()` | `POST /v1/fotocasa/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.onthemarket.search()` | `POST /v1/onthemarket/search` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.otodom.search()` | `POST /v1/otodom/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.properati.search()` | `POST /v1/properati/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.properati.listing()` | `POST /v1/properati/listing` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.rightmove.search()` | `POST /v1/rightmove/search` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.us_real_estate_agents.search()` | `POST /v1/us_real_estate_agents/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.zoopla.search()` | `POST /v1/zoopla/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 
 </details>
 
 <details>
-<summary><strong>Events and ticketing</strong> (27 methods across 5 resources)</summary>
+<summary><strong>Events and ticketing</strong> (32 methods across 7 resources)</summary>
 
 | Method | Endpoint | Credits | Page |
 |---|---|---|---|
 | `client.draftkings.slates()` | `POST /v1/draftkings/slates` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.draftkings.contests()` | `POST /v1/draftkings/contests` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.draftkings.salaries()` | `POST /v1/draftkings/salaries` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.espn.scoreboard()` | `POST /v1/espn/scoreboard` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.espn.standings()` | `POST /v1/espn/standings` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.espn.news()` | `POST /v1/espn/news` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.events.search()` | `POST /v1/events/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.events.eventbrite_search()` | `POST /v1/events/eventbrite/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.events.eventbrite_event()` | `POST /v1/events/eventbrite/event` | 2 | [/apis](https://scrapercompany.com/apis) |
@@ -543,11 +564,13 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.facebook_events.event()` | `POST /v1/facebook/event` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.meetup.search()` | `POST /v1/meetup/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.odds.compare()` | `POST /v1/odds/compare` | 5 | [/apis](https://scrapercompany.com/apis) |
+| `client.transfermarkt.search()` | `POST /v1/transfermarkt/search` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.transfermarkt.player()` | `POST /v1/transfermarkt/player` | 2 | [/apis](https://scrapercompany.com/apis) |
 
 </details>
 
 <details>
-<summary><strong>Finance, crypto, banking and compliance</strong> (38 methods across 14 resources)</summary>
+<summary><strong>Finance, crypto, banking and compliance</strong> (43 methods across 17 resources)</summary>
 
 | Method | Endpoint | Credits | Page |
 |---|---|---|---|
@@ -559,6 +582,8 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.coingecko.markets()` | `POST /v1/coingecko/markets` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.coingecko.search()` | `POST /v1/coingecko/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.coingecko.coin()` | `POST /v1/coingecko/coin` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.coinpaprika.tickers()` | `POST /v1/coinpaprika/tickers` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.coinpaprika.search()` | `POST /v1/coinpaprika/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.compliance.sanctions()` | `POST /v1/compliance/sanctions` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.crypto_perpetuals.crypto_perps_funding()` | `POST /v1/crypto_perps/funding` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.crypto_perpetuals.crypto_perps_markets()` | `POST /v1/crypto_perps/markets` | 2 | [/apis](https://scrapercompany.com/apis) |
@@ -569,10 +594,13 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.dexscreener.token()` | `POST /v1/dexscreener/token` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.dexscreener.pair()` | `POST /v1/dexscreener/pair` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.earnings_calendar.earnings_calendar()` | `POST /v1/markets/earnings_calendar` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.fdic.institutions()` | `POST /v1/fdic/institutions` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.finance.exchange_rates()` | `POST /v1/finance/exchange_rates` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.finance.treasury_yields()` | `POST /v1/finance/treasury_yields` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.finance.macro()` | `POST /v1/finance/macro` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.finviz.quote()` | `POST /v1/finviz/quote` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.geckoterminal.trending()` | `POST /v1/geckoterminal/trending` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.geckoterminal.search()` | `POST /v1/geckoterminal/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.sec_edgar.companies()` | `POST /v1/sec/companies` | 1 | [/apis](https://scrapercompany.com/apis) |
 | `client.sec_edgar.filings()` | `POST /v1/sec/filings` | 1 | [/apis](https://scrapercompany.com/apis) |
 | `client.sec_edgar.financials()` | `POST /v1/sec/financials` | 2 | [/apis](https://scrapercompany.com/apis) |
@@ -593,7 +621,7 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 </details>
 
 <details>
-<summary><strong>Company registries, B2B intel and government</strong> (92 methods across 48 resources)</summary>
+<summary><strong>Company registries, B2B intel and government</strong> (97 methods across 53 resources)</summary>
 
 | Method | Endpoint | Credits | Page |
 |---|---|---|---|
@@ -612,6 +640,7 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.clutch.search()` | `POST /v1/clutch/search` | 1 | [/apis](https://scrapercompany.com/apis) |
 | `client.clutch.company()` | `POST /v1/clutch/company` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.clutch.reviews()` | `POST /v1/clutch/reviews` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.cms_hospitals.search()` | `POST /v1/cms_hospitals/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.code_violations.search()` | `POST /v1/code_violations/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.comexstat.trade()` | `POST /v1/comexstat/trade` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.comexstat.metadata()` | `POST /v1/comexstat/metadata` | 2 | [/apis](https://scrapercompany.com/apis) |
@@ -661,6 +690,7 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.nhtsa.vin()` | `POST /v1/nhtsa/vin` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.nhtsa.recalls()` | `POST /v1/nhtsa/recalls` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.nhtsa.complaints()` | `POST /v1/nhtsa/complaints` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.northdata.search()` | `POST /v1/northdata/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.norway_brreg.search()` | `POST /v1/norway_brreg/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.norway_brreg.company()` | `POST /v1/norway_brreg/company` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.norway_brreg.roles()` | `POST /v1/norway_brreg/roles` | 2 | [/apis](https://scrapercompany.com/apis) |
@@ -682,6 +712,8 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.uk_charities.charity()` | `POST /v1/uk_charities/charity` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.uk_contracts.search()` | `POST /v1/uk_contracts/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.uk_contracts.notice()` | `POST /v1/uk_contracts/notice` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.us_attorneys.search()` | `POST /v1/us_attorneys/search` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.us_congress.disclosures()` | `POST /v1/us_congress/disclosures` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.us_entities.search()` | `POST /v1/us_entities/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.us_licenses.search()` | `POST /v1/us_licenses/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.us_nonprofits.search()` | `POST /v1/us_nonprofits/search` | 2 | [/apis](https://scrapercompany.com/apis) |
@@ -689,11 +721,12 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.us_permits.search()` | `POST /v1/us_permits/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.usaspending.awards()` | `POST /v1/usaspending/awards` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.website_contacts.extract()` | `POST /v1/contacts/extract` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.ycombinator.companies()` | `POST /v1/ycombinator/companies` | 2 | [/apis](https://scrapercompany.com/apis) |
 
 </details>
 
 <details>
-<summary><strong>Developer, packages, science and reference</strong> (52 methods across 23 resources)</summary>
+<summary><strong>Developer, packages, science and reference</strong> (60 methods across 28 resources)</summary>
 
 | Method | Endpoint | Credits | Page |
 |---|---|---|---|
@@ -702,9 +735,14 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.archive.wayback()` | `POST /v1/archive/wayback` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.arxiv.search()` | `POST /v1/arxiv/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.arxiv.paper()` | `POST /v1/arxiv/paper` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.clinicaltrials.search()` | `POST /v1/clinicaltrials/search` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.clinicaltrials.study()` | `POST /v1/clinicaltrials/study` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.crossref.search()` | `POST /v1/crossref/search` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.crossref.doi()` | `POST /v1/crossref/doi` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.docker_hub.search()` | `POST /v1/dockerhub/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.docker_hub.repository()` | `POST /v1/dockerhub/repository` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.email.disposable()` | `POST /v1/email/disposable` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.firefox_addons.search()` | `POST /v1/firefox_addons/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.geo.ip()` | `POST /v1/geo/ip` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.geo.weather()` | `POST /v1/geo/weather` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.geo.air_quality()` | `POST /v1/geo/air_quality` | 2 | [/apis](https://scrapercompany.com/apis) |
@@ -719,6 +757,8 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.hacker_news.search()` | `POST /v1/hacker_news/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.hacker_news.item()` | `POST /v1/hacker_news/item` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.hacker_news.user()` | `POST /v1/hacker_news/user` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.huggingface.models()` | `POST /v1/huggingface/models` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.huggingface.datasets()` | `POST /v1/huggingface/datasets` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.nominatim.search()` | `POST /v1/nominatim/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.nominatim.reverse()` | `POST /v1/nominatim/reverse` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.npm.search()` | `POST /v1/npm/search` | 2 | [/apis](https://scrapercompany.com/apis) |
@@ -749,6 +789,7 @@ Covers all **598 operations** across **222 resources** in `spec/openapi.json`. C
 | `client.weather.forecast()` | `GET /v1/weather/forecast` | free | [/apis](https://scrapercompany.com/apis) |
 | `client.wikipedia.search()` | `POST /v1/wikipedia/search` | 2 | [/apis](https://scrapercompany.com/apis) |
 | `client.wikipedia.article()` | `POST /v1/wikipedia/article` | 2 | [/apis](https://scrapercompany.com/apis) |
+| `client.wordpress.plugins()` | `POST /v1/wordpress/plugins` | 2 | [/apis](https://scrapercompany.com/apis) |
 
 </details>
 

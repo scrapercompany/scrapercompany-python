@@ -1,0 +1,44 @@
+{
+  "search_parameters": {
+    "engine": "/v1/clinicaltrials/study",
+    "nct_id": "NCT04280705"
+  },
+  "study": {
+    "nct_id": "NCT04280705",
+    "brief_title": "Phase 3 Study of Semaglutide in Adults With Type 2 Diabetes",
+    "official_title": "A Randomized Double-Blind Phase 3 Study of Semaglutide vs Placebo",
+    "status": "RECRUITING",
+    "start_date": "2027-03-28",
+    "primary_completion_date": "2028-03-11",
+    "completion_date": "2028-06-26",
+    "last_update_date": "2026-11-20",
+    "sponsor": "Novo Nordisk A/S",
+    "sponsor_class": "INDUSTRY",
+    "study_type": "INTERVENTIONAL",
+    "phases": [
+      "PHASE3"
+    ],
+    "enrollment_count": 620,
+    "enrollment_type": "ESTIMATED",
+    "conditions": [
+      "Type 2 Diabetes Mellitus"
+    ],
+    "interventions": [
+      {
+        "type": "DRUG",
+        "name": "Semaglutide"
+      }
+    ],
+    "location_count": 42,
+    "countries": [
+      "Canada",
+      "Germany",
+      "United States"
+    ],
+    "url": "https://clinicaltrials.gov/study/NCT04280705",
+    "brief_summary": "Evaluates efficacy and safety of once-weekly semaglutide in adults.",
+    "eligibility_sex": "ALL",
+    "minimum_age": "18 Years",
+    "maximum_age": "75 Years"
+  }
+}

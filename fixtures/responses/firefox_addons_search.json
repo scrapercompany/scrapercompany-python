@@ -1,0 +1,45 @@
+{
+  "search_parameters": {
+    "engine": "/v1/firefox_addons/search",
+    "query": "adblock",
+    "addon_type": "extension",
+    "sort": "users",
+    "page": 1,
+    "limit": 25
+  },
+  "total_results": 2974,
+  "total_pages": 119,
+  "page": 1,
+  "has_more": true,
+  "count": 1,
+  "addons": [
+    {
+      "addon_id": 607454,
+      "slug": "ublock-origin",
+      "name": "uBlock Origin",
+      "summary": "Finally, an efficient wide-spectrum content blocker. Easy on CPU and memory.",
+      "addon_type": "extension",
+      "version": "1.61.2",
+      "average_daily_users": 11612202,
+      "weekly_downloads": 235375,
+      "rating_average": 4.8,
+      "rating_count": 22409,
+      "authors": [
+        {
+          "name": "Raymond Hill",
+          "username": "gorhill",
+          "url": "https://addons.mozilla.org/en-US/firefox/user/11423598/"
+        }
+      ],
+      "categories": [
+        "privacy-security"
+      ],
+      "homepage_url": "https://github.com/gorhill/uBlock#ublock-origin",
+      "support_url": "https://old.reddit.com/r/uBlockOrigin/",
+      "is_recommended": true,
+      "created_at": "2015-04-25T07:26:22Z",
+      "last_updated": "2026-12-24T19:52:02Z",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/"
+    }
+  ]
+}

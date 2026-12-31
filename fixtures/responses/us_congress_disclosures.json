@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/us_congress/disclosures",
+    "year": 2026,
+    "state": "MO",
+    "filing_type": "P",
+    "limit": 25
+  },
+  "total_matched": 12,
+  "count": 1,
+  "disclosures": [
+    {
+      "doc_id": "20034201",
+      "member_name": "Mark Alford",
+      "prefix": "Hon.",
+      "first_name": "Mark",
+      "last_name": "Alford",
+      "filing_type": "P",
+      "filing_type_label": "Periodic Transaction Report (Stock Trade)",
+      "state": "MO",
+      "district": "04",
+      "state_district": "MO04",
+      "year": 2026,
+      "filing_date": "3/31/2026",
+      "pdf_url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034201.pdf"
+    }
+  ]
+}

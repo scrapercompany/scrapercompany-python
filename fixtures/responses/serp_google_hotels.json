@@ -8,8 +8,8 @@
   "search_parameters": {
     "engine": "/v1/serp/google_hotels",
     "q": "hotels in Montreal",
-    "check_in_date": "2027-05-02",
-    "check_out_date": "2027-05-04",
+    "check_in_date": "2027-05-03",
+    "check_out_date": "2027-05-05",
     "adults": 2,
     "currency": "CAD",
     "gl": "ca",

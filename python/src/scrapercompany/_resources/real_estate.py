@@ -662,6 +662,58 @@ class Domain:
         return self._client.request("POST", "/v1/domain/search", json=_drop_none(body))
 
 
+class Fotocasa:
+    """Fotocasa Spain: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        location: Optional[str] = None,
+        operation: Optional[str] = None,
+        property_type: Optional[str] = None,
+        min_price: Optional[int] = None,
+        max_price: Optional[int] = None,
+        min_rooms: Optional[int] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.FotocasaSearchResponse]":
+        """Search 500,000+ Spanish homes for sale & rent on Fotocasa with agency phones, prices and sqm.
+
+        Search Spanish real estate listings on Fotocasa by city/province, buy/rent, price, and
+        rooms.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/fotocasa-search
+
+        Args:
+            location: Spanish city/province (`madrid`, `barcelona`, `valencia`, `malaga`, `alicante`,
+                `sevilla`, `mallorca`, `zaragoza`, `spain`) or 9-part Fotocasa `combinedLocationIds`.
+                (default 'madrid')
+            operation: Transaction type: `buy` or `rent`. (default 'buy')
+            property_type: Property category: `home`, `commercial`, `office`, `garage`, or `land`. (default 'home')
+            min_price: Optional minimum price in EUR.
+            max_price: Optional maximum price in EUR.
+            min_rooms: Optional minimum bedrooms.
+            page: 1-based page number. (default 1, 1..100)
+            limit: Properties per page (1-30). (default 30, 1..30)
+        """
+        body = {
+            "location": location,
+            "operation": operation,
+            "property_type": property_type,
+            "min_price": min_price,
+            "max_price": max_price,
+            "min_rooms": min_rooms,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/fotocasa/search", json=_drop_none(body))
+
+
 class Onthemarket:
     """OnTheMarket: https://scrapercompany.com/apis"""
 
@@ -712,6 +764,61 @@ class Onthemarket:
             "page": page,
         }
         return self._client.request("POST", "/v1/onthemarket/search", json=_drop_none(body))
+
+
+class Otodom:
+    """Otodom Poland Property: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        location: Optional[str] = None,
+        transaction: Optional[str] = None,
+        property_type: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+        price_min: Optional[int] = None,
+        price_max: Optional[int] = None,
+        area_min: Optional[int] = None,
+        area_max: Optional[int] = None,
+    ) -> "ApiResponse[t.OtodomSearchResponse]":
+        """Search Polish real estate listings for sale or rent on Otodom.pl.
+
+        Search apartments, houses, land, and commercial properties in Poland on Otodom.pl.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/otodom-search
+
+        Args:
+            location: Polish city shortcut ('warszawa', 'krakow', 'wroclaw', 'gdansk', 'poznan', 'lodz',
+                'katowice') or Otodom voivodeship/city path (e.g. 'mazowieckie/warszawa'). (default
+                'warszawa')
+            transaction: Listing type: 'buy' (or 'sprzedaz') or 'rent' (or 'wynajem'). (default 'buy')
+            property_type: Property type: 'apartment', 'house', 'land', 'commercial', or 'room'. (default
+                'apartment')
+            page: Result page number (1-100). (default 1, 1..100)
+            limit: Maximum listings to return per page (1-72). (default 36, 1..72)
+            price_min: Optional minimum price in PLN.
+            price_max: Optional maximum price in PLN.
+            area_min: Optional minimum area in square meters.
+            area_max: Optional maximum area in square meters.
+        """
+        body = {
+            "location": location,
+            "transaction": transaction,
+            "property_type": property_type,
+            "page": page,
+            "limit": limit,
+            "price_min": price_min,
+            "price_max": price_max,
+            "area_min": area_min,
+            "area_max": area_max,
+        }
+        return self._client.request("POST", "/v1/otodom/search", json=_drop_none(body))
 
 
 class Properati:
@@ -825,6 +932,57 @@ class Rightmove:
             "min_bedrooms": min_bedrooms,
         }
         return self._client.request("POST", "/v1/rightmove/search", json=_drop_none(body))
+
+
+class UsRealEstateAgents:
+    """US Real Estate Agents: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        state: Union[Literal["NY", "CO", "CA", "CT", "TX", "DE", "PA"], str],
+        name: Optional[str] = None,
+        city: Optional[str] = None,
+        brokerage: Optional[str] = None,
+        license_number: Optional[str] = None,
+        limit: Optional[int] = None,
+        offset: Optional[int] = None,
+    ) -> "ApiResponse[t.UsRealEstateAgentsSearchResponse]":
+        """Search US licensed real estate agents and brokers across NY, CO, CA, CT, TX, DE, and PA.
+
+        Search official US state real estate licensing registries by state, name, city,
+        brokerage, or license number.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/us-real-estate-agents-search
+
+        Args:
+            state: Two-letter US state code: NY, CO, CA, CT, TX, DE, or PA.
+            name: Licensee name or last name.
+            city: Business or mailing city.
+            brokerage: Brokerage or company name (NY, CO, CT).
+            license_number: State real estate license number.
+            limit: Maximum licensees to return (1-200). (default 25, 1..200)
+            offset: Pagination offset (NY, CO, CT). (default 0, 0..10000)
+        """
+        body = {
+            "state": state,
+            "name": name,
+            "city": city,
+            "brokerage": brokerage,
+            "license_number": license_number,
+            "limit": limit,
+            "offset": offset,
+        }
+        return self._client.request(
+            "POST",
+            "/v1/us_real_estate_agents/search",
+            json=_drop_none(body),
+        )
 
 
 class Zoopla:
@@ -1519,6 +1677,58 @@ class AsyncDomain:
         return await self._client.request("POST", "/v1/domain/search", json=_drop_none(body))
 
 
+class AsyncFotocasa:
+    """Fotocasa Spain: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        location: Optional[str] = None,
+        operation: Optional[str] = None,
+        property_type: Optional[str] = None,
+        min_price: Optional[int] = None,
+        max_price: Optional[int] = None,
+        min_rooms: Optional[int] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.FotocasaSearchResponse]":
+        """Search 500,000+ Spanish homes for sale & rent on Fotocasa with agency phones, prices and sqm.
+
+        Search Spanish real estate listings on Fotocasa by city/province, buy/rent, price, and
+        rooms.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/fotocasa-search
+
+        Args:
+            location: Spanish city/province (`madrid`, `barcelona`, `valencia`, `malaga`, `alicante`,
+                `sevilla`, `mallorca`, `zaragoza`, `spain`) or 9-part Fotocasa `combinedLocationIds`.
+                (default 'madrid')
+            operation: Transaction type: `buy` or `rent`. (default 'buy')
+            property_type: Property category: `home`, `commercial`, `office`, `garage`, or `land`. (default 'home')
+            min_price: Optional minimum price in EUR.
+            max_price: Optional maximum price in EUR.
+            min_rooms: Optional minimum bedrooms.
+            page: 1-based page number. (default 1, 1..100)
+            limit: Properties per page (1-30). (default 30, 1..30)
+        """
+        body = {
+            "location": location,
+            "operation": operation,
+            "property_type": property_type,
+            "min_price": min_price,
+            "max_price": max_price,
+            "min_rooms": min_rooms,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/fotocasa/search", json=_drop_none(body))
+
+
 class AsyncOnthemarket:
     """OnTheMarket: https://scrapercompany.com/apis"""
 
@@ -1569,6 +1779,61 @@ class AsyncOnthemarket:
             "page": page,
         }
         return await self._client.request("POST", "/v1/onthemarket/search", json=_drop_none(body))
+
+
+class AsyncOtodom:
+    """Otodom Poland Property: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        location: Optional[str] = None,
+        transaction: Optional[str] = None,
+        property_type: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+        price_min: Optional[int] = None,
+        price_max: Optional[int] = None,
+        area_min: Optional[int] = None,
+        area_max: Optional[int] = None,
+    ) -> "ApiResponse[t.OtodomSearchResponse]":
+        """Search Polish real estate listings for sale or rent on Otodom.pl.
+
+        Search apartments, houses, land, and commercial properties in Poland on Otodom.pl.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/otodom-search
+
+        Args:
+            location: Polish city shortcut ('warszawa', 'krakow', 'wroclaw', 'gdansk', 'poznan', 'lodz',
+                'katowice') or Otodom voivodeship/city path (e.g. 'mazowieckie/warszawa'). (default
+                'warszawa')
+            transaction: Listing type: 'buy' (or 'sprzedaz') or 'rent' (or 'wynajem'). (default 'buy')
+            property_type: Property type: 'apartment', 'house', 'land', 'commercial', or 'room'. (default
+                'apartment')
+            page: Result page number (1-100). (default 1, 1..100)
+            limit: Maximum listings to return per page (1-72). (default 36, 1..72)
+            price_min: Optional minimum price in PLN.
+            price_max: Optional maximum price in PLN.
+            area_min: Optional minimum area in square meters.
+            area_max: Optional maximum area in square meters.
+        """
+        body = {
+            "location": location,
+            "transaction": transaction,
+            "property_type": property_type,
+            "page": page,
+            "limit": limit,
+            "price_min": price_min,
+            "price_max": price_max,
+            "area_min": area_min,
+            "area_max": area_max,
+        }
+        return await self._client.request("POST", "/v1/otodom/search", json=_drop_none(body))
 
 
 class AsyncProperati:
@@ -1682,6 +1947,57 @@ class AsyncRightmove:
             "min_bedrooms": min_bedrooms,
         }
         return await self._client.request("POST", "/v1/rightmove/search", json=_drop_none(body))
+
+
+class AsyncUsRealEstateAgents:
+    """US Real Estate Agents: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        state: Union[Literal["NY", "CO", "CA", "CT", "TX", "DE", "PA"], str],
+        name: Optional[str] = None,
+        city: Optional[str] = None,
+        brokerage: Optional[str] = None,
+        license_number: Optional[str] = None,
+        limit: Optional[int] = None,
+        offset: Optional[int] = None,
+    ) -> "ApiResponse[t.UsRealEstateAgentsSearchResponse]":
+        """Search US licensed real estate agents and brokers across NY, CO, CA, CT, TX, DE, and PA.
+
+        Search official US state real estate licensing registries by state, name, city,
+        brokerage, or license number.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/us-real-estate-agents-search
+
+        Args:
+            state: Two-letter US state code: NY, CO, CA, CT, TX, DE, or PA.
+            name: Licensee name or last name.
+            city: Business or mailing city.
+            brokerage: Brokerage or company name (NY, CO, CT).
+            license_number: State real estate license number.
+            limit: Maximum licensees to return (1-200). (default 25, 1..200)
+            offset: Pagination offset (NY, CO, CT). (default 0, 0..10000)
+        """
+        body = {
+            "state": state,
+            "name": name,
+            "city": city,
+            "brokerage": brokerage,
+            "license_number": license_number,
+            "limit": limit,
+            "offset": offset,
+        }
+        return await self._client.request(
+            "POST",
+            "/v1/us_real_estate_agents/search",
+            json=_drop_none(body),
+        )
 
 
 class AsyncZoopla:

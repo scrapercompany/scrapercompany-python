@@ -3,7 +3,7 @@
     "engine": "/v1/ota/booking/rooms/calendar",
     "pagename": "avenir-montmartre",
     "country": "fr",
-    "start_date": "2027-06-25",
+    "start_date": "2027-06-26",
     "days": 2,
     "nights": 1,
     "currency": "EUR",
@@ -23,8 +23,8 @@
   },
   "dates": [
     {
-      "check_in": "2027-06-25",
-      "check_out": "2027-06-26",
+      "check_in": "2027-06-26",
+      "check_out": "2027-06-27",
       "nights": 1,
       "available": true,
       "availability": "available",

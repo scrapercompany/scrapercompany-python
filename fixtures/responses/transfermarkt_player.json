@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/transfermarkt/player",
+    "player_id": "418560"
+  },
+  "player": {
+    "player_id": "418560",
+    "name": "Erling Haaland",
+    "full_name": "Erling Braut Haaland",
+    "shirt_number": "#9",
+    "market_value": "€220.00M",
+    "date_of_birth_age": "21/07/2000 (26)",
+    "age": 26,
+    "place_of_birth": "Leeds",
+    "height": "1,95 m",
+    "citizenship": [
+      "Norway"
+    ],
+    "position": "Attack - Centre-Forward",
+    "foot": "left",
+    "agent": "Rafaela Pimenta",
+    "current_club": "Manchester City",
+    "joined": "01/07/2022",
+    "contract_expires": "30/06/2034",
+    "outfitter": "Nike",
+    "portrait_url": "https://img.a.transfermarkt.technology/portrait/header/418560.jpg",
+    "url": "https://www.transfermarkt.com/erling-haaland/profil/spieler/418560"
+  }
+}

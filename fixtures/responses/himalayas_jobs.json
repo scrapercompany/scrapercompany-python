@@ -1,0 +1,48 @@
+{
+  "search_parameters": {
+    "engine": "/v1/himalayas/jobs",
+    "offset": 0,
+    "limit": 20
+  },
+  "total_jobs": 123164,
+  "offset": 0,
+  "next_offset": 20,
+  "has_more": true,
+  "count": 1,
+  "jobs": [
+    {
+      "guid": "https://himalayas.app/companies/acme/jobs/senior-python-engineer",
+      "title": "Senior Python Engineer",
+      "company_name": "Acme Remote",
+      "company_slug": "acme",
+      "company_logo": "https://cdn-images.himalayas.app/example.png",
+      "employment_type": "Full Time",
+      "seniority": [
+        "Senior"
+      ],
+      "categories": [
+        "Software Engineering",
+        "Python"
+      ],
+      "parent_categories": [
+        "Engineering"
+      ],
+      "location_restrictions": [
+        "United States",
+        "Canada"
+      ],
+      "timezone_restrictions": [
+        -8,
+        -5
+      ],
+      "salary_min": 140000,
+      "salary_max": 175000,
+      "salary_currency": "USD",
+      "salary_period": "YEAR",
+      "published_at": "2026-12-24T00:00:00Z",
+      "expires_at": "2027-01-24T00:00:00Z",
+      "excerpt": "Lead backend API architecture in Python and distributed systems.",
+      "url": "https://himalayas.app/companies/acme/jobs/senior-python-engineer"
+    }
+  ]
+}

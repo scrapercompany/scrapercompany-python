@@ -1845,6 +1845,32 @@ class CfpbSearchRequest(TypedDict, total=False):
     offset: int
 
 
+class ClinicalTrialsSearchRequest(TypedDict, total=False):
+    """Search ClinicalTrials.gov v2 clinical studies."""
+
+    # Disease or medical condition (e.g. `diabetes`, `lung cancer`, `obesity`).
+    condition: Optional[str]
+    # Drug, therapy, device, or intervention name (e.g. `semaglutide`, `pembrolizumab`).
+    intervention: Optional[str]
+    # Lead sponsor or pharmaceutical company (e.g. `Pfizer`, `Eli Lilly`, `Novartis`).
+    sponsor: Optional[str]
+    # Recruitment status filter: `RECRUITING`, `NOT_YET_RECRUITING`, `ACTIVE_NOT_RECRUITING`, `COMPLETED`, `TERMINA…
+    status: Optional[str]
+    # Trial site city, state, or country (e.g. `Boston`, `United States`).
+    location: Optional[str]
+    # Cursor token returned by `next_page_token` to fetch the next page.
+    page_token: Optional[str]
+    # Studies per page (1-100).
+    limit: int
+
+
+class ClinicalTrialsStudyRequest(TypedDict):
+    """Fetch a single ClinicalTrials.gov v2 study record by NCT ID."""
+
+    # ClinicalTrials.gov NCT identifier or study URL (e.g. `NCT04280705`).
+    nct_id: str
+
+
 class ClutchCompanyRequest(TypedDict, total=False):
     """One Clutch.co B2B agency profile in full, by slug or profile URL."""
 
@@ -1893,6 +1919,25 @@ class ClutchSearchRequest(TypedDict):
     query: str
 
 
+class CmsHospitalsSearchRequest(TypedDict, total=False):
+    """Search US Medicare-certified hospitals from official CMS Provider Data."""
+
+    # Hospital name keyword (e.g. `Mayo`, `Mount Sinai`, `Memorial`).
+    query: Optional[str]
+    # 2-letter US state abbreviation (e.g. `NY`, `CA`, `TX`, `FL`).
+    state: Optional[str]
+    # Optional US city filter (e.g. `Boston`, `Chicago`).
+    city: Optional[str]
+    # Optional facility type filter (e.g. `Acute Care`, `Critical Access`, `Childrens`).
+    hospital_type: Optional[str]
+    # Optional CMS Overall Star Rating filter (1-5).
+    overall_rating: Optional[int]
+    # Zero-based pagination offset.
+    offset: int
+    # Hospitals per page (1-100).
+    limit: int
+
+
 class CodeViolationsSearchRequest(TypedDict, total=False):
     """Search Chicago municipal building code violations."""
 
@@ -1938,6 +1983,29 @@ class _CoinGeckoSearchRequestOptional(TypedDict, total=False):
 
 class CoinGeckoSearchRequest(_CoinGeckoSearchRequestRequired, _CoinGeckoSearchRequestOptional):
     """Search CoinGecko coins and exchanges by keyword or ticker symbol."""
+
+
+class _CoinPaprikaSearchRequestRequired(TypedDict):
+    # Coin name, ticker symbol, or exchange name (e.g. 'bitcoin', 'sol', 'binance').
+    query: str
+
+
+class _CoinPaprikaSearchRequestOptional(TypedDict, total=False):
+    # Maximum matches per entity type (1-100).
+    limit: int
+
+
+class CoinPaprikaSearchRequest(_CoinPaprikaSearchRequestRequired, _CoinPaprikaSearchRequestOptional):
+    """Search cryptocurrencies and exchanges on CoinPaprika."""
+
+
+class CoinPaprikaTickersRequest(TypedDict, total=False):
+    """Fetch top cryptocurrency tickers with market cap, 24h volume, beta, and ATH drawdown."""
+
+    # Quote currency code (e.g. 'USD', 'EUR', 'BTC').
+    quotes: str
+    # Number of top-ranked tickers to return (1-250).
+    limit: int
 
 
 class ComexStatMetadataRequest(TypedDict, total=False):
@@ -2212,6 +2280,30 @@ class CrexiSearchRequest(TypedDict, total=False):
     limit: int
     # Pagination offset.
     offset: int
+
+
+class CrossRefDoiRequest(TypedDict):
+    """Look up bibliographic metadata and citation counts for one DOI."""
+
+    # Digital Object Identifier (e.g. `10.1038/nature14539`) or `doi.org/...` URL.
+    doi: str
+
+
+class CrossRefSearchRequest(TypedDict, total=False):
+    """Search 160M+ scholarly works and DOIs in CrossRef."""
+
+    # Bibliographic search keywords, title, or author (e.g. `CRISPR gene editing`).
+    query: Optional[str]
+    # Optional CrossRef type filter (e.g. `journal-article`, `proceedings-article`, `book-chapter`, `posted-content…
+    work_type: Optional[str]
+    # Optional minimum publication year (e.g. `2022`).
+    from_year: Optional[int]
+    # Sort field: `relevance`, `is-referenced-by-count`, `published`, `updated`, or `deposited`.
+    sort: str
+    # Zero-based pagination offset.
+    offset: int
+    # Works per page (1-100).
+    limit: int
 
 
 class _CruisePortRequestRequired(TypedDict):
@@ -2784,6 +2876,56 @@ class EpaEchoFacilityRequest(TypedDict):
     registry_id: str
 
 
+class _EspnNewsRequestRequired(TypedDict):
+    # League alias ('atp', 'wta', 'nba', 'nfl', 'epl', 'ucl', 'ufc', 'f1') or ESPN league slug.
+    league: str
+
+
+class _EspnNewsRequestOptional(TypedDict, total=False):
+    # Optional ESPN sport slug; inferred automatically for built-in aliases.
+    sport: Optional[str]
+    # Maximum news articles to return (1-50).
+    limit: int
+
+
+class EspnNewsRequest(_EspnNewsRequestRequired, _EspnNewsRequestOptional):
+    """Fetch latest ESPN news headlines and articles for a league."""
+
+
+class _EspnScoreboardRequestRequired(TypedDict):
+    # League alias ('atp', 'wta', 'nba', 'nfl', 'mlb', 'nhl', 'epl', 'ucl', 'laliga', 'bundesliga', 'mls', 'ufc', '…
+    league: str
+
+
+class _EspnScoreboardRequestOptional(TypedDict, total=False):
+    # Optional ESPN sport slug ('tennis', 'basketball', 'football', 'baseball', 'hockey', 'soccer', 'mma'). Inferre…
+    sport: Optional[str]
+    # Optional date filter in YYYYMMDD or YYYY-MM-DD format (e.g. '20261224').
+    dates: Optional[str]
+    # Maximum events/matches to return (1-200).
+    limit: int
+
+
+class EspnScoreboardRequest(_EspnScoreboardRequestRequired, _EspnScoreboardRequestOptional):
+    """Fetch live or scheduled ESPN scores, match results, and linescores."""
+
+
+class _EspnStandingsRequestRequired(TypedDict):
+    # League alias ('epl', 'nba', 'nfl', 'mlb', 'nhl', 'laliga', 'bundesliga', 'seriea', 'mls') or ESPN league slug.
+    league: str
+
+
+class _EspnStandingsRequestOptional(TypedDict, total=False):
+    # Optional ESPN sport slug; inferred automatically for built-in aliases.
+    sport: Optional[str]
+    # Optional season year (e.g. 2026).
+    season: Optional[int]
+
+
+class EspnStandingsRequest(_EspnStandingsRequestRequired, _EspnStandingsRequestOptional):
+    """Fetch ESPN league standings tables by conference/division."""
+
+
 class EstoniaCompaniesCompanyRequest(TypedDict):
     """Read full Estonian Äriregister company profile by registry code or URL."""
 
@@ -2822,7 +2964,7 @@ class EtsySearchRequest(_EtsySearchRequestRequired, _EtsySearchRequestOptional):
 class EuTedNoticeRequest(TypedDict):
     """Read one EU TED procurement notice by publication number."""
 
-    # EU TED publication number (e.g. '418722-2016') or ted.europa.eu notice URL.
+    # EU TED publication number (e.g. '370737-2026') or ted.europa.eu notice URL.
     publication_number: str
 
 
@@ -3122,6 +3264,23 @@ class FacebookPageRequest(TypedDict):
     page: str
 
 
+class FdicInstitutionsRequest(TypedDict, total=False):
+    """Search official FDIC BankFind US insured banking institutions."""
+
+    # Bank name or keyword search (e.g. `JPMorgan`, `Community Bank`).
+    query: Optional[str]
+    # 2-letter US state abbreviation (e.g. `NY`, `CA`, `TX`, `FL`).
+    state: Optional[str]
+    # Exact FDIC Certificate Number (e.g. `628` for JPMorgan Chase Bank).
+    cert: Optional[int]
+    # When true, return only currently active FDIC-insured banks.
+    active_only: bool
+    # Zero-based pagination offset.
+    offset: int
+    # Banks per page (1-100), sorted by total assets descending.
+    limit: int
+
+
 class FederalRegisterDocumentRequest(TypedDict):
     """Read complete US Federal Register regulatory document metadata by document number."""
 
@@ -3198,6 +3357,23 @@ class _FinvizQuoteRequestOptional(TypedDict, total=False):
 
 class FinvizQuoteRequest(_FinvizQuoteRequestRequired, _FinvizQuoteRequestOptional):
     """Read Finviz stock quote, 80+ fundamental metrics, peers, and recent financial news."""
+
+
+class FirefoxAddonsSearchRequest(TypedDict, total=False):
+    """Search Mozilla Firefox Add-ons (extensions and themes)."""
+
+    # Extension keyword (e.g. `adblock`, `password`, `vpn`, `ai`).
+    query: Optional[str]
+    # Add-on type: `extension`, `statictheme`, `dictionary`, or `language`.
+    addon_type: Optional[str]
+    # Optional AMO category slug (e.g. `privacy-security`, `web-development`, `shopping`).
+    category: Optional[str]
+    # Sort order: `users`, `relevance`, `rating`, `hotness`, `downloads`, `updated`, or `created`.
+    sort: str
+    # 1-based page number.
+    page: int
+    # Add-ons per page (1-50).
+    limit: int
 
 
 class FlightStatsAirportRequest(TypedDict, total=False):
@@ -3565,6 +3741,27 @@ class FmcsaSearchRequest(_FmcsaSearchRequestRequired, _FmcsaSearchRequestOptiona
     """Search US DOT FMCSA SAFER trucking carriers and freight brokers by company name."""
 
 
+class FotocasaSearchRequest(TypedDict, total=False):
+    """Search Spanish homes for sale or rent on Fotocasa."""
+
+    # Spanish city/province (`madrid`, `barcelona`, `valencia`, `malaga`, `alicante`, `sevilla`, `mallorca`, `zarag…
+    location: str
+    # Transaction type: `buy` or `rent`.
+    operation: str
+    # Property category: `home`, `commercial`, `office`, `garage`, or `land`.
+    property_type: str
+    # Optional minimum price in EUR.
+    min_price: Optional[int]
+    # Optional maximum price in EUR.
+    max_price: Optional[int]
+    # Optional minimum bedrooms.
+    min_rooms: Optional[int]
+    # 1-based page number.
+    page: int
+    # Properties per page (1-30).
+    limit: int
+
+
 class FranceCompaniesCompanyRequest(TypedDict):
     """Read a complete French company profile by SIREN, SIRET, or portal URL."""
 
@@ -3616,6 +3813,35 @@ class _G2ReviewsRequestOptional(TypedDict, total=False):
 
 class G2ReviewsRequest(_G2ReviewsRequestRequired, _G2ReviewsRequestOptional):
     """The 25 newest G2 reviews for a product slug."""
+
+
+class _GeckoTerminalSearchRequestRequired(TypedDict):
+    # Token symbol, name, or contract/pool address (e.g. `BONK`, `PEPE`, `WETH`).
+    query: str
+
+
+class _GeckoTerminalSearchRequestOptional(TypedDict, total=False):
+    # Optional chain slug filter (e.g. `solana`, `eth`, `base`, `arbitrum`).
+    network: Optional[str]
+    # 1-based page number (1-10).
+    page: int
+    # Pools per page (1-20).
+    limit: int
+
+
+class GeckoTerminalSearchRequest(_GeckoTerminalSearchRequestRequired, _GeckoTerminalSearchRequestOptional):
+    """Search on-chain DEX liquidity pools by token symbol, name, or address."""
+
+
+class GeckoTerminalTrendingRequest(TypedDict, total=False):
+    """Fetch trending on-chain DEX pools across all chains or on one network."""
+
+    # Optional GeckoTerminal chain slug (e.g. `solana`, `eth`, `base`, `arbitrum`, `bsc`). Omit for all chains.
+    network: Optional[str]
+    # 1-based page number (1-10).
+    page: int
+    # Pools per page (1-20).
+    limit: int
 
 
 class GeniusArtistRequest(TypedDict):
@@ -4447,6 +4673,37 @@ class HackerNewsUserRequest(TypedDict):
     username: str
 
 
+class HimalayasJobsRequest(TypedDict, total=False):
+    """Fetch remote jobs from Himalayas.app (120,000+ listings) with offset pagination."""
+
+    # Optional title, company, or category keyword filter applied to the page.
+    query: Optional[str]
+    # Optional country/region substring filter on location restrictions (e.g. 'United States', 'Europe').
+    location: Optional[str]
+    # Optional seniority filter (e.g. 'Senior', 'Mid-level', 'Entry-level').
+    seniority: Optional[str]
+    # Zero-based offset for pagination (multiples of 20).
+    offset: int
+    # Maximum jobs to return per page (1-20).
+    limit: int
+
+
+class _HiringCafeJobsRequestRequired(TypedDict):
+    # Job title, skill, or keyword to search across 40+ ATS platforms (e.g. 'python', 'machine learning', 'account…
+    query: str
+
+
+class _HiringCafeJobsRequestOptional(TypedDict, total=False):
+    # Optional workplace filter: 'remote', 'hybrid', or 'onsite'.
+    workplace_type: Optional[str]
+    # Maximum job listings to return (1-100).
+    limit: int
+
+
+class HiringCafeJobsRequest(_HiringCafeJobsRequestRequired, _HiringCafeJobsRequestOptional):
+    """Search cross-ATS company career-site jobs on Hiring.Cafe."""
+
+
 class HomeDepotProductRequest(TypedDict, total=False):
     """One Home Depot product, by item id or link."""
 
@@ -4670,6 +4927,34 @@ class HotelsSearchRequest(_HotelsSearchRequestRequired, _HotelsSearchRequestOpti
     """Find Hotels.com's numeric property id from a hotel name."""
 
 
+class HuggingFaceDatasetsRequest(TypedDict, total=False):
+    """Search open-source AI datasets on Hugging Face Hub."""
+
+    # Dataset search keyword (e.g. `fineweb`, `gsm8k`, `code`, `medical`).
+    query: Optional[str]
+    # Organization or user namespace (e.g. `HuggingFaceFW`, `allenai`).
+    author: Optional[str]
+    # Sort metric: `downloads`, `likes`, `lastModified`, or `trendingScore`.
+    sort: str
+    # Maximum datasets to return (1-100).
+    limit: int
+
+
+class HuggingFaceModelsRequest(TypedDict, total=False):
+    """Search AI models on Hugging Face Hub."""
+
+    # Search keyword or model family (e.g. `llama`, `qwen`, `whisper`, `flux`).
+    query: Optional[str]
+    # Task pipeline filter (e.g. `text-generation`, `feature-extraction`, `text-to-image`).
+    pipeline_tag: Optional[str]
+    # Organization or user namespace (e.g. `meta-llama`, `Qwen`, `openai`).
+    author: Optional[str]
+    # Sort metric: `downloads`, `likes`, `lastModified`, or `trendingScore`.
+    sort: str
+    # Maximum models to return (1-100).
+    limit: int
+
+
 class _IdealoOffersRequestRequired(TypedDict):
     # Idealo's numeric product id: `product_id` of a result from `POST /v1/retail/idealo/search`.
     product_id: str
@@ -4845,6 +5130,19 @@ class JalanRequest(_JalanRequestRequired, _JalanRequestOptional):
     """Jalan (じゃらんnet): every plan and room for one stay."""
 
 
+class JobicyJobsRequest(TypedDict, total=False):
+    """Search remote job listings on Jobicy."""
+
+    # Skill or role keyword tag (e.g. `python`, `react`, `devops`, `marketing`).
+    tag: Optional[str]
+    # Region slug (e.g. `usa`, `europe`, `uk`, `canada`, `apac`, `latam`, `anywhere`).
+    geo: Optional[str]
+    # Industry slug (e.g. `dev`, `engineering`, `data-science`, `design`, `marketing`, `finance`).
+    industry: Optional[str]
+    # Maximum remote jobs to return (1-50).
+    limit: int
+
+
 class _KarrotSearchRequestRequired(TypedDict):
     # Search keywords.
     query: str
@@ -4937,6 +5235,23 @@ class KickLivestreamsRequest(TypedDict, total=False):
     limit: int
 
 
+class KickstarterSearchRequest(TypedDict, total=False):
+    """Search Kickstarter crowdfunding projects with funding totals, goals, and backer counts."""
+
+    # Optional keyword search (e.g. 'smartwatch', 'coffee', '3d printer').
+    query: Optional[str]
+    # Sort order: 'magic', 'popularity', 'newest', 'end_date', 'most_funded', or 'most_backed'.
+    sort: str
+    # Optional campaign state: 'live' or 'successful'.
+    state: Optional[str]
+    # Optional Kickstarter numeric category ID.
+    category_id: Optional[int]
+    # Result page number (1-100).
+    page: int
+    # Maximum campaigns to return per page (1-50).
+    limit: int
+
+
 class _KijijiSearchRequestRequired(TypedDict):
     # A www.kijiji.ca search URL.
     url: str
@@ -4949,6 +5264,26 @@ class _KijijiSearchRequestOptional(TypedDict, total=False):
 
 class KijijiSearchRequest(_KijijiSearchRequestRequired, _KijijiSearchRequestOptional):
     """Response model."""
+
+
+class _KleinanzeigenSearchRequestRequired(TypedDict):
+    # Search keyword in German or English (e.g. `iphone`, `fahrrad`, `bmw`, `wohnung`).
+    query: str
+
+
+class _KleinanzeigenSearchRequestOptional(TypedDict, total=False):
+    # Optional minimum price in EUR.
+    min_price: Optional[int]
+    # Optional maximum price in EUR.
+    max_price: Optional[int]
+    # 1-based page number.
+    page: int
+    # Ads per page (1-50).
+    limit: int
+
+
+class KleinanzeigenSearchRequest(_KleinanzeigenSearchRequestRequired, _KleinanzeigenSearchRequestOptional):
+    """Search Germany's #1 classifieds marketplace (Kleinanzeigen.de)."""
 
 
 class KlookActivitiesRequest(TypedDict, total=False):
@@ -5284,6 +5619,21 @@ class MeetupSearchRequest(_MeetupSearchRequestRequired, _MeetupSearchRequestOpti
     """Search public Meetup community events by keyword, location, and format."""
 
 
+class NaukriGulfJobsRequest(TypedDict, total=False):
+    """Search Middle East & Gulf jobs on Naukrigulf."""
+
+    # Job role or skill keywords (e.g. `python`, `finance manager`, `civil engineer`).
+    keywords: Optional[str]
+    # Gulf city or country (e.g. `dubai`, `riyadh`, `abu dhabi`, `doha`, `uae`, `saudi arabia`).
+    location: Optional[str]
+    # Optional years of experience filter (0-40).
+    experience: Optional[int]
+    # Zero-based pagination offset.
+    offset: int
+    # Jobs per page (1-50).
+    limit: int
+
+
 class NaukriJobRequest(TypedDict, total=False):
     """One Naukri posting in full."""
 
@@ -5444,6 +5794,20 @@ class _NominatimSearchRequestOptional(TypedDict, total=False):
 
 class NominatimSearchRequest(_NominatimSearchRequestRequired, _NominatimSearchRequestOptional):
     """Forward-geocode an address, landmark, or place name via OpenStreetMap Nominatim."""
+
+
+class _NorthDataSearchRequestRequired(TypedDict):
+    # Company name, city, or register number to search on North Data (e.g. 'SAP', 'Siemens', 'HRB 719915').
+    query: str
+
+
+class _NorthDataSearchRequestOptional(TypedDict, total=False):
+    # Maximum company matches to return (1-50).
+    limit: int
+
+
+class NorthDataSearchRequest(_NorthDataSearchRequestRequired, _NorthDataSearchRequestOptional):
+    """Search European companies across Germany, France, Austria, Switzerland, Belgium, UK and more on North Data."""
 
 
 class NorwayBrregCompanyRequest(TypedDict):
@@ -5767,6 +6131,28 @@ class OpenAlexWorksRequest(TypedDict, total=False):
     page_size: int
 
 
+class OpenFoodFactsProductRequest(TypedDict):
+    """Look up a single packaged food product by EAN/UPC barcode."""
+
+    # EAN-13, EAN-8, or UPC barcode digits (e.g. `3017620422003`).
+    barcode: str
+
+
+class OpenFoodFactsSearchRequest(TypedDict, total=False):
+    """Search packaged food and beverage products on Open Food Facts."""
+
+    # Product keyword search (e.g. `nutella`, `oat milk`, `protein bar`).
+    query: Optional[str]
+    # Optional category tag filter (e.g. `chocolates`, `beverages`, `cereals`).
+    category: Optional[str]
+    # Optional brand name filter (e.g. `ferrero`, `nestle`, `danone`).
+    brand: Optional[str]
+    # 1-based page number.
+    page: int
+    # Products per page (1-100).
+    limit: int
+
+
 class OpenTableRestaurantRequest(TypedDict, total=False):
     """One OpenTable restaurant profile with menus and diner reviews."""
 
@@ -5837,6 +6223,29 @@ class _OrcidSearchRequestOptional(TypedDict, total=False):
 
 class OrcidSearchRequest(_OrcidSearchRequestRequired, _OrcidSearchRequestOptional):
     """Search ORCID global researchers by name, topic, or institution."""
+
+
+class OtodomSearchRequest(TypedDict, total=False):
+    """Search Polish real estate listings for sale or rent on Otodom.pl."""
+
+    # Polish city shortcut ('warszawa', 'krakow', 'wroclaw', 'gdansk', 'poznan', 'lodz', 'katowice') or Otodom voiv…
+    location: str
+    # Listing type: 'buy' (or 'sprzedaz') or 'rent' (or 'wynajem').
+    transaction: str
+    # Property type: 'apartment', 'house', 'land', 'commercial', or 'room'.
+    property_type: str
+    # Result page number (1-100).
+    page: int
+    # Maximum listings to return per page (1-72).
+    limit: int
+    # Optional minimum price in PLN.
+    price_min: Optional[int]
+    # Optional maximum price in PLN.
+    price_max: Optional[int]
+    # Optional minimum area in square meters.
+    area_min: Optional[int]
+    # Optional maximum area in square meters.
+    area_max: Optional[int]
 
 
 class PackagistPackageRequest(TypedDict):
@@ -6216,6 +6625,37 @@ class RedfinSearchRequest(_RedfinSearchRequestRequired, _RedfinSearchRequestOpti
     """Response model."""
 
 
+class ReedJobRequest(TypedDict):
+    """Fetch complete details for one UK job posting on Reed.co.uk."""
+
+    # Numeric Reed job ID (e.g. '57612163') or full reed.co.uk job URL.
+    job_id_or_url: str
+
+
+class _ReedJobsRequestRequired(TypedDict):
+    # Job title, skill, or keyword to search on Reed.co.uk (e.g. 'python', 'accountant', 'nurse').
+    query: str
+
+
+class _ReedJobsRequestOptional(TypedDict, total=False):
+    # Optional UK city, county, or postcode (e.g. 'london', 'manchester', 'edinburgh').
+    location: Optional[str]
+    # Result page number (1-50).
+    page: int
+    # Maximum jobs to return per page (1-50).
+    limit: int
+    # Optional minimum annual salary in GBP.
+    salary_from: Optional[int]
+    # Optional maximum annual salary in GBP.
+    salary_to: Optional[int]
+    # When true, filter for work-from-home / remote UK roles.
+    remote: bool
+
+
+class ReedJobsRequest(_ReedJobsRequestRequired, _ReedJobsRequestOptional):
+    """Search UK job listings with salaries on Reed.co.uk."""
+
+
 class ReferenceUniversitiesRequest(TypedDict, total=False):
     """Search 10,000+ global universities by name, country, or domain."""
 
@@ -6226,6 +6666,21 @@ class ReferenceUniversitiesRequest(TypedDict, total=False):
     # University email/web domain substring (e.g. `mit.edu`).
     domain: Optional[str]
     # Maximum results (1-100).
+    limit: int
+
+
+class RemoteOkJobsRequest(TypedDict, total=False):
+    """Search remote tech & startup jobs with USD salaries and tags on RemoteOK."""
+
+    # Optional job title, skill, or company keyword.
+    query: Optional[str]
+    # Optional RemoteOK skill tag (e.g. 'python', 'devops', 'react', 'ai', 'design').
+    tag: Optional[str]
+    # Optional company name substring filter.
+    company: Optional[str]
+    # Optional minimum USD annual salary filter.
+    min_salary: Optional[int]
+    # Maximum jobs to return (1-100).
     limit: int
 
 
@@ -7661,6 +8116,25 @@ class StubHubSearchRequest(TypedDict, total=False):
     limit: int
 
 
+class SubitoSearchRequest(TypedDict, total=False):
+    """Search Italy's #1 classifieds, cars & real estate marketplace (Subito.it)."""
+
+    # Search keywords (e.g. `iphone`, `fiat 500`, `vespa`, `appartamento`).
+    query: Optional[str]
+    # Optional category (`cars`, `motorcycles`, `real_estate`, `phones`, `computers`, `electronics`, `furniture`, `…
+    category: Optional[str]
+    # Listing type: `s` (for sale), `u` (for rent), `k` (wanted), `h` (rent wanted).
+    ad_type: str
+    # Optional minimum price in EUR.
+    min_price: Optional[int]
+    # Optional maximum price in EUR.
+    max_price: Optional[int]
+    # Zero-based pagination offset.
+    offset: int
+    # Ads per page (1-35).
+    limit: int
+
+
 class _SubstackCommentsRequestRequired(TypedDict):
     # Publication handle or custom domain.
     publication: str
@@ -8128,6 +8602,27 @@ class TradeShowsSearchRequest(_TradeShowsSearchRequestRequired, _TradeShowsSearc
     """Upcoming trade fairs and expos in one country (EventsEye)."""
 
 
+class TransfermarktPlayerRequest(TypedDict):
+    """Fetch full football player profile, club, contract, and market value from Transfermarkt."""
+
+    # Numeric Transfermarkt player ID (e.g. '418560') or full transfermarkt.com player profile URL.
+    player_id_or_url: str
+
+
+class _TransfermarktSearchRequestRequired(TypedDict):
+    # Player name to search on Transfermarkt (e.g. 'Haaland', 'Messi', 'Mbappe').
+    query: str
+
+
+class _TransfermarktSearchRequestOptional(TypedDict, total=False):
+    # Maximum player matches to return (1-50).
+    limit: int
+
+
+class TransfermarktSearchRequest(_TransfermarktSearchRequestRequired, _TransfermarktSearchRequestOptional):
+    """Search football players and market valuations on Transfermarkt."""
+
+
 class _TrendsInterestRequestRequired(TypedDict):
     # Search term to chart.
     keyword: str
@@ -8574,6 +9069,47 @@ class UpworkJobsRequest(TypedDict, total=False):
     max_age_days: Optional[int]
 
 
+class _UsAttorneysSearchRequestRequired(TypedDict):
+    # Two-letter US state code: CA, FL, NY, TX, PA, OH, NC, or CO.
+    state: Union[Literal["CA", "FL", "NY", "TX", "PA", "OH", "NC", "CO"], str]
+
+
+class _UsAttorneysSearchRequestOptional(TypedDict, total=False):
+    # Attorney last name.
+    last_name: Optional[str]
+    # Attorney first name.
+    first_name: Optional[str]
+    # Practice city.
+    city: Optional[str]
+    # Law firm or employer name (NY).
+    firm: Optional[str]
+    # State bar / registration number.
+    bar_number: Optional[str]
+    # Maximum attorneys to return (1-200).
+    limit: int
+    # Pagination offset (NY, FL, PA).
+    offset: int
+
+
+class UsAttorneysSearchRequest(_UsAttorneysSearchRequestRequired, _UsAttorneysSearchRequestOptional):
+    """Search US licensed attorneys across official state bar registries (CA, FL, NY, TX, PA)."""
+
+
+class UsCongressDisclosuresRequest(TypedDict, total=False):
+    """Search official US House financial disclosure filings and stock trade (PTR) reports."""
+
+    # Filing year (2014-present). Defaults to the current calendar year.
+    year: Optional[int]
+    # Optional member name substring filter (first or last name, case-insensitive).
+    query: Optional[str]
+    # Optional 2-letter US state code (e.g. 'CA', 'TX') or full district code (e.g. 'CA11', 'MO04').
+    state: Optional[str]
+    # Optional filing type code: 'P' (Periodic Transaction Report / stock trades), 'O' (Annual), 'A' (Amendment), '…
+    filing_type: Optional[str]
+    # Maximum filings to return (1-250).
+    limit: int
+
+
 class UsEntitiesSearchRequest(TypedDict, total=False):
     """Search US Secretary of State business entity registries (CO SOS, NY DOS)."""
 
@@ -8633,6 +9169,30 @@ class UsPermitsSearchRequest(TypedDict, total=False):
     query: Optional[str]
     # Maximum permits to return (1-100).
     limit: int
+
+
+class _UsRealEstateAgentsSearchRequestRequired(TypedDict):
+    # Two-letter US state code: NY, CO, CA, CT, TX, DE, or PA.
+    state: Union[Literal["NY", "CO", "CA", "CT", "TX", "DE", "PA"], str]
+
+
+class _UsRealEstateAgentsSearchRequestOptional(TypedDict, total=False):
+    # Licensee name or last name.
+    name: Optional[str]
+    # Business or mailing city.
+    city: Optional[str]
+    # Brokerage or company name (NY, CO, CT).
+    brokerage: Optional[str]
+    # State real estate license number.
+    license_number: Optional[str]
+    # Maximum licensees to return (1-200).
+    limit: int
+    # Pagination offset (NY, CO, CT).
+    offset: int
+
+
+class UsRealEstateAgentsSearchRequest(_UsRealEstateAgentsSearchRequestRequired, _UsRealEstateAgentsSearchRequestOptional):
+    """Search US licensed real estate agents and brokers across official state registries (NY, CO, CA, CT)."""
 
 
 class UsTreasuryAuctionsRequest(TypedDict, total=False):
@@ -8959,6 +9519,19 @@ class WebsiteContactsRequest(_WebsiteContactsRequestRequired, _WebsiteContactsRe
     """Find the emails, phone numbers and social profile links a business publishes on its website."""
 
 
+class WellfoundJobsRequest(TypedDict, total=False):
+    """Search startup jobs, salaries, equity, and company metadata on Wellfound."""
+
+    # Wellfound role name or slug (e.g. 'software-engineer', 'product-manager', 'data-scientist').
+    role: str
+    # Optional city or region name/slug (e.g. 'san-francisco', 'new-york', 'london'). Omit for remote/global listin…
+    location: Optional[str]
+    # Result page number (1-50).
+    page: int
+    # Maximum jobs to return per page (1-100).
+    limit: int
+
+
 class _WikipediaArticleRequestRequired(TypedDict):
     # Wikipedia page title (e.g. 'Python (programming language)') or full wikipedia.org URL.
     page: str
@@ -8989,6 +9562,21 @@ class _WikipediaSearchRequestOptional(TypedDict, total=False):
 
 class WikipediaSearchRequest(_WikipediaSearchRequestRequired, _WikipediaSearchRequestOptional):
     """Search Wikipedia articles in any language edition."""
+
+
+class WordPressPluginsRequest(TypedDict, total=False):
+    """Search or browse the official WordPress.org Plugin Directory."""
+
+    # Plugin search keyword (e.g. `woocommerce`, `seo`, `analytics`).
+    query: Optional[str]
+    # Browse feed when `query`/`tag` omitted: `popular`, `featured`, `new`, `updated`, `top-rated`.
+    browse: Optional[str]
+    # WordPress.org plugin tag slug (e.g. `ecommerce`, `ai`, `security`).
+    tag: Optional[str]
+    # 1-based page number.
+    page: int
+    # Plugins per page (1-100).
+    limit: int
 
 
 class WorldBankCountriesRequest(TypedDict, total=False):
@@ -9037,6 +9625,25 @@ class WorldBankIndicatorsRequest(TypedDict, total=False):
     limit: int
 
 
+class WttjJobsRequest(TypedDict, total=False):
+    """Search startup & tech job listings on Welcome to the Jungle."""
+
+    # Job title, skill, or company keyword (e.g. `python`, `product manager`, `data engineer`).
+    query: Optional[str]
+    # Optional 2-letter ISO country code (e.g. `FR`, `US`, `GB`, `DE`, `ES`).
+    country_code: Optional[str]
+    # Optional contract filter: `full_time`, `part_time`, `internship`, `apprenticeship`, `freelance`, `temporary`.
+    contract_type: Optional[str]
+    # Optional remote policy filter: `fulltime`, `partial`, `punctual`, `no`.
+    remote: Optional[str]
+    # Index locale: `en`, `fr`, `es`, `cs`, or `sk`.
+    language: str
+    # 1-based page number.
+    page: int
+    # Jobs per page (1-50).
+    limit: int
+
+
 class _XTweetsRequestRequired(TypedDict):
     # An X handle (`@NASA`), handle or profile URL.
     handle: str
@@ -9058,6 +9665,45 @@ class XUserRequest(TypedDict):
 
     # An X handle (`@NASA`), handle or profile URL.
     handle: str
+
+
+class _XingJobsRequestRequired(TypedDict):
+    # Job title, skill, or keyword to search on Xing (e.g. 'python', 'devops', 'product manager').
+    keywords: str
+
+
+class _XingJobsRequestOptional(TypedDict, total=False):
+    # Optional DACH city or region (e.g. 'Berlin', 'München', 'Zürich', 'Wien').
+    location: Optional[str]
+    # Result page number (1-50).
+    page: int
+    # Maximum jobs to return per page (1-50).
+    limit: int
+
+
+class XingJobsRequest(_XingJobsRequestRequired, _XingJobsRequestOptional):
+    """Search German, Austrian, and Swiss job listings with salary estimates on Xing."""
+
+
+class YCombinatorCompaniesRequest(TypedDict, total=False):
+    """Search Y Combinator startups by keyword, batch, industry, hiring status, and stage."""
+
+    # Optional search keyword (e.g. 'ai', 'fintech', 'developer tools').
+    query: Optional[str]
+    # Optional YC batch filter (e.g. 'Fall 2026', 'Summer 2025', 'W24', 'S23').
+    batch: Optional[str]
+    # Optional YC industry facet (e.g. 'B2B', 'Fintech', 'Healthcare', 'Consumer').
+    industry: Optional[str]
+    # Filter to YC startups currently hiring (true/false).
+    is_hiring: Optional[bool]
+    # Filter to YC Top Companies (true/false).
+    top_company: Optional[bool]
+    # Optional company status ('Active', 'Public', 'Acquired', 'Inactive').
+    status: Optional[str]
+    # Result page number (1-100).
+    page: int
+    # Maximum YC companies to return per page (1-100).
+    limit: int
 
 
 class _YahooFinanceQuoteRequestRequired(TypedDict):
@@ -15322,6 +15968,1966 @@ class NaverBlogPost(_NaverBlogPostRequired, _NaverBlogPostOptional):
     """Response model."""
 
 
+class _ClinicalTrialsSearchResponseRequired(TypedDict):
+    search_parameters: "ClinicalTrialsSearchResponseSearchParameters"
+    studies: List["ClinicalTrialsSearchResponseStudiesItem"]
+
+
+class _ClinicalTrialsSearchResponseOptional(TypedDict, total=False):
+    total_count: Optional[int]
+    next_page_token: Optional[str]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class ClinicalTrialsSearchResponse(_ClinicalTrialsSearchResponseRequired, _ClinicalTrialsSearchResponseOptional):
+    """Response of `POST /v1/clinicaltrials/search`."""
+
+
+class ClinicalTrialsSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    condition: Optional[str]
+    status: Optional[str]
+    limit: Optional[int]
+
+
+class _ClinicalTrialsSearchResponseStudiesItemRequired(TypedDict):
+    phases: List[Optional[str]]
+    conditions: List[Optional[str]]
+    interventions: List["ClinicalTrialsSearchResponseStudiesItemInterventionsItem"]
+    countries: List[Optional[str]]
+
+
+class _ClinicalTrialsSearchResponseStudiesItemOptional(TypedDict, total=False):
+    nct_id: Optional[str]
+    brief_title: Optional[str]
+    official_title: Optional[str]
+    status: Optional[str]
+    start_date: Optional[str]
+    primary_completion_date: Optional[str]
+    completion_date: Optional[str]
+    last_update_date: Optional[str]
+    sponsor: Optional[str]
+    sponsor_class: Optional[str]
+    study_type: Optional[str]
+    enrollment_count: Optional[int]
+    enrollment_type: Optional[str]
+    location_count: Optional[int]
+    url: Optional[str]
+
+
+class ClinicalTrialsSearchResponseStudiesItem(_ClinicalTrialsSearchResponseStudiesItemRequired, _ClinicalTrialsSearchResponseStudiesItemOptional):
+    """Response model."""
+
+
+class ClinicalTrialsSearchResponseStudiesItemInterventionsItem(TypedDict, total=False):
+    type: Optional[str]
+    name: Optional[str]
+
+
+class ClinicalTrialsStudyResponse(TypedDict):
+    """Response of `POST /v1/clinicaltrials/study`."""
+
+    search_parameters: "ClinicalTrialsStudyResponseSearchParameters"
+    study: "ClinicalTrialsStudyResponseStudy"
+
+
+class ClinicalTrialsStudyResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    nct_id: Optional[str]
+
+
+class _ClinicalTrialsStudyResponseStudyRequired(TypedDict):
+    phases: List[Optional[str]]
+    conditions: List[Optional[str]]
+    interventions: List["ClinicalTrialsStudyResponseStudyInterventionsItem"]
+    countries: List[Optional[str]]
+
+
+class _ClinicalTrialsStudyResponseStudyOptional(TypedDict, total=False):
+    nct_id: Optional[str]
+    brief_title: Optional[str]
+    official_title: Optional[str]
+    status: Optional[str]
+    start_date: Optional[str]
+    primary_completion_date: Optional[str]
+    completion_date: Optional[str]
+    last_update_date: Optional[str]
+    sponsor: Optional[str]
+    sponsor_class: Optional[str]
+    study_type: Optional[str]
+    enrollment_count: Optional[int]
+    enrollment_type: Optional[str]
+    location_count: Optional[int]
+    url: Optional[str]
+    brief_summary: Optional[str]
+    eligibility_sex: Optional[str]
+    minimum_age: Optional[str]
+    maximum_age: Optional[str]
+
+
+class ClinicalTrialsStudyResponseStudy(_ClinicalTrialsStudyResponseStudyRequired, _ClinicalTrialsStudyResponseStudyOptional):
+    """Response model."""
+
+
+class ClinicalTrialsStudyResponseStudyInterventionsItem(TypedDict, total=False):
+    type: Optional[str]
+    name: Optional[str]
+
+
+class _CmsHospitalsSearchResponseRequired(TypedDict):
+    search_parameters: "CmsHospitalsSearchResponseSearchParameters"
+    hospitals: List["CmsHospitalsSearchResponseHospitalsItem"]
+
+
+class _CmsHospitalsSearchResponseOptional(TypedDict, total=False):
+    total_hospitals: Optional[int]
+    offset: Optional[int]
+    next_offset: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class CmsHospitalsSearchResponse(_CmsHospitalsSearchResponseRequired, _CmsHospitalsSearchResponseOptional):
+    """Response of `POST /v1/cms_hospitals/search`."""
+
+
+class CmsHospitalsSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    state: Optional[str]
+    offset: Optional[int]
+    limit: Optional[int]
+
+
+class CmsHospitalsSearchResponseHospitalsItem(TypedDict, total=False):
+    facility_id: Optional[str]
+    name: Optional[str]
+    address: Optional[str]
+    city: Optional[str]
+    state: Optional[str]
+    zip_code: Optional[str]
+    county: Optional[str]
+    phone: Optional[str]
+    hospital_type: Optional[str]
+    ownership: Optional[str]
+    emergency_services: Optional[bool]
+    birthing_friendly: Optional[bool]
+    overall_rating: Optional[int]
+    mortality_better: Optional[int]
+    mortality_worse: Optional[int]
+    safety_better: Optional[int]
+    safety_worse: Optional[int]
+    readmission_better: Optional[int]
+    readmission_worse: Optional[int]
+    medicare_url: Optional[str]
+
+
+class _CoinPaprikaTickersResponseRequired(TypedDict):
+    search_parameters: "CoinPaprikaTickersResponseSearchParameters"
+    tickers: List["CoinPaprikaTickersResponseTickersItem"]
+
+
+class _CoinPaprikaTickersResponseOptional(TypedDict, total=False):
+    count: Optional[int]
+
+
+class CoinPaprikaTickersResponse(_CoinPaprikaTickersResponseRequired, _CoinPaprikaTickersResponseOptional):
+    """Response of `POST /v1/coinpaprika/tickers`."""
+
+
+class CoinPaprikaTickersResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    quotes: Optional[str]
+    limit: Optional[int]
+
+
+class CoinPaprikaTickersResponseTickersItem(TypedDict, total=False):
+    id: Optional[str]
+    name: Optional[str]
+    symbol: Optional[str]
+    rank: Optional[int]
+    total_supply: Optional[int]
+    max_supply: Optional[int]
+    beta_value: Optional[float]
+    first_data_at: Optional[str]
+    last_updated: Optional[str]
+    quote_currency: Optional[str]
+    price: Optional[float]
+    volume_24h: Optional[float]
+    market_cap: Optional[float]
+    percent_change_1h: Optional[float]
+    percent_change_24h: Optional[float]
+    percent_change_7d: Optional[float]
+    percent_change_30d: Optional[float]
+    ath_price: Optional[float]
+    ath_date: Optional[str]
+    percent_from_price_ath: Optional[float]
+
+
+class _CoinPaprikaSearchResponseRequired(TypedDict):
+    search_parameters: "CoinPaprikaSearchResponseSearchParameters"
+    coins: List["CoinPaprikaSearchResponseCoinsItem"]
+    exchanges: List["CoinPaprikaSearchResponseExchangesItem"]
+
+
+class _CoinPaprikaSearchResponseOptional(TypedDict, total=False):
+    count: Optional[int]
+
+
+class CoinPaprikaSearchResponse(_CoinPaprikaSearchResponseRequired, _CoinPaprikaSearchResponseOptional):
+    """Response of `POST /v1/coinpaprika/search`."""
+
+
+class CoinPaprikaSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    limit: Optional[int]
+
+
+class CoinPaprikaSearchResponseCoinsItem(TypedDict, total=False):
+    id: Optional[str]
+    name: Optional[str]
+    symbol: Optional[str]
+    rank: Optional[int]
+    is_active: Optional[bool]
+    type: Optional[str]
+
+
+class CoinPaprikaSearchResponseExchangesItem(TypedDict, total=False):
+    id: Optional[str]
+    name: Optional[str]
+    rank: Optional[int]
+
+
+class _CrossRefSearchResponseRequired(TypedDict):
+    search_parameters: "CrossRefSearchResponseSearchParameters"
+    works: List["CrossRefSearchResponseWorksItem"]
+
+
+class _CrossRefSearchResponseOptional(TypedDict, total=False):
+    total_results: Optional[int]
+    offset: Optional[int]
+    next_offset: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class CrossRefSearchResponse(_CrossRefSearchResponseRequired, _CrossRefSearchResponseOptional):
+    """Response of `POST /v1/crossref/search`."""
+
+
+class CrossRefSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    work_type: Optional[str]
+    from_year: Optional[int]
+    sort: Optional[str]
+    offset: Optional[int]
+    limit: Optional[int]
+
+
+class _CrossRefSearchResponseWorksItemRequired(TypedDict):
+    authors: List[Optional[str]]
+    issn: List[Optional[str]]
+    isbn: List[str]
+    funders: List[Optional[str]]
+    license_urls: List[Optional[str]]
+
+
+class _CrossRefSearchResponseWorksItemOptional(TypedDict, total=False):
+    doi: Optional[str]
+    title: Optional[str]
+    publisher: Optional[str]
+    journal: Optional[str]
+    work_type: Optional[str]
+    published_year: Optional[int]
+    cited_by_count: Optional[int]
+    references_count: Optional[int]
+    url: Optional[str]
+
+
+class CrossRefSearchResponseWorksItem(_CrossRefSearchResponseWorksItemRequired, _CrossRefSearchResponseWorksItemOptional):
+    """Response model."""
+
+
+class CrossRefDoiResponse(TypedDict):
+    """Response of `POST /v1/crossref/doi`."""
+
+    search_parameters: "CrossRefDoiResponseSearchParameters"
+    work: "CrossRefDoiResponseWork"
+
+
+class CrossRefDoiResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    doi: Optional[str]
+
+
+class _CrossRefDoiResponseWorkRequired(TypedDict):
+    authors: List[Optional[str]]
+    issn: List[Optional[str]]
+    isbn: List[str]
+    funders: List[Optional[str]]
+    license_urls: List[Optional[str]]
+
+
+class _CrossRefDoiResponseWorkOptional(TypedDict, total=False):
+    doi: Optional[str]
+    title: Optional[str]
+    publisher: Optional[str]
+    journal: Optional[str]
+    work_type: Optional[str]
+    published_year: Optional[int]
+    cited_by_count: Optional[int]
+    references_count: Optional[int]
+    url: Optional[str]
+
+
+class CrossRefDoiResponseWork(_CrossRefDoiResponseWorkRequired, _CrossRefDoiResponseWorkOptional):
+    """Response model."""
+
+
+class _EspnScoreboardResponseRequired(TypedDict):
+    search_parameters: "EspnScoreboardResponseSearchParameters"
+    events: List["EspnScoreboardResponseEventsItem"]
+
+
+class _EspnScoreboardResponseOptional(TypedDict, total=False):
+    league_name: Optional[str]
+    season: Optional[int]
+    count: Optional[int]
+
+
+class EspnScoreboardResponse(_EspnScoreboardResponseRequired, _EspnScoreboardResponseOptional):
+    """Response of `POST /v1/espn/scoreboard`."""
+
+
+class EspnScoreboardResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    sport: Optional[str]
+    league: Optional[str]
+    limit: Optional[int]
+
+
+class _EspnScoreboardResponseEventsItemRequired(TypedDict):
+    competitors: List["EspnScoreboardResponseEventsItemCompetitorsItem"]
+    odds: "EspnScoreboardResponseEventsItemOdds"
+
+
+class _EspnScoreboardResponseEventsItemOptional(TypedDict, total=False):
+    event_id: Optional[str]
+    name: Optional[str]
+    short_name: Optional[str]
+    date: Optional[str]
+    status: Optional[str]
+    state: Optional[str]
+    completed: Optional[bool]
+    venue: Optional[str]
+    attendance: Optional[int]
+
+
+class EspnScoreboardResponseEventsItem(_EspnScoreboardResponseEventsItemRequired, _EspnScoreboardResponseEventsItemOptional):
+    """Response model."""
+
+
+class _EspnScoreboardResponseEventsItemCompetitorsItemRequired(TypedDict):
+    records: List[Optional[str]]
+    linescores: List[str]
+
+
+class _EspnScoreboardResponseEventsItemCompetitorsItemOptional(TypedDict, total=False):
+    id: Optional[str]
+    name: Optional[str]
+    abbreviation: Optional[str]
+    home_away: Optional[str]
+    score: Optional[str]
+    winner: Optional[bool]
+
+
+class EspnScoreboardResponseEventsItemCompetitorsItem(_EspnScoreboardResponseEventsItemCompetitorsItemRequired, _EspnScoreboardResponseEventsItemCompetitorsItemOptional):
+    """Response model."""
+
+
+class EspnScoreboardResponseEventsItemOdds(TypedDict, total=False):
+    details: Optional[str]
+    over_under: Optional[float]
+    provider: Optional[str]
+
+
+class _EspnStandingsResponseRequired(TypedDict):
+    search_parameters: "EspnStandingsResponseSearchParameters"
+    groups: List["EspnStandingsResponseGroupsItem"]
+
+
+class _EspnStandingsResponseOptional(TypedDict, total=False):
+    league_name: Optional[str]
+    count: Optional[int]
+
+
+class EspnStandingsResponse(_EspnStandingsResponseRequired, _EspnStandingsResponseOptional):
+    """Response of `POST /v1/espn/standings`."""
+
+
+class EspnStandingsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    sport: Optional[str]
+    league: Optional[str]
+
+
+class _EspnStandingsResponseGroupsItemRequired(TypedDict):
+    entries: List["EspnStandingsResponseGroupsItemEntriesItem"]
+
+
+class _EspnStandingsResponseGroupsItemOptional(TypedDict, total=False):
+    group: Optional[str]
+
+
+class EspnStandingsResponseGroupsItem(_EspnStandingsResponseGroupsItemRequired, _EspnStandingsResponseGroupsItemOptional):
+    """Response model."""
+
+
+class EspnStandingsResponseGroupsItemEntriesItem(TypedDict, total=False):
+    team_id: Optional[str]
+    team_name: Optional[str]
+    abbreviation: Optional[str]
+    rank: Optional[str]
+    wins: Optional[str]
+    losses: Optional[str]
+    ties: Optional[str]
+    points: Optional[str]
+    games_played: Optional[str]
+    point_differential: Optional[str]
+    record: Optional[str]
+
+
+class _EspnNewsResponseRequired(TypedDict):
+    search_parameters: "EspnNewsResponseSearchParameters"
+    articles: List["EspnNewsResponseArticlesItem"]
+
+
+class _EspnNewsResponseOptional(TypedDict, total=False):
+    count: Optional[int]
+
+
+class EspnNewsResponse(_EspnNewsResponseRequired, _EspnNewsResponseOptional):
+    """Response of `POST /v1/espn/news`."""
+
+
+class EspnNewsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    sport: Optional[str]
+    league: Optional[str]
+    limit: Optional[int]
+
+
+class EspnNewsResponseArticlesItem(TypedDict, total=False):
+    id: Optional[str]
+    headline: Optional[str]
+    description: Optional[str]
+    published: Optional[str]
+    last_modified: Optional[str]
+    byline: Optional[str]
+    image_url: Optional[str]
+    url: Optional[str]
+
+
+class _FdicInstitutionsResponseRequired(TypedDict):
+    search_parameters: "FdicInstitutionsResponseSearchParameters"
+    institutions: List["FdicInstitutionsResponseInstitutionsItem"]
+
+
+class _FdicInstitutionsResponseOptional(TypedDict, total=False):
+    total_institutions: Optional[int]
+    offset: Optional[int]
+    next_offset: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class FdicInstitutionsResponse(_FdicInstitutionsResponseRequired, _FdicInstitutionsResponseOptional):
+    """Response of `POST /v1/fdic/institutions`."""
+
+
+class FdicInstitutionsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    state: Optional[str]
+    active_only: Optional[bool]
+    offset: Optional[int]
+    limit: Optional[int]
+
+
+class FdicInstitutionsResponseInstitutionsItem(TypedDict, total=False):
+    cert: Optional[int]
+    name: Optional[str]
+    city: Optional[str]
+    state: Optional[str]
+    state_name: Optional[str]
+    zip: Optional[str]
+    active: Optional[bool]
+    assets_thousands_usd: Optional[int]
+    deposits_thousands_usd: Optional[int]
+    net_income_thousands_usd: Optional[int]
+    roa: Optional[float]
+    roe: Optional[float]
+    domestic_offices: Optional[int]
+    charter_class: Optional[str]
+    regulator: Optional[str]
+    website: Optional[str]
+    established_date: Optional[str]
+    updated_date: Optional[str]
+    fdic_url: Optional[str]
+
+
+class _FirefoxAddonsSearchResponseRequired(TypedDict):
+    search_parameters: "FirefoxAddonsSearchResponseSearchParameters"
+    addons: List["FirefoxAddonsSearchResponseAddonsItem"]
+
+
+class _FirefoxAddonsSearchResponseOptional(TypedDict, total=False):
+    total_results: Optional[int]
+    total_pages: Optional[int]
+    page: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class FirefoxAddonsSearchResponse(_FirefoxAddonsSearchResponseRequired, _FirefoxAddonsSearchResponseOptional):
+    """Response of `POST /v1/firefox_addons/search`."""
+
+
+class FirefoxAddonsSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    addon_type: Optional[str]
+    sort: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class _FirefoxAddonsSearchResponseAddonsItemRequired(TypedDict):
+    authors: List["FirefoxAddonsSearchResponseAddonsItemAuthorsItem"]
+    categories: List[Optional[str]]
+
+
+class _FirefoxAddonsSearchResponseAddonsItemOptional(TypedDict, total=False):
+    addon_id: Optional[int]
+    slug: Optional[str]
+    name: Optional[str]
+    summary: Optional[str]
+    addon_type: Optional[str]
+    version: Optional[str]
+    average_daily_users: Optional[int]
+    weekly_downloads: Optional[int]
+    rating_average: Optional[float]
+    rating_count: Optional[int]
+    homepage_url: Optional[str]
+    support_url: Optional[str]
+    is_recommended: Optional[bool]
+    created_at: Optional[str]
+    last_updated: Optional[str]
+    url: Optional[str]
+
+
+class FirefoxAddonsSearchResponseAddonsItem(_FirefoxAddonsSearchResponseAddonsItemRequired, _FirefoxAddonsSearchResponseAddonsItemOptional):
+    """Response model."""
+
+
+class FirefoxAddonsSearchResponseAddonsItemAuthorsItem(TypedDict, total=False):
+    name: Optional[str]
+    username: Optional[str]
+    url: Optional[str]
+
+
+class _FotocasaSearchResponseRequired(TypedDict):
+    search_parameters: "FotocasaSearchResponseSearchParameters"
+    properties: List["FotocasaSearchResponsePropertiesItem"]
+
+
+class _FotocasaSearchResponseOptional(TypedDict, total=False):
+    total_results: Optional[int]
+    page: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class FotocasaSearchResponse(_FotocasaSearchResponseRequired, _FotocasaSearchResponseOptional):
+    """Response of `POST /v1/fotocasa/search`."""
+
+
+class FotocasaSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    location: Optional[str]
+    operation: Optional[str]
+    property_type: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class _FotocasaSearchResponsePropertiesItemRequired(TypedDict):
+    photos: List[Optional[str]]
+
+
+class _FotocasaSearchResponsePropertiesItemOptional(TypedDict, total=False):
+    property_id: Optional[int]
+    price_eur: Optional[int]
+    surface_sqm: Optional[int]
+    rooms: Optional[int]
+    bathrooms: Optional[int]
+    floor: Optional[int]
+    has_elevator: Optional[bool]
+    has_air_conditioner: Optional[bool]
+    province: Optional[str]
+    city: Optional[str]
+    district: Optional[str]
+    neighborhood: Optional[str]
+    zip_code: Optional[str]
+    latitude: Optional[float]
+    longitude: Optional[float]
+    agency_name: Optional[str]
+    agency_phone: Optional[str]
+    is_new_construction: Optional[bool]
+    published_at: Optional[str]
+    description: Optional[str]
+    url: Optional[str]
+
+
+class FotocasaSearchResponsePropertiesItem(_FotocasaSearchResponsePropertiesItemRequired, _FotocasaSearchResponsePropertiesItemOptional):
+    """Response model."""
+
+
+class _GeckoTerminalTrendingResponseRequired(TypedDict):
+    search_parameters: "GeckoTerminalTrendingResponseSearchParameters"
+    pools: List["GeckoTerminalTrendingResponsePoolsItem"]
+
+
+class _GeckoTerminalTrendingResponseOptional(TypedDict, total=False):
+    page: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class GeckoTerminalTrendingResponse(_GeckoTerminalTrendingResponseRequired, _GeckoTerminalTrendingResponseOptional):
+    """Response of `POST /v1/geckoterminal/trending`."""
+
+
+class GeckoTerminalTrendingResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    network: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class GeckoTerminalTrendingResponsePoolsItem(TypedDict, total=False):
+    pool_id: Optional[str]
+    network: Optional[str]
+    dex: Optional[str]
+    address: Optional[str]
+    name: Optional[str]
+    base_token_id: Optional[str]
+    quote_token_id: Optional[str]
+    base_token_price_usd: Optional[float]
+    quote_token_price_usd: Optional[float]
+    fdv_usd: Optional[float]
+    market_cap_usd: Optional[float]
+    reserve_usd: Optional[float]
+    volume_24h_usd: Optional[float]
+    volume_1h_usd: Optional[float]
+    price_change_1h_pct: Optional[float]
+    price_change_6h_pct: Optional[float]
+    price_change_24h_pct: Optional[float]
+    txns_24h_buys: Optional[int]
+    txns_24h_sells: Optional[int]
+    pool_created_at: Optional[str]
+    url: Optional[str]
+
+
+class _GeckoTerminalSearchResponseRequired(TypedDict):
+    search_parameters: "GeckoTerminalSearchResponseSearchParameters"
+    pools: List["GeckoTerminalSearchResponsePoolsItem"]
+
+
+class _GeckoTerminalSearchResponseOptional(TypedDict, total=False):
+    page: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class GeckoTerminalSearchResponse(_GeckoTerminalSearchResponseRequired, _GeckoTerminalSearchResponseOptional):
+    """Response of `POST /v1/geckoterminal/search`."""
+
+
+class GeckoTerminalSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    network: Optional[str]
+    query: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class GeckoTerminalSearchResponsePoolsItem(TypedDict, total=False):
+    pool_id: Optional[str]
+    network: Optional[str]
+    dex: Optional[str]
+    address: Optional[str]
+    name: Optional[str]
+    base_token_id: Optional[str]
+    quote_token_id: Optional[str]
+    base_token_price_usd: Optional[float]
+    quote_token_price_usd: Optional[float]
+    fdv_usd: Optional[float]
+    market_cap_usd: Optional[float]
+    reserve_usd: Optional[float]
+    volume_24h_usd: Optional[float]
+    volume_1h_usd: Optional[float]
+    price_change_1h_pct: Optional[float]
+    price_change_6h_pct: Optional[float]
+    price_change_24h_pct: Optional[float]
+    txns_24h_buys: Optional[int]
+    txns_24h_sells: Optional[int]
+    pool_created_at: Optional[str]
+    url: Optional[str]
+
+
+class _HimalayasJobsResponseRequired(TypedDict):
+    search_parameters: "HimalayasJobsResponseSearchParameters"
+    jobs: List["HimalayasJobsResponseJobsItem"]
+
+
+class _HimalayasJobsResponseOptional(TypedDict, total=False):
+    total_jobs: Optional[int]
+    offset: Optional[int]
+    next_offset: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class HimalayasJobsResponse(_HimalayasJobsResponseRequired, _HimalayasJobsResponseOptional):
+    """Response of `POST /v1/himalayas/jobs`."""
+
+
+class HimalayasJobsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    offset: Optional[int]
+    limit: Optional[int]
+
+
+class _HimalayasJobsResponseJobsItemRequired(TypedDict):
+    seniority: List[Optional[str]]
+    categories: List[Optional[str]]
+    parent_categories: List[Optional[str]]
+    location_restrictions: List[Optional[str]]
+    timezone_restrictions: List[Optional[int]]
+
+
+class _HimalayasJobsResponseJobsItemOptional(TypedDict, total=False):
+    guid: Optional[str]
+    title: Optional[str]
+    company_name: Optional[str]
+    company_slug: Optional[str]
+    company_logo: Optional[str]
+    employment_type: Optional[str]
+    salary_min: Optional[int]
+    salary_max: Optional[int]
+    salary_currency: Optional[str]
+    salary_period: Optional[str]
+    published_at: Optional[str]
+    expires_at: Optional[str]
+    excerpt: Optional[str]
+    url: Optional[str]
+
+
+class HimalayasJobsResponseJobsItem(_HimalayasJobsResponseJobsItemRequired, _HimalayasJobsResponseJobsItemOptional):
+    """Response model."""
+
+
+class _HiringCafeJobsResponseRequired(TypedDict):
+    search_parameters: "HiringCafeJobsResponseSearchParameters"
+    jobs: List["HiringCafeJobsResponseJobsItem"]
+
+
+class _HiringCafeJobsResponseOptional(TypedDict, total=False):
+    source_url: Optional[str]
+    total_jobs: Optional[int]
+    total_companies: Optional[int]
+    count: Optional[int]
+
+
+class HiringCafeJobsResponse(_HiringCafeJobsResponseRequired, _HiringCafeJobsResponseOptional):
+    """Response of `POST /v1/hiring_cafe/jobs`."""
+
+
+class HiringCafeJobsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    limit: Optional[int]
+
+
+class _HiringCafeJobsResponseJobsItemRequired(TypedDict):
+    commitment: List[Optional[str]]
+    company_industries: List[Optional[str]]
+    company_investors: List[Optional[str]]
+
+
+class _HiringCafeJobsResponseJobsItemOptional(TypedDict, total=False):
+    job_id: Optional[str]
+    title: Optional[str]
+    ats_source: Optional[str]
+    apply_host: Optional[str]
+    apply_url: Optional[str]
+    location: Optional[str]
+    workplace_type: Optional[str]
+    seniority_level: Optional[str]
+    salary_min_yearly: Optional[int]
+    salary_max_yearly: Optional[int]
+    salary_currency: Optional[str]
+    published_at: Optional[str]
+    company_name: Optional[str]
+    company_website: Optional[str]
+    company_tagline: Optional[str]
+    company_hq_country: Optional[str]
+    company_employees: Optional[int]
+    company_year_founded: Optional[int]
+    company_latest_funding: Optional[str]
+    company_latest_funding_type: Optional[str]
+
+
+class HiringCafeJobsResponseJobsItem(_HiringCafeJobsResponseJobsItemRequired, _HiringCafeJobsResponseJobsItemOptional):
+    """Response model."""
+
+
+class _HuggingFaceModelsResponseRequired(TypedDict):
+    search_parameters: "HuggingFaceModelsResponseSearchParameters"
+    models: List["HuggingFaceModelsResponseModelsItem"]
+
+
+class _HuggingFaceModelsResponseOptional(TypedDict, total=False):
+    count: Optional[int]
+
+
+class HuggingFaceModelsResponse(_HuggingFaceModelsResponseRequired, _HuggingFaceModelsResponseOptional):
+    """Response of `POST /v1/huggingface/models`."""
+
+
+class HuggingFaceModelsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    pipeline_tag: Optional[str]
+    sort: Optional[str]
+    limit: Optional[int]
+
+
+class _HuggingFaceModelsResponseModelsItemRequired(TypedDict):
+    tags: List[Optional[str]]
+
+
+class _HuggingFaceModelsResponseModelsItemOptional(TypedDict, total=False):
+    model_id: Optional[str]
+    author: Optional[str]
+    pipeline_tag: Optional[str]
+    library_name: Optional[str]
+    downloads: Optional[int]
+    likes: Optional[int]
+    trending_score: Optional[int]
+    private: Optional[bool]
+    gated: Optional[str]
+    created_at: Optional[str]
+    url: Optional[str]
+
+
+class HuggingFaceModelsResponseModelsItem(_HuggingFaceModelsResponseModelsItemRequired, _HuggingFaceModelsResponseModelsItemOptional):
+    """Response model."""
+
+
+class _HuggingFaceDatasetsResponseRequired(TypedDict):
+    search_parameters: "HuggingFaceDatasetsResponseSearchParameters"
+    datasets: List["HuggingFaceDatasetsResponseDatasetsItem"]
+
+
+class _HuggingFaceDatasetsResponseOptional(TypedDict, total=False):
+    count: Optional[int]
+
+
+class HuggingFaceDatasetsResponse(_HuggingFaceDatasetsResponseRequired, _HuggingFaceDatasetsResponseOptional):
+    """Response of `POST /v1/huggingface/datasets`."""
+
+
+class HuggingFaceDatasetsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    sort: Optional[str]
+    limit: Optional[int]
+
+
+class _HuggingFaceDatasetsResponseDatasetsItemRequired(TypedDict):
+    tags: List[Optional[str]]
+
+
+class _HuggingFaceDatasetsResponseDatasetsItemOptional(TypedDict, total=False):
+    dataset_id: Optional[str]
+    author: Optional[str]
+    downloads: Optional[int]
+    likes: Optional[int]
+    trending_score: Optional[int]
+    private: Optional[bool]
+    gated: Optional[bool]
+    created_at: Optional[str]
+    last_modified: Optional[str]
+    url: Optional[str]
+
+
+class HuggingFaceDatasetsResponseDatasetsItem(_HuggingFaceDatasetsResponseDatasetsItemRequired, _HuggingFaceDatasetsResponseDatasetsItemOptional):
+    """Response model."""
+
+
+class _JobicyJobsResponseRequired(TypedDict):
+    search_parameters: "JobicyJobsResponseSearchParameters"
+    jobs: List["JobicyJobsResponseJobsItem"]
+
+
+class _JobicyJobsResponseOptional(TypedDict, total=False):
+    total_jobs: Optional[int]
+    count: Optional[int]
+
+
+class JobicyJobsResponse(_JobicyJobsResponseRequired, _JobicyJobsResponseOptional):
+    """Response of `POST /v1/jobicy/jobs`."""
+
+
+class JobicyJobsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    tag: Optional[str]
+    geo: Optional[str]
+    limit: Optional[int]
+
+
+class _JobicyJobsResponseJobsItemRequired(TypedDict):
+    industry: List[Optional[str]]
+    job_type: List[Optional[str]]
+
+
+class _JobicyJobsResponseJobsItemOptional(TypedDict, total=False):
+    job_id: Optional[int]
+    title: Optional[str]
+    company_name: Optional[str]
+    company_logo: Optional[str]
+    geo: Optional[str]
+    level: Optional[str]
+    salary_min: Optional[int]
+    salary_max: Optional[int]
+    salary_currency: Optional[str]
+    salary_period: Optional[str]
+    published_at: Optional[str]
+    expires_at: Optional[str]
+    excerpt: Optional[str]
+    url: Optional[str]
+
+
+class JobicyJobsResponseJobsItem(_JobicyJobsResponseJobsItemRequired, _JobicyJobsResponseJobsItemOptional):
+    """Response model."""
+
+
+class _KickstarterSearchResponseRequired(TypedDict):
+    search_parameters: "KickstarterSearchResponseSearchParameters"
+    projects: List["KickstarterSearchResponseProjectsItem"]
+
+
+class _KickstarterSearchResponseOptional(TypedDict, total=False):
+    total_hits: Optional[int]
+    page: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class KickstarterSearchResponse(_KickstarterSearchResponseRequired, _KickstarterSearchResponseOptional):
+    """Response of `POST /v1/kickstarter/search`."""
+
+
+class KickstarterSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    sort: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class KickstarterSearchResponseProjectsItem(TypedDict, total=False):
+    project_id: Optional[int]
+    name: Optional[str]
+    blurb: Optional[str]
+    state: Optional[str]
+    goal: Optional[float]
+    pledged: Optional[float]
+    currency: Optional[str]
+    usd_pledged: Optional[float]
+    percent_funded: Optional[float]
+    backers_count: Optional[int]
+    staff_pick: Optional[bool]
+    spotlight: Optional[bool]
+    category: Optional[str]
+    parent_category: Optional[str]
+    creator_name: Optional[str]
+    location: Optional[str]
+    country: Optional[str]
+    launched_at: Optional[str]
+    deadline: Optional[str]
+    image_url: Optional[str]
+    url: Optional[str]
+
+
+class _KleinanzeigenSearchResponseRequired(TypedDict):
+    search_parameters: "KleinanzeigenSearchResponseSearchParameters"
+    ads: List["KleinanzeigenSearchResponseAdsItem"]
+
+
+class _KleinanzeigenSearchResponseOptional(TypedDict, total=False):
+    page: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class KleinanzeigenSearchResponse(_KleinanzeigenSearchResponseRequired, _KleinanzeigenSearchResponseOptional):
+    """Response of `POST /v1/kleinanzeigen/search`."""
+
+
+class KleinanzeigenSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    min_price: Optional[int]
+    max_price: Optional[int]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class KleinanzeigenSearchResponseAdsItem(TypedDict, total=False):
+    ad_id: Optional[str]
+    title: Optional[str]
+    price_eur: Optional[float]
+    price_text: Optional[str]
+    negotiable: Optional[bool]
+    shipping_available: Optional[bool]
+    postal_code: Optional[str]
+    city: Optional[str]
+    location: Optional[str]
+    posted_at: Optional[str]
+    description: Optional[str]
+    image_url: Optional[str]
+    url: Optional[str]
+
+
+class _NaukriGulfJobsResponseRequired(TypedDict):
+    search_parameters: "NaukriGulfJobsResponseSearchParameters"
+    jobs: List["NaukriGulfJobsResponseJobsItem"]
+
+
+class _NaukriGulfJobsResponseOptional(TypedDict, total=False):
+    total_jobs: Optional[int]
+    offset: Optional[int]
+    next_offset: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class NaukriGulfJobsResponse(_NaukriGulfJobsResponseRequired, _NaukriGulfJobsResponseOptional):
+    """Response of `POST /v1/naukrigulf/jobs`."""
+
+
+class NaukriGulfJobsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    keywords: Optional[str]
+    location: Optional[str]
+    offset: Optional[int]
+    limit: Optional[int]
+
+
+class NaukriGulfJobsResponseJobsItem(TypedDict, total=False):
+    job_id: Optional[str]
+    title: Optional[str]
+    company_name: Optional[str]
+    company_id: Optional[str]
+    company_logo: Optional[str]
+    location: Optional[str]
+    experience_min_years: Optional[int]
+    experience_max_years: Optional[int]
+    vacancies: Optional[int]
+    is_top_employer: Optional[bool]
+    is_featured_employer: Optional[bool]
+    is_premium: Optional[bool]
+    description_snippet: Optional[str]
+    keywords: Optional[str]
+    posted_at: Optional[str]
+    url: Optional[str]
+
+
+class _NorthDataSearchResponseRequired(TypedDict):
+    search_parameters: "NorthDataSearchResponseSearchParameters"
+    companies: List["NorthDataSearchResponseCompaniesItem"]
+
+
+class _NorthDataSearchResponseOptional(TypedDict, total=False):
+    count: Optional[int]
+
+
+class NorthDataSearchResponse(_NorthDataSearchResponseRequired, _NorthDataSearchResponseOptional):
+    """Response of `POST /v1/northdata/search`."""
+
+
+class NorthDataSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    limit: Optional[int]
+
+
+class NorthDataSearchResponseCompaniesItem(TypedDict, total=False):
+    name: Optional[str]
+    display_title: Optional[str]
+    location: Optional[str]
+    register_id: Optional[str]
+    url: Optional[str]
+
+
+class _OpenFoodFactsSearchResponseRequired(TypedDict):
+    search_parameters: "OpenFoodFactsSearchResponseSearchParameters"
+    products: List["OpenFoodFactsSearchResponseProductsItem"]
+
+
+class _OpenFoodFactsSearchResponseOptional(TypedDict, total=False):
+    total_results: Optional[int]
+    page: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class OpenFoodFactsSearchResponse(_OpenFoodFactsSearchResponseRequired, _OpenFoodFactsSearchResponseOptional):
+    """Response of `POST /v1/openfoodfacts/search`."""
+
+
+class OpenFoodFactsSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class _OpenFoodFactsSearchResponseProductsItemRequired(TypedDict):
+    categories: List[Optional[str]]
+    allergens: List[Optional[str]]
+    nutrition_per_100g: "OpenFoodFactsSearchResponseProductsItemNutritionPer100g"
+
+
+class _OpenFoodFactsSearchResponseProductsItemOptional(TypedDict, total=False):
+    barcode: Optional[str]
+    name: Optional[str]
+    brands: Optional[str]
+    quantity: Optional[str]
+    countries: Optional[str]
+    stores: Optional[str]
+    packaging: Optional[str]
+    nutriscore_grade: Optional[str]
+    nova_group: Optional[int]
+    ecoscore_grade: Optional[str]
+    ingredients_text: Optional[str]
+    image_url: Optional[str]
+    url: Optional[str]
+
+
+class OpenFoodFactsSearchResponseProductsItem(_OpenFoodFactsSearchResponseProductsItemRequired, _OpenFoodFactsSearchResponseProductsItemOptional):
+    """Response model."""
+
+
+class OpenFoodFactsSearchResponseProductsItemNutritionPer100g(TypedDict, total=False):
+    energy_kcal: Optional[float]
+    fat_g: Optional[float]
+    saturated_fat_g: Optional[float]
+    carbohydrates_g: Optional[float]
+    sugars_g: Optional[float]
+    fiber_g: Optional[float]
+    proteins_g: Optional[float]
+    salt_g: Optional[float]
+
+
+class OpenFoodFactsProductResponse(TypedDict):
+    """Response of `POST /v1/openfoodfacts/product`."""
+
+    search_parameters: "OpenFoodFactsProductResponseSearchParameters"
+    product: "OpenFoodFactsProductResponseProduct"
+
+
+class OpenFoodFactsProductResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    barcode: Optional[str]
+
+
+class _OpenFoodFactsProductResponseProductRequired(TypedDict):
+    categories: List[Optional[str]]
+    allergens: List[Optional[str]]
+    nutrition_per_100g: "OpenFoodFactsProductResponseProductNutritionPer100g"
+
+
+class _OpenFoodFactsProductResponseProductOptional(TypedDict, total=False):
+    barcode: Optional[str]
+    name: Optional[str]
+    brands: Optional[str]
+    quantity: Optional[str]
+    countries: Optional[str]
+    stores: Optional[str]
+    packaging: Optional[str]
+    nutriscore_grade: Optional[str]
+    nova_group: Optional[int]
+    ecoscore_grade: Optional[str]
+    ingredients_text: Optional[str]
+    image_url: Optional[str]
+    url: Optional[str]
+
+
+class OpenFoodFactsProductResponseProduct(_OpenFoodFactsProductResponseProductRequired, _OpenFoodFactsProductResponseProductOptional):
+    """Response model."""
+
+
+class OpenFoodFactsProductResponseProductNutritionPer100g(TypedDict, total=False):
+    energy_kcal: Optional[float]
+    fat_g: Optional[float]
+    saturated_fat_g: Optional[float]
+    carbohydrates_g: Optional[float]
+    sugars_g: Optional[float]
+    fiber_g: Optional[float]
+    proteins_g: Optional[float]
+    salt_g: Optional[float]
+
+
+class _OtodomSearchResponseRequired(TypedDict):
+    search_parameters: "OtodomSearchResponseSearchParameters"
+    listings: List["OtodomSearchResponseListingsItem"]
+
+
+class _OtodomSearchResponseOptional(TypedDict, total=False):
+    source_url: Optional[str]
+    total_items: Optional[int]
+    total_pages: Optional[int]
+    page: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class OtodomSearchResponse(_OtodomSearchResponseRequired, _OtodomSearchResponseOptional):
+    """Response of `POST /v1/otodom/search`."""
+
+
+class OtodomSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    transaction: Optional[str]
+    property_type: Optional[str]
+    location: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class _OtodomSearchResponseListingsItemRequired(TypedDict):
+    images: List[Optional[str]]
+
+
+class _OtodomSearchResponseListingsItemOptional(TypedDict, total=False):
+    listing_id: Optional[int]
+    title: Optional[str]
+    estate: Optional[str]
+    transaction: Optional[str]
+    price: Optional[int]
+    currency: Optional[str]
+    price_per_sqm: Optional[float]
+    area_sqm: Optional[float]
+    rooms: Optional[str]
+    floor: Optional[str]
+    street: Optional[str]
+    district: Optional[str]
+    city: Optional[str]
+    voivodeship: Optional[str]
+    agency_name: Optional[str]
+    is_private_owner: Optional[bool]
+    is_promoted: Optional[bool]
+    date_created: Optional[str]
+    url: Optional[str]
+
+
+class OtodomSearchResponseListingsItem(_OtodomSearchResponseListingsItemRequired, _OtodomSearchResponseListingsItemOptional):
+    """Response model."""
+
+
+class _ReedJobsResponseRequired(TypedDict):
+    search_parameters: "ReedJobsResponseSearchParameters"
+    jobs: List["ReedJobsResponseJobsItem"]
+
+
+class _ReedJobsResponseOptional(TypedDict, total=False):
+    source_url: Optional[str]
+    total_jobs: Optional[int]
+    page: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class ReedJobsResponse(_ReedJobsResponseRequired, _ReedJobsResponseOptional):
+    """Response of `POST /v1/reed/jobs`."""
+
+
+class ReedJobsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    location: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class ReedJobsResponseJobsItem(TypedDict, total=False):
+    job_id: Optional[int]
+    title: Optional[str]
+    employer_name: Optional[str]
+    employer_id: Optional[int]
+    location: Optional[str]
+    county: Optional[str]
+    salary_description: Optional[str]
+    salary_from: Optional[int]
+    salary_to: Optional[int]
+    full_time: Optional[bool]
+    part_time: Optional[bool]
+    working_option: Optional[str]
+    easy_apply: Optional[bool]
+    uk_only: Optional[bool]
+    date_created: Optional[str]
+    date_updated: Optional[str]
+    expiry_date: Optional[str]
+    snippet: Optional[str]
+    url: Optional[str]
+
+
+class ReedJobResponse(TypedDict):
+    """Response of `POST /v1/reed/job`."""
+
+    search_parameters: "ReedJobResponseSearchParameters"
+    job: "ReedJobResponseJob"
+
+
+class ReedJobResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    job_id: Optional[str]
+
+
+class _ReedJobResponseJobRequired(TypedDict):
+    breadcrumbs: List[Optional[str]]
+
+
+class _ReedJobResponseJobOptional(TypedDict, total=False):
+    job_id: Optional[int]
+    title: Optional[str]
+    employer_name: Optional[str]
+    employer_id: Optional[int]
+    location: Optional[str]
+    region: Optional[str]
+    county: Optional[str]
+    postcode: Optional[str]
+    country: Optional[str]
+    remote: Optional[bool]
+    working_option: Optional[str]
+    salary_display: Optional[str]
+    salary_from: Optional[int]
+    salary_to: Optional[int]
+    salary_from_per_annum: Optional[int]
+    salary_to_per_annum: Optional[int]
+    contract_type: Optional[str]
+    full_time: Optional[bool]
+    part_time: Optional[bool]
+    permanent: Optional[bool]
+    contract: Optional[bool]
+    temp: Optional[bool]
+    easy_apply: Optional[bool]
+    sponsorship_requirement: Optional[str]
+    sector: Optional[str]
+    parent_sector: Optional[str]
+    created_date: Optional[str]
+    updated_date: Optional[str]
+    expiry_date: Optional[str]
+    is_live: Optional[bool]
+    description: Optional[str]
+    url: Optional[str]
+
+
+class ReedJobResponseJob(_ReedJobResponseJobRequired, _ReedJobResponseJobOptional):
+    """Response model."""
+
+
+class _RemoteOkJobsResponseRequired(TypedDict):
+    search_parameters: "RemoteOkJobsResponseSearchParameters"
+    jobs: List["RemoteOkJobsResponseJobsItem"]
+
+
+class _RemoteOkJobsResponseOptional(TypedDict, total=False):
+    total_matched: Optional[int]
+    count: Optional[int]
+
+
+class RemoteOkJobsResponse(_RemoteOkJobsResponseRequired, _RemoteOkJobsResponseOptional):
+    """Response of `POST /v1/remoteok/jobs`."""
+
+
+class RemoteOkJobsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    limit: Optional[int]
+
+
+class _RemoteOkJobsResponseJobsItemRequired(TypedDict):
+    tags: List[Optional[str]]
+
+
+class _RemoteOkJobsResponseJobsItemOptional(TypedDict, total=False):
+    job_id: Optional[str]
+    title: Optional[str]
+    company_name: Optional[str]
+    company_logo: Optional[str]
+    location: Optional[str]
+    salary_min: Optional[int]
+    salary_max: Optional[int]
+    verified: Optional[bool]
+    posted_at: Optional[str]
+    url: Optional[str]
+    apply_url: Optional[str]
+    description_snippet: Optional[str]
+
+
+class RemoteOkJobsResponseJobsItem(_RemoteOkJobsResponseJobsItemRequired, _RemoteOkJobsResponseJobsItemOptional):
+    """Response model."""
+
+
+class _SubitoSearchResponseRequired(TypedDict):
+    search_parameters: "SubitoSearchResponseSearchParameters"
+    ads: List["SubitoSearchResponseAdsItem"]
+
+
+class _SubitoSearchResponseOptional(TypedDict, total=False):
+    total_results: Optional[int]
+    offset: Optional[int]
+    next_offset: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class SubitoSearchResponse(_SubitoSearchResponseRequired, _SubitoSearchResponseOptional):
+    """Response of `POST /v1/subito/search`."""
+
+
+class SubitoSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    category: Optional[str]
+    ad_type: Optional[str]
+    offset: Optional[int]
+    limit: Optional[int]
+
+
+class _SubitoSearchResponseAdsItemRequired(TypedDict):
+    images: List[Optional[str]]
+
+
+class _SubitoSearchResponseAdsItemOptional(TypedDict, total=False):
+    ad_id: Optional[str]
+    title: Optional[str]
+    price_eur: Optional[float]
+    category: Optional[str]
+    category_id: Optional[str]
+    condition: Optional[str]
+    shippable: Optional[bool]
+    region: Optional[str]
+    province: Optional[str]
+    town: Optional[str]
+    latitude: Optional[float]
+    longitude: Optional[float]
+    seller_name: Optional[str]
+    is_company: Optional[bool]
+    published_at: Optional[str]
+    description: Optional[str]
+    url: Optional[str]
+
+
+class SubitoSearchResponseAdsItem(_SubitoSearchResponseAdsItemRequired, _SubitoSearchResponseAdsItemOptional):
+    """Response model."""
+
+
+class _TransfermarktSearchResponseRequired(TypedDict):
+    search_parameters: "TransfermarktSearchResponseSearchParameters"
+    players: List["TransfermarktSearchResponsePlayersItem"]
+
+
+class _TransfermarktSearchResponseOptional(TypedDict, total=False):
+    total_hits: Optional[int]
+    count: Optional[int]
+
+
+class TransfermarktSearchResponse(_TransfermarktSearchResponseRequired, _TransfermarktSearchResponseOptional):
+    """Response of `POST /v1/transfermarkt/search`."""
+
+
+class TransfermarktSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    limit: Optional[int]
+
+
+class _TransfermarktSearchResponsePlayersItemRequired(TypedDict):
+    nationalities: List[Optional[str]]
+
+
+class _TransfermarktSearchResponsePlayersItemOptional(TypedDict, total=False):
+    player_id: Optional[str]
+    name: Optional[str]
+    position: Optional[str]
+    club: Optional[str]
+    club_id: Optional[str]
+    age: Optional[int]
+    market_value: Optional[str]
+    agent: Optional[str]
+    portrait_url: Optional[str]
+    url: Optional[str]
+
+
+class TransfermarktSearchResponsePlayersItem(_TransfermarktSearchResponsePlayersItemRequired, _TransfermarktSearchResponsePlayersItemOptional):
+    """Response model."""
+
+
+class TransfermarktPlayerResponse(TypedDict):
+    """Response of `POST /v1/transfermarkt/player`."""
+
+    search_parameters: "TransfermarktPlayerResponseSearchParameters"
+    player: "TransfermarktPlayerResponsePlayer"
+
+
+class TransfermarktPlayerResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    player_id: Optional[str]
+
+
+class _TransfermarktPlayerResponsePlayerRequired(TypedDict):
+    citizenship: List[Optional[str]]
+
+
+class _TransfermarktPlayerResponsePlayerOptional(TypedDict, total=False):
+    player_id: Optional[str]
+    name: Optional[str]
+    full_name: Optional[str]
+    shirt_number: Optional[str]
+    market_value: Optional[str]
+    date_of_birth_age: Optional[str]
+    age: Optional[int]
+    place_of_birth: Optional[str]
+    height: Optional[str]
+    position: Optional[str]
+    foot: Optional[str]
+    agent: Optional[str]
+    current_club: Optional[str]
+    joined: Optional[str]
+    contract_expires: Optional[str]
+    outfitter: Optional[str]
+    portrait_url: Optional[str]
+    url: Optional[str]
+
+
+class TransfermarktPlayerResponsePlayer(_TransfermarktPlayerResponsePlayerRequired, _TransfermarktPlayerResponsePlayerOptional):
+    """Response model."""
+
+
+class _UsCongressDisclosuresResponseRequired(TypedDict):
+    search_parameters: "UsCongressDisclosuresResponseSearchParameters"
+    disclosures: List["UsCongressDisclosuresResponseDisclosuresItem"]
+
+
+class _UsCongressDisclosuresResponseOptional(TypedDict, total=False):
+    total_matched: Optional[int]
+    count: Optional[int]
+
+
+class UsCongressDisclosuresResponse(_UsCongressDisclosuresResponseRequired, _UsCongressDisclosuresResponseOptional):
+    """Response of `POST /v1/us_congress/disclosures`."""
+
+
+class UsCongressDisclosuresResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    year: Optional[int]
+    state: Optional[str]
+    filing_type: Optional[str]
+    limit: Optional[int]
+
+
+class UsCongressDisclosuresResponseDisclosuresItem(TypedDict, total=False):
+    doc_id: Optional[str]
+    member_name: Optional[str]
+    prefix: Optional[str]
+    first_name: Optional[str]
+    last_name: Optional[str]
+    filing_type: Optional[str]
+    filing_type_label: Optional[str]
+    state: Optional[str]
+    district: Optional[str]
+    state_district: Optional[str]
+    year: Optional[int]
+    filing_date: Optional[str]
+    pdf_url: Optional[str]
+
+
+class _WellfoundJobsResponseRequired(TypedDict):
+    search_parameters: "WellfoundJobsResponseSearchParameters"
+    jobs: List["WellfoundJobsResponseJobsItem"]
+
+
+class _WellfoundJobsResponseOptional(TypedDict, total=False):
+    source_url: Optional[str]
+    total_jobs: Optional[int]
+    total_startups: Optional[int]
+    page: Optional[int]
+    page_count: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class WellfoundJobsResponse(_WellfoundJobsResponseRequired, _WellfoundJobsResponseOptional):
+    """Response of `POST /v1/wellfound/jobs`."""
+
+
+class WellfoundJobsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    role: Optional[str]
+    location: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class _WellfoundJobsResponseJobsItemRequired(TypedDict):
+    locations: List[Optional[str]]
+    accepted_remote_locations: List[str]
+    company_badges: List[Optional[str]]
+
+
+class _WellfoundJobsResponseJobsItemOptional(TypedDict, total=False):
+    job_id: Optional[str]
+    title: Optional[str]
+    primary_role: Optional[str]
+    compensation: Optional[str]
+    job_type: Optional[str]
+    remote: Optional[bool]
+    remote_kind: Optional[str]
+    years_experience_min: Optional[int]
+    years_experience_max: Optional[int]
+    ats_source: Optional[str]
+    posted_at: Optional[str]
+    url: Optional[str]
+    company_id: Optional[str]
+    company_name: Optional[str]
+    company_slug: Optional[str]
+    company_url: Optional[str]
+    company_size: Optional[str]
+    company_high_concept: Optional[str]
+    company_logo_url: Optional[str]
+
+
+class WellfoundJobsResponseJobsItem(_WellfoundJobsResponseJobsItemRequired, _WellfoundJobsResponseJobsItemOptional):
+    """Response model."""
+
+
+class _WordPressPluginsResponseRequired(TypedDict):
+    search_parameters: "WordPressPluginsResponseSearchParameters"
+    plugins: List["WordPressPluginsResponsePluginsItem"]
+
+
+class _WordPressPluginsResponseOptional(TypedDict, total=False):
+    total_results: Optional[int]
+    total_pages: Optional[int]
+    page: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class WordPressPluginsResponse(_WordPressPluginsResponseRequired, _WordPressPluginsResponseOptional):
+    """Response of `POST /v1/wordpress/plugins`."""
+
+
+class WordPressPluginsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class _WordPressPluginsResponsePluginsItemRequired(TypedDict):
+    tags: List[Optional[str]]
+
+
+class _WordPressPluginsResponsePluginsItemOptional(TypedDict, total=False):
+    slug: Optional[str]
+    name: Optional[str]
+    version: Optional[str]
+    author: Optional[str]
+    author_profile: Optional[str]
+    homepage: Optional[str]
+    active_installs: Optional[int]
+    downloaded: Optional[int]
+    rating_percent: Optional[int]
+    rating_stars: Optional[float]
+    num_ratings: Optional[int]
+    support_threads: Optional[int]
+    support_threads_resolved: Optional[int]
+    requires_wp: Optional[str]
+    tested_wp: Optional[str]
+    requires_php: Optional[str]
+    added: Optional[str]
+    last_updated: Optional[str]
+    short_description: Optional[str]
+    download_link: Optional[str]
+    url: Optional[str]
+
+
+class WordPressPluginsResponsePluginsItem(_WordPressPluginsResponsePluginsItemRequired, _WordPressPluginsResponsePluginsItemOptional):
+    """Response model."""
+
+
+class _WttjJobsResponseRequired(TypedDict):
+    search_parameters: "WttjJobsResponseSearchParameters"
+    jobs: List["WttjJobsResponseJobsItem"]
+
+
+class _WttjJobsResponseOptional(TypedDict, total=False):
+    total_jobs: Optional[int]
+    total_pages: Optional[int]
+    page: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class WttjJobsResponse(_WttjJobsResponseRequired, _WttjJobsResponseOptional):
+    """Response of `POST /v1/wttj/jobs`."""
+
+
+class WttjJobsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    country_code: Optional[str]
+    language: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class _WttjJobsResponseJobsItemRequired(TypedDict):
+    offices: List["WttjJobsResponseJobsItemOfficesItem"]
+    sectors: List[Optional[str]]
+
+
+class _WttjJobsResponseJobsItemOptional(TypedDict, total=False):
+    job_id: Optional[str]
+    title: Optional[str]
+    slug: Optional[str]
+    company_name: Optional[str]
+    company_slug: Optional[str]
+    company_employees: Optional[int]
+    company_creation_year: Optional[int]
+    company_summary: Optional[str]
+    company_logo: Optional[str]
+    contract_type: Optional[str]
+    remote: Optional[str]
+    salary_min: Optional[int]
+    salary_max: Optional[int]
+    salary_currency: Optional[str]
+    salary_period: Optional[str]
+    experience_min_years: Optional[float]
+    education_level: Optional[str]
+    language: Optional[str]
+    summary: Optional[str]
+    published_at: Optional[str]
+    url: Optional[str]
+
+
+class WttjJobsResponseJobsItem(_WttjJobsResponseJobsItemRequired, _WttjJobsResponseJobsItemOptional):
+    """Response model."""
+
+
+class WttjJobsResponseJobsItemOfficesItem(TypedDict, total=False):
+    city: Optional[str]
+    state: Optional[str]
+    country: Optional[str]
+    country_code: Optional[str]
+
+
+class _XingJobsResponseRequired(TypedDict):
+    search_parameters: "XingJobsResponseSearchParameters"
+    jobs: List["XingJobsResponseJobsItem"]
+
+
+class _XingJobsResponseOptional(TypedDict, total=False):
+    source_url: Optional[str]
+    page: Optional[int]
+    count: Optional[int]
+
+
+class XingJobsResponse(_XingJobsResponseRequired, _XingJobsResponseOptional):
+    """Response of `POST /v1/xing/jobs`."""
+
+
+class XingJobsResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    keywords: Optional[str]
+    location: Optional[str]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class _XingJobsResponseJobsItemRequired(TypedDict):
+    locations: List[Optional[str]]
+
+
+class _XingJobsResponseJobsItemOptional(TypedDict, total=False):
+    job_id: Optional[str]
+    slug: Optional[str]
+    title: Optional[str]
+    company_name: Optional[str]
+    company_logo: Optional[str]
+    city: Optional[str]
+    employment_type: Optional[str]
+    salary_currency: Optional[str]
+    salary_min: Optional[int]
+    salary_max: Optional[int]
+    salary_median: Optional[int]
+    refreshed_at: Optional[str]
+    active_until: Optional[str]
+    top_job: Optional[bool]
+    url: Optional[str]
+
+
+class XingJobsResponseJobsItem(_XingJobsResponseJobsItemRequired, _XingJobsResponseJobsItemOptional):
+    """Response model."""
+
+
+class _YCombinatorCompaniesResponseRequired(TypedDict):
+    search_parameters: "YCombinatorCompaniesResponseSearchParameters"
+    companies: List["YCombinatorCompaniesResponseCompaniesItem"]
+
+
+class _YCombinatorCompaniesResponseOptional(TypedDict, total=False):
+    total_companies: Optional[int]
+    page: Optional[int]
+    total_pages: Optional[int]
+    has_more: Optional[bool]
+    count: Optional[int]
+
+
+class YCombinatorCompaniesResponse(_YCombinatorCompaniesResponseRequired, _YCombinatorCompaniesResponseOptional):
+    """Response of `POST /v1/ycombinator/companies`."""
+
+
+class YCombinatorCompaniesResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    query: Optional[str]
+    is_hiring: Optional[bool]
+    page: Optional[int]
+    limit: Optional[int]
+
+
+class _YCombinatorCompaniesResponseCompaniesItemRequired(TypedDict):
+    industries: List[Optional[str]]
+    tags: List[Optional[str]]
+    regions: List[Optional[str]]
+
+
+class _YCombinatorCompaniesResponseCompaniesItemOptional(TypedDict, total=False):
+    id: Optional[int]
+    name: Optional[str]
+    slug: Optional[str]
+    url: Optional[str]
+    website: Optional[str]
+    one_liner: Optional[str]
+    long_description: Optional[str]
+    batch: Optional[str]
+    status: Optional[str]
+    stage: Optional[str]
+    industry: Optional[str]
+    subindustry: Optional[str]
+    team_size: Optional[int]
+    locations: Optional[str]
+    is_hiring: Optional[bool]
+    top_company: Optional[bool]
+    nonprofit: Optional[bool]
+    logo_url: Optional[str]
+
+
+class YCombinatorCompaniesResponseCompaniesItem(_YCombinatorCompaniesResponseCompaniesItemRequired, _YCombinatorCompaniesResponseCompaniesItemOptional):
+    """Response model."""
+
+
+class _UsAttorneysSearchResponseRequired(TypedDict):
+    search_parameters: "UsAttorneysSearchResponseSearchParameters"
+    supported_states: List[Optional[str]]
+    attorneys: List["UsAttorneysSearchResponseAttorneysItem"]
+
+
+class _UsAttorneysSearchResponseOptional(TypedDict, total=False):
+    state: Optional[str]
+    count: Optional[int]
+
+
+class UsAttorneysSearchResponse(_UsAttorneysSearchResponseRequired, _UsAttorneysSearchResponseOptional):
+    """Response of `POST /v1/us_attorneys/search`."""
+
+
+class UsAttorneysSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    state: Optional[str]
+    last_name: Optional[str]
+    limit: Optional[int]
+
+
+class UsAttorneysSearchResponseAttorneysItem(TypedDict, total=False):
+    state_registry: Optional[str]
+    bar_number: Optional[str]
+    name: Optional[str]
+    first_name: Optional[str]
+    last_name: Optional[str]
+    status: Optional[str]
+    firm: Optional[str]
+    city: Optional[str]
+    state: Optional[str]
+    postal_code: Optional[str]
+    phone: Optional[str]
+    year_admitted: Optional[str]
+    law_school: Optional[str]
+
+
+class _UsRealEstateAgentsSearchResponseRequired(TypedDict):
+    search_parameters: "UsRealEstateAgentsSearchResponseSearchParameters"
+    supported_states: List[Optional[str]]
+    agents: List["UsRealEstateAgentsSearchResponseAgentsItem"]
+
+
+class _UsRealEstateAgentsSearchResponseOptional(TypedDict, total=False):
+    state: Optional[str]
+    count: Optional[int]
+
+
+class UsRealEstateAgentsSearchResponse(_UsRealEstateAgentsSearchResponseRequired, _UsRealEstateAgentsSearchResponseOptional):
+    """Response of `POST /v1/us_real_estate_agents/search`."""
+
+
+class UsRealEstateAgentsSearchResponseSearchParameters(TypedDict, total=False):
+    engine: Optional[str]
+    state: Optional[str]
+    name: Optional[str]
+    limit: Optional[int]
+
+
+class UsRealEstateAgentsSearchResponseAgentsItem(TypedDict, total=False):
+    state_registry: Optional[str]
+    license_number: Optional[str]
+    license_type: Optional[str]
+    status: Optional[str]
+    name: Optional[str]
+    brokerage: Optional[str]
+    city: Optional[str]
+    state: Optional[str]
+    postal_code: Optional[str]
+    expiration_date: Optional[str]
+
+
 class NaverBlogResponse(TypedDict):
     """Response of `POST /v1/naver/blog`."""
 
@@ -16006,14 +18612,19 @@ __all__ = [
     "CareersJobsRequest",
     "CfpbComplaintRequest",
     "CfpbSearchRequest",
+    "ClinicalTrialsSearchRequest",
+    "ClinicalTrialsStudyRequest",
     "ClutchCompanyRequest",
     "ClutchDirectoryRequest",
     "ClutchReviewsRequest",
     "ClutchSearchRequest",
+    "CmsHospitalsSearchRequest",
     "CodeViolationsSearchRequest",
     "CoinGeckoCoinRequest",
     "CoinGeckoMarketsRequest",
     "CoinGeckoSearchRequest",
+    "CoinPaprikaSearchRequest",
+    "CoinPaprikaTickersRequest",
     "ComexStatMetadataRequest",
     "ComexStatTradeRequest",
     "CompaniesHouseCompanyRequest",
@@ -16029,6 +18640,8 @@ __all__ = [
     "CrexiBounds",
     "CrexiPropertyRequest",
     "CrexiSearchRequest",
+    "CrossRefDoiRequest",
+    "CrossRefSearchRequest",
     "CruisePortRequest",
     "CruisePositionsRequest",
     "CruiseSearchRequest",
@@ -16067,6 +18680,9 @@ __all__ = [
     "EmpireFlippersRequest",
     "EpaEchoFacilitiesRequest",
     "EpaEchoFacilityRequest",
+    "EspnNewsRequest",
+    "EspnScoreboardRequest",
+    "EspnStandingsRequest",
     "EstoniaCompaniesCompanyRequest",
     "EstoniaCompaniesSearchRequest",
     "EtsySearchRequest",
@@ -16088,12 +18704,14 @@ __all__ = [
     "FacebookMarketplaceSearchRequest",
     "FacebookPagePostsRequest",
     "FacebookPageRequest",
+    "FdicInstitutionsRequest",
     "FederalRegisterDocumentRequest",
     "FederalRegisterSearchRequest",
     "FinanceExchangeRatesRequest",
     "FinanceMacroRequest",
     "FinanceTreasuryYieldsRequest",
     "FinvizQuoteRequest",
+    "FirefoxAddonsSearchRequest",
     "FlightStatsAirportRequest",
     "FlightStatsFlightRequest",
     "FlightStatsRouteRequest",
@@ -16114,10 +18732,13 @@ __all__ = [
     "FloridaUccSearchRequest",
     "FmcsaCarrierRequest",
     "FmcsaSearchRequest",
+    "FotocasaSearchRequest",
     "FranceCompaniesCompanyRequest",
     "FranceCompaniesSearchRequest",
     "FranceRgeSearchRequest",
     "G2ReviewsRequest",
+    "GeckoTerminalSearchRequest",
+    "GeckoTerminalTrendingRequest",
     "GeniusArtistRequest",
     "GeniusSearchRequest",
     "GeniusSongRequest",
@@ -16168,6 +18789,8 @@ __all__ = [
     "HackerNewsItemRequest",
     "HackerNewsSearchRequest",
     "HackerNewsUserRequest",
+    "HimalayasJobsRequest",
+    "HiringCafeJobsRequest",
     "HomeDepotProductRequest",
     "HomeDepotReviewsRequest",
     "HomeDepotSearchRequest",
@@ -16180,6 +18803,8 @@ __all__ = [
     "HotelsReviewsRequest",
     "HotelsRoomsRequest",
     "HotelsSearchRequest",
+    "HuggingFaceDatasetsRequest",
+    "HuggingFaceModelsRequest",
     "IdealoOffersRequest",
     "IdealoSearchRequest",
     "IkyuRequest",
@@ -16194,13 +18819,16 @@ __all__ = [
     "InstagramPostsRequest",
     "InstagramProfileRequest",
     "JalanRequest",
+    "JobicyJobsRequest",
     "KarrotSearchRequest",
     "KeywordsQuestionsRequest",
     "KeywordsSuggestRequest",
     "KickChannelRequest",
     "KickClipsRequest",
     "KickLivestreamsRequest",
+    "KickstarterSearchRequest",
     "KijijiSearchRequest",
+    "KleinanzeigenSearchRequest",
     "KlookActivitiesRequest",
     "KlookLocationsRequest",
     "LastminuteRequest",
@@ -16224,6 +18852,7 @@ __all__ = [
     "MapsSearchRequest",
     "MaritimeVesselsRequest",
     "MeetupSearchRequest",
+    "NaukriGulfJobsRequest",
     "NaukriJobRequest",
     "NaukriJobsRequest",
     "NaverBlogRequest",
@@ -16234,6 +18863,7 @@ __all__ = [
     "NhtsaVinRequest",
     "NominatimReverseRequest",
     "NominatimSearchRequest",
+    "NorthDataSearchRequest",
     "NorwayBrregCompanyRequest",
     "NorwayBrregRolesRequest",
     "NorwayBrregSearchRequest",
@@ -16253,12 +18883,15 @@ __all__ = [
     "OpenAlexAuthorsRequest",
     "OpenAlexWorkRequest",
     "OpenAlexWorksRequest",
+    "OpenFoodFactsProductRequest",
+    "OpenFoodFactsSearchRequest",
     "OpenTableRestaurantRequest",
     "OpenTableSearchRequest",
     "OpenVcFundRequest",
     "OpenVcSearchRequest",
     "OrcidProfileRequest",
     "OrcidSearchRequest",
+    "OtodomSearchRequest",
     "PackagistPackageRequest",
     "PackagistSearchRequest",
     "PeopleSearchRequest",
@@ -16284,7 +18917,10 @@ __all__ = [
     "RecallsSearchRequest",
     "RedfinPropertyRequest",
     "RedfinSearchRequest",
+    "ReedJobRequest",
+    "ReedJobsRequest",
     "ReferenceUniversitiesRequest",
+    "RemoteOkJobsRequest",
     "RemotiveJobsRequest",
     "ResidentAdvisorSearchRequest",
     "ResyAvailabilityRequest",
@@ -16362,6 +18998,7 @@ __all__ = [
     "StreetEasyListingRequest",
     "StreetEasySearchRequest",
     "StubHubSearchRequest",
+    "SubitoSearchRequest",
     "SubstackCommentsRequest",
     "SubstackPostRequest",
     "SubstackPostsRequest",
@@ -16398,6 +19035,8 @@ __all__ = [
     "TiqetsActivityRequest",
     "TiqetsSearchRequest",
     "TradeShowsSearchRequest",
+    "TransfermarktPlayerRequest",
+    "TransfermarktSearchRequest",
     "TrendsInterestRequest",
     "TrendsRelatedRequest",
     "TrendsTrendingRequest",
@@ -16425,11 +19064,14 @@ __all__ = [
     "UniversityCalendarRequest",
     "UpworkJobRequest",
     "UpworkJobsRequest",
+    "UsAttorneysSearchRequest",
+    "UsCongressDisclosuresRequest",
     "UsEntitiesSearchRequest",
     "UsLicensesSearchRequest",
     "UsNonprofitsOrgRequest",
     "UsNonprofitsSearchRequest",
     "UsPermitsSearchRequest",
+    "UsRealEstateAgentsSearchRequest",
     "UsTreasuryAuctionsRequest",
     "UsTreasuryDebtRequest",
     "UsTreasuryExchangeRatesRequest",
@@ -16450,13 +19092,18 @@ __all__ = [
     "WalmartSearchRequest",
     "WalmartSellersRequest",
     "WebsiteContactsRequest",
+    "WellfoundJobsRequest",
     "WikipediaArticleRequest",
     "WikipediaSearchRequest",
+    "WordPressPluginsRequest",
     "WorldBankCountriesRequest",
     "WorldBankDataRequest",
     "WorldBankIndicatorsRequest",
+    "WttjJobsRequest",
     "XTweetsRequest",
     "XUserRequest",
+    "XingJobsRequest",
+    "YCombinatorCompaniesRequest",
     "YahooFinanceQuoteRequest",
     "YahooSearchRequest",
     "YahooTravelRequest",
@@ -16800,6 +19447,139 @@ __all__ = [
     "NaverNewsResponse",
     "NaverNewsResponseSearchParameters",
     "NaverBlogPost",
+    "ClinicalTrialsSearchResponse",
+    "ClinicalTrialsSearchResponseSearchParameters",
+    "ClinicalTrialsSearchResponseStudiesItem",
+    "ClinicalTrialsSearchResponseStudiesItemInterventionsItem",
+    "ClinicalTrialsStudyResponse",
+    "ClinicalTrialsStudyResponseSearchParameters",
+    "ClinicalTrialsStudyResponseStudy",
+    "ClinicalTrialsStudyResponseStudyInterventionsItem",
+    "CmsHospitalsSearchResponse",
+    "CmsHospitalsSearchResponseSearchParameters",
+    "CmsHospitalsSearchResponseHospitalsItem",
+    "CoinPaprikaTickersResponse",
+    "CoinPaprikaTickersResponseSearchParameters",
+    "CoinPaprikaTickersResponseTickersItem",
+    "CoinPaprikaSearchResponse",
+    "CoinPaprikaSearchResponseSearchParameters",
+    "CoinPaprikaSearchResponseCoinsItem",
+    "CoinPaprikaSearchResponseExchangesItem",
+    "CrossRefSearchResponse",
+    "CrossRefSearchResponseSearchParameters",
+    "CrossRefSearchResponseWorksItem",
+    "CrossRefDoiResponse",
+    "CrossRefDoiResponseSearchParameters",
+    "CrossRefDoiResponseWork",
+    "EspnScoreboardResponse",
+    "EspnScoreboardResponseSearchParameters",
+    "EspnScoreboardResponseEventsItem",
+    "EspnScoreboardResponseEventsItemCompetitorsItem",
+    "EspnScoreboardResponseEventsItemOdds",
+    "EspnStandingsResponse",
+    "EspnStandingsResponseSearchParameters",
+    "EspnStandingsResponseGroupsItem",
+    "EspnStandingsResponseGroupsItemEntriesItem",
+    "EspnNewsResponse",
+    "EspnNewsResponseSearchParameters",
+    "EspnNewsResponseArticlesItem",
+    "FdicInstitutionsResponse",
+    "FdicInstitutionsResponseSearchParameters",
+    "FdicInstitutionsResponseInstitutionsItem",
+    "FirefoxAddonsSearchResponse",
+    "FirefoxAddonsSearchResponseSearchParameters",
+    "FirefoxAddonsSearchResponseAddonsItem",
+    "FirefoxAddonsSearchResponseAddonsItemAuthorsItem",
+    "FotocasaSearchResponse",
+    "FotocasaSearchResponseSearchParameters",
+    "FotocasaSearchResponsePropertiesItem",
+    "GeckoTerminalTrendingResponse",
+    "GeckoTerminalTrendingResponseSearchParameters",
+    "GeckoTerminalTrendingResponsePoolsItem",
+    "GeckoTerminalSearchResponse",
+    "GeckoTerminalSearchResponseSearchParameters",
+    "GeckoTerminalSearchResponsePoolsItem",
+    "HimalayasJobsResponse",
+    "HimalayasJobsResponseSearchParameters",
+    "HimalayasJobsResponseJobsItem",
+    "HiringCafeJobsResponse",
+    "HiringCafeJobsResponseSearchParameters",
+    "HiringCafeJobsResponseJobsItem",
+    "HuggingFaceModelsResponse",
+    "HuggingFaceModelsResponseSearchParameters",
+    "HuggingFaceModelsResponseModelsItem",
+    "HuggingFaceDatasetsResponse",
+    "HuggingFaceDatasetsResponseSearchParameters",
+    "HuggingFaceDatasetsResponseDatasetsItem",
+    "JobicyJobsResponse",
+    "JobicyJobsResponseSearchParameters",
+    "JobicyJobsResponseJobsItem",
+    "KickstarterSearchResponse",
+    "KickstarterSearchResponseSearchParameters",
+    "KickstarterSearchResponseProjectsItem",
+    "KleinanzeigenSearchResponse",
+    "KleinanzeigenSearchResponseSearchParameters",
+    "KleinanzeigenSearchResponseAdsItem",
+    "NaukriGulfJobsResponse",
+    "NaukriGulfJobsResponseSearchParameters",
+    "NaukriGulfJobsResponseJobsItem",
+    "NorthDataSearchResponse",
+    "NorthDataSearchResponseSearchParameters",
+    "NorthDataSearchResponseCompaniesItem",
+    "OpenFoodFactsSearchResponse",
+    "OpenFoodFactsSearchResponseSearchParameters",
+    "OpenFoodFactsSearchResponseProductsItem",
+    "OpenFoodFactsSearchResponseProductsItemNutritionPer100g",
+    "OpenFoodFactsProductResponse",
+    "OpenFoodFactsProductResponseSearchParameters",
+    "OpenFoodFactsProductResponseProduct",
+    "OpenFoodFactsProductResponseProductNutritionPer100g",
+    "OtodomSearchResponse",
+    "OtodomSearchResponseSearchParameters",
+    "OtodomSearchResponseListingsItem",
+    "ReedJobsResponse",
+    "ReedJobsResponseSearchParameters",
+    "ReedJobsResponseJobsItem",
+    "ReedJobResponse",
+    "ReedJobResponseSearchParameters",
+    "ReedJobResponseJob",
+    "RemoteOkJobsResponse",
+    "RemoteOkJobsResponseSearchParameters",
+    "RemoteOkJobsResponseJobsItem",
+    "SubitoSearchResponse",
+    "SubitoSearchResponseSearchParameters",
+    "SubitoSearchResponseAdsItem",
+    "TransfermarktSearchResponse",
+    "TransfermarktSearchResponseSearchParameters",
+    "TransfermarktSearchResponsePlayersItem",
+    "TransfermarktPlayerResponse",
+    "TransfermarktPlayerResponseSearchParameters",
+    "TransfermarktPlayerResponsePlayer",
+    "UsCongressDisclosuresResponse",
+    "UsCongressDisclosuresResponseSearchParameters",
+    "UsCongressDisclosuresResponseDisclosuresItem",
+    "WellfoundJobsResponse",
+    "WellfoundJobsResponseSearchParameters",
+    "WellfoundJobsResponseJobsItem",
+    "WordPressPluginsResponse",
+    "WordPressPluginsResponseSearchParameters",
+    "WordPressPluginsResponsePluginsItem",
+    "WttjJobsResponse",
+    "WttjJobsResponseSearchParameters",
+    "WttjJobsResponseJobsItem",
+    "WttjJobsResponseJobsItemOfficesItem",
+    "XingJobsResponse",
+    "XingJobsResponseSearchParameters",
+    "XingJobsResponseJobsItem",
+    "YCombinatorCompaniesResponse",
+    "YCombinatorCompaniesResponseSearchParameters",
+    "YCombinatorCompaniesResponseCompaniesItem",
+    "UsAttorneysSearchResponse",
+    "UsAttorneysSearchResponseSearchParameters",
+    "UsAttorneysSearchResponseAttorneysItem",
+    "UsRealEstateAgentsSearchResponse",
+    "UsRealEstateAgentsSearchResponseSearchParameters",
+    "UsRealEstateAgentsSearchResponseAgentsItem",
     "NaverBlogResponse",
     "NaverBlogResponseSearchParameters",
     "MapsPlaceSummary",

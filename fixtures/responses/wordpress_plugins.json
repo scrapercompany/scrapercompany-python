@@ -1,0 +1,44 @@
+{
+  "search_parameters": {
+    "engine": "/v1/wordpress/plugins",
+    "query": "seo",
+    "page": 1,
+    "limit": 25
+  },
+  "total_results": 4120,
+  "total_pages": 165,
+  "page": 1,
+  "has_more": true,
+  "count": 1,
+  "plugins": [
+    {
+      "slug": "wordpress-seo",
+      "name": "Yoast SEO",
+      "version": "24.8",
+      "author": "Team Yoast",
+      "author_profile": "https://profiles.wordpress.org/yoast/",
+      "homepage": "https://yoast.com/wordpress/plugins/seo/",
+      "active_installs": 10000000,
+      "downloaded": 612400000,
+      "rating_percent": 96,
+      "rating_stars": 4.8,
+      "num_ratings": 27840,
+      "support_threads": 215,
+      "support_threads_resolved": 182,
+      "requires_wp": "6.5",
+      "tested_wp": "6.8",
+      "requires_php": "7.4",
+      "added": "2010-10-11",
+      "last_updated": "2026-11-22 10:15am GMT",
+      "short_description": "Improve your WordPress SEO: Write better content and have a fully optimized site.",
+      "tags": [
+        "seo",
+        "xml-sitemap",
+        "schema",
+        "readability"
+      ],
+      "download_link": "https://downloads.wordpress.org/plugin/wordpress-seo.24.8.zip",
+      "url": "https://wordpress.org/plugins/wordpress-seo/"
+    }
+  ]
+}

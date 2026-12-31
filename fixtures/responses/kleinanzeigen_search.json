@@ -1,0 +1,30 @@
+{
+  "search_parameters": {
+    "engine": "/v1/kleinanzeigen/search",
+    "query": "iphone",
+    "min_price": 100,
+    "max_price": 800,
+    "page": 1,
+    "limit": 25
+  },
+  "page": 1,
+  "has_more": true,
+  "count": 1,
+  "ads": [
+    {
+      "ad_id": "3607074295",
+      "title": "iPhone 11 schwarz 128GB",
+      "price_eur": 150.0,
+      "price_text": "150 € VB",
+      "negotiable": true,
+      "shipping_available": true,
+      "postal_code": "38159",
+      "city": "Vechelde",
+      "location": "38159 Vechelde",
+      "posted_at": "Heute, 06:45",
+      "description": "In gutem Zustand, nur mit Panzerglas und Huelle getragen.",
+      "image_url": "https://img.kleinanzeigen.de/images/d8bfb266.jpg",
+      "url": "https://www.kleinanzeigen.de/s-anzeige/iphone-11-schwarz/3607074295-173-2670"
+    }
+  ]
+}

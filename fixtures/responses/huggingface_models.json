@@ -1,0 +1,31 @@
+{
+  "search_parameters": {
+    "engine": "/v1/huggingface/models",
+    "query": "llama",
+    "pipeline_tag": "text-generation",
+    "sort": "downloads",
+    "limit": 25
+  },
+  "count": 1,
+  "models": [
+    {
+      "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "author": "meta-llama",
+      "pipeline_tag": "text-generation",
+      "library_name": "transformers",
+      "downloads": 8450120,
+      "likes": 6210,
+      "trending_score": 412,
+      "private": false,
+      "gated": "manual",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "llama",
+        "text-generation"
+      ],
+      "created_at": "2024-07-18T08:56:00.000Z",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+    }
+  ]
+}

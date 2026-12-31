@@ -2,7 +2,7 @@
   "search_parameters": {
     "engine": "/v1/events/races/search",
     "state": "NY",
-    "start_date": "2027-06-12",
+    "start_date": "2027-06-13",
     "page": 1,
     "per_page": 20
   },
@@ -11,8 +11,8 @@
       "id": "12345",
       "name": "LOOP THE LAKE The Great New York State Marathon Weekend",
       "url": "https://runsignup.com/Race/NY/Syracuse/TheGreatNewYorkStateMarathon",
-      "start_date": "2028-04-26",
-      "end_date": "2028-04-27",
+      "start_date": "2028-04-27",
+      "end_date": "2028-04-28",
       "event_types": [
         "running_race"
       ],

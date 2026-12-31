@@ -1,0 +1,32 @@
+{
+  "search_parameters": {
+    "engine": "/v1/coinpaprika/tickers",
+    "quotes": "USD",
+    "limit": 25
+  },
+  "count": 1,
+  "tickers": [
+    {
+      "id": "btc-bitcoin",
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "rank": 1,
+      "total_supply": 19800000,
+      "max_supply": 21000000,
+      "beta_value": 1.02,
+      "first_data_at": "2010-07-17T00:00:00Z",
+      "last_updated": "2026-12-24T23:55:00Z",
+      "quote_currency": "USD",
+      "price": 98500.25,
+      "volume_24h": 42100000000.0,
+      "market_cap": 1950300000000.0,
+      "percent_change_1h": 0.2,
+      "percent_change_24h": 1.8,
+      "percent_change_7d": 4.5,
+      "percent_change_30d": 12.1,
+      "ath_price": 108200.0,
+      "ath_date": "2026-12-17T15:00:00Z",
+      "percent_from_price_ath": -8.96
+    }
+  ]
+}

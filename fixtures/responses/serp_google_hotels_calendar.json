@@ -10,7 +10,7 @@
   },
   "calendar": [
     {
-      "date": "2027-02-13",
+      "date": "2027-02-14",
       "price": {
         "price": "$327",
         "extracted_price": 327.11
@@ -38,7 +38,7 @@
       }
     },
     {
-      "date": "2027-02-14",
+      "date": "2027-02-15",
       "price": {
         "price": "$324",
         "extracted_price": 324.37

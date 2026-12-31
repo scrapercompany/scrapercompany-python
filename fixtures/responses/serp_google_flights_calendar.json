@@ -9,24 +9,24 @@
   "coverage": "14/15",
   "prices": [
     {
-      "departure_date": "2027-04-19",
-      "return_date": "2027-04-24",
+      "departure_date": "2027-04-20",
+      "return_date": "2027-04-25",
       "price": 245.0,
       "currency": "USD",
       "display_price": "$245",
       "is_priced": true
     },
     {
-      "departure_date": "2027-04-20",
-      "return_date": "2027-04-25",
+      "departure_date": "2027-04-21",
+      "return_date": "2027-04-26",
       "price": 198.0,
       "currency": "USD",
       "display_price": "$198",
       "is_priced": true
     },
     {
-      "departure_date": "2027-04-21",
-      "return_date": "2027-04-26",
+      "departure_date": "2027-04-22",
+      "return_date": "2027-04-27",
       "price": 223.0,
       "currency": "USD",
       "display_price": "$223",

@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/subito/search",
+    "query": "iphone",
+    "category": "phones",
+    "ad_type": "s",
+    "offset": 0,
+    "limit": 30
+  },
+  "total_results": 63316,
+  "offset": 0,
+  "next_offset": 30,
+  "has_more": true,
+  "count": 1,
+  "ads": [
+    {
+      "ad_id": "672895185",
+      "title": "SAMSUNG GALAXY S25 ULTRA 512GB USATO",
+      "price_eur": 779.0,
+      "category": "Telefonia",
+      "category_id": "12",
+      "condition": "Ottimo - poco usato e ben conservato",
+      "shippable": true,
+      "region": "Lombardia",
+      "province": "Brescia",
+      "town": "Brescia",
+      "latitude": 45.539935,
+      "longitude": 10.219113,
+      "seller_name": "Mondo Moderno Marconi",
+      "is_company": true,
+      "published_at": "2026-12-25T06:41:59.084+0100",
+      "description": "Memoria 512GB, garanzia 1 anno, spedizione in tutta Italia.",
+      "images": [
+        "https://s.sbito.it/img/ac/ac79d3d4-b315-4063-adc7-35a582b5d2c8"
+      ],
+      "url": "https://www.subito.it/telefonia/samsung-galaxy-s25-ultra-512gb-usato-brescia-672895185.htm"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "search_parameters": {
+    "engine": "/v1/espn/scoreboard",
+    "sport": "basketball",
+    "league": "nba",
+    "limit": 25
+  },
+  "league_name": "National Basketball Association",
+  "season": 2026,
+  "count": 1,
+  "events": [
+    {
+      "event_id": "401704999",
+      "name": "San Antonio Spurs at New York Knicks",
+      "short_name": "SA @ NY",
+      "date": "2026-12-25T17:00Z",
+      "status": "12/25 - 12:00 PM EST",
+      "state": "pre",
+      "completed": false,
+      "venue": "Madison Square Garden",
+      "attendance": 0,
+      "competitors": [
+        {
+          "id": "18",
+          "name": "New York Knicks",
+          "abbreviation": "NY",
+          "home_away": "home",
+          "score": "0",
+          "winner": false,
+          "records": [
+            "20-10"
+          ],
+          "linescores": []
+        },
+        {
+          "id": "24",
+          "name": "San Antonio Spurs",
+          "abbreviation": "SA",
+          "home_away": "away",
+          "score": "0",
+          "winner": false,
+          "records": [
+            "16-14"
+          ],
+          "linescores": []
+        }
+      ],
+      "odds": {
+        "details": "NY -8.5",
+        "over_under": 224.5,
+        "provider": "ESPN BET"
+      }
+    }
+  ]
+}

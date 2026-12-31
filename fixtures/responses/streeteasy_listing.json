@@ -8,8 +8,8 @@
   "url": "https://streeteasy.com/building/solace/ph16",
   "status": "ACTIVE",
   "days_on_market": 18,
-  "on_market_at": "2027-05-04",
-  "available_at": "2027-05-02",
+  "on_market_at": "2027-05-05",
+  "available_at": "2027-05-03",
   "description": "Penthouse 3 bed 2 bath with private roof deck and sweeping views.",
   "price": 11600,
   "net_effective_price": 10956,
@@ -57,7 +57,7 @@
   ],
   "property_history": [
     {
-      "date": "2027-05-04",
+      "date": "2027-05-05",
       "price": 11600,
       "status": "ACTIVE"
     }

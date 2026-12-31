@@ -2331,6 +2331,51 @@ class Karrot:
         return self._client.request("POST", "/v1/karrot/search", json=_drop_none(body))
 
 
+class Kickstarter:
+    """Kickstarter: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        sort: Optional[str] = None,
+        state: Optional[str] = None,
+        category_id: Optional[int] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.KickstarterSearchResponse]":
+        """Search Kickstarter crowdfunding projects with funding totals, backers and deadlines.
+
+        Search live and successful crowdfunding campaigns on Kickstarter by keyword, sort, and
+        state.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/kickstarter-search
+
+        Args:
+            query: Optional keyword search (e.g. 'smartwatch', 'coffee', '3d printer').
+            sort: Sort order: 'magic', 'popularity', 'newest', 'end_date', 'most_funded', or
+                'most_backed'. (default 'magic')
+            state: Optional campaign state: 'live' or 'successful'.
+            category_id: Optional Kickstarter numeric category ID.
+            page: Result page number (1-100). (default 1, 1..100)
+            limit: Maximum campaigns to return per page (1-50). (default 12, 1..50)
+        """
+        body = {
+            "query": query,
+            "sort": sort,
+            "state": state,
+            "category_id": category_id,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/kickstarter/search", json=_drop_none(body))
+
+
 class Kijiji:
     """Kijiji: https://scrapercompany.com/apis"""
 
@@ -2362,6 +2407,108 @@ class Kijiji:
             "limit": limit,
         }
         return self._client.request("POST", "/v1/kijiji/search", json=_drop_none(body))
+
+
+class Kleinanzeigen:
+    """Kleinanzeigen.de: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        query: str,
+        min_price: Optional[int] = None,
+        max_price: Optional[int] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.KleinanzeigenSearchResponse]":
+        """Search Germany's #1 classifieds marketplace (Kleinanzeigen.de) with EUR prices, locations and shipping.
+
+        Search Kleinanzeigen.de ads by keyword, min/max EUR price, and page.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/kleinanzeigen-search
+
+        Args:
+            query: Search keyword in German or English (e.g. `iphone`, `fahrrad`, `bmw`, `wohnung`).
+            min_price: Optional minimum price in EUR.
+            max_price: Optional maximum price in EUR.
+            page: 1-based page number. (default 1, 1..50)
+            limit: Ads per page (1-50). (default 25, 1..50)
+        """
+        body = {
+            "query": query,
+            "min_price": min_price,
+            "max_price": max_price,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/kleinanzeigen/search", json=_drop_none(body))
+
+
+class OpenFoodFacts:
+    """Open Food Facts: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        category: Optional[str] = None,
+        brand: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.OpenFoodFactsSearchResponse]":
+        """Search 3.5M+ packaged food products with barcodes, Nutri-Score, allergens and nutrition facts.
+
+        Search Open Food Facts grocery and CPG products by keyword, category, and brand.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/openfoodfacts-search
+
+        Args:
+            query: Product keyword search (e.g. `nutella`, `oat milk`, `protein bar`).
+            category: Optional category tag filter (e.g. `chocolates`, `beverages`, `cereals`).
+            brand: Optional brand name filter (e.g. `ferrero`, `nestle`, `danone`).
+            page: 1-based page number. (default 1, 1..100)
+            limit: Products per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "category": category,
+            "brand": brand,
+            "page": page,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/openfoodfacts/search", json=_drop_none(body))
+
+    def product(
+        self,
+        *,
+        barcode: str,
+    ) -> "ApiResponse[t.OpenFoodFactsProductResponse]":
+        """Look up one packaged food product by EAN/UPC barcode.
+
+        Fetch complete brand, ingredients, allergens, Nutri-Score, and per-100g nutrition for
+        one barcode.
+
+        Credits: 2 per barcode lookup (unknown barcodes and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/openfoodfacts-product
+
+        Args:
+            barcode: EAN-13, EAN-8, or UPC barcode digits (e.g. `3017620422003`).
+        """
+        body = {
+            "barcode": barcode,
+        }
+        return self._client.request("POST", "/v1/openfoodfacts/product", json=_drop_none(body))
 
 
 class Pricecharting:
@@ -2620,6 +2767,54 @@ class Reverb:
             "url_or_id": url_or_id,
         }
         return self._client.request("POST", "/v1/reverb/listing", json=_drop_none(body))
+
+
+class Subito:
+    """Subito.it Italy: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: SyncTransport) -> None:
+        self._client = client
+
+    def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        category: Optional[str] = None,
+        ad_type: Optional[str] = None,
+        min_price: Optional[int] = None,
+        max_price: Optional[int] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.SubitoSearchResponse]":
+        """Search Italy's #1 classifieds, cars & real estate marketplace (Subito.it) with EUR prices and geo.
+
+        Search Subito.it listings by keyword, category, ad type, and price range.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/subito-search
+
+        Args:
+            query: Search keywords (e.g. `iphone`, `fiat 500`, `vespa`, `appartamento`).
+            category: Optional category (`cars`, `motorcycles`, `real_estate`, `phones`, `computers`,
+                `electronics`, `furniture`, `bikes`, `jobs`) or numeric Subito category ID.
+            ad_type: Listing type: `s` (for sale), `u` (for rent), `k` (wanted), `h` (rent wanted). (default
+                's')
+            min_price: Optional minimum price in EUR.
+            max_price: Optional maximum price in EUR.
+            offset: Zero-based pagination offset. (default 0, 0..20000)
+            limit: Ads per page (1-35). (default 30, 1..35)
+        """
+        body = {
+            "query": query,
+            "category": category,
+            "ad_type": ad_type,
+            "min_price": min_price,
+            "max_price": max_price,
+            "offset": offset,
+            "limit": limit,
+        }
+        return self._client.request("POST", "/v1/subito/search", json=_drop_none(body))
 
 
 class Target:
@@ -5247,6 +5442,51 @@ class AsyncKarrot:
         return await self._client.request("POST", "/v1/karrot/search", json=_drop_none(body))
 
 
+class AsyncKickstarter:
+    """Kickstarter: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        sort: Optional[str] = None,
+        state: Optional[str] = None,
+        category_id: Optional[int] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.KickstarterSearchResponse]":
+        """Search Kickstarter crowdfunding projects with funding totals, backers and deadlines.
+
+        Search live and successful crowdfunding campaigns on Kickstarter by keyword, sort, and
+        state.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/kickstarter-search
+
+        Args:
+            query: Optional keyword search (e.g. 'smartwatch', 'coffee', '3d printer').
+            sort: Sort order: 'magic', 'popularity', 'newest', 'end_date', 'most_funded', or
+                'most_backed'. (default 'magic')
+            state: Optional campaign state: 'live' or 'successful'.
+            category_id: Optional Kickstarter numeric category ID.
+            page: Result page number (1-100). (default 1, 1..100)
+            limit: Maximum campaigns to return per page (1-50). (default 12, 1..50)
+        """
+        body = {
+            "query": query,
+            "sort": sort,
+            "state": state,
+            "category_id": category_id,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/kickstarter/search", json=_drop_none(body))
+
+
 class AsyncKijiji:
     """Kijiji: https://scrapercompany.com/apis"""
 
@@ -5278,6 +5518,108 @@ class AsyncKijiji:
             "limit": limit,
         }
         return await self._client.request("POST", "/v1/kijiji/search", json=_drop_none(body))
+
+
+class AsyncKleinanzeigen:
+    """Kleinanzeigen.de: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        query: str,
+        min_price: Optional[int] = None,
+        max_price: Optional[int] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.KleinanzeigenSearchResponse]":
+        """Search Germany's #1 classifieds marketplace (Kleinanzeigen.de) with EUR prices, locations and shipping.
+
+        Search Kleinanzeigen.de ads by keyword, min/max EUR price, and page.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/kleinanzeigen-search
+
+        Args:
+            query: Search keyword in German or English (e.g. `iphone`, `fahrrad`, `bmw`, `wohnung`).
+            min_price: Optional minimum price in EUR.
+            max_price: Optional maximum price in EUR.
+            page: 1-based page number. (default 1, 1..50)
+            limit: Ads per page (1-50). (default 25, 1..50)
+        """
+        body = {
+            "query": query,
+            "min_price": min_price,
+            "max_price": max_price,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/kleinanzeigen/search", json=_drop_none(body))
+
+
+class AsyncOpenFoodFacts:
+    """Open Food Facts: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        category: Optional[str] = None,
+        brand: Optional[str] = None,
+        page: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.OpenFoodFactsSearchResponse]":
+        """Search 3.5M+ packaged food products with barcodes, Nutri-Score, allergens and nutrition facts.
+
+        Search Open Food Facts grocery and CPG products by keyword, category, and brand.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/openfoodfacts-search
+
+        Args:
+            query: Product keyword search (e.g. `nutella`, `oat milk`, `protein bar`).
+            category: Optional category tag filter (e.g. `chocolates`, `beverages`, `cereals`).
+            brand: Optional brand name filter (e.g. `ferrero`, `nestle`, `danone`).
+            page: 1-based page number. (default 1, 1..100)
+            limit: Products per page (1-100). (default 25, 1..100)
+        """
+        body = {
+            "query": query,
+            "category": category,
+            "brand": brand,
+            "page": page,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/openfoodfacts/search", json=_drop_none(body))
+
+    async def product(
+        self,
+        *,
+        barcode: str,
+    ) -> "ApiResponse[t.OpenFoodFactsProductResponse]":
+        """Look up one packaged food product by EAN/UPC barcode.
+
+        Fetch complete brand, ingredients, allergens, Nutri-Score, and per-100g nutrition for
+        one barcode.
+
+        Credits: 2 per barcode lookup (unknown barcodes and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/openfoodfacts-product
+
+        Args:
+            barcode: EAN-13, EAN-8, or UPC barcode digits (e.g. `3017620422003`).
+        """
+        body = {
+            "barcode": barcode,
+        }
+        return await self._client.request("POST", "/v1/openfoodfacts/product", json=_drop_none(body))
 
 
 class AsyncPricecharting:
@@ -5536,6 +5878,54 @@ class AsyncReverb:
             "url_or_id": url_or_id,
         }
         return await self._client.request("POST", "/v1/reverb/listing", json=_drop_none(body))
+
+
+class AsyncSubito:
+    """Subito.it Italy: https://scrapercompany.com/apis"""
+
+    def __init__(self, client: AsyncTransport) -> None:
+        self._client = client
+
+    async def search(
+        self,
+        *,
+        query: Optional[str] = None,
+        category: Optional[str] = None,
+        ad_type: Optional[str] = None,
+        min_price: Optional[int] = None,
+        max_price: Optional[int] = None,
+        offset: Optional[int] = None,
+        limit: Optional[int] = None,
+    ) -> "ApiResponse[t.SubitoSearchResponse]":
+        """Search Italy's #1 classifieds, cars & real estate marketplace (Subito.it) with EUR prices and geo.
+
+        Search Subito.it listings by keyword, category, ad type, and price range.
+
+        Credits: 2 per search page (empty pages and failed requests are free)
+
+        Reference: https://scrapercompany.com/docs/reference/subito-search
+
+        Args:
+            query: Search keywords (e.g. `iphone`, `fiat 500`, `vespa`, `appartamento`).
+            category: Optional category (`cars`, `motorcycles`, `real_estate`, `phones`, `computers`,
+                `electronics`, `furniture`, `bikes`, `jobs`) or numeric Subito category ID.
+            ad_type: Listing type: `s` (for sale), `u` (for rent), `k` (wanted), `h` (rent wanted). (default
+                's')
+            min_price: Optional minimum price in EUR.
+            max_price: Optional maximum price in EUR.
+            offset: Zero-based pagination offset. (default 0, 0..20000)
+            limit: Ads per page (1-35). (default 30, 1..35)
+        """
+        body = {
+            "query": query,
+            "category": category,
+            "ad_type": ad_type,
+            "min_price": min_price,
+            "max_price": max_price,
+            "offset": offset,
+            "limit": limit,
+        }
+        return await self._client.request("POST", "/v1/subito/search", json=_drop_none(body))
 
 
 class AsyncTarget:
