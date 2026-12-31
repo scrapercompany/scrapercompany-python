@@ -1,0 +1,58 @@
+{
+  "search_parameters": {
+    "engine": "/v1/streeteasy/search",
+    "mode": "rent",
+    "area": "brooklyn",
+    "page": 1,
+    "status": "open"
+  },
+  "listings": [
+    {
+      "id": "5149565",
+      "listing_type": "rent",
+      "url": "https://streeteasy.com/building/the-hartby/c22",
+      "url_path": "/building/the-hartby/c22",
+      "status": "ACTIVE",
+      "state": "NY",
+      "price": 4845,
+      "net_effective_price": 4326,
+      "street": "788 Willoughby Avenue",
+      "unit": "#C22",
+      "area_name": "Stuyvesant Heights",
+      "zip_code": "11206",
+      "latitude": 40.694996,
+      "longitude": -73.93616,
+      "bedroom_count": 2,
+      "full_bathroom_count": 2,
+      "half_bathroom_count": 0,
+      "living_area_sqft": 0,
+      "building_type": "RENTAL",
+      "furnished": false,
+      "months_free": 1.5,
+      "lease_term_months": 14,
+      "available_at": "2027-03-27",
+      "is_new_development": false,
+      "has_tour_3d": false,
+      "has_videos": true,
+      "media_asset_count": 17,
+      "photos": [
+        {
+          "key": "ca16969fa53f202d3bf1be8ee7f5f44d",
+          "url": "https://photos.zillowstatic.com/fp/ca16969fa53f202d3bf1be8ee7f5f44d-p_e.webp",
+          "description": "788 Willoughby Avenue image 1 of 17"
+        }
+      ],
+      "source_group_label": "MNS",
+      "source_type": "PARTNER"
+    }
+  ],
+  "total": 3300,
+  "page": 1,
+  "total_pages": 100,
+  "has_next_page": true,
+  "criteria": "area:300|status:open",
+  "meta": {
+    "source": "streeteasy",
+    "elapsed_s": 0.42
+  }
+}

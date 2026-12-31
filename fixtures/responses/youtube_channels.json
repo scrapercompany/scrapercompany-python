@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/youtube/channels",
+    "q": "woodworking",
+    "hl": "en",
+    "gl": "US"
+  },
+  "search_information": {
+    "estimated_results": 1000,
+    "total": 1
+  },
+  "videos": [],
+  "shorts": [],
+  "channels": [
+    {
+      "position": 1,
+      "channel_id": "UCAuUUnT6oDeKwE6v1NGQxug",
+      "title": "Example channel",
+      "handle": "@example",
+      "subscribers_text": "1M subscribers"
+    }
+  ],
+  "playlists": [],
+  "skipped_items": {},
+  "meta": {
+    "source": "youtube",
+    "elapsed_s": 0.7
+  }
+}

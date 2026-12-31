@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/properati/listing",
+    "url": "https://www.properati.com.ar/detalle/14032-32-a1f2-b2418e5c7ec5-1a21dbb-a002-736c"
+  },
+  "id": "14032-32-a1f2-b2418e5c7ec5-1a21dbb-a002-736c",
+  "url": "https://www.properati.com.ar/detalle/14032-32-a1f2-b2418e5c7ec5-1a21dbb-a002-736c",
+  "title": "Apartamento en Venta en Caballito",
+  "description": "Duplex apartment with 3 bedrooms, 3 bathrooms, balcony and 2 parking spaces.",
+  "price": 495000.0,
+  "currency": "USD",
+  "price_text": "USD 495.000",
+  "property_type": "Apartamento",
+  "operation": "Venta",
+  "location": "Caballito, Capital Federal",
+  "breadcrumbs": [
+    "Venta",
+    "Departamentos",
+    "Capital Federal",
+    "Caballito"
+  ],
+  "features": {
+    "Tipo de vivienda": "Apartamento",
+    "Año de construcción": "2016",
+    "Superficie cubierta": "142 m²"
+  },
+  "agency": "B+P Bienes Raices",
+  "latitude": -34.618,
+  "longitude": -58.442,
+  "images": [
+    "https://img.properati.com/sample.jpg"
+  ]
+}

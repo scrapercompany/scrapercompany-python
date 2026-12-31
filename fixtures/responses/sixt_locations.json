@@ -1,0 +1,37 @@
+{
+  "query": "Munich",
+  "branches": [
+    {
+      "branch_id": "BRANCH:11",
+      "name": "Munich Airport",
+      "type": "airport",
+      "address": "Terminalstr. Mitte/MWZ, München, 85356, DE",
+      "city": "München",
+      "latitude": 48.353878,
+      "longitude": 11.787195
+    },
+    {
+      "branch_id": "BRANCH:168",
+      "name": "Munich Central Train Station",
+      "type": "train_station",
+      "address": "Arnulfstr. 16/18, München, 80335, DE",
+      "city": "München",
+      "latitude": 48.141922,
+      "longitude": 11.558182
+    },
+    {
+      "branch_id": "BRANCH:40196",
+      "name": "Munich Laim Train Station 24h",
+      "type": "train_station",
+      "address": "Wotanstr. 9, München, 80639, DE",
+      "city": "München",
+      "latitude": 48.146126,
+      "longitude": 11.503303
+    }
+  ],
+  "total": 21,
+  "meta": {
+    "source": "sixt",
+    "elapsed_s": 0.22
+  }
+}

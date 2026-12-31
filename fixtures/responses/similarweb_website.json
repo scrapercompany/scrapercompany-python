@@ -1,0 +1,279 @@
+{
+  "search_parameters": {
+    "engine": "/v1/similarweb/website",
+    "domain": "reddit.com"
+  },
+  "website": {
+    "domain": "reddit.com",
+    "snapshot_month": "2026-10",
+    "description": "reddit is a network of communities where people can dive into their interests, hobbies and passions. there's a community for whatever you're interested in on reddit.",
+    "category": "computers_electronics_and_technology/social_networks_and_online_communities",
+    "icon": "https://site-images.similarcdn.com/image?url=reddit.com&t=2&s=1&h=66f2412047e0362ec60d5583d4b186511a8e859446bb112c60d22968facae906",
+    "ranks": {
+      "global": {
+        "rank": 9,
+        "previous": 8,
+        "change": -1,
+        "history": [
+          {
+            "month": "2026-08",
+            "rank": 8
+          },
+          {
+            "month": "2026-09",
+            "rank": 8
+          }
+        ],
+        "neighbours": [
+          {
+            "rank": 7,
+            "domain": "chatgpt.com"
+          },
+          {
+            "rank": 8,
+            "domain": "amazon.com"
+          }
+        ]
+      },
+      "country": {
+        "country": "US",
+        "rank": 6,
+        "previous": 6,
+        "change": 0,
+        "history": [
+          {
+            "month": "2026-08",
+            "rank": 5
+          },
+          {
+            "month": "2026-09",
+            "rank": 6
+          }
+        ],
+        "neighbours": [
+          {
+            "rank": 4,
+            "domain": "facebook.com"
+          },
+          {
+            "rank": 5,
+            "domain": "instagram.com"
+          }
+        ]
+      },
+      "category": {
+        "category": "computers_electronics_and_technology/social_networks_and_online_communities",
+        "rank": 3,
+        "previous": 3,
+        "change": 0,
+        "history": [
+          {
+            "month": "2026-08",
+            "rank": 2
+          },
+          {
+            "month": "2026-09",
+            "rank": 3
+          }
+        ],
+        "neighbours": [
+          {
+            "rank": 1,
+            "domain": "facebook.com"
+          },
+          {
+            "rank": 2,
+            "domain": "instagram.com"
+          }
+        ]
+      }
+    },
+    "traffic": {
+      "visits": 3777488491,
+      "visits_change": -0.0128,
+      "visits_band": "<10B",
+      "bounce_rate": 0.4225,
+      "pages_per_visit": 5.0325,
+      "avg_visit_duration_s": 349,
+      "monthly": [
+        {
+          "month": "2026-08",
+          "visits": 4182467159,
+          "change": -0.0322,
+          "derived": true
+        },
+        {
+          "month": "2026-09",
+          "visits": 3826350993,
+          "change": -0.0851,
+          "derived": true
+        },
+        {
+          "month": "2026-10",
+          "visits": 3777488491,
+          "change": -0.0128,
+          "derived": false
+        }
+      ]
+    },
+    "traffic_sources": {
+      "top": [
+        {
+          "source": "organic",
+          "rank": 1,
+          "share": 0.5499
+        },
+        {
+          "source": "direct",
+          "rank": 2
+        }
+      ],
+      "least_used": "affiliate"
+    },
+    "top_countries": {
+      "total": 162,
+      "top": [
+        {
+          "country": "US",
+          "share": 0.4665,
+          "share_change": -0.0188
+        },
+        {
+          "country": "GB",
+          "share": 0.0625,
+          "share_change": -0.0185
+        }
+      ]
+    },
+    "demographics": {
+      "age": [
+        {
+          "min": 25,
+          "max": 34,
+          "share": 0.3029
+        },
+        {
+          "min": 18,
+          "max": 24,
+          "share": 0.2888
+        }
+      ],
+      "male": 0.6237,
+      "female": 0.3763
+    },
+    "search": {
+      "organic_share": 0.9993,
+      "paid_share": 0.0007,
+      "keywords_total": 24241135,
+      "top_keywords": [
+        {
+          "keyword": "reddit",
+          "cpc": 2.18
+        },
+        {
+          "keyword": "chatgpt",
+          "cpc": 0.14
+        }
+      ]
+    },
+    "referrals": {
+      "total": 909,
+      "top": [
+        {
+          "domain": "kagi.com",
+          "share": 0.0373
+        },
+        {
+          "domain": "msn.com",
+          "share": 0.0319
+        }
+      ],
+      "hidden_top": 3,
+      "top_categories": [
+        {
+          "category": "News_and_Media",
+          "share": 0.0837
+        },
+        {
+          "category": "Computers_Electronics_and_Technology/Search_Engines",
+          "share": 0.0496
+        }
+      ]
+    },
+    "outgoing": {
+      "top": [],
+      "hidden_top": 0,
+      "top_categories": []
+    },
+    "display_ads": {
+      "total": 422,
+      "top": [
+        {
+          "domain": "cloud.microsoft",
+          "share": 0.0314
+        }
+      ],
+      "hidden_top": 2,
+      "networks_total": 14
+    },
+    "social": {
+      "total": 59,
+      "top": [
+        {
+          "network": "Youtube",
+          "share": 0.6307
+        },
+        {
+          "network": "X-twitter",
+          "share": 0.1614
+        }
+      ]
+    },
+    "technologies": {
+      "total": 152,
+      "categories_total": 23,
+      "categories": [
+        {
+          "category": "advertising",
+          "top_technology": "Google Adsense",
+          "count": 38
+        },
+        {
+          "category": "payment_and_currencies",
+          "top_technology": "Cart Functionality",
+          "count": 37
+        }
+      ]
+    },
+    "audience_interests": {
+      "other_sites": [
+        "youtube.com",
+        "google.com"
+      ],
+      "topics": [
+        "news",
+        "shopping"
+      ],
+      "categories": [
+        "games/video_games_consoles_and_accessories",
+        "computers_electronics_and_technology/programming_and_developer_software"
+      ]
+    },
+    "similar_sites": [
+      {
+        "domain": "quora.com",
+        "affinity": 1,
+        "category": "reference_materials/dictionaries_and_encyclopedias",
+        "category_rank": 2
+      },
+      {
+        "domain": "discord.com",
+        "affinity": 0.9674,
+        "category": "computers_electronics_and_technology/social_networks_and_online_communities",
+        "category_rank": 9
+      }
+    ],
+    "verified_with_google_analytics": false,
+    "source_url": "https://www.similarweb.com/website/reddit.com/"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "search_parameters": {
+    "engine": "/v1/duckduckgo/images",
+    "q": "eiffel tower",
+    "size": "Large",
+    "page": 1
+  },
+  "search_information": {
+    "region": "wt-wt",
+    "page": 1,
+    "results_on_page": 89,
+    "has_more": true,
+    "time_taken_s": 0.6
+  },
+  "images_results": [
+    {
+      "position": 1,
+      "title": "Eiffel Tower | History, Height, & Facts | Britannica",
+      "image": "https://cdn.britannica.com/54/75854-050-E27E66C0/Eiffel-Tower-Paris.jpg",
+      "thumbnail": "https://tse3.mm.bing.net/th/id/OIP.Z97bkX40h0DN2g8WwHpqJwHaLO?r=0&pid=Api",
+      "width": 1056,
+      "height": 1600,
+      "link": "https://www.britannica.com/topic/Eiffel-Tower-Paris-France",
+      "source": "Bing"
+    },
+    {
+      "position": 2,
+      "title": "When does the Eiffel Tower sparkle? | Britannica",
+      "image": "https://cdn.britannica.com/52/245552-050-3D7334F9/Eiffel-Tower-Paris.jpg",
+      "thumbnail": "https://tse4.mm.bing.net/th/id/OIP.54RmpGCUWV9JgeBRQFxVjAHaHo?r=0&pid=Api",
+      "width": 1551,
+      "height": 1600,
+      "link": "https://www.britannica.com/question/When-does-the-Eiffel-Tower-sparkle",
+      "source": "Bing"
+    }
+  ],
+  "meta": {
+    "source": "duckduckgo"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ota/yanolja",
+    "stay_id": "3000998",
+    "check_in_date": "2027-06-12",
+    "check_out_date": "2027-06-14",
+    "nights": 2,
+    "adults": 2
+  },
+  "property": {
+    "property_id": "3000998",
+    "name": "송도 센트럴파크 호텔",
+    "category": "HOTEL",
+    "url": "https://nol.yanolja.com/stay/domestic/3000998",
+    "price_per_night": 140000.0,
+    "total": 280000,
+    "currency": "KRW",
+    "sold_out": false,
+    "availability": "available",
+    "is_soldout": false,
+    "provenance": {
+      "schema_version": 1,
+      "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+      "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+      "observed_at": "2026-08-07T01:23:45.678Z",
+      "source": "yanolja",
+      "source_kind": "ota_rate_plan",
+      "source_property_id": "3000998",
+      "requested_currency": "KRW",
+      "returned_currency": "KRW",
+      "price_basis": "stay_total_before_coupons",
+      "derivation": "normalized_upstream",
+      "upstream_rate_id": "590981"
+    },
+    "rooms": [
+      {
+        "name": "펫캉스 디럭스 패밀리트윈",
+        "room_code": "484186",
+        "standard_capacity": 2,
+        "max_capacity": 3,
+        "available": true,
+        "cheapest_price": 140000.0,
+        "rate_plans": [
+          {
+            "plan_id": "590981",
+            "room_code": "484186",
+            "name": "펫캉스 디럭스 패밀리트윈",
+            "use_type": "overnight",
+            "price": 140000.0,
+            "total": 280000,
+            "list_total": 320000,
+            "currency": "KRW",
+            "bookable": true,
+            "cancel_policy": "무료취소 (11.28 (토) 17:00전까지)",
+            "member_only": false,
+            "provenance": {
+              "schema_version": 1,
+              "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+              "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+              "observed_at": "2026-08-07T01:23:45.678Z",
+              "source": "yanolja",
+              "source_kind": "ota_rate_plan",
+              "source_property_id": "3000998",
+              "requested_currency": "KRW",
+              "returned_currency": "KRW",
+              "price_basis": "stay_total_before_coupons",
+              "derivation": "normalized_upstream",
+              "upstream_rate_id": "590981"
+            },
+            "rate_code": "590981",
+            "rate_category": "unknown",
+            "refundable": true,
+            "rate_code_scope": "room"
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "source": "yanolja",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z",
+    "nights": 2,
+    "adults": 2,
+    "elapsed_s": 1.09,
+    "total_rate_plans": 19,
+    "notes": "KRW only. `total` is the stay for one room as it goes into the cart, before coupons and points; `list_total` is before NOL's own discount. Plans that cannot be booked have `bookable: false`, NOL's reason and no price."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "/v1/people/search",
+    "first_name": "Alex",
+    "last_name": "Rivera",
+    "location": "San Francisco",
+    "title": "Software Engineer",
+    "limit": 10,
+    "page": 1
+  },
+  "people": [
+    {
+      "full_name": "Alex Rivera",
+      "first_name": "Alex",
+      "last_name": "Rivera",
+      "public_identifier": "alex-rivera-example",
+      "profile_url": "https://www.linkedin.com/in/alex-rivera-example",
+      "linkedin_url": "https://www.linkedin.com/in/alex-rivera-example",
+      "headline": "Staff Software Engineer at Acme Corp",
+      "title": "Staff Software Engineer",
+      "company": "Acme Corp",
+      "company_name": "Acme Corp",
+      "location": "San Francisco",
+      "about": "Building distributed payment infrastructure and developer tooling.",
+      "snippet": "Staff Software Engineer at Acme Corp · Building distributed payment infrastructure and developer tooling. · Experience: Acme Corp · Location: San Francisco"
+    }
+  ],
+  "count": 1,
+  "page": 1,
+  "has_more": true,
+  "meta": {
+    "source": "people_search",
+    "pages_fetched": 2,
+    "elapsed_s": 0.72
+  }
+}

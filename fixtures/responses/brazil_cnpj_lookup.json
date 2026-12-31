@@ -1,0 +1,14 @@
+{
+  "search_parameters": {
+    "engine": "/v1/brazil_cnpj/lookup",
+    "cnpj": "00000000000191"
+  },
+  "company": {
+    "cnpj": "00000000000191",
+    "legal_name": "BANCO DO BRASIL SA",
+    "status": "ATIVA",
+    "city": "BRASILIA",
+    "state": "DF",
+    "partners": []
+  }
+}

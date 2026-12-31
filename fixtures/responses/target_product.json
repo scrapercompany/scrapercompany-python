@@ -1,0 +1,21 @@
+{
+  "search_parameters": {
+    "engine": "/v1/retail/target/product",
+    "tcin": "95046358",
+    "zip_code": "10001",
+    "store_id": "3991"
+  },
+  "product": {
+    "tcin": "95046358",
+    "title": "LEGO Star Wars Advent Calendar 2026 75456",
+    "brand": "LEGO",
+    "price": 30.99,
+    "regular_price": 44.99,
+    "price_text": "$30.99",
+    "url": "https://www.target.com/p/lego-star-wars-advent-calendar-2026-75456/-/A-95046358",
+    "image": "https://target.scene7.com/is/image/Target/GUEST_d00be24a-ef24-49b2-a50e-d494111555d0",
+    "upc": "673419422253",
+    "rating": 4.22,
+    "review_count": 23
+  }
+}

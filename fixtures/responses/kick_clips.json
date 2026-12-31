@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "engine": "/v1/kick/clips",
+    "slug": "xqc",
+    "sort": "view",
+    "time_range": "all",
+    "limit": 20
+  },
+  "count": 1,
+  "clips": [
+    {
+      "id": "clip_01M8P5M0H91APBR9J24E5248QW",
+      "title": "Highlight clip",
+      "url": "https://kick.com/xqc/clips/clip_01M8P5M0H91APBR9J24E5248QW",
+      "clip_url": "https://clips.kick.com/clips/f9/clip_01M8P5M0H91APBR9J24E5248QW.m3u8",
+      "thumbnail_url": "https://clips.kick.com/clips/f9/thumb.jpg",
+      "views": 341882,
+      "likes": 4200,
+      "duration_s": 30,
+      "category": "Just Chatting",
+      "creator": "clipper",
+      "created_at": "2026-10-12T18:20:00.000000Z"
+    }
+  ]
+}

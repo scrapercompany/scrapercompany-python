@@ -28,6 +28,32 @@ class MissingAPIKeyError(ScraperCompanyError):
     """No API key was passed and ``SCRAPERCOMPANY_API_KEY`` is not set."""
 
 
+class CreditLimitExceededError(ScraperCompanyError):
+    """A call exceeded the configured ``max_credits`` client or per-call guardrail."""
+
+    def __init__(
+        self,
+        message: str,
+        *,
+        credits_charged: Optional[int] = None,
+        total_credits_charged: int = 0,
+        max_credits: int = 0,
+        path: str = "",
+        response: Any = None,
+    ) -> None:
+        super().__init__(message)
+        self.credits_charged = credits_charged
+        self.total_credits_charged = total_credits_charged
+        self.max_credits = max_credits
+        self.path = path
+        self.response = response
+
+    def __reduce__(self) -> Any:
+        state = {k: v for k, v in self.__dict__.items() if k != "response"}
+        state["response"] = None
+        return (_rebuild, (type(self), str(self), state))
+
+
 class InvalidResponseError(ScraperCompanyError):
     """The API answered 2xx but the body was not valid JSON."""
 

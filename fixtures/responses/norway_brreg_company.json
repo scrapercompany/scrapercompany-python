@@ -1,0 +1,53 @@
+{
+  "search_parameters": {
+    "engine": "/v1/norway_brreg/company",
+    "org_number": "923609016"
+  },
+  "company": {
+    "org_number": "923609016",
+    "name": "EQUINOR ASA",
+    "url": "https://virksomhet.brreg.no/nb/oppslag/enheter/923609016",
+    "org_form_code": "ASA",
+    "org_form": "Allmennaksjeselskap",
+    "nace_code": "06.100",
+    "nace_description": "Utvinning av råolje",
+    "sector_code": "2100",
+    "sector": "Private aksjeselskaper mv.",
+    "employees": 21182,
+    "website": "www.equinor.com",
+    "phone": "51 99 00 00",
+    "founded_date": "1972-09-18",
+    "registered_date": "1995-03-12",
+    "vat_registered": true,
+    "business_register": true,
+    "bankrupt": false,
+    "in_liquidation": false,
+    "forced_liquidation": false,
+    "last_annual_accounts": "2025",
+    "business_address": {
+      "lines": [
+        "Forusbeen 50"
+      ],
+      "postal_code": "4035",
+      "city": "STAVANGER",
+      "municipality": "STAVANGER",
+      "municipality_code": "1103",
+      "country": "Norge",
+      "country_code": "NO",
+      "formatted": "Forusbeen 50, 4035 STAVANGER, Norge"
+    },
+    "activity": "Energy production and marketing.",
+    "statutory_purpose": "Develop, produce and market energy.",
+    "in_group": true,
+    "share_capital": {
+      "amount": 6357431710.0,
+      "currency": "NOK",
+      "shares": 2542972684,
+      "fully_paid": true
+    },
+    "previous_names": [
+      "STATOIL ASA",
+      "STATOILHYDRO ASA"
+    ]
+  }
+}

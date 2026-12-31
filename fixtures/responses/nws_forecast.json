@@ -1,0 +1,22 @@
+{
+  "search_parameters": {
+    "engine": "/v1/nws/forecast",
+    "latitude": 40.7128,
+    "longitude": -74.006
+  },
+  "location": {
+    "city": "New York",
+    "state": "NY",
+    "grid_id": "OKX"
+  },
+  "count": 1,
+  "periods": [
+    {
+      "number": 1,
+      "name": "Today",
+      "temperature": 68,
+      "temperature_unit": "F",
+      "short_forecast": "Partly Sunny"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "search_parameters": {
+    "engine": "/v1/duckduckgo/news",
+    "q": "electric cars",
+    "region": "us-en",
+    "page": 1
+  },
+  "search_information": {
+    "region": "us-en",
+    "page": 1,
+    "results_on_page": 26,
+    "has_more": true,
+    "time_taken_s": 0.62
+  },
+  "news_results": [
+    {
+      "position": 1,
+      "title": "The EV Boom Is Happening Without Car Buyers",
+      "link": "https://www.theatlantic.com/technology/2026/11/electric-cars-delivery-vans-robotaxis/689423/",
+      "source": "The Atlantic",
+      "snippet": "Car shoppers remain wary of going electric. Yet the vehicles that surround us are still shifting toward battery power.",
+      "date": "2026-11-16T14:00:00Z",
+      "relative_date": "1 day ago",
+      "image": "https://cdn.theatlantic.com/thumbor/m6VaRTaWnQQdt2bkPdqLgdSvYg8=/0x64:2995x1624/1200x625/media/img/mt/2026/11/2026_11_13_Americas_Roads_Are_Full_of_Shadow_EVs/original.jpg"
+    },
+    {
+      "position": 2,
+      "title": "What Your Next Electric Car Could Learn From Formula E GEN4",
+      "link": "https://www.forbes.com/sites/jamesmorris/2026/11/14/what-your-next-electric-car-could-learn-from-formula-e-gen4/",
+      "source": "Forbes",
+      "snippet": "Formula E GEN4 could shape your next EV. Discover how the FIA and Jaguar are bringing racing technology to road cars, from the I-PACE to Type 01.",
+      "date": "2026-11-14T14:54:00Z",
+      "relative_date": "3 days ago",
+      "image": "https://imageio.forbes.com/specials-images/imageserve/6af8685d618ecdf65d41e490/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds"
+    }
+  ],
+  "meta": {
+    "source": "duckduckgo"
+  }
+}

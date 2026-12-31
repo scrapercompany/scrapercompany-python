@@ -1,0 +1,50 @@
+{
+  "search_parameters": {
+    "engine": "/v1/clutch/directory",
+    "category": "developers",
+    "page": 1
+  },
+  "directory_title": "Top Custom Software Development Companies",
+  "path": "developers",
+  "url": "https://clutch.co/developers",
+  "page": 1,
+  "total_pages": 1208,
+  "results_on_page": 1,
+  "has_more": true,
+  "companies": [
+    {
+      "provider_id": "17572",
+      "name": "Simform",
+      "slug": "simform",
+      "url": "https://clutch.co/profile/simform",
+      "website": "https://www.simform.com/top-software-development-company/",
+      "logo": "https://img.shgstatic.com/clutch-static-prod/image/scale/50x50/s3fs-public/logos/simform.png",
+      "position": 1,
+      "is_sponsor": true,
+      "listing_type": "Sponsor",
+      "rating": 4.8,
+      "review_count": 90,
+      "verified": "Premier Verified",
+      "clutch_guarantee": true,
+      "min_project_size": "$25,000+",
+      "hourly_rate": "$25 - $49 / hr",
+      "employees": "1,000 - 9,999",
+      "location": "Orlando, FL",
+      "services": [
+        {
+          "name": "Custom Software Development",
+          "percent": 10
+        },
+        {
+          "name": "AI Development",
+          "percent": 20
+        }
+      ],
+      "description": "Simform is a Custom Software Development company offering bespoke software solutions."
+    }
+  ],
+  "meta": {
+    "source": "clutch",
+    "time_taken_s": 0.91
+  }
+}

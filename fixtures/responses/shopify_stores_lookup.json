@@ -1,0 +1,85 @@
+{
+  "fetched_at": "2026-10-24T15:04:00Z",
+  "request_id": "req_0123456789abcdef0123456789abcdef",
+  "truncated": true,
+  "stores": [
+    {
+      "handle": "liforme",
+      "shop_id": "488075",
+      "name": "Liforme",
+      "website_url": "https://liforme.com/",
+      "domain": "liforme.com",
+      "myshopify_domain": "liforme.myshopify.com",
+      "description": "Yoga mats.",
+      "logo_url": "https://cdn.shopify.com/shopify_brokers/liforme.myshopify.com/logo.png",
+      "rating": {
+        "average": 4.83,
+        "ratings_count": 11684,
+        "reviews_count": 10024
+      },
+      "contacts": {
+        "emails": [
+          {
+            "email": "hello@liforme.com",
+            "label": ""
+          }
+        ],
+        "phones": [
+          {
+            "phone": "+18554407474",
+            "label": ""
+          }
+        ],
+        "contact_form_url": "https://liforme.com/pages/contact",
+        "socials": {
+          "instagram": "https://instagram.com/liforme",
+          "facebook": "",
+          "twitter": "",
+          "youtube": "",
+          "pinterest": ""
+        }
+      },
+      "address": {
+        "lines": [
+          "1 Main St",
+          "London",
+          "United Kingdom"
+        ],
+        "country_code": "GB"
+      },
+      "policies": {
+        "shipping": "https://liforme.com/policies/shipping-policy"
+      },
+      "sample_products": [
+        {
+          "title": "Liforme Classic Yoga Mat",
+          "price": {
+            "amount": "165.00",
+            "amount_minor": 16500,
+            "currency": "USD"
+          },
+          "on_sale": false,
+          "url": "https://liforme.com/products/liforme-classic-yoga-mat",
+          "image_url": "https://cdn.shopify.com/s/files/1/mat.png"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "email",
+          "source": "merchant_page",
+          "source_url": "https://liforme.com/",
+          "observed_at": "2026-10-24T15:04:00Z"
+        }
+      ],
+      "enrichment": {
+        "status": "skipped",
+        "emails": [],
+        "phones": [],
+        "contact_forms": []
+      },
+      "scraped_at": "2026-10-24T15:04:00Z",
+      "input": "liforme",
+      "status": 200
+    }
+  ]
+}

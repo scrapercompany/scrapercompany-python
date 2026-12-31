@@ -1,0 +1,65 @@
+{
+  "search_parameters": {
+    "engine": "/v1/1688/search",
+    "q": "手机壳",
+    "page": 1,
+    "page_size": 20
+  },
+  "products": [
+    {
+      "offer_id": "968014111971",
+      "url": "https://detail.1688.com/offer/968014111971.html",
+      "title": "适用iPhone17Promax超薄磨砂肤感手机壳苹果16精孔裸机手感保护套",
+      "image": "https://cbu01.alicdn.com/img/ibank/O1CN01SjO8x022evN6LyEGb_!!2220498357146-0-cib.jpg",
+      "price": 2.3,
+      "currency": "CNY",
+      "unit": "个",
+      "price_tiers": [
+        {
+          "min_quantity": 2,
+          "max_quantity": 999,
+          "price": 3.5
+        },
+        {
+          "min_quantity": 1000,
+          "max_quantity": 4999,
+          "price": 3.0
+        },
+        {
+          "min_quantity": 5000,
+          "price": 2.7
+        }
+      ],
+      "min_order_quantity": 2,
+      "sold_text": "全网7800+件",
+      "sold_count": 7800,
+      "repurchase_rate_percent": 10.0,
+      "is_ad": false,
+      "province": "广东",
+      "city": "深圳市",
+      "supplier": {
+        "company": "深圳市壹芯壳科技有限公司",
+        "login_id": "深圳市壹芯壳科技有限公司",
+        "member_id": "b2b-2220498357146e533c",
+        "business_type": "manufacturer",
+        "trust_pass_years": 2,
+        "super_factory": false,
+        "factory_inspection": false,
+        "shop_url": "http://shop926q6644c1411.1688.com",
+        "scores": {
+          "overall": 4.0,
+          "consultation": 2.0,
+          "logistics": 3.57,
+          "disputes": 4.0,
+          "returns": 4.0,
+          "goods": 3.67
+        }
+      },
+      "tags": []
+    }
+  ],
+  "total": 2000,
+  "page": 1,
+  "has_more": true,
+  "skipped": 0
+}

@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "engine": "/v1/nhtsa/complaints",
+    "make": "Tesla",
+    "model": "Model 3",
+    "model_year": 2023,
+    "limit": 25
+  },
+  "total_results": 436,
+  "count": 1,
+  "complaints": [
+    {
+      "odi_number": 11779885,
+      "manufacturer": "Tesla, Inc.",
+      "components": "FORWARD COLLISION AVOIDANCE",
+      "summary": "Unexpected phantom braking on highway cruise control.",
+      "date_of_incident": "10/09/2025",
+      "date_complaint_filed": "12/09/2025",
+      "crash": false,
+      "fire": false,
+      "number_of_injuries": 0,
+      "number_of_deaths": 0
+    }
+  ]
+}

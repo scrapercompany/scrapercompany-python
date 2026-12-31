@@ -1,0 +1,21 @@
+{
+  "search_parameters": {
+    "engine": "/v1/flixbus/cities",
+    "query": "Berlin",
+    "lang": "en",
+    "limit": 10
+  },
+  "count": 1,
+  "cities": [
+    {
+      "city_id": "40d8f682-8646-11e6-9066-549f350fcb0c",
+      "name": "Berlin",
+      "country": "de",
+      "district": "Berlin",
+      "has_train_station": true,
+      "latitude": 52.520007,
+      "longitude": 13.404954,
+      "stations_count": 12
+    }
+  ]
+}

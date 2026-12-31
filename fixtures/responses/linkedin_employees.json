@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/linkedin/employees",
+    "company_name": "Acme Corp",
+    "title": "Software Engineer",
+    "location": "San Francisco",
+    "limit": 10,
+    "page": 1
+  },
+  "employees": [
+    {
+      "name": "Alex Rivera",
+      "title": "Senior Software Engineer",
+      "company": "Acme Corp",
+      "location": "San Francisco",
+      "linkedin_url": "https://www.linkedin.com/in/alex-rivera-example",
+      "headline": "Senior Software Engineer at Acme Corp",
+      "snippet": "Senior Software Engineer at Acme Corp · Experience: Acme Corp · Location: San Francisco"
+    }
+  ],
+  "count": 1,
+  "page": 1,
+  "has_more": true,
+  "meta": {
+    "source": "linkedin_employees",
+    "pages_fetched": 2,
+    "elapsed_s": 0.8
+  }
+}

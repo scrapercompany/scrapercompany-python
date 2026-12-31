@@ -1,0 +1,41 @@
+{
+  "search_parameters": {
+    "engine": "/v1/pexels/photos",
+    "query": "ocean",
+    "page": 1
+  },
+  "query": "ocean",
+  "page": 1,
+  "total_pages": 334,
+  "total_results": 266801,
+  "has_more": true,
+  "photos": [
+    {
+      "id": 7762128,
+      "slug": "big-waves-on-sea",
+      "title": "Big Waves on Sea",
+      "alt": "Dynamic ocean waves",
+      "description": "Dynamic waves crashing in turquoise ocean.",
+      "width": 5472,
+      "height": 3648,
+      "aspect_ratio": 1.5,
+      "main_color": "#2b6e7f",
+      "colors": [
+        "#2b6e7f"
+      ],
+      "tags": [
+        "ocean",
+        "waves"
+      ],
+      "image_small": "https://images.pexels.com/photos/7762128/pexels-photo-7762128.jpeg?h=130",
+      "image_medium": "https://images.pexels.com/photos/7762128/pexels-photo-7762128.jpeg?w=750",
+      "image_large": "https://images.pexels.com/photos/7762128/pexels-photo-7762128.jpeg?w=1440",
+      "download_url": "https://images.pexels.com/photos/7762128/pexels-photo-7762128.jpeg",
+      "url": "https://www.pexels.com/photo/big-waves-on-sea-7762128/",
+      "created_at": "2021-05-03T13:08:26Z",
+      "photographer": "Creator Name",
+      "photographer_username": "creator",
+      "photographer_location": "South Africa"
+    }
+  ]
+}

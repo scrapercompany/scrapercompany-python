@@ -1,0 +1,46 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ryanair/roundtrip",
+    "origin": "STN",
+    "departure_from": "2027-07-22",
+    "departure_to": "2027-08-01",
+    "return_from": "2027-07-27",
+    "return_to": "2027-08-06",
+    "currency": "EUR",
+    "limit": 20
+  },
+  "count": 1,
+  "fares": [
+    {
+      "total_price": 31.98,
+      "currency": "EUR",
+      "new_route": false,
+      "outbound": {
+        "departure_iata": "STN",
+        "departure_airport": "London Stansted",
+        "departure_country": "United Kingdom",
+        "arrival_iata": "AAR",
+        "arrival_airport": "Aarhus",
+        "arrival_country": "Denmark",
+        "departure_date": "2027-07-23T07:05:00",
+        "arrival_date": "2027-07-23T09:45:00",
+        "flight_number": "FR712",
+        "price": 15.99,
+        "currency": "EUR"
+      },
+      "inbound": {
+        "departure_iata": "AAR",
+        "departure_airport": "Aarhus",
+        "departure_country": "Denmark",
+        "arrival_iata": "STN",
+        "arrival_airport": "London Stansted",
+        "arrival_country": "United Kingdom",
+        "departure_date": "2027-07-28T10:15:00",
+        "arrival_date": "2027-07-28T11:00:00",
+        "flight_number": "FR713",
+        "price": 15.99,
+        "currency": "EUR"
+      }
+    }
+  ]
+}

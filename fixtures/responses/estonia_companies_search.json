@@ -1,0 +1,21 @@
+{
+  "search_parameters": {
+    "engine": "/v1/estonia_companies/search",
+    "query": "bolt",
+    "limit": 20
+  },
+  "count": 1,
+  "companies": [
+    {
+      "reg_code": "17449106",
+      "company_id": 70001234,
+      "name": "Bolt App Services AS",
+      "status_code": "R",
+      "status": "Registered",
+      "address": "Vana-Lõuna tn 15, Kesklinna linnaosa, Tallinn, Harju maakond",
+      "postal_code": "10134",
+      "historical_names": [],
+      "url": "https://ariregister.rik.ee/eng/company/17449106"
+    }
+  ]
+}

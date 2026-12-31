@@ -1,0 +1,37 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ota/tripcom/hotels",
+    "city": "Chicago",
+    "city_id": "549",
+    "check_in_date": "2027-06-21",
+    "check_out_date": "2027-06-23",
+    "nights": 2,
+    "adults": 2,
+    "children": 0,
+    "rooms": 1,
+    "currency": "USD",
+    "limit": 12
+  },
+  "hotels": [
+    {
+      "hotel_id": "2193569",
+      "name": "Warwick Allerton Chicago",
+      "star_rating": 4,
+      "city": "Chicago",
+      "city_id": "549",
+      "review_score": 8.7,
+      "review_count": 417,
+      "available": true,
+      "nightly": 66.0,
+      "total": 217.0,
+      "currency": "USD",
+      "display_price": "US$66"
+    }
+  ],
+  "count": 1,
+  "meta": {
+    "source": "tripcom",
+    "nights": 2,
+    "elapsed_s": 0.71
+  }
+}

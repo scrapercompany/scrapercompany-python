@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "username": "mrbeast",
+    "limit": 20
+  },
+  "profile": {
+    "username": "mrbeast",
+    "display_name": "MrBeast",
+    "followers_count": 1489600,
+    "is_verified": true
+  },
+  "count": 1,
+  "highlights": [
+    {
+      "story_id": "W7_EDlXWTBiXAEEniNoMPwAAYbHZzZmtrYm1j",
+      "snaps_count": 1,
+      "thumbnail_url": "https://cf-st.sc-cdn.net/d/thumb.jpg"
+    }
+  ]
+}

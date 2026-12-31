@@ -1,0 +1,71 @@
+{
+  "search_parameters": {
+    "engine": "/v1/cargurus/listing",
+    "listing_id": "447834884"
+  },
+  "listing": {
+    "listing_id": "447834884",
+    "status": "OPEN",
+    "title": "2024 Honda CR-V EX AWD",
+    "url": "https://www.cargurus.com/Cars/inventorylisting/vdp.action?listingId=447834884",
+    "year": 2024,
+    "make": "Honda",
+    "make_id": "m6",
+    "model": "CR-V",
+    "model_id": "d589",
+    "trim": "EX AWD",
+    "vin": "2HKRS4H48RH410352",
+    "stock_number": "P1234",
+    "condition": "USED",
+    "price": 26495.0,
+    "base_price": 26495.0,
+    "price_plus_fees": 27394.0,
+    "expected_price": 25820.0,
+    "msrp": 31100.0,
+    "price_differential": -675.0,
+    "currency": "USD",
+    "deal_rating": "FAIR_PRICE",
+    "deal_score": 2.93,
+    "mileage": 43713,
+    "transmission": "Continuously Variable Transmission",
+    "drivetrain": "All-Wheel Drive",
+    "fuel_type": "Gasoline",
+    "engine": "1.5L I4",
+    "mpg_city": 27.0,
+    "mpg_highway": 32.0,
+    "mpg_combined": 29.25,
+    "exterior_color": "Blue",
+    "interior_color": "Gray",
+    "doors": "4 doors",
+    "description": "Well-maintained 2024 Honda CR-V EX AWD.",
+    "options": [
+      "Backup Camera",
+      "CarPlay"
+    ],
+    "saved_count": 14,
+    "vehicle_history": {
+      "has_report": true,
+      "accident_count": 0,
+      "owner_count": 1
+    },
+    "seller": {
+      "seller_id": 646438,
+      "type": "DEALER",
+      "name": "Ramsey Alfa Romeo Fiat",
+      "street": "365 State Rt 17",
+      "city": "Upper Saddle River",
+      "region": "NJ",
+      "postal_code": "07458",
+      "phone": "(844) 761-3818",
+      "rating": 4.4,
+      "review_count": 320,
+      "nationwide_shipping": true
+    },
+    "images": [
+      "https://static.cargurus.com/images/forsale/sample.jpeg"
+    ]
+  },
+  "meta": {
+    "source": "cargurus"
+  }
+}

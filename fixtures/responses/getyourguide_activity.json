@@ -1,0 +1,84 @@
+{
+  "search_parameters": {
+    "engine": "/v1/getyourguide/activity",
+    "activity_id": "195566",
+    "currency": "USD"
+  },
+  "activity": {
+    "activity_id": "195566",
+    "title": "Colosseum, Roman Forum & Palatine Hill Guided Tour",
+    "url": "https://www.getyourguide.com/rome-l33/colosseum-roman-forum-palatine-hill-guided-tour-t195566/",
+    "rating": 4.75,
+    "review_count": 94623,
+    "price": {
+      "from": 53.76,
+      "currency": "USD"
+    },
+    "provider": "Crown Tours",
+    "description": "Explore the Colosseum, Roman Forum, and Palatine Hill with a licensed guide and timed entry to the Colosseum.",
+    "full_description": "Explore the monumental amphitheater in the heart of Rome ...",
+    "highlights": [
+      "Enter the Colosseum at a reserved time with a licensed guide"
+    ],
+    "includes": [
+      "Entry to the Colosseum",
+      "Entry to the Roman Forum and Palatine Hill"
+    ],
+    "excludes": [
+      "Transportation",
+      "Food and drinks",
+      "Tips"
+    ],
+    "not_suitable_for": [
+      "Wheelchair users"
+    ],
+    "what_to_bring": [
+      "Passport or ID card",
+      "Comfortable shoes"
+    ],
+    "not_allowed": [
+      "Pets"
+    ],
+    "know_before_you_go": [
+      "Each participant must enter their official full name and date of birth during the booking process."
+    ],
+    "duration": "2.5 hours",
+    "free_cancellation": true,
+    "cancellation_policy": "Cancel up to 3 days in advance for a full refund",
+    "guide_languages": [
+      "English",
+      "Italian",
+      "Spanish"
+    ],
+    "key_details": [
+      {
+        "type": "duration",
+        "title": "Duration 2.5 hours",
+        "description": "Check availability to see starting times"
+      }
+    ],
+    "itinerary": [
+      {
+        "name": "Colosseum",
+        "url": "https://www.getyourguide.com/colosseum-l2619/"
+      }
+    ],
+    "location": {
+      "breadcrumbs": [
+        "Italy",
+        "Lazio",
+        "Things to do in Rome",
+        "Tours in Rome",
+        "Colosseum"
+      ],
+      "country": "Italy",
+      "city": "Rome"
+    },
+    "images": [
+      "https://cdn.getyourguide.com/img/tour/33cca66c19886c9f.jpeg/132.jpg"
+    ]
+  },
+  "meta": {
+    "source": "getyourguide"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "search_parameters": {
+    "engine": "/v1/importyeti/search",
+    "q": "yeti coolers",
+    "search_by": "name",
+    "page": 1
+  },
+  "results": [
+    {
+      "name": "Yeti Coolers",
+      "type": "company",
+      "country_code": "US",
+      "address": "7601 Southwest Pkwy , Austin, Tx 78735, Us",
+      "total_shipments": 1742,
+      "most_recent_shipment": "2025-02-25",
+      "other_addresses_count": 24,
+      "other_names_count": 10,
+      "url": "https://www.importyeti.com/company/yeti-coolers",
+      "slug": "yeti-coolers"
+    },
+    {
+      "name": "Yeti Coolers 7601 Southwest",
+      "type": "company",
+      "country_code": "US",
+      "address": "Austin, Tx 78735, Us",
+      "total_shipments": 2,
+      "most_recent_shipment": "2026-08-28",
+      "other_addresses_count": 0,
+      "other_names_count": 1,
+      "url": "https://www.importyeti.com/company/yeti-coolers-7601-southwest",
+      "slug": "yeti-coolers-7601-southwest"
+    }
+  ],
+  "total": 49,
+  "total_pages": 5,
+  "total_shipments": 2039,
+  "page": 1,
+  "meta": {
+    "source": "importyeti",
+    "elapsed_s": 0.32
+  }
+}

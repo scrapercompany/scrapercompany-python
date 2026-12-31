@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/florida_sunbiz/entity",
+    "entity": "465121"
+  },
+  "url": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=APPLE",
+  "entity_type": "Florida Profit Corporation",
+  "name": "APPLE, INC.",
+  "document_number": "465121",
+  "fei_ein": "59-1639303",
+  "date_filed": "11/18/1974",
+  "state": "FL",
+  "status": "ACTIVE",
+  "principal_address": "2155 N. 184TH AVENUE, HOLLYWOOD, FL 33081",
+  "mailing_address": "P.O. BOX 6280, HOLLYWOOD, FL 33081",
+  "registered_agent": {
+    "name": "SURNAME, FIRSTNAME",
+    "address": "21111 SW 16TH ST., FT LAUDERDALE, FL 33327"
+  },
+  "officers": [
+    {
+      "title": "PD",
+      "name": "SURNAME, FIRSTNAME",
+      "address": "21111 SW 16TH ST., FT LAUDERDALE, FL 33327"
+    }
+  ],
+  "annual_reports": [
+    {
+      "year": "2026",
+      "filed_date": "02/15/2026"
+    }
+  ]
+}

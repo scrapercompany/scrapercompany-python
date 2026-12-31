@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/apartments/search",
+    "location": "Austin, TX",
+    "page": 1
+  },
+  "total_results": 28239,
+  "properties": [
+    {
+      "listing_id": "4v6169l",
+      "name": "Ellwood at Lake Travis",
+      "address": "7655 N Ranch Road 620, Austin, TX 78726",
+      "url": "https://www.apartments.com/ellwood-at-lake-travis-austin-tx/4v6169l/",
+      "rent": "$1,098+",
+      "beds": "1-3 Beds",
+      "specials": "10 Weeks Free",
+      "amenities": [
+        "Pets Allowed",
+        "Fitness Center",
+        "Pool"
+      ],
+      "phone": "(737) 237-9124",
+      "image": "https://images1.apartments.com/sample.jpg"
+    }
+  ],
+  "results_on_page": 1,
+  "page": 1,
+  "has_more": true,
+  "meta": {
+    "source": "apartments",
+    "time_taken_s": 4.3
+  }
+}

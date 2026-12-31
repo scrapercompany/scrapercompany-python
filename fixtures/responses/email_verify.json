@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "email": "satya@microsoft.com",
+    "check_mailbox": false
+  },
+  "result": {
+    "email": "satya@microsoft.com",
+    "normalized": "satya@microsoft.com",
+    "status": "valid",
+    "reason": "mx_verified",
+    "deliverability_score": 100,
+    "syntax_valid": true,
+    "domain": "microsoft.com",
+    "local_part": "satya",
+    "has_mx": true,
+    "mx_hosts": [
+      "microsoft-com.mail.protection.outlook.com"
+    ],
+    "provider": "microsoft_365",
+    "is_disposable": false,
+    "is_role_account": false,
+    "is_free_provider": false,
+    "has_spf": true,
+    "has_dmarc": true,
+    "is_reachable": "unknown",
+    "mailbox_status": "skipped",
+    "smtp_checked": false
+  }
+}

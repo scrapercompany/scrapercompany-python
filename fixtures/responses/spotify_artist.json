@@ -1,0 +1,22 @@
+{
+  "search_parameters": {
+    "artist": "06HL4z0CvFAxyc27GXpf02"
+  },
+  "artist": {
+    "artist_id": "06HL4z0CvFAxyc27GXpf02",
+    "name": "Taylor Swift",
+    "uri": "spotify:artist:06HL4z0CvFAxyc27GXpf02",
+    "top_tracks_count": 1,
+    "top_tracks": [
+      {
+        "track_id": "1BxfuPKGuaTgP7aM0Bbdwr",
+        "title": "Cruel Summer",
+        "subtitle": "Taylor Swift",
+        "duration_ms": 178426,
+        "is_explicit": false,
+        "url": "https://open.spotify.com/track/1BxfuPKGuaTgP7aM0Bbdwr"
+      }
+    ],
+    "url": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+  }
+}

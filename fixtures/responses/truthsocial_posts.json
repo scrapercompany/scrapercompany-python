@@ -1,0 +1,26 @@
+{
+  "search_parameters": {
+    "username": "realDonaldTrump",
+    "limit": 20
+  },
+  "profile": {
+    "account_id": "107780257626128497",
+    "username": "realDonaldTrump",
+    "followers_count": 13213326,
+    "verified": true
+  },
+  "count": 1,
+  "next_max_id": "117703231401820060",
+  "posts": [
+    {
+      "post_id": "117707589529384323",
+      "username": "realDonaldTrump",
+      "text": "Sample public post text.",
+      "likes_count": 12374,
+      "retruths_count": 2140,
+      "replies_count": 890,
+      "is_retruth": false,
+      "url": "https://truthsocial.com/@realDonaldTrump/posts/117707589529384323"
+    }
+  ]
+}

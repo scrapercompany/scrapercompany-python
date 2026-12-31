@@ -1,0 +1,44 @@
+{
+  "search_parameters": {
+    "engine": "/v1/norway_brreg/roles",
+    "org_number": "923609016"
+  },
+  "org_number": "923609016",
+  "url": "https://virksomhet.brreg.no/nb/oppslag/enheter/923609016",
+  "count": 1,
+  "roles": [
+    {
+      "group_code": "DAGL",
+      "group_description": "Daglig leder",
+      "role_code": "DAGL",
+      "role_description": "Daglig leder",
+      "resigned": false,
+      "deregistered": false,
+      "holder_type": "person",
+      "name": "Firstname Surname",
+      "birth_date": "1970-01-01",
+      "deceased": false
+    }
+  ],
+  "role_groups": [
+    {
+      "code": "DAGL",
+      "description": "Daglig leder",
+      "last_modified": "2020-11-02",
+      "members": [
+        {
+          "group_code": "DAGL",
+          "group_description": "Daglig leder",
+          "role_code": "DAGL",
+          "role_description": "Daglig leder",
+          "resigned": false,
+          "deregistered": false,
+          "holder_type": "person",
+          "name": "Firstname Surname",
+          "birth_date": "1970-01-01",
+          "deceased": false
+        }
+      ]
+    }
+  ]
+}

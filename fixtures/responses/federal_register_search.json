@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/federal_register/search",
+    "query": "artificial intelligence",
+    "page": 1,
+    "limit": 20
+  },
+  "count": 1,
+  "total_results": 1638,
+  "page": 1,
+  "total_pages": 82,
+  "has_more": true,
+  "documents": [
+    {
+      "document_number": "2026-10779",
+      "title": "NIST Artificial Intelligence Consortium",
+      "type": "Notice",
+      "abstract": "Notice of update for the AI Safety Institute Consortium.",
+      "publication_date": "2026-06-15",
+      "citation": "91 FR 25100",
+      "agencies": [
+        "Commerce Department",
+        "National Institute of Standards and Technology"
+      ],
+      "url": "https://www.federalregister.gov/d/2026-10779",
+      "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-06-15/pdf/2026-10779.pdf"
+    }
+  ]
+}

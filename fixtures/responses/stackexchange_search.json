@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/stackexchange/search",
+    "query": "python asyncio",
+    "site": "stackoverflow",
+    "tagged": "python",
+    "sort": "relevance",
+    "page": 1,
+    "limit": 20
+  },
+  "page": 1,
+  "count": 1,
+  "has_more": true,
+  "questions": [
+    {
+      "question_id": 27435284,
+      "title": "Multiprocessing vs multithreading vs asyncio in Python",
+      "url": "https://stackoverflow.com/questions/27435284/multiprocessing-vs-multithreading-vs-asyncio",
+      "tags": [
+        "python",
+        "python-asyncio",
+        "multithreading"
+      ],
+      "score": 612,
+      "view_count": 245000,
+      "answer_count": 9,
+      "is_answered": true,
+      "accepted_answer_id": 27435312,
+      "creation_date": 1418342400,
+      "last_activity_date": 1732900000,
+      "owner": {
+        "user_id": 1839439,
+        "display_name": "Jane Dev",
+        "reputation": 14850,
+        "profile_url": "https://stackoverflow.com/users/1839439/jane-dev"
+      }
+    }
+  ]
+}

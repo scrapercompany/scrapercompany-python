@@ -1,0 +1,19 @@
+{
+  "event": {
+    "id": 26178,
+    "name": "SPIEL Essen",
+    "url": "https://10times.com/spiel",
+    "start_date": "2028-05-01",
+    "end_date": "2028-05-04",
+    "venue_name": "Essen",
+    "venue_address": "Norbert 2 45131 Essen",
+    "venue_country": "Germany",
+    "organizer_name": "Friedhelm Merz Verlag GmbH & Co",
+    "organizer_url": "https://10times.com/company/fmv-gmbh",
+    "exhibitor_count": 229,
+    "rating": 4.8,
+    "rating_count": "6",
+    "status": "Active",
+    "source_url": "https://10times.com/spiel"
+  }
+}

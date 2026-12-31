@@ -1,0 +1,83 @@
+{
+  "search_parameters": {
+    "engine": "/v1/cars/sixt",
+    "location_id": "BRANCH:40352",
+    "pickup": "2026-12-01T10:00",
+    "dropoff": "2026-12-03T10:00",
+    "currency": "USD"
+  },
+  "location": {
+    "id": "BRANCH:40352",
+    "name": "Los Angeles Int Airport"
+  },
+  "days": 2,
+  "cheapest": {
+    "offer_id": "IFAR-40352-40352",
+    "supplier": "Sixt",
+    "car_name": "Intermediate (TOYOTA RAV4)",
+    "car_class": "SUV",
+    "acriss": "IFAR",
+    "total": 104.33,
+    "per_day": 36.71,
+    "total_net": 94.25,
+    "total_tax": 10.08,
+    "currency": "USD",
+    "transmission": "automatic",
+    "seats": 5,
+    "doors": 4,
+    "bags": 4,
+    "mileage": "Unlimited miles",
+    "image": "https://www.sixt.com/fileadmin2/files/global/user_upload/fleet/png/630x360/toyota-rav4-5d-schwarz-2019.png"
+  },
+  "cheapest_by_class": [
+    {
+      "car_class": "SUV",
+      "total": 104.33,
+      "supplier": "Sixt",
+      "car_name": "Intermediate (TOYOTA RAV4)",
+      "offer_id": "IFAR-40352-40352"
+    },
+    {
+      "car_class": "SEDAN",
+      "total": 112.84,
+      "supplier": "Sixt",
+      "car_name": "Compact (NISSAN VERSA)",
+      "offer_id": "CCAR-40352-40352"
+    },
+    {
+      "car_class": "PICKUP_TRUCKS",
+      "total": 118.67,
+      "supplier": "Sixt",
+      "car_name": "Standard (TOYOTA TACOMA)",
+      "offer_id": "SQAR-40352-40352"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "IFAR-40352-40352",
+      "supplier": "Sixt",
+      "car_name": "Intermediate (TOYOTA RAV4)",
+      "car_class": "SUV",
+      "acriss": "IFAR",
+      "total": 104.33,
+      "per_day": 36.71,
+      "total_net": 94.25,
+      "total_tax": 10.08,
+      "currency": "USD",
+      "transmission": "automatic",
+      "seats": 5,
+      "doors": 4,
+      "bags": 4,
+      "mileage": "Unlimited miles",
+      "image": "https://www.sixt.com/fileadmin2/files/global/user_upload/fleet/png/630x360/toyota-rav4-5d-schwarz-2019.png"
+    }
+  ],
+  "total": 1,
+  "total_offers": 25,
+  "suppliers": 1,
+  "meta": {
+    "source": "sixt",
+    "price_basis": "rental_total_gross_incl_tax",
+    "elapsed_s": 0.3
+  }
+}

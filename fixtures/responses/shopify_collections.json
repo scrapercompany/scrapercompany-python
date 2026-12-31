@@ -1,0 +1,17 @@
+{
+  "store": "allbirds.com",
+  "fetched_at": "2026-10-24T15:04:00Z",
+  "request_id": "req_0123456789abcdef0123456789abcdef",
+  "collections": [
+    {
+      "id": 270995030096,
+      "title": "30% Off Tree Runner Go",
+      "handle": "30-off-tree-runner-go-tree-gliders",
+      "url": "https://www.allbirds.com/collections/30-off-tree-runner-go-tree-gliders",
+      "description": "",
+      "products_count": 107,
+      "published_at": "2024-09-07T20:37:09-07:00",
+      "image": ""
+    }
+  ]
+}

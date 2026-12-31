@@ -1,0 +1,42 @@
+{
+  "search_parameters": {
+    "engine": "/v1/autoscout24/search",
+    "make": "bmw",
+    "model": "3-series"
+  },
+  "url": "https://www.autoscout24.com/lst/bmw/3-series",
+  "total_results": 28350,
+  "listings": [
+    {
+      "id": "d0779ae2-bd37-4962-a381-09a57955e154",
+      "url": "https://www.autoscout24.com/offers/bmw-318-diesel-black-cat_ma13mo1640-d0779ae2-bd37-4962-a381-09a57955e154",
+      "title": "BMW 318",
+      "price": 3950,
+      "price_text": "€ 3,950",
+      "currency": "EUR",
+      "condition": "used",
+      "make": "BMW",
+      "model": "318",
+      "model_group": "3 Series",
+      "variant": "Sedan",
+      "version": "d Limo 19\" M-Performance Räder 313M Navi PDC",
+      "mileage": 312311,
+      "mileage_unit": "km",
+      "first_registration": "05/2007",
+      "power": "90 kW (122 hp)",
+      "engine": "1,995 cc",
+      "fuel_type": "Diesel",
+      "transmission": "Manual",
+      "seller": "Example Motors",
+      "seller_type": "Dealer",
+      "city": "Waghäusel",
+      "postal_code": "68753",
+      "country": "DE",
+      "street": "Industriestraße 1",
+      "photo": "https://prod.pictures.autoscout24.net/listing-images/example.jpg",
+      "photos": [
+        "https://prod.pictures.autoscout24.net/listing-images/example.jpg"
+      ]
+    }
+  ]
+}

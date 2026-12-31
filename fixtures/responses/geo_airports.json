@@ -1,0 +1,21 @@
+{
+  "count": 1,
+  "airports": [
+    {
+      "iata": "JFK",
+      "icao": "KJFK",
+      "name": "John F. Kennedy International Airport",
+      "type": "large_airport",
+      "city": "New York",
+      "country_code": "US",
+      "region": "US-NY",
+      "latitude": 40.639801,
+      "longitude": -73.7789,
+      "elevation_ft": 13
+    }
+  ],
+  "meta": {
+    "source": "ourairports",
+    "elapsed_s": 0.02
+  }
+}

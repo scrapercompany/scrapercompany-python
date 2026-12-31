@@ -1,0 +1,13 @@
+{
+  "search_parameters": {
+    "engine": "/v1/archive/wayback",
+    "url": "example.com",
+    "mode": "available",
+    "limit": 100
+  },
+  "url": "https://example.com",
+  "timestamp": "20261111025926",
+  "snapshot_url": "http://web.archive.org/web/20261111025926/https://example.com/",
+  "status": "200",
+  "available": true
+}

@@ -1,0 +1,17 @@
+{
+  "search_parameters": {
+    "engine": "/v1/companies_house/company",
+    "company": "09446231"
+  },
+  "company_number": "09446231",
+  "name": "MONZO BANK LIMITED",
+  "status": "Active",
+  "company_type": "Private limited Company",
+  "incorporated_on": "18 February 2015",
+  "registered_address": "Broadwalk House, 5 Appold Street, London, EC2A 2AG",
+  "sic_codes": [
+    "64191 - Banks"
+  ],
+  "accounts_summary": "Next accounts made up to 31 March 2026",
+  "url": "https://find-and-update.company-information.service.gov.uk/company/09446231"
+}

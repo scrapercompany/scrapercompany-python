@@ -1,0 +1,21 @@
+{
+  "search_parameters": {
+    "engine": "/v1/genius/search",
+    "query": "kendrick lamar",
+    "section": "song",
+    "limit": 10
+  },
+  "count": 1,
+  "results": [
+    {
+      "type": "song",
+      "id": 10359264,
+      "title": "Not Like Us by Kendrick Lamar",
+      "artist_names": "Kendrick Lamar",
+      "release_date": "May 4, 2024",
+      "pageviews": 18500000,
+      "image_url": "https://images.genius.com/cover.jpg",
+      "url": "https://genius.com/Kendrick-lamar-not-like-us-lyrics"
+    }
+  ]
+}

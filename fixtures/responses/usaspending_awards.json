@@ -1,0 +1,18 @@
+{
+  "search_parameters": {
+    "engine": "/v1/usaspending/awards",
+    "keyword": "software",
+    "limit": 20,
+    "page": 1
+  },
+  "count": 1,
+  "has_next": true,
+  "awards": [
+    {
+      "award_id": "ZZ03",
+      "recipient_name": "ACME FEDERAL INC",
+      "award_amount": 1250000.0,
+      "awarding_agency": "Department of Defense"
+    }
+  ]
+}

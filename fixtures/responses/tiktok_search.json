@@ -1,0 +1,41 @@
+{
+  "search_parameters": {
+    "engine": "/v1/tiktok/search",
+    "q": "cats"
+  },
+  "videos": [
+    {
+      "id": "7345678901234567890",
+      "description": "cat playing #cats",
+      "created_at": "2026-10-01T12:00:00+00:00",
+      "duration": 15.0,
+      "width": 576,
+      "height": 1024,
+      "video_url": "https://v16m.tiktokcdn.com/…/video.mp4",
+      "cover": "https://p16-common-sign.tiktokcdn.com/…/c.jpg",
+      "plays": 1200000,
+      "likes": 90000,
+      "comments": 500,
+      "shares": 1200,
+      "hashtags": [
+        "cats"
+      ],
+      "author": {
+        "unique_id": "catlover",
+        "nickname": "Cat Lover",
+        "followers": 250000
+      },
+      "music": {
+        "title": "original sound"
+      }
+    }
+  ],
+  "users": [
+    {
+      "unique_id": "catlover",
+      "nickname": "Cat Lover",
+      "followers": 250000
+    }
+  ],
+  "total": 2
+}

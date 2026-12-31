@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bing/images",
+    "q": "golden retriever",
+    "first": 1,
+    "count": 35,
+    "market": "en-US"
+  },
+  "images_results": [
+    {
+      "position": 1,
+      "title": "Golden Retriever : caractère, santé, prix et éducation",
+      "original": "https://opoils.fr/wp-content/uploads/2026/10/golden-retriever-caractere-sante.webp",
+      "width": 1600,
+      "height": 1067,
+      "thumbnail": "https://ts2.mm.bing.net/th?id=OIF.ThzXZyLTDLzII48KmhlTaA&pid=15.1",
+      "source_url": "https://opoils.fr/fiche-race-golden-retriever/",
+      "source": "opoils.fr"
+    },
+    {
+      "position": 2,
+      "title": "Golden Retriever Turns a Quick Walk Into a Much Longer Adventure - Paw ...",
+      "original": "https://pawnation.com/.image/MTA6MDAwMDAwMDAwMDc0NTM5/young-golden-retriever-in-the-grass.jpg?profile=w2560&ar=16-9",
+      "width": 2560,
+      "height": 1440,
+      "thumbnail": "https://ts1.mm.bing.net/th?id=OIF.puFbHcXURSf%2b8BvPQmLDCg&pid=15.1",
+      "source_url": "https://pawnation.com/news/golden-retriever-turns-quick-walk-into-long-adventure",
+      "source": "pawnation.com"
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "bing_images",
+    "elapsed_s": 0.343
+  }
+}

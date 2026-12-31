@@ -1,0 +1,24 @@
+{
+  "search_parameters": {
+    "filter_name": "country",
+    "query": "United",
+    "language": "en",
+    "limit": 20
+  },
+  "filter_name": "country",
+  "latest_release": {
+    "year": "2026",
+    "monthNumber": "10"
+  },
+  "count": 2,
+  "values": [
+    {
+      "id": "249",
+      "label": "United States"
+    },
+    {
+      "id": "628",
+      "label": "United Kingdom"
+    }
+  ]
+}

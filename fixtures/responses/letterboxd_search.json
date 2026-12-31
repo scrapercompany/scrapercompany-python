@@ -1,0 +1,22 @@
+{
+  "search_parameters": {
+    "engine": "/v1/letterboxd/search",
+    "query": "dune",
+    "page": 1,
+    "limit": 20
+  },
+  "count": 1,
+  "page": 1,
+  "has_more": true,
+  "films": [
+    {
+      "slug": "dune-part-two",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "url": "https://letterboxd.com/film/dune-part-two/"
+    }
+  ]
+}

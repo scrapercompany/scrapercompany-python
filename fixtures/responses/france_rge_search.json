@@ -1,0 +1,18 @@
+{
+  "search_parameters": {
+    "engine": "/v1/france_rge/search",
+    "query": "solaire",
+    "limit": 20
+  },
+  "total": 10779,
+  "count": 1,
+  "contractors": [
+    {
+      "siret": "12345678900012",
+      "name": "SOLAIRE PRO SAS",
+      "city": "LYON",
+      "postal_code": "69001",
+      "qualification": "QualiPV"
+    }
+  ]
+}

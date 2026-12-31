@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/events/university/calendar",
+    "institution_id": "ohio-state",
+    "academic_year": 2026
+  },
+  "events": [
+    {
+      "type": "commencement",
+      "term": "Autumn 2026",
+      "start_date": "2027-07-01",
+      "end_date": "2027-07-01",
+      "date_text": "Sunday, December 20, 2026",
+      "description": "Autumn Commencement",
+      "institution": "The Ohio State University",
+      "city": "Columbus",
+      "state": "OH"
+    }
+  ],
+  "count": 22,
+  "institution": {
+    "name": "The Ohio State University",
+    "city": "Columbus",
+    "state": "OH",
+    "country": "US"
+  },
+  "source_url": "https://registrar.osu.edu/academic-calendar/academic-calendar-5-year-view-2023-2028/",
+  "academic_year": "2026-2027"
+}

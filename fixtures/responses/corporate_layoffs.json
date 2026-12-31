@@ -1,0 +1,21 @@
+{
+  "state": "TX",
+  "count": 1,
+  "notices": [
+    {
+      "company": "Baker Hughes Company",
+      "city": "Houston",
+      "county": "Harris",
+      "state": "TX",
+      "employees_affected": 174,
+      "notice_date": "2026-07-01",
+      "layoff_date": "2026-07-01",
+      "received_date": "2026-07-01",
+      "workforce_area": "Gulf Coast WDA"
+    }
+  ],
+  "meta": {
+    "source": "texas_twc_warn",
+    "elapsed_s": 0.2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/substack/post",
+    "url": "https://www.lennysnewsletter.com/p/example-product-post"
+  },
+  "id": 224972682,
+  "publication_id": 10845,
+  "slug": "example-product-post",
+  "title": "How top teams ship AI features",
+  "subtitle": "Lessons from 50 product leaders",
+  "url": "https://www.lennysnewsletter.com/p/example-product-post",
+  "post_date": "2026-10-17T18:02:02Z",
+  "updated_at": "2026-10-18T10:00:00Z",
+  "audience": "everyone",
+  "type": "newsletter",
+  "word_count": 2150,
+  "reaction_count": 412,
+  "comment_count": 38,
+  "restacks": 24,
+  "excerpt": "A look at how high-velocity teams evaluate AI workflows.",
+  "authors": [
+    {
+      "id": 1,
+      "name": "Lenny Rachitsky",
+      "handle": "lenny"
+    }
+  ],
+  "body_html": "<p>Full article body.</p>",
+  "body_text": "Full article body.",
+  "tags": [
+    "Product",
+    "AI"
+  ]
+}

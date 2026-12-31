@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "google_trends_related",
+    "engine": "/v1/trends/related",
     "keyword": "Hilton",
     "geo": "US",
     "time_range": "today 1-m"

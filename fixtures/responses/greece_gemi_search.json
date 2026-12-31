@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/greece_gemi/search",
+    "query": "OTE",
+    "page": 1,
+    "language": "en"
+  },
+  "query": "OTE",
+  "page": 1,
+  "language": "en",
+  "total_count": 26,
+  "has_more": true,
+  "companies": [
+    {
+      "gemi_number": "132016401000",
+      "afm": "800609850",
+      "name": "ΟΤΕ RURAL NORTH ΜΟΝΟΠΡΟΣΩΠΗ Α.Ε.",
+      "titles": [
+        "OTE RURAL NORTH SPV"
+      ],
+      "legal_type": "SA",
+      "status": "Active",
+      "address_city": "LEOFOROS KIFISIAS 99, ATHINA",
+      "is_suspended": false,
+      "url": "https://publicity.businessportal.gr/company/132016401000"
+    }
+  ]
+}

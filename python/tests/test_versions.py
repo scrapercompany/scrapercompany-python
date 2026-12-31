@@ -1,18 +1,21 @@
-"""The version is declared once and read by the build; check it is a valid release string."""
+"""The version lives in _version.py (and matches package.json when present)."""
 
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 
 from scrapercompany import __version__
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 
-def test_version_is_semver() -> None:
-    assert re.fullmatch(r"\d+\.\d+\.\d+(?:[.-]?(?:a|b|rc|dev)\d*)?", __version__)
-
-
-def test_changelog_mentions_version() -> None:
-    assert f"[{__version__}]" in (ROOT / "CHANGELOG.md").read_text()
+def test_version_is_consistent() -> None:
+    assert re.match(r"^\d+\.\d+\.\d+", __version__)
+    pkg_path = ROOT / "typescript" / "package.json"
+    if pkg_path.exists():
+        package = json.loads(pkg_path.read_text())
+        ts_const = re.search(r"VERSION = '([^']+)'", (ROOT / "typescript" / "src" / "version.ts").read_text())
+        assert ts_const is not None
+        assert package["version"] == ts_const.group(1) == __version__

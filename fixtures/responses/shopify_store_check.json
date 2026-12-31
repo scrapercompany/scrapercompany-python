@@ -1,0 +1,10 @@
+{
+  "store": "allbirds.com",
+  "market": "US",
+  "fetched_at": "2026-10-24T15:04:00Z",
+  "request_id": "req_0123456789abcdef0123456789abcdef",
+  "is_shopify": true,
+  "reachable": true,
+  "catalog_public": true,
+  "password_protected": false
+}

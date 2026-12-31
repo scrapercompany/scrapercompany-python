@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "engine": "/v1/yahoo_finance/quote",
+    "symbol": "AAPL",
+    "interval": "1d",
+    "range": "5d"
+  },
+  "quote": {
+    "symbol": "AAPL",
+    "currency": "USD",
+    "exchange": "NMS",
+    "regular_market_price": 228.5
+  },
+  "bars_count": 1,
+  "bars": [
+    {
+      "timestamp": 1734000000,
+      "open": 227.1,
+      "high": 229.0,
+      "low": 226.8,
+      "close": 228.5,
+      "volume": 42000000
+    }
+  ]
+}

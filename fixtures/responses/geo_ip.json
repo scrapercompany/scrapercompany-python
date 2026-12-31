@@ -1,0 +1,23 @@
+{
+  "ip": "8.8.8.8",
+  "version": "IPv4",
+  "continent": "North America",
+  "country": "United States",
+  "country_code": "US",
+  "region": "California",
+  "region_code": "CA",
+  "city": "Mountain View",
+  "postal": "94039",
+  "latitude": 37.3860517,
+  "longitude": -122.0838511,
+  "timezone": "America/Los_Angeles",
+  "utc_offset": "-08:00",
+  "asn": 15169,
+  "org": "Google LLC",
+  "isp": "Google LLC",
+  "domain": "google.com",
+  "meta": {
+    "source": "ipwhois",
+    "elapsed_s": 0.15
+  }
+}

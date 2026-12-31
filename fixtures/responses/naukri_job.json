@@ -1,0 +1,79 @@
+{
+  "search_parameters": {
+    "engine": "/v1/naukri/job",
+    "job_id": "131126000185"
+  },
+  "job": {
+    "job_id": "131126000185",
+    "title": "Python Developer",
+    "company": {
+      "name": "Synechron",
+      "id": "443",
+      "address": "CEDAR Building International Tech Park,, Ascendas,Plot No. 18,Rajiv Gandhi Infotech Park,, Hinjewadi,Phase III Pune PIN-411057, PUNE, Maharashtra, India",
+      "logo": "https://img.naukimg.com/logo_images/groups/v1/419316.gif",
+      "rating": 3.4,
+      "reviews": 4214,
+      "naukri_page": "https://www.naukri.com/synechron-overview-419316"
+    },
+    "location": "Bengaluru",
+    "locations": [
+      "Bengaluru"
+    ],
+    "work_mode": "office",
+    "experience": {
+      "text": "4-7 Yrs",
+      "min_years": 4,
+      "max_years": 7
+    },
+    "salary": {
+      "text": "12-22 Lacs P.A.",
+      "disclosed": true,
+      "min": 1200000,
+      "max": 2200000,
+      "currency": "INR",
+      "period": "year"
+    },
+    "skills": [
+      "Python",
+      "SQL",
+      "Fast Api",
+      "Unix",
+      "Shell Scripting"
+    ],
+    "preferred_skills": [
+      "Python",
+      "SQL",
+      "Fast Api"
+    ],
+    "description": "Required Skills:\n\na) Mandatory - Hands-on experience in at least one coding language: Python\n\nb) Mandatory - Hands-on experience in databases: SQL / Oracle / Teradata / Hadoop / Snowflake\n\nc) Mandatory - Hands-on experience in Unix & Shell scripting",
+    "description_html": "<p><strong>Required Skills:</strong></p><p>a) <strong>Mandatory</strong> - Hands-on experience in at least one coding language: <strong>Python</strong></p><p>b) <strong>Mandatory</strong> - Hands-on experience in databases: <strong>SQL / Oracle / Teradata / Hadoop / Snowflake</strong></p><p>c) <strong>Mandatory</strong> - Hands-on experience in <strong>Unix &amp; Shell scripting</strong></p>",
+    "highlights": [
+      "Hands-on experience in Python, SQL/Oracle/Teradata/Hadoop/Snowflake, and Unix & Shell scripting",
+      "Develop and maintain scripts and database queries, manage schedulers, and apply AI/ML tools for automation and data processing"
+    ],
+    "role": "Back End Developer",
+    "role_category": "Software Development",
+    "department": "Engineering - Software & QA",
+    "industry": "IT Services & Consulting",
+    "employment_type": "Full Time, Permanent",
+    "job_type": "fulltime",
+    "education": {
+      "ug": [
+        "B.Tech / B.E. in Any Specialization"
+      ],
+      "pg": [],
+      "doctorate": []
+    },
+    "vacancies": 1,
+    "applicants": 928,
+    "views": 2460,
+    "posted_at": "2026-11-12T19:29:39Z",
+    "walk_in": false,
+    "consultant": false,
+    "link": "https://www.naukri.com/job-listings-python-developer-synechron-bengaluru-4-to-7-years-131126000185"
+  },
+  "meta": {
+    "source": "naukri",
+    "elapsed_s": 0.84
+  }
+}

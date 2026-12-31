@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/zalo/oa",
+    "target": "https://zalo.me/4462152339089565647"
+  },
+  "status": "public",
+  "oa_id": "4462152339089565647",
+  "slug_or_id": "4462152339089565647",
+  "canonical_url": "https://zalo.me/4462152339089565647",
+  "url": "https://zalo.me/4462152339089565647",
+  "name": "Zalo Official Account",
+  "description": "Zalo Official Account (Zalo OA) là tài khoản chính thức của Doanh Nghiệp, Media và Cơ quan nhà nước với mục đích kết nối và mang lại giá trị với người dùng Zalo.",
+  "avatar_url": "https://s160-26-ava-talk.zadn.vn/34/ca2cee49a96a91bd25213ab8e27d1d45.jpg",
+  "qr_code_url": "https://page-photo-qr.zdn.vn/1739776423/1bcbe934f971102f4960.jpg",
+  "is_verified": true,
+  "category": "VNG",
+  "category_en": "VNG",
+  "tier": 1,
+  "type": 1,
+  "oa_type": 2,
+  "address": "Z06 Đường số 13, Phường Tân Thuận, Thành phố Hồ Chí Minh",
+  "working_hours": "08:00 - 18:00"
+}

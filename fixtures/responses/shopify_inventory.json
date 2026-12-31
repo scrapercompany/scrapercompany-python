@@ -1,0 +1,22 @@
+{
+  "store": "kith.com",
+  "fetched_at": "2026-10-24T15:04:00Z",
+  "request_id": "req_0123456789abcdef0123456789abcdef",
+  "product": {
+    "id": 1,
+    "handle": "coffee",
+    "title": "Coffee",
+    "available": true,
+    "low_stock": true,
+    "variants": [
+      {
+        "id": 11,
+        "title": "Bag",
+        "sku": "COF",
+        "available": true,
+        "quantity": 3,
+        "low_stock": true
+      }
+    ]
+  }
+}

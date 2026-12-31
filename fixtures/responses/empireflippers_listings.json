@@ -1,0 +1,131 @@
+{
+  "status": "for_sale",
+  "total": 6,
+  "page": 1,
+  "pages": 2,
+  "listings": [
+    {
+      "listing_number": 95446,
+      "title": "$71.5K Per Month SaaS Business in the Business Niche",
+      "status": "For Sale",
+      "price": 2617908,
+      "monthly_revenue": 71533,
+      "monthly_net_profit": 52358,
+      "annual_revenue": 858394,
+      "annual_net_profit": 628298,
+      "profit_margin_pct": 73,
+      "multiple_monthly": 50,
+      "multiple_annual": 4.17,
+      "multiple_basis": "SDE",
+      "monetizations": [
+        "SaaS",
+        "Subscription",
+        "Service"
+      ],
+      "niches": [
+        "Business",
+        "Technology"
+      ],
+      "platforms": [
+        "Other"
+      ],
+      "customer_type": "B2B",
+      "mrr": 50444,
+      "churn_pct": 4.2,
+      "growth_pct": 39.72,
+      "ltv": 4132,
+      "country": "US",
+      "countries": [
+        "US",
+        "GB",
+        "AE"
+      ],
+      "first_made_money": "2021-01-01",
+      "first_listed_at": "2026-07-28T10:00:01.008Z",
+      "days_on_marketplace": 90,
+      "hours_per_week": 10,
+      "summary": "Launched in 2021, this B2B SaaS business provides identity verification, document authentication, biometric verification, and KYC solutions to customers across fintech, cryptocurrency, e-commerce, healthcare, system integrators, and ...",
+      "opportunities": [
+        "Establishing a US or EU presence to meet enterprise due diligence requirements",
+        "Building a dedicated business development and marketing team to drive growth"
+      ],
+      "risks": [
+        "Due to constant changes in technology, competition, and the market as a whole, the software could become irrelevant.",
+        "Any extended downtime or security breach could erode user trust - service failures often lead to customer churn as clients quickly seek more reliable alternatives."
+      ],
+      "work_required": [
+        "Overseeing customer inquiries and support ticket resolution",
+        "Coordinating technical escalations with the developer"
+      ],
+      "reason_for_sale": "The Seller would like to explore other opportunities.",
+      "seller_support": "The seller is willing to remain on as a consultant for up to one year after the sale and will provide a minimum of 30 days of email and phone support. The current team, including one developer and two sales/customer support staff, is also willing to assist during the transition period to ensure a full operational and knowledge handover.",
+      "assets_included": [
+        "Primary Domain",
+        "DocuPass"
+      ],
+      "url": "https://empireflippers.com/listing/95446/"
+    },
+    {
+      "listing_number": 89701,
+      "title": "$61.2K Per Month SaaS Business in the SEO Niche",
+      "status": "For Sale",
+      "price": 1611965,
+      "monthly_revenue": 61223,
+      "monthly_net_profit": 46321,
+      "annual_revenue": 734674,
+      "annual_net_profit": 555850,
+      "profit_margin_pct": 76,
+      "multiple_monthly": 35,
+      "multiple_annual": 2.9,
+      "multiple_basis": "SDE",
+      "monetizations": [
+        "SaaS"
+      ],
+      "niches": [
+        "SEO"
+      ],
+      "platforms": [
+        "Other"
+      ],
+      "customer_type": "B2B",
+      "mrr": 48036.97,
+      "churn_pct": 14.95,
+      "growth_pct": -6.8,
+      "ltv": 714.21,
+      "country": "US",
+      "countries": [
+        "US",
+        "IN",
+        "BR"
+      ],
+      "first_made_money": "2023-04-01",
+      "first_listed_at": "2025-12-03T14:00:14.562Z",
+      "days_on_marketplace": 327,
+      "hours_per_week": 40,
+      "summary": "This SaaS business provides an AI-powered SEO tool that helps marketers and business owners improve their rankings on Google and gain visibility in large language models like ChatGPT. With 515 active subscribers and a lifetime value of ...",
+      "opportunities": [
+        "Expanding marketing efforts through Meta ads and webinars",
+        "Investing further in YouTube content and diversification"
+      ],
+      "risks": [
+        "Due to constant changes in technology, competition, and the market as a whole, the software could become irrelevant.",
+        "Any extended downtime or security breach could erode user trust – service failures often lead to customer churn as clients quickly seek more reliable alternatives."
+      ],
+      "work_required": [
+        "Managing marketing strategies",
+        "Handling operational tasks"
+      ],
+      "reason_for_sale": "The Seller would like to explore other opportunities.",
+      "seller_support": "The Seller is willing to offer 30 days of email support and/or calls to ensure a smooth transition for the Buyer.",
+      "assets_included": [
+        "Primary domain and all site content/files",
+        "301 redirect domain (2x)"
+      ],
+      "url": "https://empireflippers.com/listing/89701/"
+    }
+  ],
+  "meta": {
+    "source": "empireflippers",
+    "elapsed_s": 0.52
+  }
+}

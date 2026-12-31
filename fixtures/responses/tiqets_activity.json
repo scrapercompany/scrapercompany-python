@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/tiqets/activity",
+    "url": "https://www.tiqets.com/en/disneyland-paris-tickets-l133192/?currency=USD",
+    "currency": "USD"
+  },
+  "activity": {
+    "product_id": "133192",
+    "title": "Tickets for Disneyland® Paris",
+    "description": "Get instant access to the fairytale world of Disney.",
+    "price": 83.3,
+    "currency": "USD",
+    "offer_count": 4,
+    "rating": 4.6,
+    "review_count": 15029,
+    "image": "https://aws-tiqets-cdn.imgix.net/images/content/example.jpg",
+    "images": [
+      "https://aws-tiqets-cdn.imgix.net/images/content/example.jpg"
+    ],
+    "url": "https://www.tiqets.com/en/disneyland-paris-tickets-l133192/",
+    "reviews": [
+      {
+        "author": "Lenoye",
+        "rating": 5.0,
+        "date": "2026-01-02",
+        "text": "Smooth entry and great experience."
+      }
+    ]
+  },
+  "meta": {
+    "source": "tiqets",
+    "elapsed_s": 1.1
+  }
+}

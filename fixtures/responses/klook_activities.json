@@ -1,0 +1,58 @@
+{
+  "search_parameters": {
+    "engine": "/v1/klook/activities",
+    "city": "Tokyo",
+    "city_id": 28,
+    "page": 1,
+    "page_size": 24,
+    "currency": "USD"
+  },
+  "destination": {
+    "city_id": 28,
+    "name": "Tokyo",
+    "slug": "tokyo",
+    "url": "https://www.klook.com/en-US/city/28-tokyo-things-to-do/",
+    "image": "https://res.klook.com/image/upload/cities/ncojtgrbpaxdkt8qy5jq.jpg"
+  },
+  "search_information": {
+    "page": 1,
+    "page_size": 24,
+    "results_on_page": 24,
+    "total_results": 1827,
+    "has_more": true,
+    "time_taken_s": 0.48
+  },
+  "activities": [
+    {
+      "activity_id": "93901",
+      "title": "Mt. Fuji Sightseeing Day Tour",
+      "description": "Explore Mt. Fuji iconic viewpoints from Tokyo.",
+      "url": "https://www.klook.com/en-US/activity/93901-mt-fuji-day-tour/",
+      "rating": 4.8,
+      "review_count": 12450,
+      "booked_count": 210000,
+      "booked_label": "200K+ booked",
+      "price": {
+        "from": 62.5,
+        "original": 70.0,
+        "currency": "USD",
+        "formatted": "US$ 62.50"
+      },
+      "sold_out": false,
+      "tags": [
+        "Klook's choice",
+        "Book now for tomorrow"
+      ],
+      "promo_tags": [
+        "10% off"
+      ],
+      "image": "https://res.klook.com/image/upload/activities/sample.jpg",
+      "images": [
+        "https://res.klook.com/image/upload/activities/sample.jpg"
+      ]
+    }
+  ],
+  "meta": {
+    "source": "klook"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "search_parameters": {
+    "engine": "/v1/companies_house/filings",
+    "company": "09446231",
+    "page": 1
+  },
+  "company_number": "09446231",
+  "page": 1,
+  "has_more": true,
+  "filings": [
+    {
+      "date": "15 Sep 2026",
+      "form_type": "CS01",
+      "description": "Confirmation statement made on 15 September 2026",
+      "pdf_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/filing-history/example/document"
+    }
+  ],
+  "url": "https://find-and-update.company-information.service.gov.uk/company/09446231/filing-history"
+}

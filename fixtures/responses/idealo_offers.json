@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/retail/idealo/offers",
+    "product_id": "203554857",
+    "domain": "idealo.de"
+  },
+  "product": {
+    "product_id": "203554857",
+    "title": "Sony PlayStation 5 Slim (PS5 Slim) Digital Edition",
+    "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203554857.html"
+  },
+  "offers": [
+    {
+      "seller": "Amazon",
+      "shop_id": "4640",
+      "price": 599.99,
+      "currency": "EUR"
+    },
+    {
+      "seller": "joybuy.de",
+      "shop_id": "335764",
+      "price": 599.99,
+      "currency": "EUR"
+    },
+    {
+      "seller": "otto.de",
+      "shop_id": "3040",
+      "price": 599.99,
+      "currency": "EUR"
+    }
+  ],
+  "total": 3
+}

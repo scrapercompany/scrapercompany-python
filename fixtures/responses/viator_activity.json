@@ -1,0 +1,95 @@
+{
+  "search_parameters": {
+    "engine": "/v1/viator/activity",
+    "product_code": "15932P15",
+    "currency": "USD"
+  },
+  "activity": {
+    "product_code": "15932P15",
+    "tripadvisor_location_id": 12996516,
+    "title": "Colosseum, Roman Forum and Palatine Hill Guided Tour",
+    "url": "https://www.viator.com/tours/Rome/Rome-Colosseum-Roman-Forum-and-Palatine-Hill-Guided-Tour/d511-15932P15",
+    "rating": 4.6,
+    "review_count": 12099,
+    "product_type": "TOUR",
+    "price": {
+      "from": 54.81,
+      "currency": "USD",
+      "is_discounted": false,
+      "is_on_sale": false,
+      "likely_to_sell_out": true,
+      "tiered_pricing": true,
+      "unit_pricing": false
+    },
+    "duration": "2 hours 30 minutes",
+    "free_cancellation": true,
+    "is_private_tour": false,
+    "languages": [
+      "German",
+      "English",
+      "Italian",
+      "French",
+      "Spanish"
+    ],
+    "description": "Cover the Colosseum, Roman Forum, and Palatine Hill in just a few hours on this tour of ancient Rome.",
+    "inclusions": [
+      "Official Professional Guide",
+      "Colosseum entrance ticket"
+    ],
+    "exclusions": [
+      "Gratuities",
+      "Hotel pickup and drop-off"
+    ],
+    "additional_info": [
+      "Confirmation will be received at time of booking"
+    ],
+    "cancellation_policy": [
+      "For a full refund, cancel at least 3 full days before start time."
+    ],
+    "itinerary_introduction": "Meet your guide and head to the Colosseum.",
+    "itinerary": [
+      {
+        "name": "Colosseum",
+        "duration": "1 hour",
+        "pass_by_only": false,
+        "admission": "YES",
+        "attraction_id": 701,
+        "latitude": 41.89021,
+        "longitude": 12.492231
+      }
+    ],
+    "departure_locations": [
+      {
+        "address": "Via della Polveriera, 13, 00184 Roma RM, Italy",
+        "instructions": "Meet at Crown Tours office No. 13."
+      }
+    ],
+    "return_locations": [
+      {
+        "address": "Via di S. Gregorio, 30, 00186 Roma RM, Italy"
+      }
+    ],
+    "tour_options": [
+      {
+        "code": "TG87",
+        "name": "English Group Tour"
+      }
+    ],
+    "faqs": [],
+    "location": {
+      "destination_id": 511,
+      "name": "Rome, Italy",
+      "breadcrumbs": [
+        "Things to do in Italy",
+        "Things to do in Rome"
+      ]
+    },
+    "ai_review_summary": "Travelers praise knowledgeable guides for engaging storytelling.",
+    "images": [
+      "https://dynamic-media.tacdn.com/media/photo-o/30/3f/cd/56/caption.jpg?w=674&h=446&s=1"
+    ]
+  },
+  "meta": {
+    "source": "viator"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "search_parameters": {
+    "engine": "/v1/dice/job",
+    "url": "https://www.dice.com/job-detail/a3854345-7791-4a5e-bbf1-fc310cd7b845"
+  },
+  "job_id": "a3854345-7791-4a5e-bbf1-fc310cd7b845",
+  "url": "https://www.dice.com/job-detail/a3854345-7791-4a5e-bbf1-fc310cd7b845",
+  "title": "Senior Python Software Engineer",
+  "company": "Apex Systems",
+  "company_url": "https://www.dice.com/company/apexsan",
+  "company_logo_url": "https://d3qscgr6xsioh.cloudfront.net/example.png",
+  "employment_types": [
+    "FULL_TIME"
+  ],
+  "date_posted": "2026-10-15T10:03:01Z",
+  "valid_through": "2026-11-15T10:03:01Z",
+  "salary_currency": "USD",
+  "salary_min": 66,
+  "salary_max": 68,
+  "salary_unit": "HOUR",
+  "locations": [
+    "Jersey City, NJ, US"
+  ],
+  "remote_eligible": false,
+  "description_html": "<p>Senior Python Software Engineer role.</p>",
+  "description_text": "Senior Python Software Engineer role."
+}

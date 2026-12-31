@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/packagist/search",
+    "query": "laravel",
+    "page": 1,
+    "limit": 20
+  },
+  "total_results": 14820,
+  "page": 1,
+  "count": 1,
+  "has_more": true,
+  "packages": [
+    {
+      "name": "laravel/framework",
+      "description": "The Laravel Framework.",
+      "url": "https://packagist.org/packages/laravel/framework",
+      "repository_url": "https://github.com/laravel/framework",
+      "downloads": 638058915,
+      "favers": 34210,
+      "abandoned": false
+    }
+  ]
+}

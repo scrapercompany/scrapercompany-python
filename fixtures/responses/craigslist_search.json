@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "engine": "/v1/craigslist/search",
+    "city": "newyork",
+    "query": "bike",
+    "limit": 100
+  },
+  "url": "https://newyork.craigslist.org/search/sss?query=bike",
+  "total": 1,
+  "listings": [
+    {
+      "id": "iHRAyxVtfScQUpm2w9iEEW",
+      "url": "https://www.craigslist.org/view/d/brooklyn-state-track-bike-52cm-small/iHRAyxVtfScQUpm2w9iEEW",
+      "title": "State Track Bike 52cm Small",
+      "price": 200,
+      "currency": "USD",
+      "location": "Brooklyn"
+    }
+  ]
+}

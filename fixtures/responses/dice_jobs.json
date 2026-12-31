@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/dice/jobs",
+    "query": "python",
+    "location": "New York, NY",
+    "page": 1,
+    "page_size": 20
+  },
+  "total_count": 2319,
+  "page": 1,
+  "page_size": 20,
+  "page_count": 116,
+  "has_more": true,
+  "searched_location": "New York, NY, USA",
+  "jobs": [
+    {
+      "job_id": "a3854345-7791-4a5e-bbf1-fc310cd7b845",
+      "internal_id": "75fccb0f8ce43dd488f792c61df7d60f",
+      "title": "Senior Python Software Engineer",
+      "company": "Apex Systems",
+      "company_url": "https://www.dice.com/company/apexsan",
+      "company_logo_url": "https://d3qscgr6xsioh.cloudfront.net/example.png",
+      "location": "Jersey City, New Jersey, USA",
+      "city": "Jersey City",
+      "state": "NJ",
+      "country": "USA",
+      "salary": "$66 - $68 per hour",
+      "employment_type": "Full-time",
+      "employer_type": "Recruiter",
+      "work_from_home": "Hybrid",
+      "willing_to_sponsor": false,
+      "easy_apply": true,
+      "posted_date": "2026-10-15T10:03:01Z",
+      "modified_date": "2026-10-16T10:03:01Z",
+      "summary": "Senior Python Software Engineer building automation systems.",
+      "url": "https://www.dice.com/job-detail/a3854345-7791-4a5e-bbf1-fc310cd7b845"
+    }
+  ]
+}

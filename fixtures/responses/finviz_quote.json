@@ -1,0 +1,51 @@
+{
+  "search_parameters": {
+    "engine": "/v1/finviz/quote",
+    "ticker": "AAPL",
+    "news_limit": 10
+  },
+  "quote": {
+    "ticker": "AAPL",
+    "company_name": "Apple Inc",
+    "website": "https://www.apple.com",
+    "url": "https://finviz.com/quote.ashx?t=AAPL",
+    "price": 235.42,
+    "prev_close": 233.1,
+    "change_percent": 1.0,
+    "volume": 48200100,
+    "market_cap": "3550.20B",
+    "enterprise_value": "3590.40B",
+    "pe_ratio": 34.2,
+    "forward_pe": 29.8,
+    "eps_ttm": 6.88,
+    "dividend_ttm": "1.00 (0.42%)",
+    "target_price": 255.0,
+    "rsi_14": 58.4,
+    "beta": 1.24,
+    "employees": 164000,
+    "index": "DJIA, NDX, S&P 500",
+    "sector_tags": [
+      "Technology",
+      "Consumer Electronics",
+      "USA"
+    ],
+    "peers": [
+      "MSFT",
+      "GOOGL",
+      "AMZN"
+    ],
+    "metrics": {
+      "Market Cap": "3550.20B",
+      "P/E": "34.20",
+      "Price": "235.42"
+    },
+    "news": [
+      {
+        "published": "Today 09:30AM",
+        "title": "Apple unveils new Mac lineup",
+        "url": "https://finance.yahoo.com/news/apple-mac",
+        "source": "Reuters"
+      }
+    ]
+  }
+}

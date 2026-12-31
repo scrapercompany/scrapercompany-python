@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/uk_charities/search",
+    "query": "cancer",
+    "page": 1,
+    "limit": 20
+  },
+  "count": 1,
+  "page": 1,
+  "has_more": true,
+  "charities": [
+    {
+      "charity_number": "1147420",
+      "organisation_number": "5024327",
+      "name": "BEYOND CANCER",
+      "status": "Registered",
+      "income_text": "£17,622",
+      "income_gbp": 17622,
+      "reporting_status": "Received: On time",
+      "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5024327"
+    }
+  ]
+}

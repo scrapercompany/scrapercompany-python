@@ -1,0 +1,16 @@
+{
+  "search_parameters": {
+    "engine": "/v1/instagram/comments",
+    "post": "Dfc1mYxFevS"
+  },
+  "comments": [
+    {
+      "comment_id": "17906121242170506",
+      "text": "Amazing!",
+      "username": "fan",
+      "likes": 3,
+      "replies": 0
+    }
+  ],
+  "total": 1
+}

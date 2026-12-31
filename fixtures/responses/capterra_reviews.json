@@ -1,0 +1,72 @@
+{
+  "search_parameters": {
+    "engine": "/v1/capterra/reviews",
+    "product_id": "135003",
+    "page": 1
+  },
+  "product": {
+    "product_id": "135003",
+    "name": "Slack",
+    "vendor": "Slack",
+    "link": "https://www.capterra.com/p/135003/Slack/",
+    "logo": "https://gdm-catalog-fmapi-prod.imgix.net/ProductLogo/91f64896-759a-41ae-8d14-d540f90c5870.png",
+    "rating": 4.7,
+    "reviews_count": 24331,
+    "ratings": {
+      "ease_of_use": 4.6,
+      "features": 4.6,
+      "customer_support": 4.4,
+      "value_for_money": 4.5
+    },
+    "full_text_reviews": 24234,
+    "summary_reviews": 97
+  },
+  "reviews": [
+    {
+      "review_id": "a223450f-5e3a-4486-9e82-e05dfe2b3337",
+      "source": "G2",
+      "summary_only": false,
+      "published_at": "2026-11-14T09:50:01Z",
+      "rating": 4.0,
+      "ratings": {
+        "likelihood_to_recommend": 8.0
+      },
+      "title": "Easy Team Coordination, but Activity History Needs Improvement",
+      "text": "I use Slack for recruitment, onboarding and induction, following daily and weekly tasks, calls and meetings, announcements, job vacancies, and daily and weekly reporting.",
+      "pros": "I like how easily I can follow everyone’s tasks and post announcements. I use Huddles and DMs, and I value engaging with groups. I thought setting up Slack was good.",
+      "cons": "I think Slack’s three-month limit on finding posted activities needs to be improved. Since I work remotely, recording information is vital, and I can’t find posted activities after three months.",
+      "incentive": "NONE",
+      "channel": "ORGANIC",
+      "reviewer": {
+        "name": "Seada R.",
+        "job_title": "Associate Partner",
+        "avatar": "https://lh3.googleusercontent.com/a/ACg8ocLwZ9_CDqjU1oWjaaRgOCOQcM6SvZWdVHMyMejPoB9Gz4F4lw=s96-c"
+      },
+      "alternatives_considered": [],
+      "switched_from": []
+    },
+    {
+      "review_id": "584b7546-91b7-4bd5-bc24-25a6673950c9",
+      "source": "G2",
+      "summary_only": true,
+      "published_at": "2026-11-14T21:50:00Z",
+      "rating": 4.0,
+      "ratings": {
+        "ease_of_use": 4.33,
+        "likelihood_to_recommend": 8.0
+      },
+      "summary": "Slack enhances collaboration by allowing faculty to coordinate discussions and share resources effectively, which benefits student engagement. A limitation is the need for improved controls to prioritize student...",
+      "reviewer": {
+        "name": "Teaching Professional",
+        "job_title": "Teaching Professional"
+      },
+      "alternatives_considered": [],
+      "switched_from": []
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "page_size": 25,
+    "next_page": 2
+  }
+}

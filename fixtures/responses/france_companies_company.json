@@ -1,0 +1,56 @@
+{
+  "search_parameters": {
+    "engine": "/v1/france_companies/company",
+    "siren": "356000000"
+  },
+  "siren": "356000000",
+  "siret_headquarters": "35600000000048",
+  "name": "LA POSTE",
+  "legal_name": "LA POSTE",
+  "status": "active",
+  "legal_form_code": "5510",
+  "naf_code": "53.10Z",
+  "naf_section": "H",
+  "company_category": "GE",
+  "employee_band": "53",
+  "date_created": "1991-01-01",
+  "establishments_total": 12000,
+  "establishments_open": 8500,
+  "vat_numbers": [
+    "FR39356000000"
+  ],
+  "address": "9 RUE DU COLONEL PIERRE AVIA 75015 PARIS",
+  "postal_code": "75015",
+  "city": "PARIS",
+  "department": "75",
+  "region": "11",
+  "directors_count": 23,
+  "directors": [
+    {
+      "type": "personne physique",
+      "name": "FIRSTNAME SURNAME",
+      "role": "Président du conseil d'administration",
+      "birth_year": "1956"
+    }
+  ],
+  "latest_revenue_eur": 26700000000,
+  "latest_net_income_eur": 1474000000,
+  "latest_finance_year": "2025",
+  "finances": [
+    {
+      "year": "2025",
+      "revenue_eur": 26700000000,
+      "net_income_eur": 1474000000
+    }
+  ],
+  "headquarters": {
+    "siret": "35600000000048",
+    "address": "9 RUE DU COLONEL PIERRE AVIA 75015 PARIS",
+    "postal_code": "75015",
+    "city": "PARIS",
+    "is_headquarters": true
+  },
+  "establishments": [],
+  "complements": {},
+  "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/356000000"
+}

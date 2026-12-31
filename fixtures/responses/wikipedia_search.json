@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/wikipedia/search",
+    "query": "artificial intelligence",
+    "language": "en",
+    "offset": 0,
+    "limit": 20
+  },
+  "total_results": 28989,
+  "count": 1,
+  "has_more": true,
+  "articles": [
+    {
+      "page_id": 1164,
+      "title": "Artificial intelligence",
+      "snippet": "Artificial intelligence is the capability of computational systems to perform tasks.",
+      "word_count": 18420,
+      "size_bytes": 245100,
+      "timestamp": "2026-11-29T18:10:00Z",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/crexi/search",
+    "mode": "sale",
+    "location": "Austin, TX",
+    "property_types": [
+      "Retail",
+      "Office"
+    ],
+    "limit": 20,
+    "offset": 0
+  },
+  "mode": "sale",
+  "total_count": 228,
+  "offset": 0,
+  "count": 1,
+  "has_more": true,
+  "listings": [
+    {
+      "id": 2669123,
+      "mode": "sale",
+      "name": "Golfinity",
+      "url": "https://www.crexi.com/properties/2669123/texas-golfinity",
+      "status": "Active",
+      "types": [
+        "Retail"
+      ],
+      "asking_price": 6700000.0,
+      "square_footage": 20590,
+      "address": "12332 North FM 620",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78750",
+      "latitude": 30.4649383,
+      "longitude": -97.8126188,
+      "brokerage_name": "SURMOUNT"
+    }
+  ]
+}

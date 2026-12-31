@@ -1,0 +1,30 @@
+{
+  "search_parameters": {
+    "engine": "/v1/openvc/fund",
+    "slug": "VentureSouth"
+  },
+  "fund": {
+    "slug": "VentureSouth",
+    "name": "VentureSouth",
+    "url": "https://www.openvc.app/fund/VentureSouth",
+    "investor_type": "Angel group",
+    "check_size": "$150k to $750k",
+    "global_hq": "USA",
+    "lead_investor": "Sometimes",
+    "countries": [
+      "USA"
+    ],
+    "stages": [
+      "3. Early Revenue"
+    ],
+    "description": "Early-stage angel investment group in the Southeast US.",
+    "website": "https://venturesouth.vc",
+    "team": [
+      {
+        "name": "Firstname Surname",
+        "role": "Analyst",
+        "thesis_quote": "I invest in early-stage startups based in the Southeast U.S."
+      }
+    ]
+  }
+}

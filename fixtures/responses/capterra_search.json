@@ -1,0 +1,30 @@
+{
+  "search_parameters": {
+    "engine": "/v1/capterra/search",
+    "query": "asana",
+    "limit": 10
+  },
+  "products": [
+    {
+      "product_id": "184581",
+      "name": "Asana",
+      "slug": "Asana-PM",
+      "rating": 4.49,
+      "reviews_count": 13779,
+      "description": "85% of the Fortune 100 run projects in Asana. Deliver 57% more work on time with AI-powered planning, automation, and coordination.",
+      "logo": "https://gdm-catalog-fmapi-prod.imgix.net/ProductLogo/b0bf7e60-e572-4090-8dd8-0e950b0ad16d.png",
+      "link": "https://www.capterra.com/p/184581/Asana-PM/",
+      "reviews_link": "https://www.capterra.com/p/184581/Asana-PM/reviews/"
+    },
+    {
+      "product_id": "10286831",
+      "name": "Asana to Sheets",
+      "slug": "Asana-to-Sheets",
+      "reviews_count": 0,
+      "description": "Cloud-based Google Sheets add-on that syncs Asana tasks and project data into spreadsheets for reporting, analysis, and automated data.",
+      "logo": "https://images.g2crowd.com/uploads/product/image/6b6e4716fb8069f001ba482d7db6cd35/asana-to-sheets.png",
+      "link": "https://www.capterra.com/p/10286831/Asana-to-Sheets/",
+      "reviews_link": "https://www.capterra.com/p/10286831/Asana-to-Sheets/reviews/"
+    }
+  ]
+}

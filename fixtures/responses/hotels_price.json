@@ -1,9 +1,9 @@
 {
   "search_parameters": {
-    "engine": "hotels_property",
+    "engine": "/v1/ota/hotels",
     "property_id": "12570",
-    "check_in_date": "2027-02-17",
-    "check_out_date": "2027-02-18",
+    "check_in_date": "2027-05-29",
+    "check_out_date": "2027-05-30",
     "adults": 2,
     "market": "US",
     "currency": "USD"

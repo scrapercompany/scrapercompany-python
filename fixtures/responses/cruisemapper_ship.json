@@ -1,0 +1,109 @@
+{
+  "search_parameters": {
+    "engine": "/v1/cruisemapper/ship",
+    "ship": "Wonder Of The Seas"
+  },
+  "id": 2165,
+  "name": "Wonder Of The Seas",
+  "url": "https://www.cruisemapper.com/ships/Wonder-Of-The-Seas-2165",
+  "imo": 9838345,
+  "mmsi": 311001033,
+  "line": {
+    "id": 1,
+    "name": "Royal Caribbean",
+    "url": "https://www.cruisemapper.com/cruise-lines/Royal-Caribbean-1"
+  },
+  "photo_url": "https://www.cruisemapper.com/images/ships/2165-e8bda987666.jpg",
+  "specs": {
+    "year_built": 2022,
+    "flag_state": "Bahamas",
+    "builder": "Chantiers de l’Atlantique (Saint-Nazaire, STX France)",
+    "ship_class": "RCI OASIS PLUS",
+    "building_cost": "EUR 1,2 billion (USD 1,35 billion)",
+    "engines": "Wartsila (99.7 MW / 133700 hp )",
+    "propulsion_power_mw": 82,
+    "speed_knots": 22,
+    "length_m": 362,
+    "beam_m": 64,
+    "gross_tonnage": 236857,
+    "passengers_min": 5734,
+    "passengers_max": 6988,
+    "crew": 2394,
+    "passenger_space_ratio": 35,
+    "decks": 17,
+    "cabins": 2896,
+    "decks_with_cabins": 11,
+    "sister_ships": [
+      "Allure OTS",
+      "Harmony OTS",
+      "Oasis OTS",
+      "Symphony OTS",
+      "Utopia OTS",
+      "TBN 2028"
+    ],
+    "former_names": [
+      "STX France C34"
+    ],
+    "christened_by": "Marie McCrea",
+    "owner": "RCG-Royal Caribbean Group (via RCCL-Royal Caribbean Cruises Ltd)",
+    "operator": "RCI-Royal Caribbean International"
+  },
+  "specs_raw": {
+    "Year of build": "2022 / Age: 4",
+    "Speed": "22 kn / 41 km/h / 25 mph",
+    "Gross Tonnage": "236857 gt"
+  },
+  "position": {
+    "lat": 25.93669,
+    "lon": -79.53146,
+    "status_text": "The current location of Wonder Of The Seas is in North West Atlantic Ocean cruising en route to Miami. The AIS position was last reported 48 seconds ago.",
+    "speed_knots": 8.0,
+    "course": 190,
+    "heading": 186,
+    "destination": "Miami",
+    "reported_at": "2026-11-09T06:19:29Z"
+  },
+  "current_itinerary": [
+    {
+      "date": "2027-05-18",
+      "depart": "16:30",
+      "time_text": "16:30",
+      "port": {
+        "name": "Miami, Florida",
+        "id": 40,
+        "url": "https://www.cruisemapper.com/ports/miami-port-40"
+      },
+      "country_code": "US",
+      "kind": "departure"
+    },
+    {
+      "date": "2027-05-19",
+      "arrive": "07:30",
+      "depart": "17:30",
+      "time_text": "07:30 - 17:30",
+      "port": {
+        "name": "Nassau, Bahamas, New Providence Island",
+        "id": 27,
+        "url": "https://www.cruisemapper.com/ports/nassau-port-27"
+      },
+      "country_code": "BS",
+      "kind": "call"
+    }
+  ],
+  "cruises": [
+    {
+      "id": 5328760,
+      "departure_date": "2027-06-15",
+      "title": "3 nights, round-trip from Miami, USA",
+      "nights": 3,
+      "round_trip": true,
+      "departure_port": "Miami, USA",
+      "arrival_port": "Miami, USA",
+      "departure_port_country_code": "US",
+      "price_usd": 428,
+      "upcoming": true
+    }
+  ],
+  "total_cruises": 144,
+  "skipped_rows": 0
+}

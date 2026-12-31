@@ -1,0 +1,13 @@
+{
+  "country_code": "DE",
+  "country": "Germany",
+  "tax_name": "VAT",
+  "standard": 19.0,
+  "reduced": [
+    7.0
+  ],
+  "meta": {
+    "source": "vat_rates_schedule",
+    "elapsed_s": 0.0
+  }
+}

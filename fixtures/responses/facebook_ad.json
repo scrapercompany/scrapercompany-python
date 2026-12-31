@@ -1,0 +1,278 @@
+{
+  "search_parameters": {
+    "engine": "/v1/facebook/ads/ad",
+    "ad_archive_id": "1550534860016399",
+    "country": "FR"
+  },
+  "ad": {
+    "ad_archive_id": "1550534860016399",
+    "url": "https://www.facebook.com/ads/library/?id=1550534860016399",
+    "page_id": "115939511520844",
+    "page_name": "Perfect themes",
+    "page_profile_url": "https://www.facebook.com/100093512920259/",
+    "page_profile_picture_url": "https://scontent.xx.fbcdn.net/v/701421303_1593266515068546_6584706353812290058_n.jpg",
+    "page_like_count": 18544,
+    "page_categories": [
+      "Topic"
+    ],
+    "is_active": true,
+    "start_date": "2026-05-19",
+    "end_date": "2026-11-15",
+    "start_timestamp": 1779174000,
+    "end_timestamp": 1794729600,
+    "publisher_platforms": [
+      "facebook",
+      "instagram",
+      "audience_network",
+      "messenger",
+      "threads"
+    ],
+    "display_format": "IMAGE",
+    "title": "𝕊𝕦𝕡𝕖𝕣 𝕙𝕠𝕥 𝕨𝕚𝕕𝕘𝕖𝕥𝕤 𝕒𝕡𝕡 ！",
+    "body": "🔥🍭Themepack is a FREE and personalized APP😍 various styles of Theme💎 、Weather💖、Photo😊、Clock、Calendar to pick any widget to dress up your home screen！",
+    "caption": "play.google.com",
+    "link_url": "http://play.google.com/store/apps/details?id=com.iconchanger.widget.theme.shortcut",
+    "cta_text": "Install now",
+    "cta_type": "INSTALL_MOBILE_APP",
+    "images": [
+      {
+        "original_url": "https://scontent.xx.fbcdn.net/v/700927950_933331229664450_6487763311056032772_n.jpg",
+        "resized_url": "https://scontent.xx.fbcdn.net/v/701558164_27062141476748517_1485108543438492982_n.jpg"
+      }
+    ],
+    "videos": [],
+    "cards": [],
+    "categories": [
+      "UNKNOWN"
+    ],
+    "contains_sensitive_content": false,
+    "contains_digital_created_media": false,
+    "targeted_or_reached_countries": [],
+    "snapshot": {
+      "page_id": "115939511520844",
+      "page_name": "Perfect themes",
+      "display_format": "IMAGE",
+      "cta_type": "INSTALL_MOBILE_APP"
+    },
+    "details": {
+      "advertiser": {
+        "page_id": "115939511520844",
+        "page_name": "Perfect themes",
+        "page_category": "Fan page",
+        "page_verification": "NOT_VERIFIED",
+        "entity_type": "PERSON_PROFILE",
+        "likes": 18544,
+        "page_profile_url": "https://facebook.com/100093512920259",
+        "profile_photo_url": "https://scontent.xx.fbcdn.net/v/352413953_679143790891064_5031911021478074826_n.png",
+        "cover_photo_url": "https://scontent.xx.fbcdn.net/v/352360872_1453605532094233_6700243946456979646_n.png",
+        "page_is_deleted": false,
+        "page_is_restricted": false,
+        "about": "ThemePack is a free app with aesthetic app icons, awesome wallpapers & stylish widgets , which helps you customize your home screen & lock screen like never before.",
+        "is_political_page": false,
+        "page_spend": {
+          "lifetime_by_disclaimer": [],
+          "weekly_by_disclaimer": [],
+          "is_political_page": false
+        }
+      },
+      "payer_beneficiary": [
+        {
+          "payer": "北京新美互通科技有限公司",
+          "beneficiary": "北京新美互通科技有限公司"
+        }
+      ],
+      "targets_eu": true,
+      "is_ad_taken_down": false,
+      "violation_types": [],
+      "financial_services": [
+        {
+          "geo": "SINGAPORE_UNCATEGORIZED",
+          "is_payer_beneficiary_same": true,
+          "payer_info": {
+            "license_info_list": [],
+            "location": "CN",
+            "name": "BEIJING XINMEI HUTONG TECHNOLOGY CO., LTD.",
+            "website": "https://kikatech.com/"
+          },
+          "beneficiary_info": {
+            "license_info_list": [],
+            "location": "CN",
+            "name": "BEIJING XINMEI HUTONG TECHNOLOGY CO., LTD.",
+            "website": "https://kikatech.com/"
+          }
+        }
+      ],
+      "eu_transparency": {
+        "targets_eu": true,
+        "location_audience": [
+          {
+            "name": "Guadeloupe",
+            "num_obfuscated": 0,
+            "type": "countries",
+            "excluded": false
+          },
+          {
+            "name": "Ireland",
+            "num_obfuscated": 0,
+            "type": "countries",
+            "excluded": false
+          },
+          {
+            "name": "Martinique",
+            "num_obfuscated": 0,
+            "type": "countries",
+            "excluded": false
+          },
+          {
+            "name": "Italy",
+            "num_obfuscated": 0,
+            "type": "countries",
+            "excluded": false
+          }
+        ],
+        "gender_audience": "All",
+        "age_audience": {
+          "min": 21,
+          "max": 65
+        },
+        "eu_total_reach": 63622,
+        "age_country_gender_reach_breakdown": [
+          {
+            "country": "AT",
+            "age_gender_breakdowns": [
+              {
+                "age_range": "18-24",
+                "male": 31,
+                "female": 1
+              },
+              {
+                "age_range": "25-34",
+                "male": 193,
+                "female": 14
+              },
+              {
+                "age_range": "35-44",
+                "male": 188,
+                "female": 4,
+                "unknown": 3
+              },
+              {
+                "age_range": "45-54",
+                "male": 50,
+                "female": 2
+              },
+              {
+                "age_range": "55-64",
+                "male": 16
+              },
+              {
+                "age_range": "65+",
+                "male": 8
+              }
+            ]
+          },
+          {
+            "country": "BE",
+            "age_gender_breakdowns": [
+              {
+                "age_range": "18-24",
+                "male": 93,
+                "female": 4,
+                "unknown": 1
+              },
+              {
+                "age_range": "25-34",
+                "male": 375,
+                "female": 28
+              },
+              {
+                "age_range": "35-44",
+                "male": 404,
+                "female": 15,
+                "unknown": 2
+              },
+              {
+                "age_range": "45-54",
+                "male": 150,
+                "female": 7,
+                "unknown": 3
+              },
+              {
+                "age_range": "55-64",
+                "male": 46,
+                "unknown": 1
+              },
+              {
+                "age_range": "65+",
+                "male": 21
+              }
+            ]
+          }
+        ]
+      },
+      "uk_transparency": {
+        "location_audience": [
+          {
+            "name": "United Kingdom",
+            "num_obfuscated": 0,
+            "type": "countries",
+            "excluded": false
+          }
+        ],
+        "gender_audience": "All",
+        "age_audience": {
+          "min": 21,
+          "max": 65
+        },
+        "total_reach": 3188,
+        "age_country_gender_reach_breakdown": [
+          {
+            "country": "GB",
+            "age_gender_breakdowns": [
+              {
+                "age_range": "18-24",
+                "male": 263,
+                "female": 30,
+                "unknown": 5
+              },
+              {
+                "age_range": "25-34",
+                "male": 1138,
+                "female": 56,
+                "unknown": 2
+              },
+              {
+                "age_range": "35-44",
+                "male": 1078,
+                "female": 34,
+                "unknown": 8
+              },
+              {
+                "age_range": "45-54",
+                "male": 306,
+                "female": 10,
+                "unknown": 1
+              },
+              {
+                "age_range": "55-64",
+                "male": 93,
+                "female": 5
+              },
+              {
+                "age_range": "65+",
+                "male": 39,
+                "female": 3,
+                "unknown": 1
+              }
+            ]
+          }
+        ]
+      },
+      "raw": "(Meta's ad_details object, verbatim)"
+    }
+  },
+  "meta": {
+    "source": "facebook_ad_library",
+    "elapsed_s": 1.12
+  }
+}

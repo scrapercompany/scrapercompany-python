@@ -1,0 +1,28 @@
+{
+  "dataset": "llm-prices",
+  "item": {
+    "item_id": "openrouter/openai/gpt-6.1-terra",
+    "host": "openrouter",
+    "model": "openai/gpt-6.1-terra",
+    "vendor": "openai",
+    "name": "OpenAI: GPT-6.1 Terra",
+    "mode": "chat",
+    "modality": "text+image+file->text",
+    "context_tokens": 1050000,
+    "max_output_tokens": 128000,
+    "last_seen": "2027-05-15",
+    "first_seen": "2027-05-15"
+  },
+  "history": [
+    {
+      "input_usd_per_1m": 1.0,
+      "output_usd_per_1m": 5.0,
+      "cache_read_usd_per_1m": 0.05,
+      "cache_write_usd_per_1m": 1.25,
+      "long_context_input_usd_per_1m": 2.0,
+      "source": "openrouter",
+      "first_seen": "2026-11-03",
+      "last_seen": "2026-11-03"
+    }
+  ]
+}

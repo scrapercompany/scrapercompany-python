@@ -1,0 +1,35 @@
+{
+  "search_parameters": {
+    "engine": "/v1/us_nonprofits/organization",
+    "ein": "53-0196605"
+  },
+  "organization": {
+    "ein": "530196605",
+    "ein_formatted": "53-0196605",
+    "name": "American National Red Cross",
+    "address": "431 18TH ST NW",
+    "city": "Washington",
+    "state": "DC",
+    "zip_code": "20006",
+    "ntee_code": "P21",
+    "subsection_code": 3,
+    "ruling_date": "1938-10",
+    "asset_amount": 4565143729,
+    "income_amount": 3804377344,
+    "revenue_amount": 3804377344,
+    "url": "https://projects.propublica.org/nonprofits/organizations/530196605",
+    "filings": [
+      {
+        "tax_year": 2024,
+        "form_type": 0,
+        "total_revenue": 3804377344,
+        "total_expenses": 3530489124,
+        "total_assets": 4565143729,
+        "total_liabilities": 1142559888,
+        "contributions": 1331945848,
+        "program_revenue": 2326747468,
+        "pdf_url": "https://projects.propublica.org/nonprofits/download-filing?path=IRS%2F530196605_202406_990.pdf"
+      }
+    ]
+  }
+}

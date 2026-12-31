@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "amazon_search",
+    "engine": "/v1/amazon/search",
     "q": "bathrobe"
   },
   "products": [

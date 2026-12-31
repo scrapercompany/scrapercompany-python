@@ -1,0 +1,44 @@
+{
+  "source": "vrbo",
+  "property_id": "122942416",
+  "total": 3,
+  "offset": 0,
+  "limit": 10,
+  "rating_scale": 10.0,
+  "count": 1,
+  "pages_fetched": 1,
+  "reviews": [
+    {
+      "source": "vrbo",
+      "review_id": "6a6654245ddde163a025d28f",
+      "rating": 8.0,
+      "text": "We stayed here for 4 nights with 3 adults and 3 toddlers.",
+      "date": "2026-07-26",
+      "author": "Guest C.",
+      "management_reply": "Thank you so much for your feedback.",
+      "language": "en_US",
+      "helpful_votes": 0,
+      "labels": [
+        "Verified review"
+      ],
+      "stay_info": "Stayed 4 nights in Jul 2026",
+      "management_reply_date": "2026-07-28",
+      "rating_scale": 10.0
+    }
+  ],
+  "provenance": {
+    "schema_version": 1,
+    "observation_id": "rateobs_1d2da8e65558eb81eb7eef4074be4573",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-10-03T05:30:00.000Z",
+    "source": "vrbo",
+    "source_kind": "reviews",
+    "source_property_id": "122942416",
+    "price_basis": "unknown",
+    "derivation": "upstream"
+  },
+  "elapsed_s": 0.88,
+  "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+  "observed_at": "2026-10-03T05:30:00.000Z",
+  "warnings": []
+}

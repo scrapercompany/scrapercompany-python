@@ -1,0 +1,50 @@
+{
+  "source": "eventbrite",
+  "resolved": {
+    "city": "canada--toronto",
+    "page": 1
+  },
+  "page": 1,
+  "count": 1,
+  "search_parameters": {
+    "engine": "/v1/events/search",
+    "source": "eventbrite",
+    "city": "Toronto",
+    "limit": 20,
+    "page": 1,
+    "resolved": {
+      "city": "canada--toronto",
+      "page": 1
+    }
+  },
+  "events": [
+    {
+      "source": "eventbrite",
+      "id": "1033169547809",
+      "name": "Nashville Wine & Chocolate Walk",
+      "url": "https://www.eventbrite.com/e/nashville-wine-chocolate-walk-tickets-1033169547809",
+      "start": "2026-11-15T17:00:00",
+      "end": "2026-11-15T20:00:00",
+      "timezone": "America/Chicago",
+      "venue": {
+        "name": "Downtown Nashville",
+        "city": "Nashville",
+        "country": "US",
+        "lat": 36.1627,
+        "lng": -86.7816
+      },
+      "price": {
+        "min": 45.0,
+        "max": 45.0,
+        "currency": "USD"
+      },
+      "status": "available",
+      "raw": {
+        "description": "Wine tasting and chocolate sampling at local shops",
+        "category": "Food & Drink",
+        "region": "TN",
+        "organizer": "Nashville Events"
+      }
+    }
+  ]
+}

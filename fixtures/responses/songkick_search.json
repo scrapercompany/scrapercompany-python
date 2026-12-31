@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/events/songkick/search",
+    "metro_area": "27396-canada-toronto"
+  },
+  "url": "https://www.songkick.com/metro-areas/27396-canada-toronto",
+  "events": [
+    {
+      "id": "https://www.songkick.com/concerts/43438511-kate-nash-at-paradise-theatre",
+      "name": "Kate Nash @ Paradise Theatre",
+      "url": "https://www.songkick.com/concerts/43438511-kate-nash-at-paradise-theatre",
+      "start_date": "2026-11-09T19:00:00",
+      "venue_name": "Paradise Theatre",
+      "address": "1006 Bloor St W",
+      "city": "Toronto",
+      "region": "ON",
+      "postal_code": "M6H 1M2",
+      "country": "Canada",
+      "latitude": 43.66,
+      "longitude": -79.43,
+      "performers": [
+        "Kate Nash"
+      ],
+      "event_status": "EventScheduled"
+    }
+  ],
+  "count": 50
+}

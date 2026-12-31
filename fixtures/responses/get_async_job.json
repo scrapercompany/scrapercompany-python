@@ -1,0 +1,55 @@
+{
+  "id": "asyncjob_0123456789abcdef0123456789abcdef",
+  "job_id": "asyncjob_0123456789abcdef0123456789abcdef",
+  "status": "succeeded",
+  "priority": 5,
+  "status_url": "/v1/async/jobs/asyncjob_0123456789abcdef0123456789abcdef",
+  "poll_url": "/v1/async/jobs/asyncjob_0123456789abcdef0123456789abcdef",
+  "callback_url": "https://example.com/webhooks/scrapercompany",
+  "callback_status": "delivered",
+  "callback_attempts": 1,
+  "meta": {
+    "batch": "q3-comp-set"
+  },
+  "max_credits": 100,
+  "credits_used": 8,
+  "include_results": true,
+  "items_total": 1,
+  "items_succeeded": 1,
+  "items_failed": 0,
+  "created_at": "2026-08-10T14:05:00Z",
+  "started_at": "2026-08-10T14:05:01Z",
+  "finished_at": "2026-08-10T14:05:02Z",
+  "updated_at": "2026-08-10T14:05:02Z",
+  "items": [
+    {
+      "id": "asyncitem_0123456789abcdef0123456789abcdef",
+      "item_id": "asyncitem_0123456789abcdef0123456789abcdef",
+      "index": 0,
+      "operation": "POST /v1/calendar",
+      "method": "POST",
+      "path": "/v1/calendar",
+      "label": "Boston Marriott Copley Place",
+      "status": "succeeded",
+      "attempts": 1,
+      "http_status": 200,
+      "credits": 8,
+      "request_id": "req_0123456789abcdef0123456789abcdef",
+      "started_at": "2026-08-10T14:05:01Z",
+      "finished_at": "2026-08-10T14:05:02Z",
+      "result": {
+        "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
+        "market": "US",
+        "currency": "USD",
+        "days": 90,
+        "rates": [
+          {
+            "stay_date": "2027-03-26",
+            "rate_total": 329.0,
+            "currency": "USD"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "store": "allbirds.com",
+  "fetched_at": "2026-10-24T15:04:00Z",
+  "request_id": "req_0123456789abcdef0123456789abcdef",
+  "currency": "USD",
+  "products": [
+    {
+      "id": 7340901859408,
+      "title": "Women's Allbirds Flip Flop - Dusty Pink",
+      "handle": "womens-allbirds-flip-flop-dusty-pink",
+      "url": "https://www.allbirds.com/products/womens-allbirds-flip-flop-dusty-pink",
+      "vendor": "Allbirds",
+      "product_type": "Shoes",
+      "tags": [
+        "allbirds::edition => limited"
+      ],
+      "body": "Light flip flops.",
+      "available": false,
+      "low_stock": false,
+      "price": {
+        "min": {
+          "amount": "25.00",
+          "amount_minor": 2500,
+          "currency": "USD"
+        },
+        "max": {
+          "amount": "25.00",
+          "amount_minor": 2500,
+          "currency": "USD"
+        }
+      },
+      "compare_at_price": {
+        "min": {
+          "amount": "50.00",
+          "amount_minor": 5000,
+          "currency": "USD"
+        },
+        "max": {
+          "amount": "50.00",
+          "amount_minor": 5000,
+          "currency": "USD"
+        }
+      },
+      "on_sale": true,
+      "discount_percent": 50,
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/1104/4168/files/flip.png",
+          "width": 4000,
+          "height": 4000
+        }
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "5",
+            "6"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "id": 42146889039952,
+          "title": "5",
+          "sku": "A12513W050",
+          "available": false,
+          "price": {
+            "amount": "25.00",
+            "amount_minor": 2500,
+            "currency": "USD"
+          },
+          "compare_at_price": {
+            "amount": "50.00",
+            "amount_minor": 5000,
+            "currency": "USD"
+          },
+          "quantity": 0,
+          "low_stock": false,
+          "requires_shipping": true,
+          "option1": "5",
+          "grams": 455
+        }
+      ],
+      "selling_plans": [],
+      "published_at": "2026-09-25T16:58:13-07:00"
+    }
+  ]
+}

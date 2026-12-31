@@ -1,0 +1,49 @@
+{
+  "search_parameters": {
+    "engine": "/v1/skyscanner/prices",
+    "departure": "YTO",
+    "arrival": "LAX",
+    "departure_date": "2026-12",
+    "market": "CA",
+    "currency": "CAD"
+  },
+  "price_type": "indicative",
+  "count": 2,
+  "prices": [
+    {
+      "price": 241,
+      "currency": "CAD",
+      "trip_type": "one_way",
+      "departure_date": "2027-06-12",
+      "direct": false,
+      "origin": {
+        "entity_id": "95673353",
+        "iata": "YYZ",
+        "name": "Toronto Pearson International"
+      },
+      "destination": {
+        "entity_id": "95673368",
+        "iata": "LAX",
+        "name": "Los Angeles International"
+      }
+    },
+    {
+      "price": 249,
+      "currency": "CAD",
+      "trip_type": "one_way",
+      "departure_date": "2027-06-20",
+      "direct": true,
+      "origin": {
+        "entity_id": "95673353",
+        "iata": "YYZ",
+        "name": "Toronto Pearson International"
+      },
+      "destination": {
+        "entity_id": "95673368",
+        "iata": "LAX",
+        "name": "Los Angeles International"
+      }
+    }
+  ],
+  "monthly_prices": []
+}

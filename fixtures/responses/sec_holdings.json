@@ -1,0 +1,71 @@
+{
+  "manager": {
+    "cik": "0001067983",
+    "name": "BERKSHIRE HATHAWAY INC"
+  },
+  "report_period": "2026-06-30",
+  "filing_date": "2026-08-14",
+  "accession_number": "0001193125-26-352200",
+  "positions": 29,
+  "total_value_usd": 299253556246,
+  "compared_to": {
+    "report_period": "2026-03-31",
+    "filing_date": "2026-05-15",
+    "accession_number": "0001193125-26-226661"
+  },
+  "sold_out": [
+    {
+      "issuer": "CONSTELLATION BRANDS INC",
+      "class": "CL A",
+      "cusip": "21036P108",
+      "shares_prior": 632890,
+      "value_usd_prior": 94933500
+    }
+  ],
+  "holdings": [
+    {
+      "issuer": "APPLE INC",
+      "class": "COM",
+      "cusip": "037833100",
+      "share_type": "SH",
+      "value_usd": 65950296923,
+      "shares": 227917808,
+      "lines": 12,
+      "weight_pct": 22.04,
+      "shares_prior": 227917808,
+      "shares_change": 0,
+      "change": "unchanged"
+    },
+    {
+      "issuer": "AMERICAN EXPRESS CO",
+      "class": "COM",
+      "cusip": "025816109",
+      "share_type": "SH",
+      "value_usd": 51282319275,
+      "shares": 151610700,
+      "lines": 3,
+      "weight_pct": 17.14,
+      "shares_prior": 151610700,
+      "shares_change": 0,
+      "change": "unchanged"
+    },
+    {
+      "issuer": "COCA COLA CO",
+      "class": "COM",
+      "cusip": "191216100",
+      "share_type": "SH",
+      "value_usd": 32508000000,
+      "shares": 400000000,
+      "lines": 10,
+      "weight_pct": 10.86,
+      "shares_prior": 400000000,
+      "shares_change": 0,
+      "change": "unchanged"
+    }
+  ],
+  "meta": {
+    "source": "sec_edgar",
+    "requests": 6,
+    "elapsed_s": 0.8
+  }
+}

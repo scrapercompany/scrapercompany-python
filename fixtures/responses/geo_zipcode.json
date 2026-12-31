@@ -1,0 +1,19 @@
+{
+  "country_code": "US",
+  "country": "United States",
+  "postal_code": "90210",
+  "found": true,
+  "places": [
+    {
+      "place_name": "Beverly Hills",
+      "state": "California",
+      "state_code": "CA",
+      "latitude": 34.0901,
+      "longitude": -118.4065
+    }
+  ],
+  "meta": {
+    "source": "zippopotam",
+    "elapsed_s": 0.12
+  }
+}

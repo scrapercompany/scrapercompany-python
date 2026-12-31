@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/keywords/suggest",
+    "query": "wireless earbuds",
+    "source": "google",
+    "gl": "us",
+    "hl": "en",
+    "expand": false
+  },
+  "count": 2,
+  "keywords": [
+    {
+      "keyword": "wireless earbuds for iphone",
+      "source": "google",
+      "seed": "wireless earbuds"
+    },
+    {
+      "keyword": "wireless earbuds noise cancelling",
+      "source": "google",
+      "seed": "wireless earbuds"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "parks": [
+    {
+      "id": "alton-towers",
+      "name": "Alton Towers",
+      "operator": "Merlin Entertainments",
+      "country": "GB",
+      "timezone": "Europe/London",
+      "currency": "GBP",
+      "website": "https://www.altontowers.com",
+      "capacity": true
+    },
+    {
+      "id": "dollywood",
+      "name": "Dollywood",
+      "operator": "Herschend Family Entertainment",
+      "country": "US",
+      "timezone": "America/New_York",
+      "currency": "USD",
+      "website": "https://www.dollywood.com",
+      "capacity": false
+    },
+    {
+      "id": "parc-asterix",
+      "name": "Parc Astérix",
+      "operator": "Compagnie des Alpes",
+      "country": "FR",
+      "timezone": "Europe/Paris",
+      "currency": "EUR",
+      "website": "https://www.parcasterix.fr",
+      "capacity": false
+    }
+  ],
+  "total": 34
+}

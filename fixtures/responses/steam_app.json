@@ -1,0 +1,42 @@
+{
+  "search_parameters": {
+    "engine": "/v1/steam/app",
+    "app_id": "1145360",
+    "country": "US",
+    "language": "english",
+    "include_players": true
+  },
+  "app_id": 1145360,
+  "type": "game",
+  "name": "Hades",
+  "url": "https://store.steampowered.com/app/1145360/",
+  "is_free": false,
+  "short_description": "Defy the god of the dead as you hack and slash out of the Underworld.",
+  "developers": [
+    "Supergiant Games"
+  ],
+  "publishers": [
+    "Supergiant Games"
+  ],
+  "currency": "USD",
+  "price_initial": 24.99,
+  "price_final": 24.99,
+  "price_formatted": "$24.99",
+  "discount_percent": 0,
+  "platforms": [
+    "windows",
+    "mac"
+  ],
+  "genres": [
+    "Action",
+    "Indie",
+    "RPG"
+  ],
+  "release_date": "Sep 17, 2020",
+  "coming_soon": false,
+  "metacritic_score": 93,
+  "recommendations_total": 255000,
+  "achievements_total": 49,
+  "current_players": 3784,
+  "dlc_count": 1
+}

@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bayt/job",
+    "url": "https://www.bayt.com/en/uae/jobs/senior-python-engineer-5514243/"
+  },
+  "job_id": "5514243",
+  "url": "https://www.bayt.com/en/uae/jobs/senior-python-engineer-5514243/",
+  "title": "Senior Python Engineer",
+  "company": "Al Futtaim Group",
+  "company_url": "https://www.bayt.com/en/company/al-futtaim/",
+  "locations": [
+    "Dubai, UAE"
+  ],
+  "employment_types": [
+    "FULL_TIME"
+  ],
+  "date_posted": "2027-04-26",
+  "valid_through": "2027-05-27",
+  "direct_apply": true,
+  "total_openings": 1,
+  "description_html": "<p>Build backend systems.</p>",
+  "description_text": "Build backend systems."
+}

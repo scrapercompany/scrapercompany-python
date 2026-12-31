@@ -1,0 +1,92 @@
+{
+  "search_parameters": {
+    "engine": "/v1/homedepot/product",
+    "item_id": "312528776",
+    "store_id": "6175",
+    "zip_code": "10010"
+  },
+  "product": {
+    "item_id": "312528776",
+    "title": "2 in. x 4 in. x 96 in. #2 Premium Grade KD-HT Stud",
+    "brand": "Unbranded",
+    "model": "058449",
+    "store_sku": "161640",
+    "url": "https://www.homedepot.com/p/2-in-x-4-in-x-96-in-2-Premium-Grade-KD-HT-Stud-058449/312528776",
+    "price": 4.25,
+    "special_buy": false,
+    "unit": "each",
+    "rating": 3.96,
+    "review_count": 6338,
+    "image": "https://images.thdstatic.com/productImages/46ab3cfb-6093-435d-a6f0-c991006f05c3/svn/framing-studs-058449-64_1000.jpg",
+    "discontinued": false,
+    "availability": {
+      "pickup": true,
+      "delivery": true
+    },
+    "description": "Minimize culling and rework with high-quality, grade-stamped lumber designed for the job site. Whether you are framing structural interior walls, roofs, or floors, our lumber offers the consistency needed for a fast install. Available in mu…",
+    "highlights": [
+      "2 in. x 4 in. x 96 in. (actual 1.5 in. x 3.5 in. x 96 in.)",
+      "Ideal for structural framing in home construction and renovations",
+      "Premium grade reduces holes, splits, and wane for a clean finish"
+    ],
+    "specifications": [
+      {
+        "group": "Details",
+        "name": "Fastener Recommendation",
+        "value": "Standard Nails"
+      },
+      {
+        "group": "Details",
+        "name": "Features",
+        "value": "Heat Treated,Paintable,Stainable,Untreated"
+      },
+      {
+        "group": "Details",
+        "name": "Material",
+        "value": "Wood"
+      },
+      {
+        "group": "Details",
+        "name": "Returnable",
+        "value": "90-Day"
+      }
+    ],
+    "images": [
+      "https://images.thdstatic.com/productImages/46ab3cfb-6093-435d-a6f0-c991006f05c3/svn/framing-studs-058449-64_1000.jpg",
+      "https://images.thdstatic.com/productImages/88d1edae-4ecd-4815-a810-9a485286d2cd/svn/framing-studs-058449-c3_1000.jpg"
+    ],
+    "buyable": true,
+    "availability_type": "Store Only",
+    "backordered": false,
+    "fulfillment": [
+      {
+        "option": "pickup",
+        "service": "bopis",
+        "store_id": "6175",
+        "store_name": "Manhattan West 23rd St",
+        "is_selected_store": true,
+        "quantity": 110,
+        "in_stock": true,
+        "limited_quantity": false,
+        "free_shipping": false,
+        "delivery_start": "2027-05-29",
+        "delivery_end": "2027-05-29"
+      },
+      {
+        "option": "delivery",
+        "service": "express delivery",
+        "store_id": "6845",
+        "is_selected_store": false,
+        "quantity": 1775,
+        "in_stock": true,
+        "limited_quantity": false,
+        "free_shipping": false,
+        "delivery_start": "2027-05-29",
+        "delivery_end": "2027-05-29"
+      }
+    ]
+  },
+  "meta": {
+    "source": "homedepot"
+  }
+}

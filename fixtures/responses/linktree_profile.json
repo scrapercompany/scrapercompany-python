@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/linktree/profile",
+    "username": "mrbeast"
+  },
+  "profile": {
+    "username": "mrbeast",
+    "url": "https://linktr.ee/mrbeast",
+    "page_title": "MrBeast",
+    "description": "Watch my latest videos and shop Feastables.",
+    "avatar_url": "https://ugc.production.linktr.ee/avatar.jpg",
+    "is_verified": true,
+    "is_active": true,
+    "vertical": "Entertainment",
+    "emails": [],
+    "links_count": 1,
+    "links": [
+      {
+        "id": "12345",
+        "title": "YouTube Channel",
+        "url": "https://www.youtube.com/@MrBeast",
+        "type": "CLASSIC",
+        "position": 0
+      }
+    ],
+    "social_links": [
+      {
+        "platform": "YOUTUBE",
+        "url": "https://www.youtube.com/@MrBeast"
+      }
+    ]
+  }
+}

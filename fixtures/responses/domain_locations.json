@@ -1,0 +1,25 @@
+{
+  "query": "Surry Hills",
+  "locations": [
+    {
+      "slug": "surry-hills-nsw-2010",
+      "name": "Surry Hills",
+      "state": "NSW",
+      "postcode": "2010",
+      "type": "suburb"
+    },
+    {
+      "slug": "surrey-hills-vic-3127",
+      "name": "Surrey Hills",
+      "state": "VIC",
+      "postcode": "3127",
+      "type": "suburb"
+    },
+    {
+      "slug": "herne-hill-and-surrounds-wa",
+      "name": "Herne Hill & Surrounds",
+      "state": "WA",
+      "type": "area"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "search_parameters": {
+    "flow": "export",
+    "period_from": "2026-01",
+    "period_to": "2026-10",
+    "details": [
+      "country"
+    ],
+    "month_detail": false,
+    "language": "en",
+    "limit": 25
+  },
+  "flow": "export",
+  "count": 1,
+  "total_records": 215,
+  "total_fob_usd": 321884033807,
+  "total_net_weight_kg": 712400000000,
+  "records": [
+    {
+      "year": 2026,
+      "country": "China",
+      "fob_usd": 93104497808,
+      "net_weight_kg": 379217053235
+    }
+  ]
+}

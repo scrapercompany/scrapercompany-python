@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/naver/news",
+    "query": "seoul hotel",
+    "sort": "relevance",
+    "page": 1,
+    "start": 1,
+    "limit": 15
+  },
+  "count": 1,
+  "articles": [
+    {
+      "position": 1,
+      "title": "Marriott to invest in Korean hotel startup",
+      "url": "https://www.mk.co.kr/article/12242157",
+      "domain": "mk.co.kr",
+      "naver_news_url": "https://n.news.naver.com/mnews/article/009/0005782314",
+      "publisher": "매일경제",
+      "snippet": "The investment and brand partnership agreements expand urban hospitality in Seoul.",
+      "thumbnail": "https://imgnews.pstatic.net/image/origin/009/2026/12/29/5782314.jpg"
+    }
+  ]
+}

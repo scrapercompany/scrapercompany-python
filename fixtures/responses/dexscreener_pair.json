@@ -1,0 +1,45 @@
+{
+  "search_parameters": {
+    "engine": "/v1/dexscreener/pair",
+    "chain_id": "solana",
+    "pair_address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+  },
+  "pair": {
+    "chain_id": "solana",
+    "dex_id": "orca",
+    "pair_address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+    "url": "https://dexscreener.com/solana/czfq3xzzdmsdgduyrnltrhgc47cxcztlg4crryfu44ze",
+    "labels": [
+      "wp"
+    ],
+    "base_token": {
+      "address": "So11111111111111111111111111111111111111112",
+      "name": "Wrapped SOL",
+      "symbol": "SOL"
+    },
+    "quote_token": {
+      "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "name": "USD Coin",
+      "symbol": "USDC"
+    },
+    "price_native": 70.3686,
+    "price_usd": 70.36,
+    "volume_24h": 74639588.48,
+    "volume_6h": 16483311.38,
+    "volume_1h": 3509267.62,
+    "price_change_24h": -1.93,
+    "price_change_6h": -1.92,
+    "price_change_1h": -1.4,
+    "liquidity_usd": 18050976.16,
+    "liquidity_base": 216931.0,
+    "liquidity_quote": 2801265.0,
+    "buys_24h": 29414,
+    "sells_24h": 39333,
+    "buys_1h": 1183,
+    "sells_1h": 1420,
+    "pair_created_at_ms": 1688106058000,
+    "image_url": "https://cdn.dexscreener.com/cms/images/sample.png",
+    "websites": [],
+    "socials": []
+  }
+}

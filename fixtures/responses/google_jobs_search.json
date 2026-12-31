@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "google_jobs",
+    "engine": "/v1/jobs/search",
     "q": "hotel jobs chicago"
   },
   "jobs_results": [

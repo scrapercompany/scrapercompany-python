@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "sport": "NBA",
+    "limit": 20
+  },
+  "sport": "NBA",
+  "count": 1,
+  "total_slates": 24,
+  "slates": [
+    {
+      "draft_group_id": 157564,
+      "sport": "NBA",
+      "game_type": 70,
+      "tag": "Featured",
+      "game_count": 6,
+      "start_time_utc": "2026-12-02T00:00:00.0000000Z",
+      "contests_count": 507
+    }
+  ]
+}

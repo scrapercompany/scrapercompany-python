@@ -1,0 +1,190 @@
+{
+  "company": {
+    "cik": "0000320193",
+    "name": "Apple Inc."
+  },
+  "period": "annual",
+  "metrics": {
+    "revenue": {
+      "concepts": [
+        "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      ],
+      "unit": "USD",
+      "values": [
+        {
+          "start": "2024-09-29",
+          "end": "2025-09-27",
+          "value": 416161000000,
+          "period": "annual",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "form": "10-K",
+          "filed": "2025-10-31",
+          "accession_number": "0000320193-25-000079"
+        },
+        {
+          "start": "2023-10-01",
+          "end": "2024-09-28",
+          "value": 391035000000,
+          "period": "annual",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "form": "10-K",
+          "filed": "2025-10-31",
+          "accession_number": "0000320193-25-000079"
+        }
+      ]
+    },
+    "net_income": {
+      "concepts": [
+        "us-gaap:NetIncomeLoss"
+      ],
+      "unit": "USD",
+      "values": [
+        {
+          "start": "2024-09-29",
+          "end": "2025-09-27",
+          "value": 112010000000,
+          "period": "annual",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "form": "10-K",
+          "filed": "2025-10-31",
+          "accession_number": "0000320193-25-000079"
+        },
+        {
+          "start": "2023-10-01",
+          "end": "2024-09-28",
+          "value": 93736000000,
+          "period": "annual",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "form": "10-K",
+          "filed": "2025-10-31",
+          "accession_number": "0000320193-25-000079"
+        }
+      ]
+    },
+    "eps_diluted": {
+      "concepts": [
+        "us-gaap:EarningsPerShareDiluted"
+      ],
+      "unit": "USD/shares",
+      "values": [
+        {
+          "start": "2024-09-29",
+          "end": "2025-09-27",
+          "value": 7.46,
+          "period": "annual",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "form": "10-K",
+          "filed": "2025-10-31",
+          "accession_number": "0000320193-25-000079"
+        },
+        {
+          "start": "2023-10-01",
+          "end": "2024-09-28",
+          "value": 6.08,
+          "period": "annual",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "form": "10-K",
+          "filed": "2025-10-31",
+          "accession_number": "0000320193-25-000079"
+        }
+      ]
+    },
+    "operating_cash_flow": {
+      "concepts": [
+        "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+      ],
+      "unit": "USD",
+      "values": [
+        {
+          "start": "2024-09-29",
+          "end": "2025-09-27",
+          "value": 111482000000,
+          "period": "annual",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "form": "10-K",
+          "filed": "2025-10-31",
+          "accession_number": "0000320193-25-000079"
+        },
+        {
+          "start": "2023-10-01",
+          "end": "2024-09-28",
+          "value": 118254000000,
+          "period": "annual",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "form": "10-K",
+          "filed": "2025-10-31",
+          "accession_number": "0000320193-25-000079"
+        }
+      ]
+    },
+    "total_assets": {
+      "concepts": [
+        "us-gaap:Assets"
+      ],
+      "unit": "USD",
+      "values": [
+        {
+          "end": "2025-09-27",
+          "value": 359241000000,
+          "period": "annual",
+          "fiscal_year": 2025,
+          "fiscal_period": "FY",
+          "form": "10-Q",
+          "filed": "2026-07-31",
+          "accession_number": "0000320193-26-000020"
+        },
+        {
+          "end": "2024-09-28",
+          "value": 364980000000,
+          "period": "annual",
+          "fiscal_year": 2024,
+          "fiscal_period": "FY",
+          "form": "10-K",
+          "filed": "2025-10-31",
+          "accession_number": "0000320193-25-000079"
+        }
+      ]
+    },
+    "shares_outstanding": {
+      "concepts": [
+        "dei:EntityCommonStockSharesOutstanding"
+      ],
+      "unit": "shares",
+      "values": [
+        {
+          "end": "2026-07-17",
+          "value": 14594180000,
+          "period": "instant",
+          "fiscal_year": 2026,
+          "fiscal_period": "Q3",
+          "form": "10-Q",
+          "filed": "2026-07-31",
+          "accession_number": "0000320193-26-000020"
+        },
+        {
+          "end": "2026-04-17",
+          "value": 14687356000,
+          "period": "instant",
+          "fiscal_year": 2026,
+          "fiscal_period": "Q2",
+          "form": "10-Q",
+          "filed": "2026-05-01",
+          "accession_number": "0000320193-26-000013"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "source": "sec_edgar",
+    "requests": 2,
+    "elapsed_s": 0.9
+  }
+}

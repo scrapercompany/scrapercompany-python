@@ -1,0 +1,22 @@
+{
+  "search_parameters": {
+    "engine": "/v1/florida_bar/attorney",
+    "bar_number": "175684"
+  },
+  "attorney": {
+    "bar_number": "175684",
+    "name": "Firstname Surname",
+    "status": "Member in Good Standing",
+    "eligibility": "Eligible to Practice Law in Florida",
+    "firm": "Surname Law, P.A.",
+    "address": "100 Example Way Ste 200, Ocoee, FL 34761-0000",
+    "city": "Ocoee",
+    "state": "FL",
+    "postal_code": "34761-0000",
+    "phone": "407-555-0100",
+    "fax": "407-555-0101",
+    "email": "attorney@example.com",
+    "photo_url": "https://imageserver.floridabar.org/Images/0/00/0000000p.jpg",
+    "profile_url": "https://www.floridabar.org/directories/find-mbr/profile/?num=175684"
+  }
+}

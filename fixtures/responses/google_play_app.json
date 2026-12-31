@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "google_play_app",
+    "engine": "/v1/google_play/app",
     "app_id": "com.mojang.minecraftpe",
     "hl": "en",
     "gl": "us"

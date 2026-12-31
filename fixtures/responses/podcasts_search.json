@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/podcasts/search",
+    "query": "startup",
+    "country": "US",
+    "limit": 25
+  },
+  "count": 1,
+  "podcasts": [
+    {
+      "podcast_id": 1236907421,
+      "name": "Y Combinator Startup Podcast",
+      "artist_name": "Y Combinator",
+      "feed_url": "https://feeds.megaphone.fm/yc-startup-podcast",
+      "apple_url": "https://podcasts.apple.com/us/podcast/id1236907421",
+      "primary_genre": "Entrepreneurship",
+      "genres": [
+        "Entrepreneurship",
+        "Business"
+      ],
+      "episode_count": 215,
+      "country": "USA",
+      "explicit": false,
+      "release_date": "2026-11-20T15:00:00Z",
+      "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/yc.jpg"
+    }
+  ]
+}

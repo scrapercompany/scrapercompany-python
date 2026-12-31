@@ -1,0 +1,16 @@
+{
+  "search_parameters": {
+    "engine": "/v1/fmcsa/search",
+    "query": "FEDEX",
+    "limit": 25
+  },
+  "count": 1,
+  "carriers": [
+    {
+      "usdot_number": "265752",
+      "name": "FEDEX FREIGHT INC",
+      "location": "HARRISON, AR",
+      "url": "https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=265752"
+    }
+  ]
+}

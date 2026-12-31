@@ -1,0 +1,24 @@
+{
+  "search_parameters": {
+    "engine": "/v1/openvc/search",
+    "query": "ai",
+    "limit": 25
+  },
+  "count": 1,
+  "investors": [
+    {
+      "slug": "1517 Fund",
+      "name": "1517 Fund",
+      "investor_type": "VC firm",
+      "url": "https://www.openvc.app/fund/1517%20Fund",
+      "countries": [
+        "USA",
+        "Canada"
+      ],
+      "check_size": "$5 to $400k",
+      "stages": "1. Idea or Patent 2. Prototype",
+      "lead_investor": "Always",
+      "thesis": "We back dropout and young founders building deep tech and AI."
+    }
+  ]
+}

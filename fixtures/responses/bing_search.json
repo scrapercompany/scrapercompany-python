@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "bing_search",
+    "engine": "/v1/bing/search",
     "q": "Hilton Chicago",
     "first": 1,
     "market": "en-US"

@@ -1,0 +1,157 @@
+{
+  "search_parameters": {
+    "engine": "/v1/importyeti/profile",
+    "url": "https://www.importyeti.com/company/apple",
+    "include_time_series": true
+  },
+  "type": "company",
+  "name": "Apple",
+  "also_known_as": [
+    "Apple Aps"
+  ],
+  "address": "568 Aldi Blvd, Mount Juliet, Tn 37122, Us",
+  "city": "Mount Juliet",
+  "region": "Tennessee",
+  "country": "United States of America",
+  "country_code": "US",
+  "website": "apple.com",
+  "total_shipments": 2477,
+  "shipments_last_12_months": 13,
+  "first_shipment_date": "2015-02-22",
+  "last_shipment_date": "2026-10-18",
+  "estimated_total_shipping_cost_usd": 1734384.13,
+  "shipping_cost_coverage_percent": 31.81,
+  "fcl_share_percent": 93.66,
+  "lcl_share_percent": 6.34,
+  "avg_teu_per_shipment": {
+    "last_12_months": 1.89,
+    "last_24_months": 1.93,
+    "last_36_months": 1.95
+  },
+  "bill_types": [
+    {
+      "bill_type": "regular",
+      "shipments": 3
+    }
+  ],
+  "partner_role": "supplier",
+  "partners": [
+    {
+      "name": "Hon Hai Precision Industrial",
+      "type": "supplier",
+      "url": "https://www.importyeti.com/supplier/hon-hai-precision-industrial",
+      "slug": "hon-hai-precision-industrial",
+      "address": "10Th Indl Dist N 2 Donghuan Rd Long Hua Baoan Shenzhen Gd Cn",
+      "city": "Long'an",
+      "country": "China",
+      "country_code": "CN",
+      "shipment_country": "Hong Kong S.A.R.",
+      "shipment_country_code": "HK",
+      "total_shipments": 866,
+      "shipments_last_12_months": 0,
+      "weight_kg": 3373940,
+      "teu": 1491,
+      "hs_codes": [
+        "8504.40",
+        "8517.62",
+        "8471.30",
+        "8544.42",
+        "8473.30"
+      ],
+      "product_descriptions": "Sets Wireless Network Device Refno Eqbja Eqbja Eqbja Eqbja E",
+      "same_corporate_group": false,
+      "uflpa_flag": false
+    }
+  ],
+  "hs_codes": [
+    {
+      "hs_code": "8517.62",
+      "chapter": "85",
+      "description": "Machines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching and routing apparatus",
+      "shipments": 520,
+      "weight_kg": 2800941,
+      "teu": 899
+    }
+  ],
+  "hts_codes": [
+    {
+      "hts_code": "8504.40.9999",
+      "description": "Static converters",
+      "shipments": 128,
+      "most_recent_shipment": "2019-07-26",
+      "example_bill_of_lading": "FTNVHKOAHS001319",
+      "example_product_description": "2100Pcs Of Power Adapter Refno Upaj60045 Hs Code 8504409999 Ts Cargo From China To United States Via Hong Kong By Truck"
+    }
+  ],
+  "shipping_lanes": [
+    {
+      "exit_port": "Hong Kong",
+      "exit_port_country": "Hong Kong S.A.R.",
+      "entry_port": "Los Angeles, Ca",
+      "entry_port_region": "California",
+      "entry_port_country": "United States of America",
+      "shipments": 607,
+      "shipments_last_12_months": 0,
+      "weight_kg": 2092579,
+      "teu": 1021,
+      "estimated_shipping_cost_usd": 519044.0
+    }
+  ],
+  "carriers": [
+    {
+      "scac": "FTNV",
+      "name": "Fedex Trade Networks Transport & Brokerage",
+      "shipments": 1666,
+      "shipments_last_12_months": 0
+    }
+  ],
+  "notify_parties": [
+    {
+      "name": "Apple",
+      "shipments": 396
+    }
+  ],
+  "trademarks": [
+    {
+      "name": "Apple",
+      "trademarks_count": 1620
+    }
+  ],
+  "recent_shipments": [
+    {
+      "date": "2026-10-18",
+      "bill_of_lading": "GOLA156912681581",
+      "master_bol": "MEDUABV67504",
+      "house_bol": "GOLA156912681581",
+      "bill_type": "HF",
+      "partner_name": "Modern Space Design Co Ltd",
+      "partner_country": "China",
+      "partner_country_code": "CN",
+      "partner_url": "https://www.importyeti.com/supplier/modern-space-design-decoration",
+      "description": "Display Fixture Carpet Underlay Subfloor",
+      "weight_kg": 5056,
+      "quantity": 18,
+      "quantity_unit": "PKG",
+      "containers": 1,
+      "route": "Asia,Pacific",
+      "estimated_shipping_cost_usd": 8514.98,
+      "carrier_scac": "MEDU"
+    }
+  ],
+  "uflpa_flag": false,
+  "data_updated_at": "2026-11-04",
+  "time_series": [
+    {
+      "month": "2015-02",
+      "shipments": 2,
+      "weight_kg": 20600,
+      "teu": 2
+    }
+  ],
+  "url": "https://www.importyeti.com/company/apple",
+  "slug": "apple",
+  "meta": {
+    "source": "importyeti",
+    "elapsed_s": 0.35
+  }
+}

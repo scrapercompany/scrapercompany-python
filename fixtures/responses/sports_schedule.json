@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/events/sports/schedule",
+    "league": "mlb",
+    "date_start": "2027-01-13"
+  },
+  "games": [
+    {
+      "id": "401816017",
+      "league": "mlb",
+      "date": "2026-07-04T17:35Z",
+      "name": "Minnesota Twins at New York Yankees",
+      "short_name": "MIN @ NYY",
+      "home_team": "New York Yankees",
+      "away_team": "Minnesota Twins",
+      "venue_name": "Yankee Stadium",
+      "venue_city": "Bronx",
+      "venue_indoor": false,
+      "attendance": 40156,
+      "status": "STATUS_FINAL",
+      "url": "https://www.espn.com/mlb/game/_/gameId/401816017",
+      "capacity": 46537,
+      "venue_latitude": 40.829659,
+      "venue_longitude": -73.926186
+    }
+  ],
+  "count": 15,
+  "league": "mlb"
+}

@@ -1,0 +1,66 @@
+{
+  "search_parameters": {
+    "engine": "/v1/homedepot/reviews",
+    "item_id": "204279858",
+    "sort": "newest",
+    "page": 1
+  },
+  "search_information": {
+    "item_id": "204279858",
+    "sort": "newest",
+    "page": 1,
+    "page_size": 10,
+    "total_results": 11458,
+    "results_on_page": 10,
+    "has_more": true,
+    "time_taken_s": 0.314
+  },
+  "summary": {
+    "average_rating": 4.62,
+    "total_reviews": 11458,
+    "recommended": 2405,
+    "not_recommended": 286,
+    "ratings": {
+      "5": 9127,
+      "4": 1408,
+      "3": 294,
+      "2": 213,
+      "1": 416
+    }
+  },
+  "reviews": [
+    {
+      "review_id": "281523738",
+      "rating": 5,
+      "title": "Solid drill for home jobs",
+      "text": "I've had this drill for a while and it handles everything I need around the house. Good power, comfortable to hold, and the battery lasts through a full job. Easy to recommend.",
+      "date": "2026-11-05T15:35:56.000+00:00",
+      "author": "Eric Goodson",
+      "helpful_yes": 0,
+      "helpful_no": 0,
+      "badges": [],
+      "syndicated_from": "dewalt.com",
+      "photos": [],
+      "responses": [],
+      "reviewed_item_id": "204279858"
+    },
+    {
+      "review_id": "308234005",
+      "rating": 5,
+      "date": "2026-11-15T20:59:19.000+00:00",
+      "author": "HomeDepotCustomer",
+      "helpful_yes": 0,
+      "helpful_no": 0,
+      "badges": [
+        "earlyReviewerIncentive",
+        "verifiedPurchaser"
+      ],
+      "photos": [],
+      "responses": [],
+      "reviewed_item_id": "203164241"
+    }
+  ],
+  "meta": {
+    "source": "homedepot"
+  }
+}

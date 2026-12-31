@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "post_url": "https://www.threads.com/@zuck/post/DgHQuRJm8lC",
+    "replies_limit": 25
+  },
+  "post": {
+    "code": "DgHQuRJm8lC",
+    "username": "zuck",
+    "is_verified": true,
+    "text": "Building open intelligence for everyone.",
+    "like_count": 59803,
+    "reply_count": 192,
+    "url": "https://www.threads.com/@zuck/post/DgHQuRJm8lC"
+  },
+  "replies_count": 1,
+  "replies": [
+    {
+      "code": "DgHRabc123",
+      "username": "dev_reader",
+      "text": "Excited to try this out!",
+      "like_count": 14,
+      "url": "https://www.threads.com/@dev_reader/post/DgHRabc123"
+    }
+  ]
+}

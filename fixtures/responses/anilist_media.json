@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/anilist/media",
+    "media_id": 16498
+  },
+  "media": {
+    "id": 16498,
+    "mal_id": 16498,
+    "type": "ANIME",
+    "format": "TV",
+    "status": "FINISHED",
+    "title_romaji": "Shingeki no Kyojin",
+    "title_english": "Attack on Titan",
+    "title_native": "進撃の巨人",
+    "season": "SPRING",
+    "season_year": 2013,
+    "episodes": 25,
+    "duration_mins": 24,
+    "source": "MANGA",
+    "average_score": 85,
+    "mean_score": 85,
+    "popularity": 910000,
+    "favourites": 58000,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy",
+      "Mystery"
+    ],
+    "studios": [
+      "WIT STUDIO"
+    ],
+    "trailer_url": "https://www.youtube.com/watch?v=LHtdKWJdif4",
+    "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16498.jpg",
+    "banner_url": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16498.jpg",
+    "url": "https://anilist.co/anime/16498",
+    "description": "Humanity fights for survival behind giant walls against the Titans."
+  }
+}

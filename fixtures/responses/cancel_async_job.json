@@ -1,0 +1,20 @@
+{
+  "id": "asyncjob_0123456789abcdef0123456789abcdef",
+  "job_id": "asyncjob_0123456789abcdef0123456789abcdef",
+  "status": "cancelled",
+  "priority": 5,
+  "status_url": "/v1/async/jobs/asyncjob_0123456789abcdef0123456789abcdef",
+  "poll_url": "/v1/async/jobs/asyncjob_0123456789abcdef0123456789abcdef",
+  "callback_status": "pending",
+  "callback_attempts": 0,
+  "meta": {},
+  "credits_used": 0,
+  "include_results": false,
+  "items_total": 2,
+  "items_succeeded": 0,
+  "items_failed": 0,
+  "error": "cancelled by the caller",
+  "created_at": "2026-08-10T14:05:00Z",
+  "finished_at": "2026-08-10T14:05:01Z",
+  "items": []
+}

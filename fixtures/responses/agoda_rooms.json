@@ -1,9 +1,9 @@
 {
   "search_parameters": {
-    "engine": "agoda_property",
+    "engine": "/v1/ota/agoda",
     "property_id": "8795952",
-    "check_in_date": "2026-12-15",
-    "check_out_date": "2026-12-16",
+    "check_in_date": "2027-03-26",
+    "check_out_date": "2027-03-27",
     "adults": 2,
     "rooms": 1,
     "currency": "USD",
@@ -85,7 +85,5 @@
     "tax_breakdown": true,
     "comparable_across_markets": true
   },
-  "point_of_sale": {
-    "egress_market_verified": false
-  }
+  "point_of_sale": {}
 }

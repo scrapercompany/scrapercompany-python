@@ -1,54 +1,53 @@
 {
   "source": "booking",
-  "pagename": "newbury-guest-house",
-  "hotel_id": 236725,
+  "pagename": "copley-mariott",
+  "hotel_id": 78769,
   "ufi": 20061717,
   "country": "us",
-  "total": 523,
+  "total": 560,
   "skip": 0,
   "limit": 10,
   "sort": "MOST_RELEVANT",
   "rating_scale": 10.0,
-  "count": 2,
+  "count": 10,
   "reviews": [
     {
       "source": "booking",
-      "review_id": "48b4dc6c098c149e",
-      "rating": 8.0,
-      "title": "Good value, warm and inviting staff and very neat and clean rooms.",
-      "text": "No breakfast but coffee/tea in lobby, location very good-on fanciest street in Boston and room was clean neat and comfortable.",
-      "date": "2024-05-23",
-      "author": "Anna",
+      "review_id": "a0bfd2a668f57c11",
+      "rating": 10.0,
+      "text": "Excellent location.  Wonderful amenities. Clean",
+      "date": "2026-11-25",
+      "author": "Jennifer",
       "author_country": "United States",
-      "stay_date": "2024-05-23",
-      "room_type": "Deluxe Room",
-      "management_reply": "Hello Anna, we are pleased that you enjoyed your stay. We value your kind words and feedback.",
+      "trip_type": "Couple",
+      "stay_date": "2026-11-19",
+      "room_type": "King Room with River View",
       "language": "xu",
-      "helpful_votes": 0,
-      "url": "48b4dc6c098c149e"
+      "helpful_votes": 0
     },
     {
       "source": "booking",
-      "review_id": "23d02bc7e442bfa9",
-      "rating": 10.0,
-      "title": "I will be returning to this hotel",
-      "text": "This location was excellent. close to food and shops.",
-      "negative_text": "getting to parking was tricky but doable",
-      "date": "2024-11-08",
-      "author": "Deborah",
-      "author_country": "United States",
-      "stay_date": "2024-11-06",
-      "room_type": "Luxury Double",
-      "language": "xu",
-      "helpful_votes": 0,
-      "url": "23d02bc7e442bfa9"
+      "review_id": "d5780b93bd707042",
+      "rating": 8.0,
+      "title": "Best location!!",
+      "text": "Location was great.\nSheltered access was helpful too.",
+      "negative_text": "Super crowded but it was due to the location.\nLots of people traffic.",
+      "date": "2026-11-15",
+      "author": "Grace",
+      "author_country": "Singapore",
+      "trip_type": "Group",
+      "stay_date": "2026-08-27",
+      "room_type": "Double Room",
+      "language": "en",
+      "helpful_votes": 0
     }
   ],
   "rating_scores": [
     {
-      "name": "Staff",
-      "value": 9.3,
-      "count": 258
+      "name": "hotel_staff",
+      "translation": "Staff",
+      "value": 8.74429512023926,
+      "count": 1188
     }
   ],
   "sorters": [
@@ -63,20 +62,28 @@
     {
       "value": "OLDEST_FIRST",
       "name": "Oldest first"
+    },
+    {
+      "value": "SCORE_DESC",
+      "name": "Highest scores"
+    },
+    {
+      "value": "SCORE_ASC",
+      "name": "Lowest scores"
     }
   ],
   "provenance": {
     "schema_version": 1,
-    "observation_id": "rateobs_99462a8ea61e5fc7aea1b45a237f615c",
+    "observation_id": "rateobs_fa384f4dbbac7f244e07d35cba505b6e",
     "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
     "observed_at": "2026-08-07T01:23:45.678Z",
     "source": "booking_com",
     "source_kind": "reviews",
-    "source_property_id": "newbury-guest-house",
+    "source_property_id": "copley-mariott",
     "price_basis": "unknown",
     "derivation": "upstream"
   },
-  "elapsed_s": 0.521,
+  "elapsed_s": 0.199,
   "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
   "observed_at": "2026-08-07T01:23:45.678Z"
 }

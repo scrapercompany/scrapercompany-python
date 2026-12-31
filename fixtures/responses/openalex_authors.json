@@ -1,0 +1,49 @@
+{
+  "search_parameters": {
+    "engine": "/v1/openalex/authors",
+    "query": "Geoffrey Hinton",
+    "sort": "relevance",
+    "page": 1,
+    "page_size": 20
+  },
+  "total_results": 7,
+  "page": 1,
+  "page_size": 20,
+  "results_on_page": 1,
+  "has_more": false,
+  "authors": [
+    {
+      "author_id": "A5108093963",
+      "url": "https://openalex.org/A5108093963",
+      "name": "Geoffrey E. Hinton",
+      "alternate_names": [
+        "Geoffrey Hinton"
+      ],
+      "works_count": 580,
+      "cited_by_count": 686730,
+      "h_index": 161,
+      "i10_index": 336,
+      "two_year_mean_citedness": 70.0,
+      "institutions": [
+        {
+          "institution_id": "I185261750",
+          "name": "University of Toronto",
+          "country_code": "CA",
+          "type": "education"
+        }
+      ],
+      "topics": [
+        {
+          "name": "Neural Networks and Applications",
+          "count": 285,
+          "field": "Computer Science",
+          "domain": "Physical Sciences"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "source": "openalex",
+    "time_taken_s": 0.28
+  }
+}

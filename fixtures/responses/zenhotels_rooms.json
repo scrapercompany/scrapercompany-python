@@ -1,0 +1,130 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ota/zenhotels",
+    "hotel": "the_savoy_a_fairmont_managed_hotel",
+    "check_in_date": "2027-06-12",
+    "check_out_date": "2027-06-14",
+    "nights": 2,
+    "adults": 2,
+    "rooms": 1,
+    "currency": "USD"
+  },
+  "property": {
+    "property_id": "the_savoy_a_fairmont_managed_hotel",
+    "master_id": 7801627,
+    "name": "The Savoy",
+    "url": "https://www.zenhotels.com/hotel/united_kingdom/london/mid7801627/the_savoy_a_fairmont_managed_hotel/",
+    "price_per_night": 1451.0,
+    "total": 2902.0,
+    "taxes_at_hotel": [
+      {
+        "name": "city_tax",
+        "amount": 80.5,
+        "currency": "GBP"
+      }
+    ],
+    "currency": "USD",
+    "sold_out": false,
+    "availability": "available",
+    "is_soldout": false,
+    "provenance": {
+      "schema_version": 1,
+      "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+      "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+      "observed_at": "2026-08-07T01:23:45.678Z",
+      "source": "zenhotels",
+      "source_kind": "ota_rate_plan",
+      "source_property_id": "the_savoy_a_fairmont_managed_hotel",
+      "requested_currency": "USD",
+      "returned_currency": "USD",
+      "price_basis": "stay_shown_taxes_included_hotel_taxes_excluded",
+      "derivation": "normalized_upstream",
+      "upstream_rate_id": "h-a5ff6ba3-909c-543b-87ec-8c65e797bf8b"
+    },
+    "rooms": [
+      {
+        "name": "Deluxe Double room (full double bed) (king size bed)",
+        "room_code": "3602302",
+        "available": true,
+        "cheapest_price": 1451.0,
+        "rate_plans": [
+          {
+            "rate_id": "h-a5ff6ba3-909c-543b-87ec-8c65e797bf8b",
+            "room_code": "3602302",
+            "name": "Deluxe Double room (full double bed) (king size bed)",
+            "price": 1451.0,
+            "total": 2902.0,
+            "currency": "USD",
+            "taxes_included": [
+              {
+                "name": "vat",
+                "amount": 483.67,
+                "currency": "USD"
+              }
+            ],
+            "taxes_at_hotel": [
+              {
+                "name": "city_tax",
+                "amount": 80.5,
+                "currency": "GBP"
+              }
+            ],
+            "meal": [
+              "nomeal"
+            ],
+            "pay_at_hotel": false,
+            "provenance": {
+              "schema_version": 1,
+              "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+              "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+              "observed_at": "2026-08-07T01:23:45.678Z",
+              "source": "zenhotels",
+              "source_kind": "ota_rate_plan",
+              "source_property_id": "the_savoy_a_fairmont_managed_hotel",
+              "requested_currency": "USD",
+              "returned_currency": "USD",
+              "price_basis": "stay_shown_taxes_included_hotel_taxes_excluded",
+              "derivation": "normalized_upstream",
+              "upstream_rate_id": "h-a5ff6ba3-909c-543b-87ec-8c65e797bf8b"
+            },
+            "rate_category": "advance_purchase",
+            "rate_category_source": "brand_flag",
+            "refundable": false,
+            "meal_plan": "room_only"
+          }
+        ]
+      }
+    ]
+  },
+  "resolved": {
+    "matched_from": "name",
+    "slug": "the_savoy_a_fairmont_managed_hotel",
+    "master_id": 7801627,
+    "name": "The Savoy",
+    "city": "London",
+    "country_code": "GB",
+    "address": "The Strand  WC2R 0EZ",
+    "place": "united_kingdom/london",
+    "candidates": [
+      {
+        "slug": "the_savoy_a_fairmont_managed_hotel",
+        "master_id": 7801627,
+        "name": "The Savoy",
+        "city": "London",
+        "country_code": "GB",
+        "address": "The Strand  WC2R 0EZ",
+        "place": "united_kingdom/london"
+      }
+    ]
+  },
+  "meta": {
+    "source": "zenhotels",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z",
+    "nights": 2,
+    "adults": 2,
+    "elapsed_s": 1.21,
+    "total_rate_plans": 72,
+    "notes": "`total` is the stay for every room with the taxes the rate shows. Taxes paid at the hotel (city tax, resort fee) are in `taxes_at_hotel`, sometimes in the hotel's own currency; `total_with_hotel_taxes` adds them when they are in the stay's currency."
+  }
+}

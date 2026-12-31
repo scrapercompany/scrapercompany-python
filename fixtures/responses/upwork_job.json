@@ -1,0 +1,41 @@
+{
+  "search_parameters": {
+    "engine": "/v1/upwork/job",
+    "ciphertext": "~022118540488998101506"
+  },
+  "job": {
+    "job_id": "2118540488998101506",
+    "ciphertext": "~022118540488998101506",
+    "title": "Python Pipeline Data Engineer: Build Sports Analytics Database & API (Punting Form Data)",
+    "description": "I am looking for an expert Backend Data Engineer to design and build a private, cloud-hosted data harvesting pipeline and relational database model for a custom sports analytics platform.",
+    "url": "https://www.upwork.com/freelance-jobs/apply/~022118540488998101506/",
+    "type": "hourly",
+    "hourly_min": 50,
+    "hourly_max": 90,
+    "tier": "expert",
+    "duration_label": "1 to 3 months",
+    "engagement": "part_time",
+    "skills": [
+      "Python",
+      "API",
+      "Data Extraction",
+      "ETL Pipeline"
+    ],
+    "published_at": "2026-11-06T06:55:17.989Z",
+    "created_at": "2026-11-06T03:06:28.280Z",
+    "client_payment_verified": false,
+    "category": "Data Mining & Management",
+    "category_group": "Data Science & Analytics",
+    "currency": "USD",
+    "workload": "Less than 30 hrs/week",
+    "duration_weeks": 9,
+    "contract_to_hire": false,
+    "status": "active",
+    "applicants": 46,
+    "hired": 0,
+    "interviews": 12
+  },
+  "meta": {
+    "source": "upwork"
+  }
+}

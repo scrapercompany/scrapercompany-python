@@ -1,0 +1,45 @@
+{
+  "domain": "stripe.com",
+  "rdap": {
+    "handle": "520144_DOMAIN_COM-VRSN",
+    "registrar": "SafeNames Ltd.",
+    "status": [
+      "client delete prohibited",
+      "client transfer prohibited"
+    ],
+    "registered_at": "1995-09-12T04:00:00Z",
+    "updated_at": "2025-08-14T10:15:00Z",
+    "expires_at": "2030-09-11T04:00:00Z",
+    "nameservers": [
+      "NS1.DNSMADEEASY.COM"
+    ],
+    "dnssec_signed": false
+  },
+  "dns": {
+    "a": [
+      "35.186.215.10"
+    ],
+    "aaaa": [],
+    "mx": [
+      "10 aspmx.l.google.com."
+    ],
+    "ns": [
+      "ns1.dnsmadeeasy.com."
+    ],
+    "txt": [
+      "v=spf1 include:_spf.google.com ~all"
+    ],
+    "spf": [
+      "v=spf1 include:_spf.google.com ~all"
+    ],
+    "dmarc": [
+      "v=DMARC1; p=reject;"
+    ],
+    "has_spf": true,
+    "has_dmarc": true
+  },
+  "meta": {
+    "source": "rdap_dns",
+    "elapsed_s": 0.6
+  }
+}

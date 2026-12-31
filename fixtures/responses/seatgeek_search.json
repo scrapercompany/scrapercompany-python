@@ -1,0 +1,53 @@
+{
+  "search_parameters": {
+    "engine": "/v1/seatgeek/search",
+    "q": "chicago bulls",
+    "page": 1,
+    "per_page": 20,
+    "sort": "relevance"
+  },
+  "total": 78,
+  "page": 1,
+  "events": [
+    {
+      "id": "18537221",
+      "url": "https://seatgeek.com/new-york-knicks-at-chicago-bulls-tickets/2026-11-08-7-30-pm/18537221",
+      "title": "New York Knicks at Chicago Bulls",
+      "short_title": "New York Knicks at Chicago Bulls",
+      "datetime_local": "2026-11-08T19:30:00",
+      "datetime_utc": "2026-11-09T01:30:00",
+      "date_tbd": false,
+      "time_tbd": false,
+      "status": "normal",
+      "type": "sports",
+      "currency": "USD",
+      "lowest_price": 57,
+      "median_price": 147,
+      "average_price": 162,
+      "highest_price": 606,
+      "listing_count": 388,
+      "ticket_count": 912,
+      "performers": [
+        "New York Knicks",
+        "Chicago Bulls"
+      ],
+      "taxonomies": [
+        "sports",
+        "nba"
+      ],
+      "integrated_provider": "TICKETMASTER",
+      "venue": {
+        "id": 99,
+        "name": "United Center",
+        "address": "1901 W Madison St",
+        "city": "Chicago",
+        "state": "IL",
+        "postal_code": "60612",
+        "country": "US",
+        "latitude": 41.8807,
+        "longitude": -87.6742,
+        "url": "https://seatgeek.com/venues/united-center"
+      }
+    }
+  ]
+}

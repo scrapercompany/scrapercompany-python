@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/fmcsa/carrier",
+    "usdot_number": "2247505"
+  },
+  "carrier": {
+    "usdot_number": "2247505",
+    "mc_mx_ff_numbers": "MC-770415",
+    "url": "https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=2247505",
+    "entity_type": "CARRIER",
+    "usdot_status": "ACTIVE",
+    "operating_authority_status": "AUTHORIZED FOR Property",
+    "legal_name": "FIDELITY TRANSPORTATION LLC",
+    "physical_address": "1880 WEST OAK PKWY STE 205, MARIETTA, GA 30062",
+    "mailing_address": "1880 WEST OAK PKWY STE 205, MARIETTA, GA 30062",
+    "phone": "(555) 555-0100",
+    "power_units": 12,
+    "drivers": 12,
+    "mcs150_form_date": "02/14/2026",
+    "mcs150_mileage": "850,000 (2025)",
+    "safety_rating": "Satisfactory",
+    "safety_rating_date": "05/12/2024",
+    "operation_classifications": [
+      "Auth. For Hire"
+    ],
+    "carrier_operations": [
+      "Interstate"
+    ],
+    "cargo_carried": [
+      "General Freight"
+    ]
+  }
+}

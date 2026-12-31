@@ -1,0 +1,32 @@
+{
+  "search_parameters": {
+    "engine": "/v1/viator/reviews",
+    "product_code": "15932P15",
+    "limit": 30
+  },
+  "product_code": "15932P15",
+  "title": "Colosseum, Roman Forum and Palatine Hill Guided Tour",
+  "total_reviews": 12099,
+  "viator_review_count": 6285,
+  "rating": 4.6,
+  "ai_review_summary": "Travelers praise knowledgeable guides for engaging storytelling.",
+  "reviews": [
+    {
+      "review_id": "1077839245",
+      "rating": 5,
+      "title": "Great guide",
+      "text": "Bianca was an exceptional guide.",
+      "author": "Manson",
+      "published_at": "2026-09-16T00:00:00Z",
+      "travel_date": "2026-09-13",
+      "helpful_votes": 0,
+      "provider": "viator",
+      "machine_translated": false,
+      "photos": []
+    }
+  ],
+  "limit": 30,
+  "meta": {
+    "source": "viator"
+  }
+}

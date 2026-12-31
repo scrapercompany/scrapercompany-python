@@ -1,0 +1,43 @@
+{
+  "search_parameters": {
+    "engine": "/v1/github/repo",
+    "repo": "fastapi/fastapi"
+  },
+  "repository": {
+    "id": 160919119,
+    "name": "fastapi",
+    "full_name": "fastapi/fastapi",
+    "owner": "fastapi",
+    "owner_type": "Organization",
+    "owner_avatar_url": "https://avatars.githubusercontent.com/u/156354296?v=4",
+    "url": "https://github.com/fastapi/fastapi",
+    "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+    "homepage": "https://fastapi.tiangolo.com/",
+    "language": "Python",
+    "stars": 105108,
+    "forks": 10420,
+    "open_issues": 47,
+    "watchers": 105108,
+    "subscribers_count": 806,
+    "size_kb": 42100,
+    "topics": [
+      "api",
+      "async",
+      "fastapi",
+      "python"
+    ],
+    "license": "MIT",
+    "default_branch": "master",
+    "is_fork": false,
+    "is_archived": false,
+    "has_issues": true,
+    "has_discussions": true,
+    "has_wiki": false,
+    "has_pages": true,
+    "is_template": false,
+    "visibility": "public",
+    "created_at": "2018-12-08T08:21:47Z",
+    "updated_at": "2026-11-30T13:30:47Z",
+    "pushed_at": "2026-11-24T11:14:37Z"
+  }
+}

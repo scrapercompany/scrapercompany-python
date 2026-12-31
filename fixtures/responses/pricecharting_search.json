@@ -1,0 +1,17 @@
+{
+  "search_parameters": {
+    "engine": "/v1/pricecharting/search",
+    "query": "charizard",
+    "limit": 20
+  },
+  "count": 1,
+  "products": [
+    {
+      "id": "12345",
+      "name": "Charizard #4",
+      "console_name": "Pokemon Base Set",
+      "ungraded_price": "$250.00",
+      "new_or_psa10_price": "$8500.00"
+    }
+  ]
+}

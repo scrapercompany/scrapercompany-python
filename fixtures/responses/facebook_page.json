@@ -1,0 +1,17 @@
+{
+  "search_parameters": {
+    "page_or_url": "openai"
+  },
+  "page": {
+    "handle": "openai",
+    "page_id": "100064804012345",
+    "name": "OpenAI",
+    "category": "Computer Company",
+    "bio": "Creating safe AGI that benefits all of humanity.",
+    "followers_count": 861888,
+    "talking_about_count": 77750,
+    "is_verified": true,
+    "recent_posts_count": 2,
+    "url": "https://www.facebook.com/openai"
+  }
+}

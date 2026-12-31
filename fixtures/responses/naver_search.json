@@ -1,0 +1,27 @@
+{
+  "search_parameters": {
+    "engine": "/v1/naver/search",
+    "query": "python tutorial",
+    "page": 1,
+    "start": 1,
+    "limit": 15
+  },
+  "count": 1,
+  "results": [
+    {
+      "position": 1,
+      "title": "Python Tutorial",
+      "url": "https://www.pythontutorial.net/",
+      "domain": "pythontutorial.net",
+      "site_name": "pythontutorial.net",
+      "display_url": "www.pythontutorial.net",
+      "snippet": "This Python Tutorial helps you learn Python programming from scratch.",
+      "sitelinks": [
+        {
+          "title": "Basics",
+          "url": "https://www.pythontutorial.net/python-basics/"
+        }
+      ]
+    }
+  ]
+}

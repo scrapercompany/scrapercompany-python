@@ -1,0 +1,32 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bluesky/posts",
+    "actor": "bsky.app",
+    "limit": 25,
+    "feed_filter": "posts_with_replies"
+  },
+  "count": 1,
+  "cursor": "2026-11-28T18:00:00.000Z",
+  "has_more": true,
+  "posts": [
+    {
+      "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.post/3n3fbpqxoj227",
+      "cid": "bafyreidnn4x4zb2egxstpgwha4bfu2232mvq5ixygsevt4bvosvzynrsvu",
+      "url": "https://bsky.app/profile/bsky.app/post/3n3fbpqxoj227",
+      "author_did": "did:plc:z72i7hdynmk6r22z27h6tvur",
+      "author_handle": "bsky.app",
+      "author_display_name": "Bluesky",
+      "text": "Welcome to Bluesky!",
+      "langs": [
+        "en"
+      ],
+      "created_at": "2026-11-28T19:10:00.000Z",
+      "like_count": 4210,
+      "repost_count": 612,
+      "reply_count": 185,
+      "quote_count": 94,
+      "is_repost": false,
+      "images": []
+    }
+  ]
+}

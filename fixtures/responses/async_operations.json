@@ -1,0 +1,19 @@
+{
+  "count": 2,
+  "operations": [
+    {
+      "operation": "POST /v1/calendar",
+      "operation_id": "google_calendar",
+      "method": "POST",
+      "path": "/v1/calendar",
+      "credits": 8
+    },
+    {
+      "operation": "POST /v1/offers",
+      "operation_id": "google_offers",
+      "method": "POST",
+      "path": "/v1/offers",
+      "credits": 10
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "search_parameters": {
+    "engine": "/v1/keywords/questions",
+    "query": "crm software",
+    "gl": "us",
+    "hl": "en"
+  },
+  "count": 2,
+  "keywords": [
+    {
+      "keyword": "best crm software for small business",
+      "intent": "commercial",
+      "modifier": "best"
+    },
+    {
+      "keyword": "crm software vs erp",
+      "intent": "comparison",
+      "modifier": "vs"
+    }
+  ]
+}

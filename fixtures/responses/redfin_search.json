@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/redfin/search",
+    "url": "https://www.redfin.com/city/29470/IL/Chicago",
+    "limit": 40
+  },
+  "region_id": "29470",
+  "region_type": 6,
+  "total": 1,
+  "listings": [
+    {
+      "id": "12813060",
+      "url": "https://www.redfin.com/IL/Chicago/190-E-Walton-Pl-60611/unit-603/home/12813060",
+      "price": 1245000,
+      "currency": "USD",
+      "address": "190 E Walton Pl #603",
+      "city": "Chicago",
+      "state": "IL",
+      "postal_code": "60611",
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 3000,
+      "year_built": 1995,
+      "property_type": "condo",
+      "status": "Active",
+      "latitude": 41.9002331,
+      "longitude": -87.622229,
+      "days_on_market": 1,
+      "mls_id": "12784815",
+      "hoa": 2599
+    }
+  ]
+}

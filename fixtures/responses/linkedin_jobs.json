@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "linkedin_jobs",
+    "engine": "/v1/linkedin/jobs",
     "keywords": "python developer",
     "location": "United States",
     "page": 1,

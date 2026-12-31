@@ -1,0 +1,15 @@
+{
+  "bin": "45717360",
+  "found": true,
+  "scheme": "visa",
+  "type": "debit",
+  "tier": "DANKORT",
+  "issuer": "JYSKE BANK",
+  "country_code": "DK",
+  "country_name": "Denmark",
+  "luhn": true,
+  "meta": {
+    "source": "handyapi",
+    "elapsed_s": 0.3
+  }
+}

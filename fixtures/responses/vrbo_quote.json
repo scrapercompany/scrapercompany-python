@@ -1,9 +1,9 @@
 {
   "search_parameters": {
-    "engine": "vrbo_property",
+    "engine": "/v1/ota/vrbo",
     "property_id": "122942416",
-    "check_in_date": "2027-02-17",
-    "check_out_date": "2027-02-20",
+    "check_in_date": "2027-05-29",
+    "check_out_date": "2027-06-01",
     "adults": 2,
     "market": "US",
     "currency": "USD"

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the Python and TypeScript SDK sources from ``spec/openapi.json``.
+"""Generate the Python, TypeScript, and CLI artifacts from ``spec/openapi.json``.
 
 Stdlib only. Run from anywhere:
 
@@ -8,16 +8,18 @@ Stdlib only. Run from anywhere:
 
 What is generated (everything carries an AUTO-GENERATED header):
 
-* ``python/src/scrapercompany/types.py``       TypedDicts + enum aliases for every schema
-* ``python/src/scrapercompany/_resources.py``  sync + async resource classes (one method per operation)
-* ``typescript/src/generated/types.ts``        interfaces + type aliases
-* ``typescript/src/generated/resources.ts``    resource classes
+* ``python/src/scrapercompany/types.py``              TypedDicts + enum aliases for every schema
+* ``python/src/scrapercompany/_resources/*.py``       modular sync + async resource classes per group
+* ``typescript/src/generated/types.ts``               interfaces + type aliases
+* ``typescript/src/generated/resources/*.ts``         modular tree-shakeable resource classes per group
+* ``typescript/src/generated/resources.ts``           barrel re-export of ``Resources`` + all classes
+* ``cli/src/generated/endpoints.json``                lightweight offline index of all endpoints for CLI
 * ``fixtures/manifest.json`` + ``fixtures/responses/*.json``  contract-test fixtures built from the
   spec's own request/response examples
 * the method tables between ``<!-- BEGIN:methods -->`` markers in the READMEs
 
-The hand-written layer (transport, retries, errors, response wrapper) lives next to
-these files and is never touched here. Naming comes from ``tools/sdk_config.py``.
+The hand-written layer (transport, retries, errors, response wrapper, DX helpers, shims)
+lives next to these files and is never touched here. Naming comes from ``tools/sdk_config.py``.
 """
 
 from __future__ import annotations
@@ -28,7 +30,7 @@ import keyword
 import re
 import sys
 import textwrap
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Optional
 
@@ -39,9 +41,11 @@ ROOT = Path(__file__).resolve().parent.parent
 SPEC_PATH = ROOT / "spec" / "openapi.json"
 
 PY_TYPES = ROOT / "python/src/scrapercompany/types.py"
-PY_RESOURCES = ROOT / "python/src/scrapercompany/_resources.py"
+PY_RESOURCES_DIR = ROOT / "python/src/scrapercompany/_resources"
 TS_TYPES = ROOT / "typescript/src/generated/types.ts"
-TS_RESOURCES = ROOT / "typescript/src/generated/resources.ts"
+TS_RESOURCES_DIR = ROOT / "typescript/src/generated/resources"
+TS_RESOURCES_BARREL = ROOT / "typescript/src/generated/resources.ts"
+CLI_ENDPOINTS_INDEX = ROOT / "cli/src/generated/endpoints.json"
 MANIFEST = ROOT / "fixtures/manifest.json"
 RESPONSES_DIR = ROOT / "fixtures/responses"
 ERRORS_FIXTURE = ROOT / "fixtures/errors.json"
@@ -152,6 +156,7 @@ class Op:
     path: str
     summary: str
     description: str
+    tag: str
     credits: int
     variable: bool
     resource: str
@@ -180,7 +185,6 @@ class Model:
         self.defs: dict[str, Any] = {}  # name -> ObjDef | AliasDef (insertion order = output order)
         self.enum_aliases: dict[tuple, str] = {}  # values -> alias name
         self.enum_alias_defs: dict[str, tuple] = {}
-        self.enum_counts: dict[str, int] = {}
 
     # -- enum aliases ---------------------------------------------------------------
     def enum_alias(self, values: tuple, field_name: str) -> str:
@@ -188,10 +192,10 @@ class Model:
             return self.enum_aliases[values]
         base = pascal(field_name) or "Enum"
         name = base
-        if name in self.enum_alias_defs or name in self.schemas:
+        if name in self.enum_alias_defs or name in self.schemas or name in self.defs:
             name = f"{base}{len(values)}"
         n = 2
-        while name in self.enum_alias_defs or name in self.schemas:
+        while name in self.enum_alias_defs or name in self.schemas or name in self.defs:
             name = f"{base}{len(values)}V{n}"
             n += 1
         self.enum_aliases[values] = name
@@ -288,10 +292,10 @@ class Model:
         return Ty("ref", name)
 
     def unique_name(self, name: str) -> str:
-        if name not in self.defs and name not in self.schemas:
+        if name not in self.defs and name not in self.schemas and name not in self.enum_alias_defs:
             return name
         n = 2
-        while f"{name}{n}" in self.defs or f"{name}{n}" in self.schemas:
+        while f"{name}{n}" in self.defs or f"{name}{n}" in self.schemas or f"{name}{n}" in self.enum_alias_defs:
             n += 1
         return f"{name}{n}"
 
@@ -330,7 +334,6 @@ class Model:
             if sch.get("properties") or "allOf" in sch:
                 self.build_object(name, sch)
             elif "enum" in sch and "anyOf" not in sch and "oneOf" not in sch and isinstance(sch.get("type"), str):
-                # The schema itself is the named alias; no second alias for the same list.
                 self.defs[name] = AliasDef(name, Ty("enum", tuple(sch["enum"])), desc)
             else:
                 self.defs[name] = AliasDef(name, self.conv(sch, name, name), desc)
@@ -375,13 +378,28 @@ def example_for(field_or_param: Any, ty: Ty) -> Any:
         return field_or_param.example
     if field_or_param.has_default and field_or_param.default is not None:
         return field_or_param.default
-    return cfg.FIXTURE_FALLBACKS.get(field_or_param.name)
+    if field_or_param.name in cfg.FIXTURE_FALLBACKS:
+        return cfg.FIXTURE_FALLBACKS[field_or_param.name]
+    inner = ty.arg if ty.kind == "opt" else ty
+    if inner.kind == "enum" and inner.arg:
+        return inner.arg[0]
+    if inner.kind == "bool":
+        return False
+    if inner.kind == "int":
+        return 1
+    if inner.kind == "num":
+        return 1.0
+    if inner.kind == "str":
+        return "example"
+    return None
 
 
-def load_ops(model: Model) -> list[Op]:
+def load_ops(model: Model) -> tuple[list[Op], dict[str, dict[str, str]]]:
     spec = model.spec
     ops: list[Op] = []
     seen_ids: set[str] = set()
+    dynamic_resources: dict[str, dict[str, str]] = {}
+
     for path, item in spec["paths"].items():
         for http in HTTP_METHODS:
             if http not in item:
@@ -389,14 +407,10 @@ def load_ops(model: Model) -> list[Op]:
             o = item[http]
             op_id = o["operationId"]
             seen_ids.add(op_id)
-            if op_id not in cfg.OPERATIONS:
-                raise SystemExit(
-                    f"operation {op_id} ({http.upper()} {path}) is not in tools/sdk_config.py OPERATIONS: "
-                    "choose a resource and method name for it"
-                )
-            conf = cfg.OPERATIONS[op_id]
-            resource, method, slug = conf[:3]
-            landing = conf[3] if len(conf) > 3 else cfg.RESOURCES[resource]["landing"]
+            tags = list(o.get("tags") or [])
+            resource, method, slug, landing = cfg.resolve_operation(
+                op_id, http.upper(), path, tags, dynamic_resources
+            )
             params: list[Param] = []
             for p in o.get("parameters", []):
                 sch = p.get("schema", {})
@@ -463,6 +477,7 @@ def load_ops(model: Model) -> list[Op]:
                     path=path,
                     summary=o.get("summary", ""),
                     description=o.get("description", ""),
+                    tag=tags[0] if tags else "Misc",
                     credits=int(o.get("x-credits", 0)),
                     variable=bool(o.get("x-credits-variable")),
                     resource=resource,
@@ -478,18 +493,74 @@ def load_ops(model: Model) -> list[Op]:
                     request_example=request_example,
                 )
             )
+
     stale = set(cfg.OPERATIONS) - seen_ids
     if stale:
         raise SystemExit(f"tools/sdk_config.py names operations that are not in the spec: {sorted(stale)}")
-    for r in {o.resource for o in ops}:
-        if r not in cfg.RESOURCES:
-            raise SystemExit(f"resource {r} is missing from RESOURCES in tools/sdk_config.py")
-    # unique (resource, method)
-    names = [(o.resource, o.method) for o in ops]
-    dupes = {n for n in names if names.count(n) > 1}
-    if dupes:
-        raise SystemExit(f"duplicate resource/method names: {sorted(dupes)}")
-    return ops
+
+    # Build ordered resource registry: hand-maintained RESOURCES first, then dynamic sorted by group & name.
+    all_resources: dict[str, dict[str, str]] = dict(cfg.RESOURCES)
+    for r in sorted(dynamic_resources):
+        if r not in all_resources:
+            all_resources[r] = dynamic_resources[r]
+
+    # Disambiguate any accidental (resource, method) or camelCase collisions automatically.
+    used_py: set[tuple[str, str]] = set()
+    used_ts: set[tuple[str, str]] = set()
+    # Reserve explicit OPERATIONS first so they are never renamed.
+    for op in ops:
+        if op.op_id in cfg.OPERATIONS:
+            py_key = (op.resource, op.method)
+            ts_key_ = (camel(op.resource), camel(op.method))
+            if py_key in used_py or ts_key_ in used_ts:
+                raise SystemExit(f"duplicate explicit resource/method name: {py_key} / {ts_key_}")
+            used_py.add(py_key)
+            used_ts.add(ts_key_)
+    for op in ops:
+        if op.op_id in cfg.OPERATIONS:
+            continue
+        base = op.method
+        cand = base
+        n = 2
+        while (op.resource, cand) in used_py or (camel(op.resource), camel(cand)) in used_ts:
+            cand = f"{base}_{op.http.lower()}" if n == 2 and op.http != "POST" else f"{base}_{n}"
+            n += 1
+        op.method = cand
+        used_py.add((op.resource, cand))
+        used_ts.add((camel(op.resource), camel(cand)))
+
+    # Validate zero collisions in resource class names (PascalCase) and camelCase properties.
+    used_res = [r for r in all_resources if any(o.resource == r for o in ops)]
+    ts_res_names = [camel(r) for r in used_res]
+    if len(ts_res_names) != len(set(ts_res_names)):
+        dupes = sorted({n for n in ts_res_names if ts_res_names.count(n) > 1})
+        raise SystemExit(f"duplicate TS resource names: {dupes}")
+    cls_names = [pascal(r) for r in used_res]
+    if len(cls_names) != len(set(cls_names)):
+        dupes = sorted({n for n in cls_names if cls_names.count(n) > 1})
+        raise SystemExit(f"duplicate resource class names: {dupes}")
+
+    return ops, all_resources
+
+
+def group_ops(ops: list[Op], all_resources: dict[str, dict[str, str]]) -> dict[str, list[Op]]:
+    by: dict[str, list[Op]] = {}
+    for r in all_resources:
+        sel = [o for o in ops if o.resource == r]
+        if sel:
+            by[r] = sel
+    return by
+
+
+def resources_by_group(
+    by: dict[str, list[Op]], all_resources: dict[str, dict[str, str]]
+) -> list[tuple[str, str, list[tuple[str, list[Op]]]]]:
+    out: list[tuple[str, str, list[tuple[str, list[Op]]]]] = []
+    for gkey, gtitle in cfg.GROUPS:
+        items = [(r, rops) for r, rops in by.items() if all_resources[r]["group"] == gkey]
+        if items:
+            out.append((gkey, gtitle, items))
+    return out
 
 
 # --------------------------------------------------------------------------------------
@@ -546,9 +617,9 @@ def py_param_type(p: Param) -> str:
     return f"Optional[{t}]"
 
 
-def py_comment_lines(desc: str, indent: str) -> list[str]:
+def py_comment_lines(desc: str, indent_: str) -> list[str]:
     text = first_sentence_line(desc)
-    return [f"{indent}# {text}"] if text else []
+    return [f"{indent_}# {text}"] if text else []
 
 
 def render_py_enum_alias(name: str, values: tuple) -> str:
@@ -606,11 +677,6 @@ def render_py_object(obj: ObjDef) -> str:
     return f"class {obj.name}(TypedDict{suffix}):\n{docstring}{body}"
 
 
-def indent(text: str, n: int) -> str:
-    pad = " " * n
-    return "\n".join(pad + line if line else line for line in text.split("\n"))
-
-
 def render_py_types(model: Model) -> str:
     out = [
         f'"""Response and request models for every ScraperCompany API operation.\n\n{HEADER}\n\n'
@@ -666,7 +732,6 @@ def op_docs_url(op: Op) -> str:
 
 
 def op_description_body(op: Op) -> str:
-    """The spec description, minus a leading line that just repeats the summary."""
     return op.description.strip()
 
 
@@ -697,15 +762,15 @@ def render_py_method(op: Op, is_async: bool) -> str:
     if kw:
         sig.append("*")
         sig.extend(kw)
-    resp_t = f't.{op.resp.arg}' if op.resp else "Dict[str, Any]"
+    resp_t = f"t.{op.resp.arg}" if op.resp else "Dict[str, Any]"
     ret = f'"ApiResponse[{resp_t}]"'
     d = "async def" if is_async else "def"
     aw = "await " if is_async else ""
     sig_text = ",\n        ".join(sig)
     sig_block = f"(\n        {sig_text},\n    )" if len(sig) > 2 else f"({', '.join(sig)})"
 
-    # docstring
-    doc: list[str] = [f'        """{op.summary}.' if not op.summary.endswith(".") else f'        """{op.summary}']
+    summary_clean = (op.summary or f"{op.http} {op.path}").replace("\\", "\\\\").replace('"""', '\\"\\"\\"')
+    doc: list[str] = [f'        """{summary_clean}.' if not summary_clean.endswith(".") else f'        """{summary_clean}']
     body = op_description_body(op)
     if body:
         doc.append("")
@@ -719,7 +784,7 @@ def render_py_method(op: Op, is_async: bool) -> str:
         doc.append("")
         doc.append("        Args:")
         for p in args:
-            text = one_line(p.desc) + py_arg_default_doc(p)
+            text = (one_line(p.desc) + py_arg_default_doc(p)).replace("\\", "\\\\").replace('"""', '\\"\\"\\"')
             first, *rest = textwrap.wrap(text or p.name, width=88, break_long_words=False) or [p.name]
             doc.append(f"            {p.name}: {first}")
             doc.extend(f"                {r}" for r in rest)
@@ -758,53 +823,85 @@ def render_py_method(op: Op, is_async: bool) -> str:
     return "\n".join(lines)
 
 
-def group_ops(ops: list[Op]) -> dict[str, list[Op]]:
-    by: dict[str, list[Op]] = {}
-    for r in cfg.RESOURCES:
-        sel = [o for o in ops if o.resource == r]
-        if sel:
-            by[r] = sel
-    return by
+def render_py_resource_modules(
+    ops: list[Op], all_resources: dict[str, dict[str, str]]
+) -> dict[Path, str]:
+    by = group_ops(ops, all_resources)
+    grouped = resources_by_group(by, all_resources)
+    files: dict[Path, str] = {}
 
+    for gkey, gtitle, items in grouped:
+        out = [
+            f'"""{gtitle} resource classes.\n\n{HEADER}\n"""\n',
+            "# ruff: noqa\n# fmt: off\n",
+            "from __future__ import annotations\n",
+            "from typing import TYPE_CHECKING, Any, Dict, List, Literal, Optional, Union\n",
+            "from .. import types as t\n"
+            "from .._transport import AsyncTransport, SyncTransport\n"
+            "from .._utils import _drop_none, _new_idempotency_key, _quote\n",
+            "if TYPE_CHECKING:\n    from .._response import ApiResponse\n",
+        ]
+        classes = []
+        for async_ in (False, True):
+            for r, rops in items:
+                cls = ("Async" if async_ else "") + pascal(r)
+                meta = all_resources[r]
+                landing = f"{cfg.SITE}{meta['landing']}" if meta["landing"] else cfg.SITE
+                client_t = "AsyncTransport" if async_ else "SyncTransport"
+                head = (
+                    f"class {cls}:\n"
+                    f'    """{meta["title"]}: {landing}"""\n\n'
+                    f"    def __init__(self, client: {client_t}) -> None:\n"
+                    f"        self._client = client\n"
+                )
+                methods = "\n\n".join(render_py_method(o, async_) for o in rops)
+                classes.append(head + "\n" + methods)
+        out.append("\n\n\n".join(classes))
+        files[PY_RESOURCES_DIR / f"{gkey}.py"] = "\n\n".join(out) + "\n"
 
-def render_py_resources(ops: list[Op]) -> str:
-    by = group_ops(ops)
-    out = [
-        f'"""Resource classes: one method per API operation.\n\n{HEADER}\n"""\n',
+    # Build _resources/__init__.py with lazy cached_property mixins for O(1) client creation.
+    init_out = [
+        f'"""Namespaced resource mixins attached to Sync/Async ScraperCompany clients.\n\n{HEADER}\n"""\n',
         "# ruff: noqa\n# fmt: off\n",
         "from __future__ import annotations\n",
-        "from typing import TYPE_CHECKING, Any, Dict, List, Literal, Optional, Union\n",
-        "from . import types as t\nfrom ._transport import AsyncTransport, SyncTransport\nfrom ._utils import _drop_none, _new_idempotency_key, _quote\n",
-        "if TYPE_CHECKING:\n    from ._response import ApiResponse\n",
+        "from functools import cached_property\nfrom typing import TYPE_CHECKING\n",
+        "from .._transport import AsyncTransport, SyncTransport\n",
     ]
-    classes = []
-    for async_ in (False, True):
-        for r, rops in by.items():
-            cls = ("Async" if async_ else "") + pascal(r)
-            meta = cfg.RESOURCES[r]
-            landing = f"{cfg.SITE}{meta['landing']}" if meta["landing"] else cfg.SITE
-            client_t = "AsyncTransport" if async_ else "SyncTransport"
-            head = (
-                f"class {cls}:\n"
-                f'    """{meta["title"]}: {landing}"""\n\n'
-                f"    def __init__(self, client: {client_t}) -> None:\n"
-                f"        self._client = client\n"
-            )
-            methods = "\n\n".join(render_py_method(o, async_) for o in rops)
-            classes.append(head + "\n" + methods)
-    out.append("\n\n\n".join(classes))
-    # attribute mixins
+    tc_imports = ["if TYPE_CHECKING:"]
+    for gkey, _, items in grouped:
+        names = []
+        for r, _ in items:
+            names.append(pascal(r))
+            names.append("Async" + pascal(r))
+        tc_imports.append(f"    from .{gkey} import {', '.join(names)}")
+    init_out.append("\n".join(tc_imports))
+
     for async_ in (False, True):
         mixin = "AsyncResources" if async_ else "SyncResources"
-        lines = [f"class {mixin}:", '    """Namespaced resources, attached to the client."""', ""]
         client_t = "AsyncTransport" if async_ else "SyncTransport"
-        for r in by:
-            lines.append(f"    {r}: {('Async' if async_ else '') + pascal(r)}")
-        lines += ["", f"    def _init_resources(self, client: {client_t}) -> None:"]
-        for r in by:
-            lines.append(f"        self.{r} = {('Async' if async_ else '') + pascal(r)}(client)")
-        out.append("\n".join(lines))
-    return "\n\n\n".join(out) + "\n"
+        lines = [
+            f"class {mixin}:",
+            '    """Namespaced resources, lazily instantiated on first access."""',
+            "",
+            f"    _resource_client: {client_t}",
+            "",
+            f"    def _init_resources(self, client: {client_t}) -> None:",
+            "        self._resource_client = client",
+        ]
+        for gkey, _, items in grouped:
+            for r, _ in items:
+                cls = ("Async" if async_ else "") + pascal(r)
+                lines += [
+                    "",
+                    "    @cached_property",
+                    f"    def {r}(self) -> {cls}:",
+                    f"        from .{gkey} import {cls}",
+                    f"        return {cls}(self._resource_client)",
+                ]
+        init_out.append("\n".join(lines))
+
+    files[PY_RESOURCES_DIR / "__init__.py"] = "\n\n\n".join(init_out) + "\n"
+    return files
 
 
 # --------------------------------------------------------------------------------------
@@ -891,6 +988,17 @@ def render_ts_object(obj: ObjDef) -> str:
     return "\n".join(lines)
 
 
+def ts_params_type(op: Op, model: Model) -> Optional[str]:
+    if op.body_ref:
+        return op.body_ref
+    if any(p.where == "query" for p in op.params):
+        base = f"{pascal(op.resource)}{pascal(op.method)}Params"
+        if base in model.defs or base in model.enum_alias_defs:
+            return f"{base}Query"
+        return base
+    return None
+
+
 def render_ts_types(model: Model, ops: list[Op]) -> str:
     out = [
         f"// {HEADER}\n// biome-ignore-all lint: generated file\n// biome-ignore-all format: generated file\n"
@@ -919,7 +1027,8 @@ def render_ts_types(model: Model, ops: list[Op]) -> str:
         q = [p for p in op.params if p.where == "query"]
         if not q:
             continue
-        name = ts_params_type(op)
+        name = ts_params_type(op, model)
+        assert name is not None
         lines = [f"/** Query parameters for `{op.http} {op.path}`. */", f"export interface {name} {{"]
         for p in q:
             lines.extend(tsdoc(p.desc, ts_field_extra(p)))
@@ -929,37 +1038,28 @@ def render_ts_types(model: Model, ops: list[Op]) -> str:
     return "\n\n".join(out) + "\n"
 
 
-def ts_params_type(op: Op) -> Optional[str]:
-    if op.body_ref:
-        return op.body_ref
-    if any(p.where == "query" for p in op.params):
-        return f"{pascal(op.resource)}{pascal(op.method)}Params"
-    return None
-
-
-def render_ts_method(op: Op) -> str:
+def render_ts_method(op: Op, model: Model) -> str:
     path_params = [p for p in op.params if p.where == "path"]
-    ptype = ts_params_type(op)
+    ptype = ts_params_type(op, model)
     others = [p for p in op.params if p.where in ("query", "body")]
     params_required = any(p.required for p in others)
     args = [f"{camel(p.name)}: string" for p in path_params]
     if ptype:
-        args.append(f"params{'' if params_required else '?'}: {ptype}")
-    opt_t = "RequestOptions"
-    args.append(f"options?: {opt_t}")
-    resp_t = op.resp.arg if op.resp else "JsonObject"
+        args.append(f"params{'' if params_required else '?'}: T.{ptype}")
+    args.append("options?: RequestOptions")
+    resp_t = f"T.{op.resp.arg}" if op.resp else "T.JsonObject"
     path_expr = f"'{op.path}'"
     if path_params:
         path_expr = "`" + re.sub(r"\{(\w+)\}", lambda m: "${encodeURIComponent(" + camel(m.group(1)) + ")}", op.path) + "`"
     req_opts = []
-    if op.http == "POST" and op.body_ref:
-        req_opts.append("body: params")
+    if op.body_ref:
+        req_opts.append("body: params ?? {}" if not params_required else "body: params")
     elif ptype:
         req_opts.append("query: params")
     if op.auto_idem:
         req_opts.append("idempotent: true")
     optstr = "{ " + ", ".join(req_opts) + " }" if req_opts else "{}"
-    summary = op.summary.rstrip(".") + "."
+    summary = (op.summary or f"{op.http} {op.path}").rstrip(".") + "."
     body = op_description_body(op)
     text = f"{summary}\n\n{body}" if body else summary
     tail = [f"@see {op_docs_url(op)}"]
@@ -981,33 +1081,135 @@ def render_ts_method(op: Op) -> str:
     return "\n".join(lines)
 
 
-def render_ts_resources(ops: list[Op], model: Model) -> str:
-    by = group_ops(ops)
-    used_types = sorted({o.resp.arg for o in ops if o.resp} | {ts_params_type(o) for o in ops if ts_params_type(o)})
-    used_types = ["JsonObject", *[u for u in used_types if u != "JsonObject"]]
-    out = [
+def render_ts_resource_modules(
+    ops: list[Op], model: Model, all_resources: dict[str, dict[str, str]]
+) -> dict[Path, str]:
+    by = group_ops(ops, all_resources)
+    grouped = resources_by_group(by, all_resources)
+    files: dict[Path, str] = {}
+
+    for gkey, _, items in grouped:
+        out = [
+            f"// {HEADER}\n// biome-ignore-all lint: generated file\n// biome-ignore-all format: generated file\n"
+            "/* eslint-disable */\n",
+            "import type { ApiResponse, RequestOptions, Transport } from '../../core.js';\n"
+            "import type * as T from '../types.js';\n",
+        ]
+        for r, rops in items:
+            meta = all_resources[r]
+            landing = f"{cfg.SITE}{meta['landing']}" if meta["landing"] else cfg.SITE
+            methods = "\n\n".join(render_ts_method(o, model) for o in rops)
+            out.append(
+                f"/** {meta['title']}: {landing} */\nexport class {pascal(r)} {{\n"
+                f"  constructor(private readonly client: Transport) {{}}\n\n{methods}\n}}"
+            )
+        files[TS_RESOURCES_DIR / f"{gkey}.ts"] = "\n\n".join(out) + "\n"
+
+    # Barrel + lazy Resources class
+    barrel = [
         f"// {HEADER}\n// biome-ignore-all lint: generated file\n// biome-ignore-all format: generated file\n"
         "/* eslint-disable */\n",
-        "import type { ApiResponse, RequestOptions, Transport } from '../core.js';\n"
-        "import type {\n" + "".join(f"  {u},\n" for u in used_types) + "} from './types.js';\n",
+        "import type { Transport } from '../core.js';",
     ]
-    for r, rops in by.items():
-        meta = cfg.RESOURCES[r]
-        landing = f"{cfg.SITE}{meta['landing']}" if meta["landing"] else cfg.SITE
-        methods = "\n\n".join(render_ts_method(o) for o in rops)
-        out.append(
-            f"/** {meta['title']}: {landing} */\nexport class {pascal(r)} {{\n"
-            f"  constructor(private readonly client: Transport) {{}}\n\n{methods}\n}}"
+    for gkey, _, items in grouped:
+        cls_list = ", ".join(pascal(r) for r, _ in items)
+        barrel.append(f"import {{ {cls_list} }} from './resources/{gkey}.js';")
+    reexports = [f"export * from './resources/{gkey}.js';" for gkey, _, _ in grouped]
+    barrel.append("\n".join(reexports))
+
+    lines = [
+        "/** All resources, lazily attached to the client as properties. */",
+        "export class Resources {",
+        "  readonly #transport: Transport;",
+        "  readonly #cache = new Map<string, unknown>();",
+        "",
+        "  constructor(client: Transport) {",
+        "    this.#transport = client;",
+        "  }",
+        "",
+        "  #get<R>(key: string, Ctor: new (client: Transport) => R): R {",
+        "    let inst = this.#cache.get(key) as R | undefined;",
+        "    if (!inst) {",
+        "      inst = new Ctor(this.#transport);",
+        "      this.#cache.set(key, inst);",
+        "    }",
+        "    return inst;",
+        "  }",
+    ]
+    for _, _, items in grouped:
+        for r, _ in items:
+            lines.append(f"  get {camel(r)}(): {pascal(r)} {{ return this.#get('{camel(r)}', {pascal(r)}); }}")
+    lines.append("}")
+    barrel.append("\n".join(lines))
+    files[TS_RESOURCES_BARREL] = "\n\n".join(barrel) + "\n"
+    return files
+
+
+# --------------------------------------------------------------------------------------
+# CLI offline endpoints index
+# --------------------------------------------------------------------------------------
+
+
+def ty_label(ty: Ty) -> str:
+    if ty.kind == "opt":
+        return f"{ty_label(ty.arg)} | null"
+    if ty.kind == "list":
+        return f"{ty_label(ty.arg)}[]"
+    if ty.kind == "map":
+        return "object"
+    if ty.kind == "enum":
+        vals = [str(v) for v in ty.arg[:6]]
+        more = ", …" if len(ty.arg) > 6 else ""
+        return f"enum({', '.join(vals)}{more})"
+    if ty.kind == "ref":
+        return str(ty.arg)
+    if ty.kind == "union":
+        return " | ".join(ty_label(a) for a in ty.arg)
+    return ty.kind
+
+
+def render_cli_endpoints_index(ops: list[Op], all_resources: dict[str, dict[str, str]]) -> str:
+    items = []
+    for op in ops:
+        meta = all_resources[op.resource]
+        params = [
+            {
+                "name": p.name,
+                "in": p.where,
+                "required": p.required,
+                "type": ty_label(p.ty),
+                "desc": first_sentence_line(p.desc, 140),
+                **({"default": p.default} if p.has_default and p.default is not None else {}),
+                **({"example": p.example} if p.has_example and p.example is not None else {}),
+            }
+            for p in op.params
+            if p.where != "header"
+        ]
+        items.append(
+            {
+                "op_id": op.op_id,
+                "slug": op.docs_slug,
+                "method": op.http,
+                "path": op.path,
+                "resource": op.resource,
+                "ts_resource": camel(op.resource),
+                "py_method": op.method,
+                "ts_method": camel(op.method),
+                "group": meta["group"],
+                "tag": op.tag,
+                "summary": one_line(op.summary, 160),
+                "credits": op.credits,
+                "variable": op.variable,
+                "docs_url": op_docs_url(op),
+                "params": params,
+            }
         )
-    lines = ["/** All resources, attached to the client as properties. */", "export class Resources {"]
-    for r in by:
-        lines.append(f"  readonly {camel(r)}: {pascal(r)};")
-    lines += ["", "  constructor(client: Transport) {"]
-    for r in by:
-        lines.append(f"    this.{camel(r)} = new {pascal(r)}(client);")
-    lines += ["  }", "}"]
-    out.append("\n".join(lines))
-    return "\n\n".join(out) + "\n"
+    payload = {
+        "_comment": HEADER,
+        "count": len(items),
+        "endpoints": items,
+    }
+    return json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n"
 
 
 # --------------------------------------------------------------------------------------
@@ -1102,21 +1304,25 @@ BEGIN = "<!-- BEGIN:methods -->"
 END = "<!-- END:methods -->"
 
 
-def render_method_tables(ops: list[Op], lang: str) -> str:
+def render_method_tables(ops: list[Op], all_resources: dict[str, dict[str, str]], lang: str) -> str:
+    by = group_ops(ops, all_resources)
+    grouped = resources_by_group(by, all_resources)
     out: list[str] = [
         f"<!-- {HEADER} -->",
         "",
+        f"Covers all **{len(ops)} operations** across **{len(by)} resources** in `spec/openapi.json`. "
         "Credits are per successful call; failed calls (4xx/5xx) and empty result pages are free. "
         "`+` means the cost grows with options (see the reference page).",
         "",
     ]
-    for gkey, gtitle in cfg.GROUPS:
-        gops = [o for o in ops if cfg.RESOURCES[o.resource]["group"] == gkey]
-        if not gops:
-            continue
-        out += [f"#### {gtitle}", "", "| Method | Endpoint | Credits | Page |", "|---|---|---|---|"]
-        for r in cfg.RESOURCES:
-            for o in [x for x in gops if x.resource == r]:
+    for gkey, gtitle, items in grouped:
+        gops = [o for _, rops in items for o in rops]
+        out.append(f"<details{' open' if gkey in ('travel', 'web') else ''}>")
+        out.append(f"<summary><strong>{gtitle}</strong> ({len(gops)} methods across {len(items)} resources)</summary>")
+        out.append("")
+        out += ["| Method | Endpoint | Credits | Page |", "|---|---|---|---|"]
+        for r, rops in items:
+            for o in rops:
                 name = o.method if lang == "python" else camel(o.method)
                 res = r if lang == "python" else camel(r)
                 call = f"`client.{res}.{name}()`"
@@ -1125,7 +1331,7 @@ def render_method_tables(ops: list[Op], lang: str) -> str:
                 out.append(
                     f"| {call} | `{o.http} {o.path}` | {credits} | [{o.landing or '/'}]({landing_url}) |"
                 )
-        out.append("")
+        out += ["", "</details>", ""]
     return "\n".join(out).rstrip() + "\n"
 
 
@@ -1146,15 +1352,7 @@ def splice_readme(path: Path, content: str) -> Optional[str]:
 
 
 def relax_responses(model: Model, ops: list[Op]) -> list[tuple[str, str, str]]:
-    """Make response fields optional where the spec cannot be trusted to guarantee them.
-
-    * A nullable field the spec lists as required may simply be omitted when null, so it becomes
-      optional (``X | None`` and possibly absent).
-    * A top-level response field the spec lists as required but its own response example omits
-      is treated as optional too: the example is the only evidence of what the API really sends.
-
-    Returns (type, field, reason) tuples, written to docs/SPEC_GAPS.md so the spec can be fixed.
-    """
+    """Make response fields optional where the spec cannot be trusted to guarantee them."""
     gaps: list[tuple[str, str, str]] = []
     for d in model.defs.values():
         if isinstance(d, ObjDef) and not d.is_request:
@@ -1196,28 +1394,29 @@ def build_outputs() -> dict[Path, str]:
     spec = json.loads(SPEC_PATH.read_text())
     model = Model(spec)
     model.build_all()
-    ops = load_ops(model)  # also hoists GET param enum aliases into the registry
+    ops, all_resources = load_ops(model)
     model.mark_requests({o.body_ref for o in ops if o.body_ref})
     gaps = relax_responses(model, ops)
     outputs: dict[Path, str] = {}
     outputs[PY_TYPES] = render_py_types(model)
-    outputs[PY_RESOURCES] = render_py_resources(ops)
+    outputs.update(render_py_resource_modules(ops, all_resources))
     outputs[TS_TYPES] = render_ts_types(model, ops)
-    outputs[TS_RESOURCES] = render_ts_resources(ops, model)
+    outputs.update(render_ts_resource_modules(ops, model, all_resources))
+    outputs[CLI_ENDPOINTS_INDEX] = render_cli_endpoints_index(ops, all_resources)
     manifest, responses = render_manifest(ops, model)
     outputs[MANIFEST] = manifest
     for fname, body in responses.items():
         outputs[RESPONSES_DIR / fname] = body
     outputs[ERRORS_FIXTURE] = render_errors_fixture(spec)
     outputs[SPEC_GAPS] = render_spec_gaps(gaps)
-    # A repository may carry only one of the SDKs: skip languages whose package directory is absent.
-    for lang_dir in ("python", "typescript"):
+    # A repository may carry only one SDK/CLI: skip outputs whose package directory is absent.
+    for lang_dir in ("python", "typescript", "cli"):
         if not (ROOT / lang_dir).is_dir():
             outputs = {p: t for p, t in outputs.items() if not p.is_relative_to(ROOT / lang_dir)}
     for lang, path in README_TARGETS.items():
         if not path.parent.is_dir():
             continue
-        spliced = splice_readme(path, render_method_tables(ops, lang))
+        spliced = splice_readme(path, render_method_tables(ops, all_resources, lang))
         if spliced is not None:
             outputs[path] = spliced
     return outputs
@@ -1236,14 +1435,28 @@ def main() -> int:
             if not args.check:
                 path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(text)
-    # remove fixtures for operations that no longer exist
-    if RESPONSES_DIR.exists():
-        expected = {p for p in outputs if p.parent == RESPONSES_DIR}
-        for f in RESPONSES_DIR.glob("*.json"):
-            if f not in expected:
-                stale.append(f)
-                if not args.check:
-                    f.unlink()
+
+    # Clean up obsolete generated files
+    obsolete: list[Path] = []
+    old_py_res = ROOT / "python/src/scrapercompany/_resources.py"
+    if old_py_res.exists():
+        obsolete.append(old_py_res)
+    for gen_dir, pattern in (
+        (RESPONSES_DIR, "*.json"),
+        (PY_RESOURCES_DIR, "*.py"),
+        (TS_RESOURCES_DIR, "*.ts"),
+    ):
+        if gen_dir.exists():
+            expected = {p for p in outputs if p.parent == gen_dir}
+            for f in gen_dir.glob(pattern):
+                if f not in expected:
+                    obsolete.append(f)
+
+    for f in obsolete:
+        stale.append(f)
+        if not args.check:
+            f.unlink()
+
     if args.check:
         if stale:
             print("generated files are out of date; run: python tools/generate.py", file=sys.stderr)

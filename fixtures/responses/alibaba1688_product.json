@@ -1,0 +1,100 @@
+{
+  "search_parameters": {
+    "engine": "/v1/1688/product",
+    "offer_id": "1057376718563"
+  },
+  "offer_id": "1057376718563",
+  "url": "https://detail.1688.com/offer/1057376718563.html",
+  "title": "双层针刺瑜伽垫垫按摩垫ACUPRESSURE MAT 针刺按摩垫出口",
+  "price_min": 15.0,
+  "price_max": 17.08,
+  "currency": "CNY",
+  "unit": "个",
+  "price_tiers": [
+    {
+      "min_quantity": 1,
+      "max_quantity": 1,
+      "price": 17.08
+    },
+    {
+      "min_quantity": 2,
+      "price": 15.0
+    }
+  ],
+  "min_order_quantity": 1,
+  "stock": 1881,
+  "orders_30d_text": "400+",
+  "available": true,
+  "variant_options": [
+    {
+      "name": "形状",
+      "values": [
+        "61*43紫色",
+        "61*43蓝黄色",
+        "61*43可定制"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "sku_id": "6101180373441",
+      "name": "61*43紫色",
+      "specs": {
+        "形状": "61*43紫色"
+      },
+      "stock": 994,
+      "image": "https://cbu01.alicdn.com/img/ibank/O1CN01fxMWvE1Dkq8M1fJep_!!2209276260255-0-cib.jpg",
+      "weight_kg": 0.34,
+      "package_cm": {
+        "length": 42.0,
+        "width": 16.0,
+        "height": 3.0
+      }
+    }
+  ],
+  "attributes": [
+    {
+      "name": "材质",
+      "value": "PP"
+    },
+    {
+      "name": "产地",
+      "value": "浙江东阳"
+    },
+    {
+      "name": "主要销售地区",
+      "value": "欧洲, 南美, 北美"
+    }
+  ],
+  "images": [
+    "https://cbu01.alicdn.com/img/ibank/O1CN01YaeGVP1Dkq8M9EGGh_!!2209276260255-0-cib.jpg"
+  ],
+  "unit_weight_kg": 0.34,
+  "ships_from": "浙江省金华市",
+  "shipping": {
+    "free_shipping": false,
+    "dispatch_within_days": 2,
+    "dispatch_text": "承诺48小时发货·常发中通快递"
+  },
+  "rating": {
+    "score": 4.9,
+    "positive_percent": 96.8,
+    "review_count": 11
+  },
+  "category": {
+    "id": "1044997",
+    "name": "经络保健器材"
+  },
+  "supplier": {
+    "company": "杭州一路发严选电子商务有限公司",
+    "verified_company": "东阳市欧提日用品有限公司",
+    "member_id": "b2b-2217618275478ce75e",
+    "login_id": "聚宝盆严选",
+    "is_factory": true,
+    "trust_pass": true,
+    "service_score": 4.5,
+    "repeat_buyer_rate_3m_percent": 51.98,
+    "shop_url": "https://acupressure.1688.com"
+  },
+  "description_url": "https://itemcdn.tmall.com/1688offer/icoss25885946960c996ac10e9ea886"
+}

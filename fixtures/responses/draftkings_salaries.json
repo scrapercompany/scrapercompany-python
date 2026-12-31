@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "draft_group_id": 157564,
+    "limit": 100
+  },
+  "draft_group_id": 157564,
+  "count": 1,
+  "total_players": 209,
+  "players": [
+    {
+      "player_id": 739957,
+      "draftable_id": 45148850,
+      "name": "Giannis Antetokounmpo",
+      "short_name": "G. Antetokounmpo",
+      "position": "PF/C",
+      "salary_usd": 11300,
+      "team": "MIL",
+      "status": "None",
+      "fppg": 56.9,
+      "opponent_rank": "14th",
+      "matchup": "SAS @ MIL",
+      "is_disabled": false
+    }
+  ]
+}

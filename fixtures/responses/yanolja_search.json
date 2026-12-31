@@ -1,0 +1,46 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ota/yanolja/search",
+    "name": "Lotte Hotel Seoul",
+    "city": "",
+    "limit": 2
+  },
+  "search_status": "matched",
+  "recommended_match": {
+    "stay_id": "3008478",
+    "name": "더그랜드롯데 서울 (구. 롯데호텔 서울)",
+    "area": "서울",
+    "category": "hotel",
+    "category_label": "호텔/리조트",
+    "url": "https://nol.yanolja.com/stay/domestic/3008478",
+    "identity_score": 0.88,
+    "match_score": 0.88,
+    "confidence": "high",
+    "rank": 0
+  },
+  "warnings": [],
+  "matches": [
+    {
+      "stay_id": "3008478",
+      "name": "더그랜드롯데 서울 (구. 롯데호텔 서울)",
+      "area": "서울",
+      "category": "hotel",
+      "category_label": "호텔/리조트",
+      "url": "https://nol.yanolja.com/stay/domestic/3008478",
+      "identity_score": 0.88,
+      "match_score": 0.88,
+      "confidence": "high",
+      "rank": 0
+    }
+  ],
+  "meta": {
+    "source": "yanolja",
+    "matches": 1,
+    "selection_method": "name_city_confidence",
+    "match_threshold": 0.8,
+    "match_margin": 0.12,
+    "keyword": "Lotte Hotel Seoul",
+    "requests": 1,
+    "elapsed_s": 0.867
+  }
+}

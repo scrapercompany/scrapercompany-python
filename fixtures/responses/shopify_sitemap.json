@@ -1,0 +1,11 @@
+{
+  "store": "allbirds.com",
+  "fetched_at": "2026-10-24T15:04:00Z",
+  "request_id": "req_0123456789abcdef0123456789abcdef",
+  "urls": [
+    "https://www.allbirds.com/sitemap_products_1.xml"
+  ],
+  "sitemaps": [
+    "https://www.allbirds.com/sitemap_products_1.xml"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "/v1/crexi/property",
+    "url": "https://www.crexi.com/properties/2669123/texas-golfinity",
+    "mode": "sale"
+  },
+  "id": 2669123,
+  "mode": "sale",
+  "name": "Golfinity",
+  "url": "https://www.crexi.com/properties/2669123/texas-golfinity",
+  "status": "Active",
+  "price": 6700000.0,
+  "asking_price": 6700000.0,
+  "square_footage": 20590,
+  "lot_size_acres": 1.48,
+  "types": [
+    "Retail"
+  ],
+  "subtypes": [
+    "Indoor golf"
+  ],
+  "address": "12332 North FM 620",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78750",
+  "brokers": [
+    {
+      "id": 8970,
+      "name": "James Westerberg",
+      "brokerage": "SURMOUNT"
+    }
+  ],
+  "photos": [
+    "https://crexi.com/images/format=auto,width=716,height=444,fit=cover/assets/2669123/thumb.jpg"
+  ]
+}

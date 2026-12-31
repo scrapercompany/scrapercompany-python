@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/github/trending",
+    "language": "python",
+    "since": "daily"
+  },
+  "count": 1,
+  "language": "python",
+  "since": "daily",
+  "repositories": [
+    {
+      "rank": 1,
+      "owner": "fastapi",
+      "name": "fastapi",
+      "full_name": "fastapi/fastapi",
+      "url": "https://github.com/fastapi/fastapi",
+      "description": "FastAPI framework, high performance, easy to learn.",
+      "language": "Python",
+      "stars": 105108,
+      "forks": 10420,
+      "stars_in_period": 412,
+      "since": "daily",
+      "built_by": [
+        "tiangolo"
+      ]
+    }
+  ]
+}

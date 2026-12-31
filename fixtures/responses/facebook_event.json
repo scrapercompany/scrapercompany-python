@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/facebook/event",
+    "event_id": "4045709448982422"
+  },
+  "event": {
+    "event_id": "4045709448982422",
+    "name": "Kansas Comic Con 2026",
+    "url": "https://www.facebook.com/events/4045709448982422/",
+    "start_time": "2026-10-31T15:00:00+00:00",
+    "start_timestamp": 1793458800,
+    "day_time_sentence": "Oct 31 at 10:00 AM – Nov 1 at 5:00 PM CST",
+    "place_name": "Century II Performing Arts & Convention Center",
+    "latitude": 37.684752707018,
+    "longitude": -97.340221063158,
+    "is_online": false,
+    "is_past": true,
+    "going_count": 277,
+    "interested_count": 2200,
+    "social_context": "Event in Wichita, KS, United States by Kansas Comic Con on Saturday, October 31 2026 with 2.2K people interested and 277 people going. 104 posts in the discussion.",
+    "cover_image": "https://scontent.fykz2-1.fna.fbcdn.net/v/t39.30808-6/570154625_122237652734251216_7108892451437434978_n.jpg",
+    "event_kind": "PUBLIC_TYPE",
+    "end_time": "2026-11-01T23:00:00+00:00",
+    "end_timestamp": 1793574000,
+    "timezone": "CDT",
+    "description": "Kansas Comic Con is back! Join us Saturday, October 31st and Sunday, November 1st 2026 for two full days of celebs, creators & artists, vendors, fan groups, Q&As, fan panels, cosplay, and more!",
+    "is_canceled": false,
+    "hosts": [
+      {
+        "name": "Kansas Comic Con",
+        "id": "61557536504734",
+        "url": "https://www.facebook.com/kansascomiccon"
+      }
+    ]
+  },
+  "meta": {
+    "source": "facebook"
+  }
+}

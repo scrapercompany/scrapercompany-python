@@ -1,0 +1,84 @@
+{
+  "search_parameters": {
+    "engine": "/v1/streeteasy/listing",
+    "url": "https://streeteasy.com/building/solace/ph16"
+  },
+  "id": "5187765",
+  "building_id": "6617761",
+  "url": "https://streeteasy.com/building/solace/ph16",
+  "status": "ACTIVE",
+  "days_on_market": 18,
+  "on_market_at": "2027-05-04",
+  "available_at": "2027-05-02",
+  "description": "Penthouse 3 bed 2 bath with private roof deck and sweeping views.",
+  "price": 11600,
+  "net_effective_price": 10956,
+  "months_free": 1,
+  "lease_term_months": 18,
+  "price_changes": [
+    {
+      "price": 11600,
+      "changed_at": "2026-10-21T16:32:53.000-04:00"
+    }
+  ],
+  "address": {
+    "street": "74 Saint Marks Place",
+    "unit": "#PH16",
+    "city": "BROOKLYN",
+    "state": "NY",
+    "zip_code": "11217"
+  },
+  "room_count": 6,
+  "bedroom_count": 3,
+  "full_bathroom_count": 2,
+  "half_bathroom_count": 0,
+  "lot_area_sqft": 0,
+  "amenities": [
+    "DOORMAN",
+    "ELEVATOR",
+    "GYM"
+  ],
+  "features": [
+    "CENTRAL_AC",
+    "DISHWASHER",
+    "WASHER_DRYER"
+  ],
+  "photos": [
+    {
+      "key": "a9143dd56eaaf38a8f98877509bdb384",
+      "url": "https://photos.zillowstatic.com/fp/a9143dd56eaaf38a8f98877509bdb384-p_e.webp"
+    }
+  ],
+  "status_changes": [
+    {
+      "status": "ACTIVE",
+      "changed_at": "2026-10-23T09:38:24.000-04:00"
+    }
+  ],
+  "property_history": [
+    {
+      "date": "2027-05-04",
+      "price": 11600,
+      "status": "ACTIVE"
+    }
+  ],
+  "source_group_label": "Highline Residential",
+  "listing_office": {
+    "business_name": "Highline Residential Llc",
+    "license_type": "Limited Liability Broker"
+  },
+  "building": {
+    "id": "6617761",
+    "slug": "solace",
+    "name": "Solace",
+    "area_name": "Park Slope",
+    "latitude": 40.681538,
+    "longitude": -73.97985,
+    "type": "Rental building",
+    "documents_url": "https://streeteasy.com/building/solace/documents"
+  },
+  "meta": {
+    "source": "streeteasy",
+    "elapsed_s": 0.5
+  }
+}

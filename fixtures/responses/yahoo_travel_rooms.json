@@ -1,0 +1,86 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ota/yahoo_travel",
+    "hotel_no": "00000065",
+    "check_in_date": "2027-06-12",
+    "check_out_date": "2027-06-14",
+    "adults": 2
+  },
+  "property": {
+    "property_id": "00000065",
+    "name": "グランドニッコー東京 台場",
+    "price_per_night": 31159.0,
+    "total_tax_included": 62318,
+    "currency": "JPY",
+    "sold_out": false,
+    "availability": "available",
+    "is_soldout": false,
+    "provenance": {
+      "schema_version": 1,
+      "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+      "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+      "observed_at": "2026-08-07T01:23:45.678Z",
+      "source": "yahoo_travel",
+      "source_kind": "ota_rate_plan",
+      "source_property_id": "00000065",
+      "requested_currency": "JPY",
+      "returned_currency": "JPY",
+      "price_basis": "consumption_tax_included_points_applied",
+      "derivation": "normalized_upstream"
+    },
+    "rooms": [
+      {
+        "name": "【レギュラーフロア】スーペリアダブル",
+        "room_code": "10199244",
+        "room_type": "ダブル",
+        "capacity": "1-2",
+        "size_m2": 30,
+        "available": true,
+        "cheapest_price": 31159.0,
+        "rate_plans": [
+          {
+            "plan_id": "11610342",
+            "room_code": "10199244",
+            "name": "【期間限定タイムセール】今だけの特別価格！ビジネスにもレジャーにもおすすめ／お部屋のみ",
+            "price": 31159.0,
+            "total_tax_included": 62318,
+            "total_without_points": 73314,
+            "list_total": 81458,
+            "currency": "JPY",
+            "meal": "食事なし",
+            "remaining": 17,
+            "points": 10996,
+            "point_rate": 15,
+            "rate_code": "11610342",
+            "rate_category": "unknown",
+            "meal_plan": "room_only",
+            "rate_code_scope": "property",
+            "provenance": {
+              "schema_version": 1,
+              "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+              "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+              "observed_at": "2026-08-07T01:23:45.678Z",
+              "source": "yahoo_travel",
+              "source_kind": "ota_rate_plan",
+              "source_property_id": "00000065",
+              "requested_currency": "JPY",
+              "returned_currency": "JPY",
+              "price_basis": "consumption_tax_included_points_applied",
+              "derivation": "normalized_upstream",
+              "upstream_rate_id": "11610342"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "source": "yahoo_travel",
+    "nights": 2,
+    "adults": 2,
+    "elapsed_s": 0.62,
+    "total_rate_plans": 66,
+    "comparable_across_markets": false,
+    "notes": "JPY only. Totals include consumption tax and use the booking's own points at once, as the site shows them; total_without_points is the same stay without them. Local accommodation and bathing taxes are paid at the hotel and are never included."
+  }
+}

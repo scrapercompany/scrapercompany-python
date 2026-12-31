@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "album": "1NAmidJlEaVgA3MpcPFYGq"
+  },
+  "album": {
+    "album_id": "1NAmidJlEaVgA3MpcPFYGq",
+    "name": "Lover",
+    "artist": "Taylor Swift",
+    "tracks_count": 18,
+    "tracks": [
+      {
+        "track_id": "43rA71bccXFGD4C8GOpIlN",
+        "title": "I Forgot That You Existed",
+        "duration_ms": 170640,
+        "url": "https://open.spotify.com/track/43rA71bccXFGD4C8GOpIlN"
+      }
+    ],
+    "url": "https://open.spotify.com/album/1NAmidJlEaVgA3MpcPFYGq"
+  }
+}

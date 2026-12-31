@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/estonia_companies/company",
+    "reg_code": "17449106"
+  },
+  "company": {
+    "reg_code": "17449106",
+    "name": "Bolt App Services AS",
+    "url": "https://ariregister.rik.ee/eng/company/17449106",
+    "euid": "EE.17449106",
+    "legal_form": "Public limited company",
+    "status": "Entered into the register",
+    "share_capital": "25 000 €",
+    "registered_date": "18.12.2024",
+    "financial_year": "01.01 - 31.12",
+    "vat_number": "EE102090374",
+    "vat_period": "01.01.2025 -",
+    "address": "Harju maakond, Tallinn, Kesklinna linnaosa, Vana-Lõuna tn 15, 10134",
+    "phone": "+372 0000 0000",
+    "website": "https://bolt.eu",
+    "e_invoices": "Yes"
+  }
+}

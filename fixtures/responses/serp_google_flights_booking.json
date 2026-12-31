@@ -7,8 +7,8 @@
         {
           "departure_airport": "YUL",
           "arrival_airport": "CDG",
-          "departure_time": "2026-11-04T18:10:00",
-          "arrival_time": "2026-11-05T07:20:00",
+          "departure_time": "2027-05-16T18:10:00",
+          "arrival_time": "2027-05-17T07:20:00",
           "airline": "Air Canada",
           "airline_code": "AC",
           "flight_number": "AC 874",
@@ -47,16 +47,16 @@
       "airlines": [
         "Air Canada"
       ],
-      "departure_time": "2026-11-04T18:10:00",
-      "arrival_time": "2026-11-05T07:20:00"
+      "departure_time": "2027-05-16T18:10:00",
+      "arrival_time": "2027-05-17T07:20:00"
     },
     {
       "segments": [
         {
           "departure_airport": "CDG",
           "arrival_airport": "ZRH",
-          "departure_time": "2026-11-11T07:15:00",
-          "arrival_time": "2026-11-11T08:35:00",
+          "departure_time": "2027-05-23T07:15:00",
+          "arrival_time": "2027-05-23T08:35:00",
           "airline": "SWISS",
           "airline_code": "LX",
           "flight_number": "LX 647",
@@ -81,8 +81,8 @@
         {
           "departure_airport": "ZRH",
           "arrival_airport": "YUL",
-          "departure_time": "2026-11-11T12:40:00",
-          "arrival_time": "2026-11-11T15:10:00",
+          "departure_time": "2027-05-23T12:40:00",
+          "arrival_time": "2027-05-23T15:10:00",
           "airline": "SWISS",
           "airline_code": "LX",
           "flight_number": "LX 86",
@@ -131,8 +131,8 @@
       "airlines": [
         "SWISS"
       ],
-      "departure_time": "2026-11-11T07:15:00",
-      "arrival_time": "2026-11-11T15:10:00"
+      "departure_time": "2027-05-23T07:15:00",
+      "arrival_time": "2027-05-23T15:10:00"
     }
   ],
   "booking_options": [

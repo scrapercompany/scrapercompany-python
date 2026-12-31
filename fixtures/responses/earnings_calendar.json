@@ -1,0 +1,43 @@
+{
+  "day": "2027-05-09",
+  "total": 227,
+  "companies": [
+    {
+      "symbol": "GOOG",
+      "name": "Alphabet Inc.",
+      "time": "after_close",
+      "market_cap": 3916168430000,
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": 2.94,
+      "estimates": 14,
+      "last_year_report_date": "2025-10-29",
+      "last_year_eps": 2.87
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "time": "after_close",
+      "market_cap": 3916168430000,
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": 2.94,
+      "estimates": 14,
+      "last_year_report_date": "2025-10-29",
+      "last_year_eps": 2.87
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "time": "after_close",
+      "market_cap": 3895235180000,
+      "fiscal_quarter_ending": "Sep/2026",
+      "eps_forecast": 4.71,
+      "estimates": 14,
+      "last_year_report_date": "2025-10-29",
+      "last_year_eps": 4.13
+    }
+  ],
+  "meta": {
+    "source": "nasdaq",
+    "elapsed_s": 0.38
+  }
+}

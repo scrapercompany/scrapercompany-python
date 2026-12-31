@@ -1,0 +1,55 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ota/lastminute/search",
+    "name": "One Aldwych",
+    "city": "London",
+    "limit": 2
+  },
+  "search_status": "matched",
+  "recommended_match": {
+    "hotel_id": "134218",
+    "destination": "TOR-5370",
+    "name": "One Aldwych",
+    "city": "London",
+    "area": "London, United Kingdom",
+    "country_code": "GB",
+    "stars": 5,
+    "url": "https://www.lastminute.com/hotels/x/x/x_hid-134218",
+    "rank": 0,
+    "name_score": 1.0,
+    "identity_score": 1.0,
+    "match_score": 1.0,
+    "confidence": "high",
+    "city_score": 1.0
+  },
+  "warnings": [],
+  "matches": [
+    {
+      "hotel_id": "134218",
+      "destination": "TOR-5370",
+      "name": "One Aldwych",
+      "city": "London",
+      "area": "London, United Kingdom",
+      "country_code": "GB",
+      "stars": 5,
+      "url": "https://www.lastminute.com/hotels/x/x/x_hid-134218",
+      "rank": 0,
+      "name_score": 1.0,
+      "identity_score": 1.0,
+      "match_score": 1.0,
+      "confidence": "high",
+      "city_score": 1.0
+    }
+  ],
+  "destinations": [],
+  "meta": {
+    "source": "lastminute",
+    "matches": 1,
+    "phrase": "one aldwych",
+    "calls": 1,
+    "selection_method": "name_city_confidence",
+    "match_threshold": 0.8,
+    "match_margin": 0.12,
+    "elapsed_s": 0.105
+  }
+}

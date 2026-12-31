@@ -1,0 +1,17 @@
+{
+  "search_parameters": {
+    "engine": "/v1/defillama/chains",
+    "limit": 30
+  },
+  "total_chains": 340,
+  "count": 1,
+  "chains": [
+    {
+      "name": "Ethereum",
+      "token_symbol": "ETH",
+      "gecko_id": "ethereum",
+      "chain_id": 1,
+      "tvl_usd": 35904119506.27
+    }
+  ]
+}

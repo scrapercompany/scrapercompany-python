@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/portugal_companies/search",
+    "query": "energias",
+    "page": 1
+  },
+  "query": "energias",
+  "page": 1,
+  "source": "racius",
+  "has_more": false,
+  "companies": [
+    {
+      "nipc": "500697256",
+      "name": "Edp, S.A",
+      "short_name": "EDP, S.A",
+      "slug": "edp-s-a",
+      "url": "https://www.racius.com/edp-s-a/",
+      "activity_summary": "Sedes sociais",
+      "address": "Av. 24 de Julho, Nº 12",
+      "postal_code": "1249-300 Lisboa",
+      "location": "Santo Estevão, Lisboa",
+      "financial_years": [
+        2024,
+        2023,
+        2022
+      ]
+    }
+  ]
+}

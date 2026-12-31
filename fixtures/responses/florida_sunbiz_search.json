@@ -1,0 +1,19 @@
+{
+  "search_parameters": {
+    "engine": "/v1/florida_sunbiz/search",
+    "query": "APPLE",
+    "search_type": "EntityName"
+  },
+  "query": "APPLE",
+  "search_type": "EntityName",
+  "has_more": true,
+  "next_cursor": "/Inquiry/CorporationSearch/SearchResults?InquiryType=EntityName&inquiryDirectionType=ForwardList&SearchTerm=APPLE",
+  "entities": [
+    {
+      "name": "APPLE INC.",
+      "document_number": "853146",
+      "status": "Active",
+      "detail_url": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&searchTerm=APPLE"
+    }
+  ]
+}

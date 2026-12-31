@@ -1,0 +1,24 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bbb/reviews",
+    "url": "https://www.bbb.org/us/tx/austin/profile/plumber/calixto-plumbing-0825-1000223803",
+    "page": 1,
+    "page_size": 10
+  },
+  "business_id": "1000223803",
+  "bbb_id": "0825",
+  "page": 1,
+  "page_size": 10,
+  "total_results": 1,
+  "has_more": false,
+  "reviews": [
+    {
+      "reviewer": "Jordan M",
+      "rating": 5,
+      "date": "2026-09-12",
+      "text": "Arrived on time and fixed the water heater quickly.",
+      "business_response": "Thank you for the review!",
+      "business_response_date": "2026-09-13"
+    }
+  ]
+}

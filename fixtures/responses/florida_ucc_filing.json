@@ -1,0 +1,43 @@
+{
+  "search_parameters": {
+    "engine": "/v1/florida_ucc/filing",
+    "row_number": 114508
+  },
+  "row_number": 114508,
+  "ucc_number": "202300168415",
+  "ucc1_number": "202300168415",
+  "status": "Filed",
+  "document_type": "UCC1",
+  "file_date": "2023-01-19T05:00:00Z",
+  "expiration_date": "2028-01-19T05:00:00Z",
+  "filings_completed_through": "2026-11-20T05:00:00Z",
+  "filing_events": 1,
+  "document_pages_count": 2,
+  "total_pages": 3,
+  "file_image_exists": true,
+  "is_transmitting_utility": false,
+  "prev_row_number": 114507,
+  "next_row_number": 114509,
+  "debtor_count": 1,
+  "secured_party_count": 1,
+  "debtors": [
+    {
+      "name": "APPLE INC.",
+      "address": "ONE APPLE PARK WAY",
+      "city": "CUPERTINO",
+      "state": "CA",
+      "zip_code": "95014",
+      "action_type": "D"
+    }
+  ],
+  "secured_parties": [
+    {
+      "name": "OYS TR",
+      "address": "3109 GRAND AVE, 185",
+      "city": "MIAMI",
+      "state": "FL",
+      "zip_code": "33133",
+      "action_type": "D"
+    }
+  ]
+}

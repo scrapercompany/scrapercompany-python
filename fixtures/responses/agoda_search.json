@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "agoda_search",
+    "engine": "/v1/ota/agoda/search",
     "name": "Moxy Boston Downtown",
     "city": "Boston",
     "origin": "US",

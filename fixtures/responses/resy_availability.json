@@ -1,0 +1,26 @@
+{
+  "search_parameters": {
+    "engine": "/v1/resy/availability",
+    "venue_id": 85342,
+    "day": "2027-06-26",
+    "party_size": 2
+  },
+  "venue_id": 85342,
+  "venue_name": "Crazy Pizza",
+  "day": "2027-06-26",
+  "party_size": 2,
+  "slots": [
+    {
+      "start": "2026-12-15 12:00:00",
+      "end": "2026-12-15 13:30:00",
+      "seating_type": "Dining Room",
+      "config_id": 1757159,
+      "config_token": "rgs://resy/85342/3899152/3/2026-12-15/2026-12-15/12:00:00/2/Dining Room",
+      "min_party_size": 2,
+      "max_party_size": 4,
+      "currency": "USD",
+      "is_global_dining_access": false
+    }
+  ],
+  "slot_count": 1
+}

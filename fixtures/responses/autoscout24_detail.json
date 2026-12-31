@@ -1,0 +1,77 @@
+{
+  "search_parameters": {
+    "engine": "/v1/autoscout24/detail",
+    "url": "https://www.autoscout24.com/offers/bmw-320-3-serie-touring-320d-efficient-dynamics-edition-lu-diesel-white-cat_ma13mo1641-c5665bc5-bb9b-45c3-b4ff-1ea970f19ad8"
+  },
+  "url": "https://www.autoscout24.com/offers/bmw-320-3-serie-touring-320d-efficient-dynamics-edition-lu-diesel-white-cat_ma13mo1641-c5665bc5-bb9b-45c3-b4ff-1ea970f19ad8",
+  "id": "c5665bc5-bb9b-45c3-b4ff-1ea970f19ad8",
+  "title": "BMW 320",
+  "description": "Export/handel\nPrijs is ex bpm",
+  "price": 3445,
+  "price_text": "€ 3,445",
+  "currency": "EUR",
+  "price_final": false,
+  "price_negotiable": false,
+  "price_on_request": false,
+  "tax_deductible": false,
+  "suggested_retail_price": 45934,
+  "condition": "used",
+  "make": "BMW",
+  "model": "320",
+  "model_group": "3 Series",
+  "variant": "Touring",
+  "version": "3-serie Touring 320d",
+  "body_type": "Station Wagon",
+  "mileage": 304716,
+  "mileage_unit": "km",
+  "first_registration": "06/2011",
+  "power_kw": 121,
+  "power_hp": 165,
+  "displacement_ccm": 1995,
+  "fuel_type": "Diesel",
+  "transmission": "Manual",
+  "gears": 6,
+  "drivetrain": "Rear Wheel Drive",
+  "cylinders": 4,
+  "seats": 5,
+  "doors": 5,
+  "exterior_color": "White",
+  "paint_type": "Metallic",
+  "interior": "Full leather",
+  "interior_color": "Black",
+  "weight_kg": 1480,
+  "previous_owners": 8,
+  "next_inspection": "03/2027",
+  "equipment": [
+    {
+      "category": "comfortAndConvenience",
+      "items": [
+        "Air conditioning",
+        "Armrest"
+      ]
+    }
+  ],
+  "seller": "Automobielbedrijf Veld",
+  "seller_type": "Dealer",
+  "seller_id": 17912423,
+  "seller_phones": [
+    {
+      "type": "Office",
+      "number": "+31 (0)527 - 728240"
+    }
+  ],
+  "seller_url": "https://www.autoscout24.com/dealerinfo/automobielbedrijf-veld/about-us",
+  "city": "KALLENKOTE",
+  "postal_code": "8345 HJ",
+  "country": "NL",
+  "street": "Kallenkote 82",
+  "latitude": 52.78854,
+  "longitude": 6.15851,
+  "availability": {
+    "availabilityType": 1
+  },
+  "created": "2026-10-27T12:21:39.000+0000",
+  "photos": [
+    "https://prod.pictures.autoscout24.net/listing-images/example.jpg"
+  ]
+}

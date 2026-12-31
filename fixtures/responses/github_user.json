@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "engine": "/v1/github/user",
+    "username": "tiangolo"
+  },
+  "user": {
+    "id": 1326112,
+    "username": "tiangolo",
+    "name": "Sebastián Ramírez",
+    "type": "User",
+    "url": "https://github.com/tiangolo",
+    "avatar_url": "https://avatars.githubusercontent.com/u/1326112?v=4",
+    "company": "FastAPI Cloud",
+    "blog": "https://tiangolo.com",
+    "location": "Europe",
+    "bio": "Creator of FastAPI, Typer, SQLModel, Asyncer.",
+    "twitter_username": "tiangolo",
+    "public_repos": 55,
+    "public_gists": 1,
+    "followers": 32686,
+    "following": 6,
+    "created_at": "2012-01-12T22:37:04Z",
+    "updated_at": "2026-11-19T08:15:54Z"
+  }
+}

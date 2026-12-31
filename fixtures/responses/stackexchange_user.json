@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/stackexchange/user",
+    "user_id": 22656,
+    "site": "stackoverflow"
+  },
+  "user": {
+    "user_id": 22656,
+    "account_id": 11683,
+    "display_name": "Jon Skeet",
+    "reputation": 1530738,
+    "location": "Reading, United Kingdom",
+    "website_url": "http://csharpindepth.com",
+    "profile_url": "https://stackoverflow.com/users/22656/jon-skeet",
+    "profile_image": "https://www.gravatar.com/avatar/6d8ebb117e8d83d74ea95fbdd0f87e13",
+    "creation_date": 1222430705,
+    "last_access_date": 1732950000,
+    "is_employee": false,
+    "gold_badges": 895,
+    "silver_badges": 9326,
+    "bronze_badges": 9366
+  }
+}

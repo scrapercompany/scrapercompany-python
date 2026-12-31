@@ -1,0 +1,55 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ota/lastminute",
+    "hotel_id": "134218",
+    "destination": "TOR-5370",
+    "check_in_date": "2027-06-12",
+    "check_out_date": "2027-06-14",
+    "nights": 2,
+    "adults": 2
+  },
+  "property": {
+    "property_id": "134218",
+    "name": "One Aldwych",
+    "city": "London",
+    "country_code": "GB",
+    "stars": 5,
+    "url": "https://www.lastminute.com/hotels/united-kingdom/london/one-aldwych_hid-134218",
+    "destination": "TOR-5370",
+    "price_per_night": 930.87,
+    "total": 1861.74,
+    "strikethrough_total": 1861.74,
+    "currency": "GBP",
+    "free_cancellation": false,
+    "pay_later": false,
+    "sold_out": false,
+    "rate_category": "unknown",
+    "meal_plan": "room_only",
+    "availability": "available",
+    "is_soldout": false,
+    "provenance": {
+      "schema_version": 1,
+      "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+      "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+      "observed_at": "2026-08-07T01:23:45.678Z",
+      "source": "lastminute",
+      "source_kind": "ota_search_listing",
+      "source_property_id": "134218",
+      "requested_market": "GB",
+      "requested_currency": "GBP",
+      "returned_currency": "GBP",
+      "price_basis": "stay_total_as_shown",
+      "derivation": "normalized_upstream"
+    }
+  },
+  "meta": {
+    "source": "lastminute",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-08-07T01:23:45.678Z",
+    "nights": 2,
+    "adults": 2,
+    "polls": 1,
+    "elapsed_s": 3.5,
+    "notes": "One headline price: the stay for one room as lastminute.com's deal card shows it, in GBP. No tax is itemised, so none is claimed; there is no room list."
+  }
+}

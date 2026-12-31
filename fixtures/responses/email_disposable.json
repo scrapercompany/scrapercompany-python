@@ -1,0 +1,12 @@
+{
+  "input": "user@mailinator.com",
+  "domain": "mailinator.com",
+  "disposable": true,
+  "free_provider": false,
+  "corporate_candidate": false,
+  "blocklist_size": 11752,
+  "meta": {
+    "source": "disposable_email_domains",
+    "elapsed_s": 0.01
+  }
+}

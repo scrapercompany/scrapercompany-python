@@ -1,0 +1,30 @@
+{
+  "search_parameters": {
+    "engine": "/v1/seek/job",
+    "job_id": "95908577",
+    "site": "au"
+  },
+  "job_id": "95908577",
+  "site": "au",
+  "url": "https://www.seek.com.au/job/95908577",
+  "title": "Full Stack Engineer (Python) (React)",
+  "company": "The Onset",
+  "advertiser_id": "43028454",
+  "location": "Sydney NSW",
+  "salary_label": "AUD 1000 - 1200 per day",
+  "listed_at": "2026-10-16T01:45:06Z",
+  "listed_at_display": "12d ago",
+  "work_types": [
+    "Contract/Temp"
+  ],
+  "classifications": [
+    "Information & Communication Technology"
+  ],
+  "bullets": [
+    "Full Stack Engineer",
+    "Python / React"
+  ],
+  "abstract": "Greenfield Platform | Major Australian Retailer",
+  "description_html": "<p>Senior Full Stack Engineer (Python and React).</p>",
+  "description_text": "Senior Full Stack Engineer (Python and React)."
+}

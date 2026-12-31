@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "security_type": "Note",
+    "page": 1,
+    "limit": 15
+  },
+  "count": 1,
+  "total_records": 1420,
+  "page": 1,
+  "has_more": true,
+  "auctions": [
+    {
+      "cusip": "91282CRQ6",
+      "security_type": "Note",
+      "security_term": "3-Year",
+      "high_yield_pct": 4.932,
+      "interest_rate_pct": 4.875,
+      "price_per_100": 99.84284,
+      "bid_to_cover_ratio": 2.62,
+      "total_tendered_usd": 153096023500.0,
+      "total_accepted_usd": 59377561000.0,
+      "inflation_indexed": false
+    }
+  ]
+}

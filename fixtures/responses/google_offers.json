@@ -1,7 +1,7 @@
 {
   "token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
-  "check_in": "2026-12-15",
-  "check_out": "2026-12-16",
+  "check_in": "2027-03-26",
+  "check_out": "2027-03-27",
   "nights": 1,
   "adults": 2,
   "device": "iphone",
@@ -10,9 +10,6 @@
   "currency_matches_request": true,
   "rates_include_tax": false,
   "requested_market": "US",
-  "egress_market": "US",
-  "egress_geo_locked_ok": true,
-  "price_insights_market_verified": true,
   "lowest_price_per_night": 303.67,
   "rooms_total": 173,
   "carried_room_detail": true,
@@ -55,7 +52,7 @@
       "tax": 79.39,
       "total": 499.44,
       "has_free_cancellation": true,
-      "free_cancellation_until": "2026-12-11",
+      "free_cancellation_until": "2027-03-22",
       "free_cancellation_time": "23:59",
       "room_id": "rate-plan-42",
       "rate_plan_id": "rate-plan-42",
@@ -73,6 +70,7 @@
         "price_basis": "room_base_before_taxes_and_fees",
         "derivation": "normalized_upstream"
       },
+      "link": "https://www.hilton.com/en/book/reservation/rooms/?ctyhocn=CHICHHH",
       "rooms": [
         {
           "name": "1 KING BED",
@@ -82,7 +80,7 @@
           "price_before_taxes": 420.06,
           "price_total": 499.45,
           "has_free_cancellation": true,
-          "free_cancellation_until": "2026-12-11",
+          "free_cancellation_until": "2027-03-22",
           "free_cancellation_time": "23:59",
           "link": "https://www.google.com/aclk?...",
           "thumbnail": "https://lh3.googleusercontent.com/...",
@@ -91,7 +89,7 @@
               "price_before_taxes": 420.06,
               "price_total": 499.45,
               "link": "https://www.google.com/aclk?...",
-              "free_cancellation_until": "2026-12-11",
+              "free_cancellation_until": "2027-03-22",
               "free_cancellation_time": "23:59",
               "refundable": true,
               "rate_category": "unknown"
@@ -100,7 +98,7 @@
               "price_before_taxes": 455.06,
               "price_total": 541.1,
               "link": "https://www.google.com/aclk?...",
-              "free_cancellation_until": "2026-12-11",
+              "free_cancellation_until": "2027-03-22",
               "free_cancellation_time": "23:59",
               "refundable": true,
               "meal_plan": "breakfast",

@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "username": "zuck",
+    "posts_limit": 20
+  },
+  "profile": {
+    "user_id": "314216",
+    "username": "zuck",
+    "full_name": "Mark Zuckerberg",
+    "biography": "Mostly superintelligence and MMA takes",
+    "follower_count": 5789537,
+    "is_verified": true,
+    "bio_links": [],
+    "url": "https://www.threads.com/@zuck"
+  },
+  "count": 1,
+  "posts": [
+    {
+      "code": "DgHQuRJm8lC",
+      "username": "zuck",
+      "is_verified": true,
+      "text": "Building open intelligence for everyone.",
+      "like_count": 59803,
+      "reply_count": 192,
+      "repost_count": 4120,
+      "url": "https://www.threads.com/@zuck/post/DgHQuRJm8lC"
+    }
+  ]
+}

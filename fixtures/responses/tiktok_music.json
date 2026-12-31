@@ -1,0 +1,22 @@
+{
+  "search_parameters": {
+    "engine": "/v1/tiktok/music",
+    "music_id": "6746993352891189249"
+  },
+  "music": {
+    "music_id": "6746993352891189249",
+    "title": "Monkeys Spinning Monkeys",
+    "author": "Kevin MacLeod & The Other Studio",
+    "duration": 60,
+    "video_count": 27700000
+  },
+  "videos": [
+    {
+      "id": "7345678901234567890",
+      "description": "#dance",
+      "plays": 5000,
+      "likes": 300
+    }
+  ],
+  "total": 1
+}

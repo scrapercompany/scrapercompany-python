@@ -1,0 +1,32 @@
+{
+  "search_parameters": {
+    "city": "San Francisco",
+    "category": "ai",
+    "limit": 20
+  },
+  "events": [
+    {
+      "id": "evt-abc123",
+      "name": "SF AI Builders Meetup",
+      "url": "https://lu.ma/sf-ai-builders",
+      "description": "Monthly meetup for AI engineers and founders",
+      "start_date": "2026-11-12T18:00:00",
+      "end_date": "2026-11-12T20:00:00",
+      "timezone": "America/Los_Angeles",
+      "category": "Tech",
+      "venue_name": "TechHub SF",
+      "address": "123 Market St",
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "US",
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "organizer": "AI Builders Community",
+      "cover_url": "https://images.lu.ma/cdn-cgi/image/example.jpg",
+      "interested_count": 234,
+      "visibility": "public",
+      "is_online": false
+    }
+  ],
+  "count": 50
+}

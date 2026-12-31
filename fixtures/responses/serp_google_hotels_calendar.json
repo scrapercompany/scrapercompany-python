@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "google_hotels_calendar",
+    "engine": "/v1/serp/google_hotels_calendar",
     "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
     "days": 5,
     "adults": 2,
@@ -10,7 +10,7 @@
   },
   "calendar": [
     {
-      "date": "2026-11-04",
+      "date": "2027-02-13",
       "price": {
         "price": "$327",
         "extracted_price": 327.11
@@ -38,7 +38,7 @@
       }
     },
     {
-      "date": "2026-11-05",
+      "date": "2027-02-14",
       "price": {
         "price": "$324",
         "extracted_price": 324.37

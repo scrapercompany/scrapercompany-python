@@ -1,0 +1,48 @@
+{
+  "search_parameters": {
+    "engine": "/v1/trends/trending",
+    "geo": "US"
+  },
+  "trending_searches": [
+    {
+      "position": 1,
+      "query": "togo vs algeria",
+      "approx_traffic": "500+",
+      "traffic": 500,
+      "pub_date": "Tue, 17 Nov 2026 07:30:00 -0800",
+      "started_at": "2026-11-17T07:30:00-08:00",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "thumbnail_source": "BBC",
+      "news": [
+        {
+          "title": "Algeria vs Togo: Africa Cup of Nations Qualification stats & head-to-head",
+          "link": "https://www.bbc.com/sport/football/live/c620r0842054t",
+          "source": "BBC",
+          "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "query": "kenya vs south africa",
+      "approx_traffic": "200+",
+      "traffic": 200,
+      "pub_date": "Tue, 17 Nov 2026 07:30:00 -0800",
+      "started_at": "2026-11-17T07:30:00-08:00",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmiJaasrvjPg-Tz_RpQ5YamhEXvqOsY5qz5JL5iFFPPqnE8tIIRalkFUWRQqA",
+      "thumbnail_source": "ESPN",
+      "news": [
+        {
+          "title": "Kenya vs. South Africa - AFCON qualifier LIVE updates, as it happens",
+          "link": "https://www.espn.com/espn/story/_/id/50510841/kenya-vs-south-africa-afcon-qualifier-live-updates-happens",
+          "source": "ESPN",
+          "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmiJaasrvjPg-Tz_RpQ5YamhEXvqOsY5qz5JL5iFFPPqnE8tIIRalkFUWRQqA"
+        }
+      ]
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "google_trends"
+  }
+}

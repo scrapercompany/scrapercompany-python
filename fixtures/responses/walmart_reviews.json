@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "walmart_reviews",
+    "engine": "/v1/walmart/reviews",
     "item_id": "5255687930",
     "page": 1,
     "sort": "relevancy"

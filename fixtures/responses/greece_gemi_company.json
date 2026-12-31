@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/greece_gemi/company",
+    "gemi_number": "000237901000",
+    "language": "en"
+  },
+  "gemi_number": "000237901000",
+  "afm": "094014201",
+  "name": "ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ ΤΗΣ ΕΛΛΑΔΟΣ Α.Ε.",
+  "name_latin": "ETHNIKI TRAPEZA TIS ELLADOS A.E.",
+  "legal_type": "SA",
+  "status": "Active",
+  "is_suspended": false,
+  "branch_type": "Ελληνικής Επιχείρησης",
+  "is_branch": false,
+  "is_foreign_branch": false,
+  "date_started": "30/03/1841",
+  "date_gemi_registered": "30/03/1841",
+  "address": "AIOLOU 86, ATHINAION, 10559",
+  "website": "www.nbg.gr",
+  "telephone": "2104848484",
+  "email": "info@example.gr",
+  "chamber_name": "D/nsi Etaireion",
+  "chamber_department": "Commercial",
+  "chamber_registration_number": "71595",
+  "chamber_address": "Πλ. Κάνιγγος, Αθήνα, 10181",
+  "objective": "Banking and financial services.",
+  "url": "https://publicity.businessportal.gr/company/000237901000"
+}

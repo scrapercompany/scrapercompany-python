@@ -1,8 +1,8 @@
 {
   "search_parameters": {
-    "engine": "ota_compare",
-    "check_in_date": "2026-12-15",
-    "check_out_date": "2026-12-16",
+    "engine": "/v1/ota/compare",
+    "check_in_date": "2027-03-26",
+    "check_out_date": "2027-03-27",
     "adults": 2,
     "currency": "USD",
     "booking_pagename": "moxy-boston-downtown",
@@ -79,10 +79,10 @@
     },
     "hotels": {
       "status": "error",
-      "error": "ExpediaBlocked: HTTP 429",
+      "error": "HTTP 429",
       "availability": "blocked",
       "is_soldout": false,
-      "availability_reason": "ExpediaBlocked: HTTP 429"
+      "availability_reason": "HTTP 429"
     }
   },
   "availability": {

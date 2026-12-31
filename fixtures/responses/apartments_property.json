@@ -1,0 +1,51 @@
+{
+  "search_parameters": {
+    "engine": "/v1/apartments/property",
+    "url": "https://www.apartments.com/ellwood-at-lake-travis-austin-tx/4v6169l/",
+    "listing_id": "4v6169l"
+  },
+  "property": {
+    "listing_id": "4v6169l",
+    "name": "Ellwood at Lake Travis",
+    "url": "https://www.apartments.com/ellwood-at-lake-travis-austin-tx/4v6169l/",
+    "description": "Northwest Austin apartment community.",
+    "phone": "+1-737-237-9124",
+    "address": {
+      "street": "7655 N Ranch Road 620",
+      "city": "Austin",
+      "state": "TX",
+      "postal_code": "78726",
+      "country": "US"
+    },
+    "latitude": 30.409,
+    "longitude": -97.852,
+    "rent_min": 851.0,
+    "rent_max": 1808.0,
+    "currency": "USD",
+    "has_rent_specials": true,
+    "floor_plans": [
+      {
+        "rental_key": "by2tzk8",
+        "name": "A2 Lake",
+        "beds": 1,
+        "beds_text": "1 Bed",
+        "baths": 1.0,
+        "baths_text": "1 Bath",
+        "rent_min": 851.0,
+        "rent_max": 1351.0,
+        "sqft_min": 683,
+        "sqft_max": 683,
+        "available_date": "2026-11-26T00:00:00",
+        "available_text": "Available Now",
+        "available": true
+      }
+    ],
+    "images": [
+      "https://images1.apartments.com/sample.jpg"
+    ]
+  },
+  "meta": {
+    "source": "apartments",
+    "time_taken_s": 4.2
+  }
+}

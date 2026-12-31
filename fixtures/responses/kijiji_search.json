@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "engine": "/v1/kijiji/search",
+    "url": "https://www.kijiji.ca/b-for-sale/canada/bike/k0c10l0",
+    "limit": 40
+  },
+  "url": "https://www.kijiji.ca/b-for-sale/canada/bike/k0c10l0",
+  "total": 1,
+  "listings": [
+    {
+      "id": "1744436103",
+      "url": "https://www.kijiji.ca/v-mountain-bike/st-catharines/example/1744436103",
+      "title": "Specialized Rockhopper 29er",
+      "price": 975.0,
+      "currency": "CAD",
+      "location": "St. Catharines",
+      "address": "Oakdale Ave, St. Catharines, L2P 2L3",
+      "latitude": 43.14497,
+      "longitude": -79.21949,
+      "description": "Freshly tuned up.",
+      "photo": "https://media.kijiji.ca/example.jpg",
+      "posted_at": "2026-10-06T01:43:14.000Z"
+    }
+  ]
+}

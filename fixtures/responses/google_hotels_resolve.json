@@ -6,6 +6,7 @@
     "currency": "USD",
     "limit": 3
   },
+  "matched_query": "Hilton Chicago",
   "location": "Chicago",
   "properties": [
     {

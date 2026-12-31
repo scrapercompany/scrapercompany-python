@@ -1,0 +1,120 @@
+{
+  "search_parameters": {
+    "engine": "/v1/openalex/author",
+    "ref": "A5108093963"
+  },
+  "author": {
+    "author_id": "A5108093963",
+    "url": "https://openalex.org/A5108093963",
+    "name": "Geoffrey E. Hinton",
+    "alternate_names": [
+      "Geoffrey Hinton"
+    ],
+    "works_count": 580,
+    "cited_by_count": 686730,
+    "h_index": 161,
+    "i10_index": 336,
+    "two_year_mean_citedness": 70.0,
+    "institutions": [
+      {
+        "institution_id": "I185261750",
+        "name": "University of Toronto",
+        "country_code": "CA",
+        "type": "education"
+      }
+    ],
+    "affiliations": [
+      {
+        "institution_id": "I185261750",
+        "name": "University of Toronto",
+        "country_code": "CA",
+        "years": [
+          2024,
+          2023
+        ]
+      }
+    ],
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "works_count": 5,
+        "cited_by_count": 42000
+      }
+    ],
+    "topics": [
+      {
+        "name": "Neural Networks and Applications",
+        "count": 285,
+        "field": "Computer Science",
+        "domain": "Physical Sciences"
+      }
+    ]
+  },
+  "works": [
+    {
+      "openalex_id": "W2626778328",
+      "url": "https://openalex.org/W2626778328",
+      "doi": "https://doi.org/10.48550/arxiv.1706.03762",
+      "arxiv": "https://arxiv.org/abs/1706.03762",
+      "title": "Attention Is All You Need",
+      "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks.",
+      "publication_year": 2017,
+      "publication_date": "2017-06-12",
+      "type": "article",
+      "language": "en",
+      "is_retracted": false,
+      "authors": [
+        {
+          "author_id": "A5103024730",
+          "name": "Ashish Vaswani",
+          "orcid": "0000-0002-7794-2085",
+          "position": "first",
+          "institutions": [
+            {
+              "institution_id": "I1291425158",
+              "name": "Google (United States)",
+              "country_code": "US",
+              "type": "company"
+            }
+          ]
+        }
+      ],
+      "venue": {
+        "name": "Neural Information Processing Systems",
+        "issn": "1049-5258",
+        "publisher": "NeurIPS Foundation",
+        "type": "conference"
+      },
+      "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+      "pdf_url": "https://arxiv.org/pdf/1706.03762.pdf",
+      "is_open_access": true,
+      "oa_status": "diamond",
+      "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+      "cited_by_count": 128030,
+      "referenced_works_count": 40,
+      "fwci": 512.4,
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 19852
+        }
+      ],
+      "topics": [
+        {
+          "name": "Natural Language Processing Techniques",
+          "score": 0.7822,
+          "subfield": "Artificial Intelligence",
+          "field": "Computer Science",
+          "domain": "Physical Sciences"
+        }
+      ],
+      "keywords": [
+        "Transformer"
+      ]
+    }
+  ],
+  "meta": {
+    "source": "openalex",
+    "time_taken_s": 0.45
+  }
+}

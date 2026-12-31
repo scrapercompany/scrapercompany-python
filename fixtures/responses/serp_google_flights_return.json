@@ -1,7 +1,7 @@
 {
   "departure_airport": "CDG",
   "arrival_airport": "YUL",
-  "departure_date": "2027-02-11",
+  "departure_date": "2027-05-23",
   "currency": "USD",
   "adults": 1,
   "itineraries": [
@@ -12,8 +12,8 @@
             {
               "departure_airport": "CDG",
               "arrival_airport": "ZRH",
-              "departure_time": "2026-11-11T07:15:00",
-              "arrival_time": "2026-11-11T08:35:00",
+              "departure_time": "2027-05-23T07:15:00",
+              "arrival_time": "2027-05-23T08:35:00",
               "airline": "SWISS",
               "airline_code": "LX",
               "flight_number": "LX 647",
@@ -38,8 +38,8 @@
             {
               "departure_airport": "ZRH",
               "arrival_airport": "YUL",
-              "departure_time": "2026-11-11T12:40:00",
-              "arrival_time": "2026-11-11T15:10:00",
+              "departure_time": "2027-05-23T12:40:00",
+              "arrival_time": "2027-05-23T15:10:00",
               "airline": "SWISS",
               "airline_code": "LX",
               "flight_number": "LX 86",
@@ -88,8 +88,8 @@
           "airlines": [
             "SWISS"
           ],
-          "departure_time": "2026-11-11T07:15:00",
-          "arrival_time": "2026-11-11T15:10:00"
+          "departure_time": "2027-05-23T07:15:00",
+          "arrival_time": "2027-05-23T15:10:00"
         }
       ],
       "price": 527.0,
@@ -141,5 +141,5 @@
   ],
   "google_flights_url": "https://www.google.com/travel/flights/search?tfs=CBwQAho_EgoyMDI2LTExLTA0Ih8KA1lVTBIKMjAyNi0xMS0wNBoDQ0RHKgJBQzIDODc0agcIARIDWVVMcgcIARIDQ0RHGh4SCjIwMjYtMTEtMTFqBwgBEgNDREdyBwgBEgNZVUxAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD",
   "source": "rpc",
-  "return_date": "2027-02-11"
+  "return_date": "2027-05-23"
 }

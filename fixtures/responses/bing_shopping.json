@@ -1,0 +1,40 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bing/shopping",
+    "q": "wireless headphones",
+    "market": "en-US"
+  },
+  "shopping_results": [
+    {
+      "position": 1,
+      "offer_id": "353296668217",
+      "title": "Bose Quietcomfort Wireless Bluetooth Headphones, White:- White",
+      "price": "$169.00",
+      "extracted_price": 169.0,
+      "old_price": "$329.00",
+      "extracted_old_price": 329.0,
+      "seller": "Sam's Club",
+      "rating": 4.5,
+      "reviews": "10K+",
+      "thumbnail": "https://th.bing.com/th/id/OPHS.l3ZWk3YNcGnNjw474C474?w=220&h=210&c=17&o=5&pid=21.1",
+      "link": "https://www.bing.com/shop/productdetails?q=wireless+headphones&goid=353296668217&FORM=SHPPDP"
+    },
+    {
+      "position": 2,
+      "offer_id": "380249828810",
+      "title": "Sennheiser Momentum 4 Wireless Headphones In Brown At Nordstrom",
+      "price": "$299.95",
+      "extracted_price": 299.95,
+      "seller": "Nordstrom",
+      "rating": 4.5,
+      "reviews": "1K+",
+      "thumbnail": "https://th.bing.com/th?id=OPHS.gfFapJ0cuok%2beA474C474&w=220&h=210&c=17&o=5&pid=21.1",
+      "link": "https://www.bing.com/shop/productdetails?q=wireless+headphones&goid=380249828810&FORM=SHPPDP"
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "bing_shopping",
+    "elapsed_s": 0.616
+  }
+}

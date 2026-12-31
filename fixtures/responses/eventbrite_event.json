@@ -1,0 +1,25 @@
+{
+  "id": "1033169547809",
+  "name": "Nashville Wine & Chocolate Walk",
+  "url": "https://www.eventbrite.com/e/nashville-wine-chocolate-walk-tickets-1033169547809",
+  "description": "Join us for an evening of wine tasting and chocolate sampling at Nashville's finest shops.",
+  "start_date": "2026-11-15T17:00:00",
+  "end_date": "2026-11-15T20:00:00",
+  "attendance_mode": "OfflineEventAttendanceMode",
+  "venue_name": "Downtown Nashville",
+  "address": "Broadway & 5th Ave",
+  "city": "Nashville",
+  "region": "TN",
+  "postal_code": "37203",
+  "country": "US",
+  "latitude": 36.1627,
+  "longitude": -86.7816,
+  "organizer": "Nashville Events",
+  "price": {
+    "currency": "USD",
+    "min_price": 45.0,
+    "max_price": 45.0,
+    "availability": "InStock"
+  },
+  "source_url": "https://www.eventbrite.com/e/nashville-wine-chocolate-walk-tickets-1033169547809"
+}

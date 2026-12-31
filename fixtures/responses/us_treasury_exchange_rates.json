@@ -1,0 +1,19 @@
+{
+  "search_parameters": {
+    "country": "Canada",
+    "page": 1,
+    "limit": 10
+  },
+  "count": 1,
+  "total_records": 104,
+  "page": 1,
+  "has_more": true,
+  "rates": [
+    {
+      "country": "Canada",
+      "currency": "Dollar",
+      "country_currency": "Canada-Dollar",
+      "units_per_usd": 1.418
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/packagist/package",
+    "package": "laravel/framework"
+  },
+  "package": {
+    "name": "laravel/framework",
+    "description": "The Laravel Framework.",
+    "type": "library",
+    "language": "PHP",
+    "latest_version": "v13.44.1",
+    "versions_count": 980,
+    "license": [
+      "MIT"
+    ],
+    "keywords": [
+      "framework",
+      "laravel"
+    ],
+    "repository_url": "https://github.com/laravel/framework",
+    "packagist_url": "https://packagist.org/packages/laravel/framework",
+    "downloads_total": 637915139,
+    "downloads_monthly": 14200000,
+    "downloads_daily": 480000,
+    "favers": 34210,
+    "dependents": 28400,
+    "suggesters": 120,
+    "github_stars": 34210,
+    "github_watchers": 1250,
+    "github_forks": 11400,
+    "github_open_issues": 42,
+    "maintainers": [
+      "taylorotwell",
+      "driesvints"
+    ],
+    "created_at": "2013-01-10T21:31:35+00:00",
+    "abandoned": false
+  }
+}

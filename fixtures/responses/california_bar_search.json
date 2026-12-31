@@ -1,0 +1,19 @@
+{
+  "search_parameters": {
+    "engine": "/v1/california_bar/search",
+    "query": "Smith",
+    "limit": 25
+  },
+  "total_matched": 500,
+  "count": 1,
+  "attorneys": [
+    {
+      "bar_number": "230000",
+      "name": "Surname, Firstname Middle",
+      "status": "Active",
+      "city": "Springville",
+      "admission_date": "January 2004",
+      "profile_url": "https://apps.calbar.ca.gov/attorney/Licensee/Detail/230000"
+    }
+  ]
+}

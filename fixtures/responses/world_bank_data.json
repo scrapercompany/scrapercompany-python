@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/world_bank/data",
+    "country": "US",
+    "indicator": "NY.GDP.MKTP.CD",
+    "date_range": "2020:2025",
+    "page": 1,
+    "limit": 50
+  },
+  "country": "US",
+  "indicator": "NY.GDP.MKTP.CD",
+  "last_updated": "2026-11-11",
+  "count": 1,
+  "total_results": 6,
+  "page": 1,
+  "total_pages": 1,
+  "has_more": false,
+  "observations": [
+    {
+      "indicator_id": "NY.GDP.MKTP.CD",
+      "indicator_name": "GDP (current US$)",
+      "country_id": "US",
+      "country_iso3": "USA",
+      "country_name": "United States",
+      "year": "2025",
+      "value": 30769700000000
+    }
+  ]
+}

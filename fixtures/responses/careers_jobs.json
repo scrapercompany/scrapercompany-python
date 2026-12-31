@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "careers_jobs",
+    "engine": "/v1/careers/jobs",
     "url": "https://www.figma.com/careers/",
     "q": "engineer",
     "remote_only": false,
@@ -60,7 +60,6 @@
     "elapsed_s": 0.512,
     "scanned": 155,
     "matched": 31,
-    "detected_by": "page",
     "pages_fetched": 1
   }
 }

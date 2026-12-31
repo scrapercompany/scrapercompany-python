@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "google_maps_search",
+    "engine": "/v1/maps/search",
     "q": "Hilton Chicago",
     "gl": "us",
     "hl": "en"

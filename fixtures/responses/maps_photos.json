@@ -1,0 +1,31 @@
+{
+  "search_parameters": {
+    "engine": "/v1/maps/photos",
+    "query": "Joe's Pizza Greenwich Village New York",
+    "place_token": "0x89c259924a960df1:0x43b20488619b3f43",
+    "gl": "us",
+    "hl": "en",
+    "limit": 30
+  },
+  "place": {
+    "name": "Joe's Pizza",
+    "place_token": "0x89c259924a960df1:0x43b20488619b3f43",
+    "place_id": "ChIJ8Q2WSpJZwokRQz-bYYgEskM",
+    "address": "7 Carmine St, New York, NY 10014",
+    "category": "Pizza restaurant",
+    "rating": 4.4,
+    "total_reviews": 10903,
+    "link": "https://www.google.com/maps/place/?q=place_id:ChIJ8Q2WSpJZwokRQz-bYYgEskM"
+  },
+  "count": 1,
+  "photos": [
+    {
+      "photo_id": "CIABIhANkpofWQ34sU-G7n2te4Nj",
+      "url": "https://lh3.googleusercontent.com/grass-cs/sample=k-no",
+      "width": 3000,
+      "height": 4000,
+      "source": "review",
+      "author": "Marvin Harris"
+    }
+  ]
+}

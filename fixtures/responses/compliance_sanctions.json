@@ -1,0 +1,26 @@
+{
+  "query": "Aerocaribbean",
+  "matched": true,
+  "match_count": 1,
+  "lists_checked": [
+    "OFAC_SDN (19618 entries)",
+    "UN_SC (1008 entries)"
+  ],
+  "matches": [
+    {
+      "score": 90,
+      "source": "OFAC_SDN",
+      "id": "36",
+      "name": "AEROCARIBBEAN AIRLINES",
+      "entity_type": "entity",
+      "programs": [
+        "CUBA"
+      ],
+      "aliases": []
+    }
+  ],
+  "meta": {
+    "source": "sanctions",
+    "elapsed_s": 0.02
+  }
+}

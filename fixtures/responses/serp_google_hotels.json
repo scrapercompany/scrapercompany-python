@@ -6,10 +6,10 @@
     "total_time_taken": 1.89
   },
   "search_parameters": {
-    "engine": "google_hotels",
+    "engine": "/v1/serp/google_hotels",
     "q": "hotels in Montreal",
-    "check_in_date": "2027-01-21",
-    "check_out_date": "2027-01-23",
+    "check_in_date": "2027-05-02",
+    "check_out_date": "2027-05-04",
     "adults": 2,
     "currency": "CAD",
     "gl": "ca",

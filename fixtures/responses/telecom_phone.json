@@ -1,0 +1,15 @@
+{
+  "input": "+1 (800) 555-0199",
+  "valid": true,
+  "e164": "+18005550199",
+  "country_dial_code": "+1",
+  "country_code": "US/CA",
+  "country": "North America (NANP)",
+  "national_number": "8005550199",
+  "area_code": "800",
+  "line_type": "toll_free",
+  "meta": {
+    "source": "itu_e164",
+    "elapsed_s": 0.001
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "search_parameters": {
+    "engine": "/v1/gleif/relationships",
+    "lei": "HWUPKR0MPOU8FGXBT394",
+    "children_limit": 20
+  },
+  "lei": "HWUPKR0MPOU8FGXBT394",
+  "legal_name": "Apple Inc.",
+  "direct_children_total": 12,
+  "ultimate_children_total": 14,
+  "direct_children": [
+    {
+      "lei": "5493007K7P6J0V8Y6F21",
+      "legal_name": "Apple Operations International Limited",
+      "status": "ACTIVE",
+      "country": "IE",
+      "city": "Cork",
+      "url": "https://search.gleif.org/#/record/5493007K7P6J0V8Y6F21"
+    }
+  ],
+  "ultimate_children": []
+}

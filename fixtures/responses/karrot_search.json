@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "engine": "/v1/karrot/search",
+    "query": "bike",
+    "region": "ca",
+    "limit": 60
+  },
+  "url": "https://www.karrotmarket.com/ca/buy-sell/all/?search=bike",
+  "total": 1,
+  "listings": [
+    {
+      "id": "w1sc3r6t4z2p",
+      "url": "https://www.karrotmarket.com/ca/buy-sell/w1sc3r6t4z2p/",
+      "title": "Portland Design Works Radbot 1000 Bicycle Tail Light",
+      "price": 30.0,
+      "currency": "CAD",
+      "photo": "https://img.ca.gcp-karroter.net/example.webp"
+    }
+  ]
+}

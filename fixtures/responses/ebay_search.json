@@ -1,0 +1,35 @@
+{
+  "search_parameters": {
+    "engine": "/v1/retail/ebay/search",
+    "q": "nintendo switch 2",
+    "market": "US",
+    "page": 1
+  },
+  "listings": [
+    {
+      "item_id": "318850823108",
+      "title": "Presale Nintendo Switch 2 Pro Controller The Legend of Zelda w/Stand -October 29",
+      "subtitle": "Nintendo Switch · Nintendo Switch",
+      "price": 178.0,
+      "price_text": "$178.00",
+      "currency": "USD",
+      "buying_format": "buy_it_now",
+      "best_offer": true,
+      "shipping_text": "+$15.00 delivery",
+      "shipping_cost": 15.0,
+      "location": "Japan",
+      "sold": 66,
+      "seller": "pocketculture_jp",
+      "seller_feedback_percent": 100.0,
+      "seller_feedback_count": 4900,
+      "image": "https://i.ebayimg.com/images/g/fREAAeSwGONqohFf/s-l500.jpg",
+      "url": "https://www.ebay.com/itm/318850823108"
+    }
+  ],
+  "total": 1,
+  "total_results": 4900,
+  "meta": {
+    "source": "ebay",
+    "elapsed_s": 1.4
+  }
+}

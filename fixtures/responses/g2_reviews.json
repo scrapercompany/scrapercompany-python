@@ -1,27 +1,33 @@
 {
   "search_parameters": {
-    "engine": "g2_reviews",
+    "engine": "/v1/g2/reviews",
     "product": "slack",
     "page": 1
   },
   "product": {
     "name": "Slack",
-    "rating": 4.5,
-    "ratings_count": 33100
+    "url": "https://www.g2.com/products/slack/reviews"
   },
   "reviews": [
     {
       "source": "g2",
-      "rating": 5.0,
+      "review_id": "14162831",
+      "rating": 4.0,
       "title": "Great for teams",
       "text": "Keeps everyone in sync.",
-      "date": "2026-09-01",
-      "author": "Example Author"
+      "negative_text": "Notifications can pile up.",
+      "date": "2026-11-20",
+      "author": "Example A.",
+      "url": "https://www.g2.com/products/slack/reviews/slack-review-14162831",
+      "labels": [
+        "role: G2 User",
+        "size: 11-50 employees"
+      ]
     }
   ],
   "total": 1,
   "meta": {
     "source": "g2",
-    "elapsed_s": 0.0
+    "elapsed_s": 0.9
   }
 }

@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "engine": "/v1/x/user",
+    "handle": "@NASA"
+  },
+  "user": {
+    "user_id": "11348282",
+    "handle": "NASA",
+    "name": "NASA",
+    "description": "Making the seemingly impossible, possible.",
+    "location": "Pale Blue Dot",
+    "url": "http://www.nasa.gov/",
+    "followers": 92258771,
+    "following": 115,
+    "tweets_count": 74534,
+    "verified": true,
+    "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+    "link": "https://x.com/NASA"
+  }
+}

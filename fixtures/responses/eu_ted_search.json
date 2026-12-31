@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/eu_ted/search",
+    "query": "software",
+    "buyer_country": "DEU",
+    "page": 1,
+    "limit": 20
+  },
+  "expert_query": "FT ~ \"software\" AND buyer-country = \"DEU\"",
+  "page": 1,
+  "limit": 20,
+  "total_count": 12450,
+  "has_more": true,
+  "notices": [
+    {
+      "publication_number": "418722-2016",
+      "url": "https://ted.europa.eu/en/notice/-/detail/418722-2016",
+      "title": "Framework contract for software implementation services",
+      "buyer_name": "European Border and Coast Guard Agency — Frontex",
+      "buyer_country": [
+        "POL"
+      ],
+      "publication_date": "2026-10-15+02:00",
+      "deadline_date": "2026-12-01T12:00:00Z",
+      "notice_type": "cn-standard",
+      "procedure_type": "open",
+      "cpv_codes": [
+        "48000000"
+      ],
+      "estimated_value": 1500000.0,
+      "currency": "EUR"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "search_parameters": {
+    "engine": "/v1/tiktok/location",
+    "place": "newyork"
+  },
+  "location": {
+    "place": "newyork"
+  },
+  "videos": [
+    {
+      "id": "7345678901234567890",
+      "description": "NYC",
+      "plays": 5000,
+      "likes": 300
+    }
+  ],
+  "total": 1
+}

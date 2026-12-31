@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "engine": "/v1/nhtsa/recalls",
+    "make": "Tesla",
+    "model": "Model 3",
+    "model_year": 2023,
+    "limit": 25
+  },
+  "total_results": 12,
+  "count": 1,
+  "recalls": [
+    {
+      "campaign_number": "22V844000",
+      "manufacturer": "Tesla, Inc.",
+      "component": "EXTERIOR LIGHTING",
+      "summary": "Taillights may intermittently fail to illuminate.",
+      "consequence": "Reduced rear visibility increases crash risk.",
+      "remedy": "Tesla released an over-the-air software update free of charge.",
+      "report_received_date": "15/11/2022",
+      "park_it": false,
+      "park_outside": false,
+      "over_the_air_update": true
+    }
+  ]
+}

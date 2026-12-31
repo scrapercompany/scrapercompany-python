@@ -1,0 +1,38 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bilibili/search",
+    "query": "python",
+    "order": "totalrank",
+    "page": 1
+  },
+  "query": "python",
+  "order": "totalrank",
+  "page": 1,
+  "total_results": 1000,
+  "total_pages": 50,
+  "has_more": true,
+  "videos": [
+    {
+      "bvid": "BV1BR1uzxE2C",
+      "aid": 117694133175731,
+      "title": "Python Tutorial",
+      "description": "Complete guide.",
+      "author": "TechChannel",
+      "mid": 3707003708901709,
+      "category": "Technology",
+      "duration": "14:05",
+      "pubdate": 1760500000,
+      "views": 120000,
+      "danmaku": 450,
+      "favorites": 3100,
+      "comments": 210,
+      "likes": 4500,
+      "tags": [
+        "python",
+        "coding"
+      ],
+      "thumbnail_url": "https://i0.hdslb.com/bfs/archive/example.jpg",
+      "url": "https://www.bilibili.com/video/BV1BR1uzxE2C"
+    }
+  ]
+}

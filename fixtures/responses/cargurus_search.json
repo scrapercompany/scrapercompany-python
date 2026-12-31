@@ -1,0 +1,78 @@
+{
+  "search_parameters": {
+    "engine": "/v1/cargurus/search",
+    "zip_code": "10001",
+    "distance": 50,
+    "entity_id": "d292",
+    "make": "Toyota",
+    "model": "Camry",
+    "condition": "used",
+    "sort": "best_match",
+    "page": 1,
+    "page_size": 24
+  },
+  "search_information": {
+    "page": 1,
+    "page_size": 24,
+    "offset": 0,
+    "results_on_page": 24,
+    "has_more": true,
+    "time_taken_s": 0.35
+  },
+  "listings": [
+    {
+      "listing_id": "447834884",
+      "title": "2024 Honda CR-V EX AWD",
+      "url": "https://www.cargurus.com/Cars/inventorylisting/vdp.action?listingId=447834884",
+      "year": 2024,
+      "make": "Honda",
+      "make_id": "m6",
+      "model": "CR-V",
+      "model_id": "d589",
+      "trim": "EX AWD",
+      "vin": "2HKRS4H48RH410352",
+      "stock_number": "P1234",
+      "price": 26495.0,
+      "total_price": 27394.0,
+      "expected_price": 25820.0,
+      "msrp": 31100.0,
+      "price_differential": -675.0,
+      "currency": "USD",
+      "deal_rating": "FAIR_PRICE",
+      "deal_score": 2.93,
+      "days_on_market": 42,
+      "mileage": 43713,
+      "body_type": "SUV / Crossover",
+      "transmission": "Continuously Variable Transmission",
+      "drivetrain": "All-Wheel Drive",
+      "fuel_type": "Gasoline",
+      "engine": "1.5L I4",
+      "mpg_city": 27.0,
+      "mpg_highway": 32.0,
+      "mpg_combined": 29.25,
+      "exterior_color": "Blue",
+      "interior_color": "Gray",
+      "doors": "4 doors",
+      "options": [
+        "Backup Camera",
+        "CarPlay"
+      ],
+      "seller": {
+        "seller_id": 646438,
+        "type": "DEALER",
+        "name": "Ramsey Alfa Romeo Fiat",
+        "city": "Upper Saddle River, NJ",
+        "region": "NJ",
+        "postal_code": "07458",
+        "distance_miles": 21.8,
+        "phone": "(844) 761-3818",
+        "franchise_dealer": true,
+        "nationwide_shipping": true
+      },
+      "image": "https://static.cargurus.com/images/forsale/sample.jpeg"
+    }
+  ],
+  "meta": {
+    "source": "cargurus"
+  }
+}

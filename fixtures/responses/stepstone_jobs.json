@@ -1,0 +1,51 @@
+{
+  "search_parameters": {
+    "engine": "/v1/stepstone/jobs",
+    "country": "de",
+    "keywords": "python entwickler",
+    "location": "Berlin",
+    "page": 1,
+    "sort": "relevance"
+  },
+  "search_information": {
+    "total_results": 40,
+    "page": 1,
+    "page_count": 2,
+    "page_size": 25
+  },
+  "jobs_results": [
+    {
+      "job_id": "14631300",
+      "title": "Senior Python Entwickler (m/w/d)",
+      "company": "Digital.Wolff, Plötz & Co GmbH",
+      "company_id": "5244835",
+      "company_logo": "https://www.stepstone.de/upload_de/logo/alt/238901.png",
+      "company_url": "https://www.stepstone.de/cmp/de/digitalwolff_plötz-&-co-gmbh-5244835/jobs",
+      "location": "Berlin",
+      "posted_at": "2026-11-16T02:44:49.777Z",
+      "valid_until": "2026-12-16T02:44:49.777Z",
+      "link": "https://www.stepstone.de/stellenangebote--Senior-Python-Entwickler-m-w-d-Berlin-Digital-Wolff-Ploetz-Co-GmbH--14631300-inline.html",
+      "snippet": "Gesucht wird ein Senior Python Entwickler (m/w/d) für Backend-Programmierung mit Django und REST-APIs.",
+      "salary": {
+        "min": 46000,
+        "max": 65000,
+        "currency": "EUR",
+        "period": "year",
+        "estimated": true
+      },
+      "home_office": true,
+      "match_type": "main",
+      "labels": [
+        "QUICK_APPLY"
+      ],
+      "easy_apply": true,
+      "sponsored": false,
+      "top_job": false,
+      "anonymous": false
+    }
+  ],
+  "meta": {
+    "source": "stepstone",
+    "url": "https://www.stepstone.de/work/python%20entwickler?where=Berlin"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ticketmaster/search",
+    "q": "chicago bulls",
+    "page": 0
+  },
+  "url": "https://www.ticketmaster.com/search?q=chicago+bulls",
+  "total": 206,
+  "events": [
+    {
+      "id": "3B006511E91E862F",
+      "discovery_id": "G5diZ_o6t6IbR",
+      "url": "https://www.ticketmaster.com/new-york-knicks-vs-chicago-bulls-new-york-new-york-11-04-2026/event/3B006511E91E862F",
+      "title": "New York Knicks vs. Chicago Bulls",
+      "start_date": "2026-11-05T00:30:00Z",
+      "onsale_date": "2026-09-16T16:00:00Z",
+      "timezone": "America/New_York",
+      "status": {
+        "cancelled": false,
+        "postponed": false,
+        "rescheduled": false,
+        "tba": false,
+        "sold_out": false,
+        "limited_availability": false,
+        "virtual": false
+      },
+      "artists": [
+        "New York Knicks",
+        "Chicago Bulls"
+      ],
+      "category": "KZFzniwnSyZfZ7v7nE",
+      "venue": {
+        "name": "Madison Square Garden",
+        "address": "7th Ave & 32nd Street",
+        "city": "New York",
+        "state": "NY",
+        "postal_code": "10001",
+        "country": "US",
+        "latitude": 40.7497062,
+        "longitude": -73.9916006,
+        "url": "https://www.ticketmaster.com/madison-square-garden-tickets-new-york/venue/483329"
+      }
+    }
+  ]
+}

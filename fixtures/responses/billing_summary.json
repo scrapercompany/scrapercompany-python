@@ -16,7 +16,8 @@
     "credits_used": 1790,
     "credits_refunded": 0,
     "billable_requests": 312,
-    "credits_adjusted": 0
+    "credits_adjusted": 0,
+    "filled_balance": 47500
   },
   "period": {
     "start": "2026-10-01T00:00:00+00:00",

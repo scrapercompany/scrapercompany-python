@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/substack/search",
+    "query": "ai",
+    "page": 0
+  },
+  "query": "ai",
+  "page": 0,
+  "has_more": true,
+  "publications": [
+    {
+      "id": 10845,
+      "name": "Lenny's Newsletter",
+      "subdomain": "lenny",
+      "custom_domain": "www.lennysnewsletter.com",
+      "url": "https://www.lennysnewsletter.com",
+      "author_name": "Lenny Rachitsky",
+      "author_handle": "lenny",
+      "description": "A weekly advice column about building product and growth.",
+      "language": "en",
+      "ranking_detail": "#1 in Business",
+      "reader_scale": "1,000,000+",
+      "logo_url": "https://substack-post-media.s3.amazonaws.com/example.png",
+      "has_podcast": true,
+      "created_at": "2020-01-15T12:00:00Z"
+    }
+  ]
+}

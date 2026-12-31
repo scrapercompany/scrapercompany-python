@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "expedia_search",
+    "engine": "/v1/ota/expedia/search",
     "name": "Hilton Chicago",
     "city": "Chicago",
     "market": "US",

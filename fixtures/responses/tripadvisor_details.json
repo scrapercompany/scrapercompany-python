@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "tripadvisor_details",
+    "engine": "/v1/ota/tripadvisor/details",
     "location_id": "535627"
   },
   "details": {
@@ -8,78 +8,36 @@
     "type": "restaurant",
     "name": "Neptune Oyster",
     "url": "https://www.tripadvisor.com/Restaurant_Review-g60745-d535627-Reviews-Neptune_Oyster-Boston_Massachusetts.html",
-    "address": "63 Salem St Ste 1, Boston, MA 02113",
+    "address": "63 Salem St, Boston, Massachusetts",
     "address_parts": {
-      "street1": "63 Salem St",
-      "street2": "Ste 1",
-      "city": "Boston",
-      "state": "MA",
-      "country": "United States",
-      "postalcode": "02113"
+      "street1": "63 Salem St"
     },
     "coordinates": {
       "latitude": 42.36327,
-      "longitude": -71.05601
+      "longitude": -71.056007
     },
-    "timezone": "America/New_York",
     "rating": 4.4,
+    "rating_basis": "average of rating_breakdown",
     "review_count": 2149,
-    "ranking": {
-      "text": "#74 of 3,095 places to eat in Boston",
-      "position": 74,
-      "of": 3095,
-      "category": "restaurant",
-      "geo": "Boston",
-      "geo_id": "60745"
-    },
-    "category": "Restaurant",
-    "subcategories": [
-      "Sit down"
-    ],
-    "cuisines": [
-      "American",
-      "Seafood"
-    ],
+    "subcategories": [],
+    "cuisines": [],
     "dietary_restrictions": [],
     "tags": [],
     "amenities": [],
     "awards": [],
-    "price_range": "$21 - $60",
-    "phone": "+1 617-742-3474",
-    "website": "https://www.neptuneoyster.com/",
-    "hours": {
-      "week_ranges": [
-        [
-          {
-            "open_time": 660,
-            "close_time": 1290
-          }
-        ]
-      ],
-      "timezone": "America/New_York"
-    },
-    "neighborhoods": [
-      "North End"
-    ],
+    "neighborhoods": [],
     "geo_hierarchy": [
       {
-        "name": "Boston",
-        "location_id": "60745",
-        "level": "City"
+        "name": "Boston"
       },
       {
-        "name": "Massachusetts",
-        "location_id": "28942",
-        "level": "State"
+        "name": "Massachusetts"
       }
     ],
-    "is_closed": false,
     "photo": {
-      "id": "418174987",
-      "url": "https://media-cdn.tripadvisor.com/media/photo-o/18/ec/d8/0b/lobster-roll-and-fries.jpg",
-      "width": 5016,
-      "height": 3344,
-      "caption": "Lobster roll and fries"
+      "url": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/ec/d8/0b/lobster-roll-and-fries.jpg?w=1200&h=800&s=1",
+      "width": 1200,
+      "height": 800
     },
     "rating_breakdown": {
       "5": 1388,

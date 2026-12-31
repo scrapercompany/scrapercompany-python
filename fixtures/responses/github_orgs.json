@@ -1,0 +1,17 @@
+{
+  "search_parameters": {
+    "engine": "/v1/github/orgs",
+    "query": "type:org created:>2026-01-01",
+    "limit": 20,
+    "page": 1
+  },
+  "total_count": 2446735,
+  "count": 1,
+  "organizations": [
+    {
+      "login": "openclaw",
+      "id": 252820863,
+      "url": "https://github.com/openclaw"
+    }
+  ]
+}

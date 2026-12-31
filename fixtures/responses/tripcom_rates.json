@@ -1,0 +1,59 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ota/tripcom",
+    "hotel_id": "2138139",
+    "city_id": "549",
+    "check_in_date": "2027-06-21",
+    "check_out_date": "2027-06-23",
+    "nights": 2,
+    "adults": 2,
+    "children": 0,
+    "rooms": 1,
+    "currency": "USD"
+  },
+  "hotel": {
+    "hotel_id": "2138139",
+    "name": "Hilton Chicago",
+    "star_rating": 4,
+    "city": "Chicago",
+    "city_id": "549",
+    "available": true,
+    "nightly": 161.0,
+    "total": 441.46,
+    "currency": "USD",
+    "display_price": "US$161",
+    "price_breakdown": {
+      "room_subtotal": 321.3,
+      "taxes_and_fees_online": 60.72,
+      "prepay_total": 382.02,
+      "due_at_hotel_total": 59.44,
+      "due_at_hotel_items": [
+        {
+          "title": "Other taxes",
+          "amount": 9.44,
+          "text": "US$9.44"
+        },
+        {
+          "title": "Mandatory fee",
+          "amount": 50.0,
+          "text": "US$50.00"
+        }
+      ],
+      "total": 441.46
+    }
+  },
+  "rooms": [
+    {
+      "room_id": "1533821745",
+      "room_name": "King Room",
+      "nightly": 161.0,
+      "total": 441.46,
+      "currency": "USD"
+    }
+  ],
+  "meta": {
+    "source": "tripcom",
+    "nights": 2,
+    "elapsed_s": 0.65
+  }
+}

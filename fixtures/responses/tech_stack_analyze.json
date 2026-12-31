@@ -1,0 +1,47 @@
+{
+  "search_parameters": {
+    "url_or_domain": "stripe.com",
+    "include_rdap": true
+  },
+  "domain": "stripe.com",
+  "final_url": "https://stripe.com/",
+  "http_status": 200,
+  "page_title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+  "technologies": [
+    {
+      "name": "Next.js",
+      "category": "framework"
+    },
+    {
+      "name": "Nginx",
+      "category": "server"
+    }
+  ],
+  "technologies_count": 2,
+  "categories": {
+    "framework": [
+      "Next.js"
+    ],
+    "server": [
+      "Nginx"
+    ]
+  },
+  "server": "nginx",
+  "dns": {
+    "nameservers": [
+      "ns-499.awsdns-62.com"
+    ],
+    "mx_hosts": [
+      "aspmx.l.google.com"
+    ],
+    "txt_verifications": [
+      "Google Search Console"
+    ]
+  },
+  "rdap": {
+    "domain": "stripe.com",
+    "registrar": "SafeNames Ltd.",
+    "domain_age_days": 11340,
+    "dnssec_signed": false
+  }
+}

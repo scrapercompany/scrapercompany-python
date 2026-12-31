@@ -1,0 +1,47 @@
+{
+  "search_parameters": {
+    "engine": "/v1/genius/song",
+    "song_id": 10359264
+  },
+  "song": {
+    "id": 10359264,
+    "title": "Not Like Us",
+    "full_title": "Not Like Us by Kendrick Lamar",
+    "artist_names": "Kendrick Lamar",
+    "primary_artist": {
+      "id": 1421,
+      "name": "Kendrick Lamar",
+      "url": "https://genius.com/artists/Kendrick-lamar"
+    },
+    "url": "https://genius.com/Kendrick-lamar-not-like-us-lyrics",
+    "release_date": "May 4, 2024",
+    "explicit": true,
+    "pageviews": 18500000,
+    "annotation_count": 48,
+    "comment_count": 920,
+    "featured_artists": [],
+    "producer_artists": [
+      {
+        "id": 2345,
+        "name": "Mustard",
+        "url": "https://genius.com/artists/Mustard"
+      }
+    ],
+    "writer_artists": [
+      {
+        "id": 1421,
+        "name": "Kendrick Lamar",
+        "url": "https://genius.com/artists/Kendrick-lamar"
+      }
+    ],
+    "media": [
+      {
+        "provider": "youtube",
+        "url": "https://www.youtube.com/watch?v=T6eK-2OQtew"
+      }
+    ],
+    "apple_music_id": "1744776167",
+    "description": "West Coast anthem produced by Mustard.",
+    "image_url": "https://images.genius.com/cover.jpg"
+  }
+}

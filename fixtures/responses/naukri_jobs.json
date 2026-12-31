@@ -1,0 +1,58 @@
+{
+  "search_parameters": {
+    "engine": "/v1/naukri/jobs",
+    "keywords": "python developer",
+    "location": "bangalore",
+    "page": 1
+  },
+  "jobs_results": [
+    {
+      "job_id": "131126000185",
+      "title": "Python Developer",
+      "company": "Synechron",
+      "company_id": "443",
+      "company_logo": "https://img.naukimg.com/logo_images/groups/v1/419316.gif",
+      "company_rating": 3.4,
+      "company_reviews": 4214,
+      "location": "Bengaluru",
+      "locations": [
+        "Bengaluru"
+      ],
+      "experience": {
+        "text": "4-7 Yrs",
+        "min_years": 4,
+        "max_years": 7
+      },
+      "salary": {
+        "text": "12-22 Lacs PA",
+        "disclosed": true,
+        "min": 1200000,
+        "max": 2200000,
+        "currency": "INR",
+        "period": "year"
+      },
+      "skills": [
+        "Unix",
+        "SQL",
+        "Python",
+        "Python Development",
+        "Scripting",
+        "Shell scripting",
+        "API",
+        "Development"
+      ],
+      "snippet": "Required Skills:\n\na) Mandatory - Hands-on experience in at least one coding language: Python\n\nb) Mandatory - Hands-on experience in databases: SQL / Oracle / Teradata / Hadoop / Snowflake",
+      "posted": "3 Days Ago",
+      "posted_at": "2026-11-12T19:29:39Z",
+      "walk_in": false,
+      "apply_on_company_site": false,
+      "link": "https://www.naukri.com/job-listings-python-developer-synechron-bengaluru-4-to-7-years-131126000185"
+    }
+  ],
+  "total": 9919,
+  "next_page": 2,
+  "meta": {
+    "source": "naukri",
+    "elapsed_s": 1.21
+  }
+}

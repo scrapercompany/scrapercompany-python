@@ -1,0 +1,26 @@
+{
+  "search_parameters": {
+    "engine": "/v1/kick/channel",
+    "slug": "xqc"
+  },
+  "channel": {
+    "id": 668,
+    "user_id": 676,
+    "slug": "xqc",
+    "username": "xQc",
+    "url": "https://kick.com/xqc",
+    "bio": "Variety streamer.",
+    "profile_pic": "https://files.kick.com/images/user/676/profile.jpg",
+    "followers_count": 1894174,
+    "is_verified": true,
+    "is_banned": false,
+    "is_live": false,
+    "recent_categories": [
+      "Just Chatting"
+    ],
+    "socials": {
+      "twitter": "xqc",
+      "youtube": "xqcow"
+    }
+  }
+}

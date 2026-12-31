@@ -12,7 +12,7 @@
     "upstream_requests": 7
   },
   "search_parameters": {
-    "engine": "airbnb_property_availability_calendar",
+    "engine": "/v1/serp/airbnb_property_availability_calendar",
     "airbnb_domain": "airbnb.ca",
     "property_id": "34397368",
     "start_month": 10,
@@ -29,7 +29,7 @@
       "month": 10,
       "days": [
         {
-          "date": "2027-01-13",
+          "date": "2027-04-24",
           "is_available": true,
           "is_available_for_checkin": true,
           "is_available_for_checkout": true,
@@ -39,7 +39,7 @@
           "price_status": "not_sampled"
         },
         {
-          "date": "2027-01-14",
+          "date": "2027-04-25",
           "is_available": true,
           "is_available_for_checkin": true,
           "is_available_for_checkout": true,
@@ -48,8 +48,8 @@
           "max_nights": 27,
           "price_status": "priced",
           "price": {
-            "check_in_date": "2027-01-14",
-            "check_out_date": "2027-01-16",
+            "check_in_date": "2027-04-25",
+            "check_out_date": "2027-04-27",
             "currency": "CAD",
             "price_per_night": "$178.00 CAD",
             "extracted_price_per_night": 178.0,

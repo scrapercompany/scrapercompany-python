@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "/v1/vscode_marketplace/extension",
+    "extension_id": "ms-python.python"
+  },
+  "extension": {
+    "extension_id": "ms-python.python",
+    "display_name": "Python",
+    "short_description": "Python language support with IntelliSense, linting, debugging.",
+    "url": "https://marketplace.visualstudio.com/items?itemName=ms-python.python",
+    "publisher_name": "ms-python",
+    "publisher_display_name": "Microsoft",
+    "publisher_domain": "https://microsoft.com",
+    "is_domain_verified": true,
+    "version": "2026.11.0",
+    "last_updated": "2026-11-06T12:00:00Z",
+    "published_date": "2016-01-22T00:00:00Z",
+    "installs": 247423193,
+    "average_rating": 4.21,
+    "rating_count": 780,
+    "trending_daily": 12.5,
+    "categories": [
+      "Programming Languages",
+      "Linters",
+      "Debuggers"
+    ],
+    "tags": [
+      "python",
+      "jupyter",
+      "linting"
+    ],
+    "repository_url": "https://github.com/Microsoft/vscode-python.git",
+    "homepage_url": "https://code.visualstudio.com/docs/languages/python",
+    "support_url": "https://github.com/Microsoft/vscode-python/issues"
+  }
+}

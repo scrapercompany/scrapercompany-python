@@ -1,0 +1,26 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bayt/jobs",
+    "query": "python",
+    "country": "international",
+    "page": 1
+  },
+  "query": "python",
+  "country": "international",
+  "page": 1,
+  "total_count": 420,
+  "has_more": true,
+  "jobs": [
+    {
+      "job_id": "5514243",
+      "title": "Senior Python Engineer",
+      "company": "Al Futtaim Group",
+      "location": "Dubai, UAE",
+      "summary": "Build scalable backend platforms in Python.",
+      "date_posted": "3 days ago",
+      "is_remote": false,
+      "logo_url": "https://secure.b8cdn.com/example.png",
+      "url": "https://www.bayt.com/en/uae/jobs/senior-python-engineer-5514243/"
+    }
+  ]
+}

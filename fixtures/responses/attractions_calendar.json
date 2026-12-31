@@ -1,0 +1,92 @@
+{
+  "search_parameters": {
+    "engine": "/v1/attractions/calendar",
+    "park": "parc-asterix",
+    "start_date": "2027-05-13",
+    "end_date": "2027-05-19"
+  },
+  "park": {
+    "id": "parc-asterix",
+    "name": "Parc Astérix",
+    "operator": "Compagnie des Alpes",
+    "country": "FR",
+    "timezone": "Europe/Paris",
+    "currency": "EUR",
+    "website": "https://www.parcasterix.fr",
+    "capacity": false
+  },
+  "calendar": [
+    {
+      "date": "2027-05-13",
+      "status": "open",
+      "price": 49.0,
+      "currency": "EUR",
+      "tickets": [
+        {
+          "name": "Single tariff",
+          "visitor_type": "any",
+          "price": 49.0,
+          "currency": "EUR",
+          "product_id": "TPAD1BIN0391"
+        }
+      ]
+    },
+    {
+      "date": "2027-05-14",
+      "status": "unavailable",
+      "tickets": []
+    },
+    {
+      "date": "2027-05-15",
+      "status": "unavailable",
+      "tickets": []
+    },
+    {
+      "date": "2027-05-16",
+      "status": "unavailable",
+      "tickets": []
+    },
+    {
+      "date": "2027-05-17",
+      "status": "unavailable",
+      "tickets": []
+    },
+    {
+      "date": "2027-05-18",
+      "status": "unavailable",
+      "tickets": []
+    },
+    {
+      "date": "2027-05-19",
+      "status": "open",
+      "price": 59.0,
+      "currency": "EUR",
+      "tickets": [
+        {
+          "name": "Adult",
+          "visitor_type": "adult",
+          "price": 59.0,
+          "currency": "EUR",
+          "product_id": "TPAD1BIN001"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "open_days": 2,
+    "closed_days": 0,
+    "sold_out_days": 0,
+    "unavailable_days": 5,
+    "min_price": 49.0,
+    "max_price": 59.0,
+    "cheapest_dates": [
+      "2027-05-13",
+      "2027-05-19"
+    ]
+  },
+  "meta": {
+    "source": "official_site",
+    "price_basis": "online_price_as_listed",
+    "elapsed_s": 0.21
+  }
+}

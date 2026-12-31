@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "/v1/retail/target/search",
+    "q": "lego",
+    "zip_code": "10001",
+    "store_id": "3991"
+  },
+  "products": [
+    {
+      "tcin": "95046358",
+      "title": "LEGO Star Wars Advent Calendar 2026 75456",
+      "brand": "LEGO",
+      "price": 30.99,
+      "regular_price": 44.99,
+      "price_text": "$30.99",
+      "url": "https://www.target.com/p/lego-star-wars-advent-calendar-2026-75456/-/A-95046358",
+      "image": "https://target.scene7.com/is/image/Target/GUEST_d00be24a-ef24-49b2-a50e-d494111555d0",
+      "rating": 4.22,
+      "review_count": 23
+    },
+    {
+      "tcin": "92538311",
+      "title": "LEGO Creator 3 in 1 Wild Animals Surprising Spider Building Toy with 3 Options Scorpion or Snake 31159",
+      "brand": "LEGO",
+      "price": 7.19,
+      "regular_price": 8.99,
+      "price_text": "$7.19",
+      "url": "https://www.target.com/p/lego-creator-3-in-1-wild-animals-surprising-spider-building-toy-with-3-options-scorpion-or-snake-31159/-/A-92538311",
+      "image": "https://target.scene7.com/is/image/Target/GUEST_d3e5d017-e003-4bdf-b379-d1516216de06",
+      "rating": 4.85,
+      "review_count": 243
+    }
+  ],
+  "total": 2,
+  "total_results": 659
+}

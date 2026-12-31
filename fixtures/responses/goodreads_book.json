@@ -1,0 +1,30 @@
+{
+  "search_parameters": {
+    "book_id_or_url": "44767458"
+  },
+  "book": {
+    "book_id": "44767458",
+    "title": "Dune (Dune, #1)",
+    "authors": [
+      "Frank Herbert"
+    ],
+    "isbn": "9780593099322",
+    "book_format": "Hardcover",
+    "pages": 658,
+    "language": "English",
+    "average_rating": 4.29,
+    "ratings_count": 1700000,
+    "reviews_count": 91300,
+    "genres": [
+      "Science Fiction",
+      "Fiction",
+      "Fantasy",
+      "Classics"
+    ],
+    "awards": [
+      "Hugo Award Best Novel (1966)",
+      "Nebula Award Best Novel (1965)"
+    ],
+    "url": "https://www.goodreads.com/book/show/44767458"
+  }
+}

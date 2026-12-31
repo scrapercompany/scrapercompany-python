@@ -1,7 +1,7 @@
 {
   "departure_airport": "YUL",
   "arrival_airport": "CDG",
-  "departure_date": "2027-02-04",
+  "departure_date": "2027-05-16",
   "currency": "USD",
   "adults": 1,
   "itineraries": [
@@ -12,8 +12,8 @@
             {
               "departure_airport": "YUL",
               "arrival_airport": "CDG",
-              "departure_time": "2026-11-04T18:10:00",
-              "arrival_time": "2026-11-05T07:20:00",
+              "departure_time": "2027-05-16T18:10:00",
+              "arrival_time": "2027-05-17T07:20:00",
               "airline": "Air Canada",
               "airline_code": "AC",
               "flight_number": "AC 874",
@@ -52,8 +52,8 @@
           "airlines": [
             "Air Canada"
           ],
-          "departure_time": "2026-11-04T18:10:00",
-          "arrival_time": "2026-11-05T07:20:00"
+          "departure_time": "2027-05-16T18:10:00",
+          "arrival_time": "2027-05-17T07:20:00"
         }
       ],
       "price": 527.0,
@@ -84,8 +84,8 @@
             {
               "departure_airport": "YUL",
               "arrival_airport": "YYZ",
-              "departure_time": "2026-11-04T10:10:00",
-              "arrival_time": "2026-11-04T11:45:00",
+              "departure_time": "2027-05-16T10:10:00",
+              "arrival_time": "2027-05-16T11:45:00",
               "airline": "Air Canada",
               "airline_code": "AC",
               "flight_number": "AC 407",
@@ -113,8 +113,8 @@
             {
               "departure_airport": "YYZ",
               "arrival_airport": "CDG",
-              "departure_time": "2026-11-04T21:10:00",
-              "arrival_time": "2026-11-05T10:20:00",
+              "departure_time": "2027-05-16T21:10:00",
+              "arrival_time": "2027-05-17T10:20:00",
               "airline": "Air Canada",
               "airline_code": "AC",
               "flight_number": "AC 872",
@@ -162,8 +162,8 @@
           "airlines": [
             "Air Canada"
           ],
-          "departure_time": "2026-11-04T10:10:00",
-          "arrival_time": "2026-11-05T10:20:00"
+          "departure_time": "2027-05-16T10:10:00",
+          "arrival_time": "2027-05-17T10:20:00"
         }
       ],
       "price": 535.0,
@@ -241,5 +241,5 @@
   ],
   "google_flights_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTExLTA0agcIARIDWVVMcgcIARIDQ0RHGh4SCjIwMjYtMTEtMTFqBwgBEgNDREdyBwgBEgNZVUxAAUgBcAGCAQsI____________AZgBAQ&hl=en&gl=us&curr=USD",
   "source": "rpc",
-  "return_date": "2027-02-11"
+  "return_date": "2027-05-23"
 }

@@ -1,0 +1,19 @@
+{
+  "search_parameters": {
+    "track": "4cOdK2wGLETKBW3PvgPWqT"
+  },
+  "track": {
+    "track_id": "4cOdK2wGLETKBW3PvgPWqT",
+    "name": "Never Gonna Give You Up",
+    "artists": [
+      {
+        "name": "Rick Astley",
+        "artist_id": "0gxyHStUsqpMadRV0Di1Qt"
+      }
+    ],
+    "duration_ms": 213573,
+    "is_explicit": false,
+    "is_playable": true,
+    "url": "https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT"
+  }
+}

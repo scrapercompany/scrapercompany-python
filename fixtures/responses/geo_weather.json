@@ -1,0 +1,31 @@
+{
+  "location": "Tokyo, JP",
+  "latitude": 35.7,
+  "longitude": 139.6875,
+  "timezone": "Asia/Tokyo",
+  "current": {
+    "time": "2026-12-17T19:00",
+    "temp_c": 5.5,
+    "feels_like_c": 4.2,
+    "humidity_pct": 98,
+    "precipitation_mm": 0.0,
+    "wind_kmh": 7.2,
+    "weather_code": 3,
+    "condition": "Overcast"
+  },
+  "daily": [
+    {
+      "date": "2027-06-28",
+      "weather_code": 3,
+      "condition": "Overcast",
+      "temp_max_c": 10.2,
+      "temp_min_c": 3.1,
+      "precipitation_mm": 0.0,
+      "wind_max_kmh": 14.5
+    }
+  ],
+  "meta": {
+    "source": "open_meteo",
+    "elapsed_s": 0.25
+  }
+}

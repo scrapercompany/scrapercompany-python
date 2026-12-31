@@ -1,0 +1,19 @@
+{
+  "search_parameters": {
+    "engine": "/v1/twitch/channel",
+    "channel": "shroud"
+  },
+  "id": "37402112",
+  "login": "shroud",
+  "display_name": "shroud",
+  "description": "Streamer and creator.",
+  "created_at": "2012-11-03T15:50:32Z",
+  "profile_image_url": "https://static-cdn.jtvnw.net/example.png",
+  "followers": 11286344,
+  "is_partner": true,
+  "is_affiliate": false,
+  "is_live": false,
+  "last_broadcast_title": "Evening stream",
+  "last_broadcast_at": "2026-10-14T22:00:00Z",
+  "url": "https://www.twitch.tv/shroud"
+}

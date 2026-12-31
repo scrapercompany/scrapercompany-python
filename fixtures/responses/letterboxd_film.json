@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/letterboxd/film",
+    "slug": "dune-part-two"
+  },
+  "film": {
+    "slug": "dune-part-two",
+    "title": "Dune: Part Two",
+    "year": 2024,
+    "url": "https://letterboxd.com/film/dune-part-two/",
+    "rating_value": 4.38,
+    "rating_count": 3860797,
+    "review_count": 1019330,
+    "runtime_mins": 166,
+    "genres": [
+      "Adventure",
+      "Science Fiction"
+    ],
+    "directors": [
+      "Denis Villeneuve"
+    ],
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Rebecca Ferguson"
+    ],
+    "studios": [
+      "Legendary Pictures"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "tagline": "Long live the fighters.",
+    "synopsis": "Follow the mythic journey of Paul Atreides as he unites with the Fremen.",
+    "poster_url": "https://a.ltrbxd.com/resized/film-poster/dune-part-two.jpg",
+    "imdb_url": "https://www.imdb.com/title/tt15239678/",
+    "tmdb_url": "https://www.themoviedb.org/movie/693134/"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "search_parameters": {
+    "engine": "/v1/companies_house/officers",
+    "company": "09446231",
+    "page": 1
+  },
+  "company_number": "09446231",
+  "page": 1,
+  "has_more": false,
+  "officers": [
+    {
+      "name": "SURNAME, Firstname",
+      "role": "Director",
+      "status": "Active",
+      "appointed_on": "1 May 2020",
+      "date_of_birth": "January 1970",
+      "nationality": "British",
+      "country_of_residence": "United Kingdom",
+      "occupation": "Chief Executive Officer",
+      "correspondence_address": "Broadwalk House, 5 Appold Street, London"
+    }
+  ],
+  "url": "https://find-and-update.company-information.service.gov.uk/company/09446231/officers"
+}

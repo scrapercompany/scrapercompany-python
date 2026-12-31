@@ -1,0 +1,81 @@
+{
+  "company": {
+    "cik": "0000320193",
+    "name": "Apple Inc.",
+    "tickers": [
+      "AAPL"
+    ],
+    "exchanges": [
+      "Nasdaq"
+    ],
+    "entity_type": "operating",
+    "sic": "3571",
+    "sic_description": "Electronic Computers",
+    "category": "Large accelerated filer",
+    "fiscal_year_end": "0926",
+    "state_of_incorporation": "CA",
+    "ein": "942404110",
+    "phone": "(408) 996-1010",
+    "business_address": {
+      "street": "ONE APPLE PARK WAY",
+      "city": "CUPERTINO",
+      "state": "CA",
+      "zip": "95014"
+    },
+    "former_names": [
+      "APPLE INC"
+    ]
+  },
+  "total": 18,
+  "filings": [
+    {
+      "form": "8-K/A",
+      "filing_date": "2026-09-01",
+      "report_date": "2026-04-17",
+      "accepted_at": "2026-09-01T20:30:35.000Z",
+      "accession_number": "0001140361-26-035325",
+      "description": "8-K/A",
+      "items": [
+        "5.02"
+      ],
+      "size_bytes": 241262,
+      "is_xbrl": true,
+      "document_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126035325/ef20081427_8ka.htm",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126035325/0001140361-26-035325-index.htm"
+    },
+    {
+      "form": "10-Q",
+      "filing_date": "2026-07-31",
+      "report_date": "2026-06-27",
+      "accepted_at": "2026-07-31T10:01:02.000Z",
+      "accession_number": "0000320193-26-000020",
+      "description": "10-Q",
+      "size_bytes": 5946811,
+      "is_xbrl": true,
+      "document_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/aapl-20260627.htm",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000020/0000320193-26-000020-index.htm"
+    },
+    {
+      "form": "8-K",
+      "filing_date": "2026-07-30",
+      "report_date": "2026-07-30",
+      "accepted_at": "2026-07-30T20:30:28.000Z",
+      "accession_number": "0000320193-26-000018",
+      "description": "8-K",
+      "items": [
+        "2.02",
+        "9.01"
+      ],
+      "size_bytes": 417360,
+      "is_xbrl": true,
+      "document_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000018/aapl-20260730.htm",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000018/0000320193-26-000018-index.htm"
+    }
+  ],
+  "older_filings_not_listed": true,
+  "meta": {
+    "source": "sec_edgar",
+    "requests": 2,
+    "elapsed_s": 0.42
+  }
+}

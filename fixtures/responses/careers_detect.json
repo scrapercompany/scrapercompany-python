@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "careers_detect",
+    "engine": "/v1/careers/detect",
     "url": "https://linear.app/careers"
   },
   "company": {
@@ -8,7 +8,6 @@
     "board": "Linear",
     "board_url": "https://jobs.ashbyhq.com/Linear"
   },
-  "detected_by": "page",
   "candidates": [],
   "meta": {
     "pages_fetched": 1,

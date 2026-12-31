@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "count": 1,
+    "source": "amadeus_compat"
+  },
+  "data": [
+    {
+      "type": "flight-offer",
+      "id": "1",
+      "source": "GDS",
+      "oneWay": false,
+      "itineraries": [
+        {
+          "duration": "PT6H15M",
+          "segments": [
+            {
+              "departure": {
+                "iataCode": "JFK",
+                "at": "2027-02-10T08:00:00"
+              },
+              "arrival": {
+                "iataCode": "LAX",
+                "at": "2027-02-10T11:15:00"
+              },
+              "carrierCode": "DL",
+              "number": "412",
+              "aircraft": {
+                "code": "Boeing 767"
+              },
+              "duration": "PT6H15M",
+              "id": "1",
+              "numberOfStops": 0
+            }
+          ]
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "total": "248.00",
+        "grandTotal": "248.00"
+      },
+      "validatingAirlineCodes": [
+        "DL"
+      ]
+    }
+  ],
+  "dictionaries": {
+    "carriers": {
+      "DL": "Delta"
+    }
+  }
+}

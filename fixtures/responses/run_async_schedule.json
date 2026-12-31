@@ -1,0 +1,40 @@
+{
+  "id": "asyncjob_0123456789abcdef0123456789abcdef",
+  "job_id": "asyncjob_0123456789abcdef0123456789abcdef",
+  "status": "queued",
+  "priority": 5,
+  "status_url": "/v1/async/jobs/asyncjob_0123456789abcdef0123456789abcdef",
+  "poll_url": "/v1/async/jobs/asyncjob_0123456789abcdef0123456789abcdef",
+  "schedule_id": "asyncsched_0123456789abcdef0123456789abcdef",
+  "run_id": "asyncrun_0123456789abcdef0123456789abcdef",
+  "destination_id": "asyncdst_0123456789abcdef0123456789abcdef",
+  "delivery_status": "pending",
+  "delivery_attempts": 0,
+  "callback_status": "not_configured",
+  "callback_attempts": 0,
+  "meta": {
+    "batch": "nightly"
+  },
+  "max_credits": 100,
+  "credits_used": 0,
+  "include_results": false,
+  "items_total": 1,
+  "items_succeeded": 0,
+  "items_failed": 0,
+  "created_at": "2026-10-22T10:00:01Z",
+  "updated_at": "2026-10-22T10:00:01Z",
+  "items": [
+    {
+      "id": "asyncitem_0123456789abcdef0123456789abcdef",
+      "item_id": "asyncitem_0123456789abcdef0123456789abcdef",
+      "index": 0,
+      "operation": "POST /v1/calendar",
+      "method": "POST",
+      "path": "/v1/calendar",
+      "label": "Boston Marriott Copley Place",
+      "status": "queued",
+      "attempts": 0,
+      "credits": 0
+    }
+  ]
+}

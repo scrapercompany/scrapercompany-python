@@ -1,0 +1,16 @@
+{
+  "timezone": "America/New_York",
+  "location": "New York, US",
+  "datetime": "2026-12-17T05:00:00-05:00",
+  "date": "2027-06-28",
+  "time": "05:00:00",
+  "day_of_week": "Thursday",
+  "abbreviation": "EST",
+  "utc_offset_seconds": -18000,
+  "is_dst": false,
+  "unix_timestamp": 1797501600,
+  "meta": {
+    "source": "iana_zoneinfo",
+    "elapsed_s": 0.1
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "search_parameters": {
+    "engine": "/v1/walmart/product",
+    "item_id": "355706836"
+  },
+  "product": {
+    "item_id": "355706836",
+    "product_id": "5JWUVYAJOGV8",
+    "title": "LEGO Star Wars: The Skywalker Saga - PlayStation 5",
+    "brand": "Sony",
+    "model": "1000783454",
+    "upc": "883929729258",
+    "url": "https://www.walmart.com/ip/LEGO-Star-Wars-The-Skywalker-Saga-PlayStation-5/355706836",
+    "category": [
+      "Video Games",
+      "Video Game Titles",
+      "Star Wars Video Games",
+      "Shop all Star Wars Video Games"
+    ],
+    "price": 26.07,
+    "currency": "USD",
+    "price_range": {},
+    "rollback": false,
+    "clearance": false,
+    "availability": "IN_STOCK",
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 1126,
+    "seller": {
+      "seller_id": "8785AA1D8C7047E39ACB37EF5FDA4BCE",
+      "name": "Aurora Originals",
+      "type": "EXTERNAL",
+      "rating": 4.66,
+      "review_count": 130,
+      "url": "https://www.walmart.com/global/seller/101025863",
+      "fulfilled_by_walmart": true
+    },
+    "other_offers_count": 2,
+    "badges": [
+      "Best seller"
+    ],
+    "shipping_price": 18.99,
+    "fulfillment": [
+      {
+        "type": "shipping",
+        "available": true,
+        "status": "IN_STOCK",
+        "delivery_date": "2026-11-19T22:59:00.000Z",
+        "price": 18.99,
+        "max_order_quantity": 5,
+        "low_stock": false
+      },
+      {
+        "type": "pickup",
+        "available": false,
+        "status": "NOT_AVAILABLE",
+        "low_stock": false
+      },
+      {
+        "type": "delivery",
+        "available": false,
+        "status": "NOT_AVAILABLE",
+        "low_stock": false
+      }
+    ],
+    "return_policy": "Free Holiday returns until Jan 31",
+    "images": [
+      "https://i5.walmartimages.com/seo/LEGO-Star-Wars-The-Skywalker-Saga-PlayStation-5_6121b149-fa34-4454-9fda-58d0d0e6b96d.197cb01202ddee26361a6ee61bc2d2f3.png",
+      "https://i5.walmartimages.com/asr/46010950-fb8c-4260-8885-189e3697ba08.97fbb7cd8068e27fdb00c49afb3b50b6.jpeg"
+    ],
+    "short_description": "<p>The galaxy is yours in LEGO Star Wars: The Skywalker Saga. In this brand-new game, players will experience memorable moments and nonstop action from all nine...",
+    "description_html": "<p><strong>LEGO Star Wars: The Skywalker Saga - PlayStation 5</strong></p> <ul>  <li>Explore the Trilogies in Any Order: Players will relive the epic story of a...",
+    "highlights": [
+      {
+        "name": "Genre",
+        "value": "Action & Adventure"
+      },
+      {
+        "name": "Esrb rating",
+        "value": "Everyone 10+"
+      },
+      {
+        "name": "Peripherals",
+        "value": "Controller (Rumble)"
+      }
+    ],
+    "specifications": [
+      {
+        "name": "Genre",
+        "value": "Action & Adventure"
+      },
+      {
+        "name": "Esrb rating",
+        "value": "Everyone 10+"
+      },
+      {
+        "name": "Multiplayer gameplay modes",
+        "value": "Cooperative, Online Multiplayer, Single-Player"
+      },
+      {
+        "name": "Peripherals",
+        "value": "Controller (Rumble)"
+      }
+    ],
+    "variant_dimensions": [
+      {
+        "name": "Video Game Format",
+        "values": [
+          {
+            "value": "Physical",
+            "available": true,
+            "selected": true
+          }
+        ]
+      },
+      {
+        "name": "Video Game Platform",
+        "values": [
+          {
+            "value": "Nintendo Switch",
+            "available": false,
+            "selected": false
+          },
+          {
+            "value": "PlayStation 4",
+            "available": true,
+            "selected": false
+          },
+          {
+            "value": "PlayStation 5",
+            "available": true,
+            "selected": true
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "item_id": "355706836",
+        "product_id": "5JWUVYAJOGV8",
+        "options": {
+          "Video Game Format": "Physical",
+          "Video Game Platform": "PlayStation 5"
+        },
+        "price": 26.07,
+        "availability": "IN_STOCK",
+        "url": "https://www.walmart.com/ip/LEGO-Star-Wars-The-Skywalker-Saga-PlayStation-5/355706836"
+      },
+      {
+        "item_id": "217219698",
+        "product_id": "6RWPJA6T5O0Y",
+        "options": {
+          "Video Game Format": "Physical",
+          "Video Game Platform": "PlayStation 4"
+        },
+        "price": 24.35,
+        "availability": "IN_STOCK",
+        "url": "https://www.walmart.com/ip/LEGO-Star-Wars-The-Skywalker-Saga-PlayStation-4/217219698"
+      },
+      {
+        "item_id": "182278850",
+        "product_id": "5BB81TV6577C",
+        "options": {
+          "Video Game Format": "Physical",
+          "Video Game Platform": "Nintendo Switch"
+        },
+        "price": 24.88,
+        "availability": "OUT_OF_STOCK",
+        "url": "https://www.walmart.com/ip/LEGO-Star-Wars-The-Skywalker-Saga-Nintendo-Switch/182278850"
+      }
+    ]
+  },
+  "meta": {
+    "source": "walmart",
+    "elapsed_s": 1.716
+  }
+}

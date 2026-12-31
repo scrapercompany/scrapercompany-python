@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/dockerhub/repository",
+    "repository": "library/nginx",
+    "tags_limit": 10
+  },
+  "repository": {
+    "namespace": "library",
+    "name": "nginx",
+    "repo_name": "library/nginx",
+    "url": "https://hub.docker.com/_/nginx",
+    "repository_type": "image",
+    "description": "Official build of Nginx.",
+    "star_count": 21450,
+    "pull_count": 13661109144,
+    "is_official": true,
+    "is_private": false,
+    "date_registered": "2014-06-11T00:00:00Z",
+    "last_updated": "2026-11-28T10:15:00Z",
+    "categories": [
+      "Web Servers"
+    ],
+    "content_types": [
+      "image"
+    ],
+    "recent_tags": [
+      {
+        "name": "latest",
+        "full_size_bytes": 71240192,
+        "last_updated": "2026-11-28T10:15:00Z",
+        "digest": "sha256:abcdef1234567890",
+        "architectures": [
+          "amd64",
+          "arm64"
+        ]
+      }
+    ]
+  }
+}

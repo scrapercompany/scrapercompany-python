@@ -1,0 +1,47 @@
+{
+  "search_parameters": {
+    "engine": "/v1/walmart/sellers",
+    "item_id": "355706836"
+  },
+  "item_id": "355706836",
+  "url": "https://www.walmart.com/ip/355706836",
+  "offers_count": 3,
+  "offers": [
+    {
+      "offer_id": "E1CF99FEA226347988885D2E241A9C9D",
+      "seller_id": "784C2AB8D99247BA8291B1BC892D1227",
+      "seller_name": "Jacobs Living",
+      "seller_type": "EXTERNAL",
+      "seller_url": "https://www.walmart.com/global/seller/102480225",
+      "fulfilled_by_walmart": true,
+      "condition": "New",
+      "price": 28.99,
+      "availability": "IN_STOCK",
+      "shipping_price": 7.99,
+      "delivery_date": "2026-11-25T22:59:00.000Z",
+      "max_order_quantity": 28,
+      "pickup": false,
+      "return_policy": "Free Holiday returns until Jan 31"
+    },
+    {
+      "offer_id": "DE8026EF55983625948716FB29FF7F40",
+      "seller_id": "BB29D9DE343A4C8AA47D9F69D84626B0",
+      "seller_name": "Quik-Mart",
+      "seller_type": "EXTERNAL",
+      "seller_url": "https://www.walmart.com/global/seller/102745889",
+      "fulfilled_by_walmart": true,
+      "condition": "New",
+      "price": 39.99,
+      "availability": "IN_STOCK",
+      "shipping_price": 0.0,
+      "delivery_date": "2026-11-19T22:59:00.000Z",
+      "max_order_quantity": 49,
+      "pickup": false,
+      "return_policy": "Free Holiday returns until Jan 31"
+    }
+  ],
+  "meta": {
+    "source": "walmart",
+    "elapsed_s": 0.606
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/dribbble/profile",
+    "username": "ramotion"
+  },
+  "username": "ramotion",
+  "display_name": "Ramotion",
+  "url": "https://dribbble.com/ramotion",
+  "bio": "Multidisciplinary digital product agency focused on branding, UI/UX design, and web development.",
+  "location": "San Francisco, CA",
+  "avatar_url": "https://cdn.dribbble.com/users/1/avatars/normal/avatar.png",
+  "shot_count": 24,
+  "shots": [
+    {
+      "id": "27700803",
+      "title": "B2B DevTools Branding for Source Network",
+      "url": "https://dribbble.com/shots/27700803-B2B-DevTools-Branding-for-Source-Network",
+      "image_url": "https://cdn.dribbble.com/userupload/48909826/file/still.png",
+      "likes": 142,
+      "views": 8400
+    }
+  ]
+}

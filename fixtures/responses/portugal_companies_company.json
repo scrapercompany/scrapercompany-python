@@ -1,0 +1,30 @@
+{
+  "search_parameters": {
+    "engine": "/v1/portugal_companies/company",
+    "company": "500697256"
+  },
+  "nipc": "500697256",
+  "name": "Edp, S.A",
+  "legal_name": "Edp, S.A - Sociedade Anónima",
+  "slug": "edp-s-a",
+  "url": "https://www.racius.com/edp-s-a/",
+  "legal_form": "Sociedade Anónima",
+  "share_capital": "€ 4.184.021.624,00",
+  "activity_description": "Gestão de participações sociais e empreendimentos no sector energético.",
+  "about": "A empresa Edp, S.A tem a sua sede localizada em Lisboa.",
+  "address": "Av. 24 de Julho, Nº 12",
+  "postal_code": "1249-300",
+  "locality": "Lisboa",
+  "district": "Lisboa",
+  "cae_codes": [
+    {
+      "code": "70100",
+      "description": "Sedes sociais"
+    }
+  ],
+  "financial_years": [
+    2024,
+    2023,
+    2022
+  ]
+}

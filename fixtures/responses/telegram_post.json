@@ -1,0 +1,21 @@
+{
+  "search_parameters": {
+    "engine": "/v1/telegram/post",
+    "url": "https://t.me/durov/575"
+  },
+  "post_id": 575,
+  "channel": "durov",
+  "url": "https://t.me/durov/575",
+  "date": "2026-10-15T18:00:00+00:00",
+  "author": "Pavel Durov",
+  "text": "Example public channel update.",
+  "html": "Example public channel update.",
+  "views": 796000,
+  "views_text": "796K",
+  "is_forwarded": false,
+  "photos": [],
+  "videos": [],
+  "links": [],
+  "hashtags": [],
+  "has_media": false
+}

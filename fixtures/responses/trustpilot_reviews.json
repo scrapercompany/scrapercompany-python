@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "trustpilot_reviews",
+    "engine": "/v1/trustpilot/reviews",
     "domain": "www.spotify.com",
     "page": 1
   },

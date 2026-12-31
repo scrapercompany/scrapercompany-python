@@ -1,0 +1,56 @@
+{
+  "search_parameters": {
+    "engine": "/v1/linkedin/company",
+    "linkedin_url": "https://www.linkedin.com/company/microsoft"
+  },
+  "company": {
+    "name": "Microsoft",
+    "description": "Every company has a mission. What's ours? To empower every person and every organization to achieve more.",
+    "website": "https://www.microsoft.com",
+    "followers": 29520674,
+    "employees": "10,001+ employees",
+    "location": "1 Microsoft Way Redmond, Washington 98052, US",
+    "linkedin_url": "https://www.linkedin.com/company/microsoft",
+    "industry": "Software Development",
+    "employee_count": 228000,
+    "featured_employees": [
+      {
+        "name": "Satya Nadella",
+        "title": "Chairman and CEO",
+        "linkedin_url": "https://www.linkedin.com/in/satyanadella",
+        "profile_picture": "https://media.licdn.com/dms/image/example-satya.jpg"
+      }
+    ],
+    "updates": [
+      {
+        "text": "Announcing new cloud region availability.",
+        "url": "https://www.linkedin.com/posts/microsoft_cloud-activity-7200000000000000001",
+        "published_at": "2026-11-12T15:30:00Z",
+        "likes": 9410,
+        "comments": 245,
+        "reposts": 512,
+        "image": "https://media.licdn.com/dms/image/example-update.jpg"
+      }
+    ],
+    "similar_companies": [
+      {
+        "name": "Google",
+        "linkedin_url": "https://www.linkedin.com/company/google",
+        "industry": "Software Development",
+        "location": "Mountain View, California",
+        "logo": "https://media.licdn.com/dms/image/example-google-logo.jpg"
+      }
+    ],
+    "affiliated_companies": [
+      {
+        "name": "GitHub",
+        "linkedin_url": "https://www.linkedin.com/company/github",
+        "industry": "Software Development",
+        "location": "San Francisco, California",
+        "logo": "https://media.licdn.com/dms/image/example-github-logo.jpg"
+      }
+    ],
+    "last_updated": "2026-11-15T12:00:00Z"
+  },
+  "credits": 10
+}

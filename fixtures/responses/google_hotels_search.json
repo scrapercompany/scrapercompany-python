@@ -1,9 +1,9 @@
 {
   "search_parameters": {
-    "engine": "google_hotels_search",
+    "engine": "/v1/hotels/search",
     "q": "hotels in Montreal",
-    "check_in_date": "2027-01-21",
-    "check_out_date": "2027-01-23",
+    "check_in_date": "2027-05-02",
+    "check_out_date": "2027-05-04",
     "adults": 2,
     "currency": "CAD",
     "gl": "ca",
@@ -145,8 +145,8 @@
       "deal_kind": "below_usual_price",
       "rate": {
         "currency": "CAD",
-        "check_in": "2027-01-21",
-        "check_out": "2027-01-23",
+        "check_in": "2027-05-02",
+        "check_out": "2027-05-04",
         "nights": 2,
         "price_per_night": "$121",
         "price_per_night_before_taxes": "$102",
@@ -237,8 +237,8 @@
       ],
       "rate": {
         "currency": "CAD",
-        "check_in": "2027-01-21",
-        "check_out": "2027-01-23",
+        "check_in": "2027-05-02",
+        "check_out": "2027-05-04",
         "nights": 2,
         "price_per_night": "$152",
         "price_per_night_before_taxes": "$138",

@@ -1,0 +1,15 @@
+{
+  "id": "asyncdst_0123456789abcdef0123456789abcdef",
+  "name": "nightly-comp-set",
+  "kind": "s3",
+  "bucket": "acme-rate-archive",
+  "prefix": "scrapercompany",
+  "region": "us-east-1",
+  "endpoint": "https://s3.us-east-1.amazonaws.com",
+  "path_style": false,
+  "format": "jsonl",
+  "access_key_id": "...3456",
+  "secret_configured": true,
+  "created_at": "2026-10-22T09:00:00Z",
+  "updated_at": "2026-10-22T09:00:00Z"
+}

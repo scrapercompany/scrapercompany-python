@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/greece_gemi/persons",
+    "gemi_number": "000237901000",
+    "active_only": true,
+    "language": "en"
+  },
+  "gemi_number": "000237901000",
+  "url": "https://publicity.businessportal.gr/company/000237901000",
+  "total_count": 42,
+  "active_count": 13,
+  "persons": [
+    {
+      "id": "11090",
+      "first_name": "FIRSTNAME",
+      "last_name": "SURNAME",
+      "full_name": "FIRSTNAME SURNAME",
+      "afm": "000000000",
+      "active": true,
+      "role": "Non-Executive Member",
+      "role_code": "bm",
+      "date_from": "01/04/2020",
+      "date_election": "31/07/2019",
+      "percentage": 0.0,
+      "is_company": false
+    }
+  ]
+}

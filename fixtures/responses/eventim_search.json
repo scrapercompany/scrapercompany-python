@@ -1,0 +1,35 @@
+{
+  "search_parameters": {
+    "engine": "/v1/events/eventim/search",
+    "country": "de",
+    "city": "1",
+    "date": "2027-06-26"
+  },
+  "events": [
+    {
+      "id": "3039170",
+      "name": "Tati Comedy - Die Stand Up Comedy Show",
+      "url": "https://www.eventim.de/eventseries/tati-comedy-die-stand-up-comedy-show-3039170/",
+      "start_date": "2026-10-10T23:15:00+02:00",
+      "end_date": "2027-02-27T23:15:00+01:00",
+      "categories": [
+        {
+          "name": "Humor"
+        },
+        {
+          "name": "Comedy",
+          "parentCategory": {
+            "name": "Humor"
+          }
+        }
+      ],
+      "venue_name": "Tati goes underground",
+      "venue_city": "Berlin",
+      "venue_postal_code": "10405",
+      "status": "Available"
+    }
+  ],
+  "count": 50,
+  "total_results": 2771,
+  "total_pages": 56
+}

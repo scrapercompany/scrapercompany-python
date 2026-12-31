@@ -1,0 +1,22 @@
+{
+  "search_parameters": {
+    "engine": "/v1/genius/artist",
+    "artist_id": 1421
+  },
+  "artist": {
+    "id": 1421,
+    "name": "Kendrick Lamar",
+    "alternate_names": [
+      "K. Dot",
+      "Kung Fu Kenny"
+    ],
+    "url": "https://genius.com/artists/Kendrick-lamar",
+    "is_verified": true,
+    "followers_count": 82400,
+    "instagram_name": "kendricklamar",
+    "twitter_name": "kendricklamar",
+    "facebook_name": "kendricklamar",
+    "description": "Pulitzer Prize-winning hip-hop artist from Compton, California.",
+    "image_url": "https://images.genius.com/artist.jpg"
+  }
+}

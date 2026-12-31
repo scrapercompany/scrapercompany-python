@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/onthemarket/search",
+    "place": "manchester",
+    "mode": "rent",
+    "page": 1
+  },
+  "listings": [
+    {
+      "listing_id": "5811938",
+      "address": "Cedar Grove M14",
+      "price": 5612.0,
+      "price_period": "month",
+      "price_text": "£5,612 pcm (£1,295 pw)",
+      "currency": "GBP",
+      "bedrooms": 7,
+      "bathrooms": 2,
+      "property_type": "Terraced house",
+      "title": "7 bedroom terraced house to rent",
+      "latitude": 53.438801,
+      "longitude": -2.21488,
+      "agent": "House Manchester - Manchester",
+      "label": "Added < 7 days",
+      "image": "https://media.onthemarket.com/properties/5811938/1653537518/image-0-480x320.jpg",
+      "url": "https://www.onthemarket.com/details/5811938/"
+    }
+  ],
+  "total": 1,
+  "total_results": 2554,
+  "meta": {
+    "source": "onthemarket",
+    "elapsed_s": 0.5
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "count": 1,
+    "sample_size": 18,
+    "source": "amadeus_compat"
+  },
+  "data": [
+    {
+      "type": "itinerary-price-metric",
+      "origin": {
+        "iataCode": "JFK"
+      },
+      "destination": {
+        "iataCode": "LAX"
+      },
+      "departureDate": "2027-08-22",
+      "transportType": "FLIGHT",
+      "currencyCode": "USD",
+      "oneWay": true,
+      "priceMetrics": [
+        {
+          "amount": "149.00",
+          "quartileRanking": "MINIMUM"
+        },
+        {
+          "amount": "189.00",
+          "quartileRanking": "FIRST"
+        },
+        {
+          "amount": "229.00",
+          "quartileRanking": "MEDIUM"
+        },
+        {
+          "amount": "289.00",
+          "quartileRanking": "THIRD"
+        },
+        {
+          "amount": "540.00",
+          "quartileRanking": "MAXIMUM"
+        }
+      ]
+    }
+  ]
+}

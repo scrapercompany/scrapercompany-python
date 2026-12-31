@@ -1,0 +1,96 @@
+{
+  "search_parameters": {
+    "engine": "/v1/facebook/ads/search",
+    "source_url": "https://www.facebook.com/ads/library/?country=US&q=nike&search_type=keyword_unordered&active_status=active&ad_type=all&media_type=all"
+  },
+  "filters": {
+    "query": "nike",
+    "search_type": "keyword_unordered",
+    "countries": [
+      "US"
+    ],
+    "active_status": "active",
+    "ad_type": "all",
+    "media_type": "all",
+    "sort": "relevance",
+    "publisher_platforms": [],
+    "content_languages": []
+  },
+  "ads": [
+    {
+      "ad_archive_id": "1016451784037642",
+      "url": "https://www.facebook.com/ads/library/?id=1016451784037642",
+      "page_id": "15087023444",
+      "page_name": "Nike",
+      "page_profile_url": "https://www.facebook.com/nike/",
+      "page_profile_picture_url": "https://scontent.xx.fbcdn.net/v/509357337_4088170881445143_8138324132275675252_n.jpg",
+      "page_like_count": 39488946,
+      "page_categories": [
+        "Sportswear"
+      ],
+      "is_active": true,
+      "start_date": "2025-06-20",
+      "end_date": "2025-08-28",
+      "start_timestamp": 1750402800,
+      "end_timestamp": 1756364400,
+      "publisher_platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "display_format": "DPA",
+      "title": "{{product.name}}",
+      "body": "Get the gear that goes hard on and off the field.",
+      "caption": "NIKE.COM",
+      "link_url": "https://www.nike.com/us/en_us",
+      "cta_text": "Shop now",
+      "cta_type": "SHOP_NOW",
+      "images": [],
+      "videos": [],
+      "cards": [
+        {
+          "title": "Nike Tempo Shorts",
+          "body": "Get the gear that goes hard on and off the field.",
+          "caption": "nike.com",
+          "link_url": "https://www.nike.com/t/tempo-shorts-toddler-shorts-Gx0CH3/267358-019?dplnk=member",
+          "cta_text": "Shop Now",
+          "cta_type": "SHOP_NOW",
+          "image_url": "https://scontent.xx.fbcdn.net/v/508839160_1795820578003799_8147925336477608418_n.jpg",
+          "has_media": true
+        },
+        {
+          "title": "Nike Air Monarch IV",
+          "body": "Get the gear that goes hard on and off the field.",
+          "caption": "nike.com",
+          "link_url": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-102?dplnk=member",
+          "cta_text": "Shop Now",
+          "cta_type": "SHOP_NOW",
+          "image_url": "https://scontent.xx.fbcdn.net/v/509269099_740526921689557_370794322046462071_n.jpg",
+          "has_media": true
+        }
+      ],
+      "categories": [
+        "UNKNOWN"
+      ],
+      "contains_sensitive_content": false,
+      "contains_digital_created_media": false,
+      "targeted_or_reached_countries": [],
+      "snapshot": {
+        "page_id": "15087023444",
+        "page_name": "Nike",
+        "display_format": "DPA",
+        "cta_type": "SHOP_NOW",
+        "caption": "NIKE.COM"
+      }
+    }
+  ],
+  "returned": 1,
+  "total_count": 26706,
+  "has_next_page": true,
+  "next_cursor": "fbads1.eyJjIjpudWxsLCJzIjoxfQ",
+  "meta": {
+    "source": "facebook_ad_library",
+    "pages": 1,
+    "elapsed_s": 0.81,
+    "stopped_on_time_budget": false
+  }
+}

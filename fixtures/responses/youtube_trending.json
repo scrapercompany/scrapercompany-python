@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/youtube/trending",
+    "gl": "US",
+    "hl": "en"
+  },
+  "chart": "Trending Music Videos (YouTube Charts)",
+  "videos": [
+    {
+      "position": 1,
+      "video_id": "8jPQjjsBbIc",
+      "title": "Example video",
+      "link": "https://www.youtube.com/watch?v=8jPQjjsBbIc",
+      "views_text": "1,000 views",
+      "length": "10:00"
+    }
+  ],
+  "total": 1,
+  "meta": {
+    "source": "youtube",
+    "elapsed_s": 0.5
+  }
+}

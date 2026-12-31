@@ -1,0 +1,35 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bing/news",
+    "q": "electric vehicles",
+    "first": 1,
+    "count": 10,
+    "market": "en-US",
+    "sort": "relevance"
+  },
+  "news_results": [
+    {
+      "position": 1,
+      "title": "The EV Boom Is Happening Without Car Buyers",
+      "link": "https://www.theatlantic.com/technology/2026/11/electric-cars-delivery-vans-robotaxis/689423/",
+      "source": "The Atlantic",
+      "date": "1 day ago",
+      "snippet": "Car shoppers remain wary of going electric. Yet the vehicles that surround us are still shifting toward battery power.",
+      "thumbnail": "https://www.bing.com/th?id=ONUT.1AwDAYc_c5w5_-0S36mNCQ&pid=News&w=234&h=132&c=14&rs=2&qlt=90"
+    },
+    {
+      "position": 2,
+      "title": "Why owning an electric vehicle could soon cost you more",
+      "link": "https://www.msn.com/en-gb/cars/general/why-owning-an-electric-vehicle-could-soon-cost-you-more/ar-AA2hjtls?ocid=BingNewsVerp",
+      "source": "The Independent on MSN",
+      "date": "4 days ago",
+      "snippet": "Why owning an electric vehicle could soon cost you more - Supporters of a proposed transportation bill moving through ...",
+      "thumbnail": "https://www.bing.com/th?id=ONUT.G80Gi8hpIqTm2r3OKF3QPQ&pid=News&w=234&h=132&c=14&rs=2&qlt=90"
+    }
+  ],
+  "total": 2,
+  "meta": {
+    "source": "bing_news",
+    "elapsed_s": 0.513
+  }
+}

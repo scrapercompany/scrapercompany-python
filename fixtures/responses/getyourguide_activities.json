@@ -1,0 +1,62 @@
+{
+  "search_parameters": {
+    "engine": "/v1/getyourguide/activities",
+    "query": "Barcelona",
+    "location_id": 45,
+    "page": 1,
+    "currency": "EUR",
+    "language": "en"
+  },
+  "location": {
+    "location_id": 45,
+    "name": "Barcelona",
+    "type": "city"
+  },
+  "search_information": {
+    "page": 1,
+    "page_size": 24,
+    "results_on_page": 24,
+    "has_more": true,
+    "time_taken_s": 1.16
+  },
+  "activities": [
+    {
+      "activity_id": "50027",
+      "title": "Barcelona: Sagrada Familia Entry Ticket with Audio Guide",
+      "abstract": "Gain access to Gaudi's unfinished masterpiece, the Sagrada Familia, and explore Barcelona's most-visited landmark at your own pace with an informative audio guide.",
+      "url": "https://www.getyourguide.com/barcelona-l45/sagrada-familia-skip-the-line-ticket-t50027/",
+      "rating": 4.64,
+      "review_count": 122555,
+      "price": {
+        "from": 33.8,
+        "original": 33.8,
+        "currency": "EUR",
+        "per": "per person"
+      },
+      "category": "entryTicket",
+      "image": "https://cdn.getyourguide.com/image/format=auto,fit=crop,gravity=auto,quality=60,width=270,height=180,dpr=2/tour_img/62bacf6a87bba.jpeg",
+      "validity": "1 day",
+      "book_ahead": "Must book at least 17h in advance",
+      "free_cancellation": false,
+      "skip_the_line": false,
+      "wheelchair_accessible": false,
+      "likely_to_sell_out": true,
+      "bestseller": false,
+      "certified_partner": true,
+      "gyg_original": false,
+      "private": false,
+      "private_option": false,
+      "small_group": false,
+      "pickup": false,
+      "audio_guide": true,
+      "highlights": [
+        "See Gaudí's upside-down hanging model of the Basilica in the museum"
+      ],
+      "availability": "Available today and tomorrow",
+      "next_available_at": "2026-11-16T14:00:00+01:00"
+    }
+  ],
+  "meta": {
+    "source": "getyourguide"
+  }
+}

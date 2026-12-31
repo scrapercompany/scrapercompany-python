@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/switzerland_zefix/search",
+    "query": "Novartis",
+    "active_only": true,
+    "limit": 20,
+    "offset": 0
+  },
+  "count": 1,
+  "offset": 0,
+  "has_more": false,
+  "companies": [
+    {
+      "ehraid": 372098,
+      "uid": "CHE103867266",
+      "uid_formatted": "CHE-103.867.266",
+      "chid": "CH-270-3002061-2",
+      "name": "Novartis AG",
+      "legal_seat": "Basel",
+      "legal_form_id": 3,
+      "legal_form": "AG (Stock Corporation)",
+      "status_code": "EXISTIEREND",
+      "status": "Active",
+      "shab_date": "2026-10-02",
+      "cantonal_excerpt_url": "https://bs.chregister.ch/cr-portal/auszug/auszug.xhtml?uid=CHE-103.867.266",
+      "url": "https://www.zefix.ch/en/search/entity/list/firm/372098"
+    }
+  ]
+}

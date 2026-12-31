@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "google_play_reviews",
+    "engine": "/v1/google_play/reviews",
     "app_id": "com.spotify.music",
     "sort": "most_relevant",
     "count": 40,

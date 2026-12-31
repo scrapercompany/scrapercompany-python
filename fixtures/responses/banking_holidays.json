@@ -1,0 +1,22 @@
+{
+  "country_code": "US",
+  "year": 2026,
+  "count": 17,
+  "holidays": [
+    {
+      "date": "2026-01-01",
+      "name": "New Year's Day",
+      "local_name": "New Year's Day",
+      "country_code": "US",
+      "global": true,
+      "counties": [],
+      "types": [
+        "Public"
+      ]
+    }
+  ],
+  "meta": {
+    "source": "nager_date",
+    "elapsed_s": 0.1
+  }
+}

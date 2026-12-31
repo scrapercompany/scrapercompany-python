@@ -1,0 +1,102 @@
+{
+  "search_parameters": {
+    "engine": "/v1/odds/compare",
+    "mode": "game",
+    "sport": "nfl",
+    "teams": [
+      "Carolina Panthers",
+      "Tampa Bay Buccaneers"
+    ],
+    "sites": [
+      "polymarket",
+      "kalshi",
+      "pinnacle",
+      "fanduel"
+    ]
+  },
+  "comparison": [
+    {
+      "team": "Carolina Panthers",
+      "best_site": "polymarket",
+      "best_decimal_odds": 1.399,
+      "best_american_odds": -251,
+      "consensus_probability": 0.7065,
+      "probability_range": [
+        0.6953,
+        0.715
+      ],
+      "sites_quoted": 4
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "best_site": "polymarket",
+      "best_decimal_odds": 3.509,
+      "best_american_odds": 251,
+      "consensus_probability": 0.2935,
+      "probability_range": [
+        0.285,
+        0.3047
+      ],
+      "sites_quoted": 4
+    }
+  ],
+  "sites": [
+    {
+      "site": "polymarket",
+      "status": "ok",
+      "event": "Panthers vs. Buccaneers",
+      "start_time": "2026-12-01T01:15:00Z",
+      "date": "2027-06-11",
+      "outcomes": [
+        {
+          "team": "Panthers",
+          "implied_probability": 0.715,
+          "decimal_odds": 1.399,
+          "american_odds": -251,
+          "no_vig_probability": 0.715
+        },
+        {
+          "team": "Buccaneers",
+          "implied_probability": 0.285,
+          "decimal_odds": 3.509,
+          "american_odds": 251,
+          "no_vig_probability": 0.285
+        }
+      ],
+      "margin_pct": 0.0,
+      "url": "https://polymarket.com/event/nfl-car-tb-2026-12-01",
+      "volume_usd": 1588705.12
+    },
+    {
+      "site": "pinnacle",
+      "status": "ok",
+      "event": "Tampa Bay Buccaneers at Carolina Panthers",
+      "start_time": "2026-12-01T01:15:00+00:00",
+      "date": "2027-06-11",
+      "outcomes": [
+        {
+          "team": "Carolina Panthers",
+          "implied_probability": 0.7222,
+          "decimal_odds": 1.385,
+          "american_odds": -260,
+          "no_vig_probability": 0.6953
+        },
+        {
+          "team": "Tampa Bay Buccaneers",
+          "implied_probability": 0.3165,
+          "decimal_odds": 3.16,
+          "american_odds": 216,
+          "no_vig_probability": 0.3047
+        }
+      ],
+      "margin_pct": 3.87,
+      "url": "https://www.pinnacle.com/en/football/nfl/matchups/",
+      "live": false
+    },
+    {
+      "site": "fanduel",
+      "status": "error",
+      "error": "The site refused the request; try again later."
+    }
+  ]
+}

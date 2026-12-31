@@ -8,7 +8,7 @@
   "elapsed_s": 0.31,
   "calendar_elapsed_s": 0.14,
   "unpriced_dates": [
-    "2026-11-19"
+    "2027-02-28"
   ],
   "validation": {
     "ok": true,
@@ -21,9 +21,10 @@
     "itemised": 84,
     "derived": 0
   },
+  "vat_basis": "unknown",
   "rates": [
     {
-      "stay_date": "2026-11-04",
+      "stay_date": "2027-02-13",
       "rate": 332.01,
       "rate_base": 332.01,
       "rate_total": 424.48,

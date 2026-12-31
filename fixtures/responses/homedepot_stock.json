@@ -1,0 +1,70 @@
+{
+  "search_parameters": {
+    "engine": "/v1/homedepot/stock",
+    "item_id": "312528776",
+    "zip_code": "10001",
+    "radius": 25,
+    "max_stores": 3
+  },
+  "product": {
+    "item_id": "312528776",
+    "title": "2 in. x 4 in. x 96 in. #2 Premium Grade KD-HT Stud",
+    "brand": "Unbranded",
+    "model": "058449",
+    "store_sku": "161640",
+    "url": "https://www.homedepot.com/p/2-in-x-4-in-x-96-in-2-Premium-Grade-KD-HT-Stud-058449/312528776"
+  },
+  "summary": {
+    "stores_checked": 3,
+    "stores_in_stock": 3,
+    "total_quantity": 1917,
+    "lowest_price": 4.25
+  },
+  "stores": [
+    {
+      "store_id": "6175",
+      "name": "Manhattan West 23rd St",
+      "city": "New York",
+      "state": "NY",
+      "postal_code": "10010",
+      "phone": "(212)929-9571",
+      "distance_miles": 0.47,
+      "price": 4.25,
+      "in_stock": true,
+      "quantity": 110,
+      "limited_quantity": false,
+      "sold_in_store": true
+    },
+    {
+      "store_id": "6140",
+      "name": "Midtown Manhattan (Relo 6177)",
+      "city": "New York",
+      "state": "NY",
+      "postal_code": "10065",
+      "phone": "(212)209-0500",
+      "distance_miles": 1.93,
+      "price": 4.25,
+      "in_stock": true,
+      "quantity": 336,
+      "limited_quantity": false,
+      "sold_in_store": true
+    },
+    {
+      "store_id": "6845",
+      "name": "Holland Tunnel",
+      "city": "Jersey City",
+      "state": "NJ",
+      "postal_code": "07310",
+      "phone": "(201)963-6513",
+      "distance_miles": 2.72,
+      "price": 4.25,
+      "in_stock": true,
+      "quantity": 1471,
+      "limited_quantity": false,
+      "sold_in_store": true
+    }
+  ],
+  "meta": {
+    "source": "homedepot"
+  }
+}

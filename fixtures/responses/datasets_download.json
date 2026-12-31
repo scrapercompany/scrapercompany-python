@@ -1,0 +1,7 @@
+{
+  "dataset": "llm-prices",
+  "day": "latest",
+  "url": "https://storage.example.com/example-bucket/datasets/llm-prices/latest.sqlite.gz?X-Amz-Signature=...",
+  "expires_in_seconds": 900,
+  "format": "sqlite.gz"
+}

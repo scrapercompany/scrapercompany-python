@@ -1,0 +1,43 @@
+{
+  "search_parameters": {
+    "engine": "/v1/facebook/marketplace/search",
+    "source_url": "https://www.facebook.com/marketplace/london_ontario/search/?query=bike",
+    "latitude": 42.9849,
+    "longitude": -81.2453
+  },
+  "listings": [
+    {
+      "listing_id": "1957436955381960",
+      "id": "1957436955381960",
+      "title": "21 SPEED STRATUS PHASER MOUNTAIN BIKE FOR SALE $80",
+      "price": 80.0,
+      "price_text": "CA$80",
+      "currency": "CAD",
+      "city": "London",
+      "state": "ON",
+      "location": "London, Ontario",
+      "city_page_id": "107624535933778",
+      "photo_url": "https://scontent.example/v/t39/913213550_n.jpg",
+      "seller_name": "Alex Example",
+      "seller_id": "pfbid02EXAMPLESELLER1",
+      "status": "live",
+      "is_live": true,
+      "is_sold": false,
+      "is_pending": false,
+      "is_hidden": false,
+      "category_id": "1658310421102081",
+      "delivery_types": [
+        "IN_PERSON"
+      ],
+      "subtitles": [],
+      "url": "https://www.facebook.com/marketplace/item/1957436955381960/",
+      "listing_url": "https://www.facebook.com/marketplace/item/1957436955381960/"
+    }
+  ],
+  "total": 1,
+  "meta": {
+    "source": "facebook_marketplace",
+    "details_fetched": 0,
+    "elapsed_s": 1.6
+  }
+}

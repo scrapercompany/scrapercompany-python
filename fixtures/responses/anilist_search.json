@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/anilist/search",
+    "query": "Attack on Titan",
+    "media_type": "ANIME",
+    "sort": "POPULARITY_DESC",
+    "page": 1,
+    "limit": 20
+  },
+  "total_results": 12,
+  "page": 1,
+  "count": 1,
+  "has_more": false,
+  "media": [
+    {
+      "id": 16498,
+      "type": "ANIME",
+      "format": "TV",
+      "status": "FINISHED",
+      "title_romaji": "Shingeki no Kyojin",
+      "title_english": "Attack on Titan",
+      "title_native": "進撃の巨人",
+      "season": "SPRING",
+      "season_year": 2013,
+      "episodes": 25,
+      "average_score": 85,
+      "popularity": 910000,
+      "favourites": 58000,
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16498.jpg",
+      "url": "https://anilist.co/anime/16498"
+    }
+  ]
+}

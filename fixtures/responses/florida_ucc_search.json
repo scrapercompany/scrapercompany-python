@@ -1,0 +1,26 @@
+{
+  "search_parameters": {
+    "engine": "/v1/florida_ucc/search",
+    "query": "APPLE",
+    "search_type": "OrganizationDebtorName",
+    "status": "filed"
+  },
+  "query": "APPLE",
+  "search_type": "OrganizationDebtorName",
+  "status_filter": "filed",
+  "next_row_number": 114536,
+  "previous_row_number": 114478,
+  "has_more": true,
+  "debtors": [
+    {
+      "row_number": 114508,
+      "name": "APPLE INC.",
+      "ucc_number": "202300168415",
+      "address": "ONE APPLE PARK WAY",
+      "city": "CUPERTINO",
+      "state": "CA",
+      "zip_code": "95014",
+      "status": "Filed"
+    }
+  ]
+}

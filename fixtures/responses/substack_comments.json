@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "engine": "/v1/substack/comments",
+    "publication": "lennysnewsletter.com",
+    "post_id": 224972682,
+    "sort": "best_first"
+  },
+  "publication": "lennysnewsletter.com",
+  "post_id": 224972682,
+  "sort": "best_first",
+  "comment_count": 1,
+  "comments": [
+    {
+      "id": 390018719,
+      "author_name": "Alex Reader",
+      "author_handle": "alexreader",
+      "date": "2026-10-17T19:15:00Z",
+      "body": "Great breakdown of evaluation metrics.",
+      "reaction_count": 14,
+      "children_count": 2,
+      "restacks": 0,
+      "ancestor_path": ""
+    }
+  ]
+}

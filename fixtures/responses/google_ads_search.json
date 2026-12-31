@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/google/ads/search",
+    "advertiser_id": "AR16735076323512287233",
+    "region": "US"
+  },
+  "creatives": [
+    {
+      "creative_id": "CR05396328233614442497",
+      "advertiser_id": "AR16735076323512287233",
+      "advertiser_name": "Nike, Inc.",
+      "format": "text",
+      "transparency_url": "https://adstransparency.google.com/advertiser/AR16735076323512287233/creative/CR05396328233614442497",
+      "preview_image_url": "https://tpc.googlesyndication.com/archive/simgad/3497601118979318194",
+      "preview_image_width": 348,
+      "preview_image_height": 602,
+      "first_shown": "2023-06-22",
+      "last_shown": "2026-11-26",
+      "first_shown_timestamp": 1687462417,
+      "last_shown_timestamp": 1795670574,
+      "days_shown": 1206
+    }
+  ],
+  "returned": 1,
+  "total_min": 7000,
+  "total_max": 8000,
+  "has_next_page": true,
+  "next_cursor": "CgoAP7zme2OVRRR7EhCPOsSgqOS7YHjZFKgAAAAAGgn8+GOS+KcoMW4=",
+  "pages": 1,
+  "budget_exhausted": false,
+  "meta": {
+    "source": "google_ads_transparency"
+  }
+}

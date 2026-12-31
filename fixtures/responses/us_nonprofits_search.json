@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "engine": "/v1/us_nonprofits/search",
+    "query": "Red Cross",
+    "state": "DC",
+    "page": 0
+  },
+  "count": 1,
+  "total_results": 2,
+  "page": 0,
+  "total_pages": 1,
+  "has_more": false,
+  "organizations": [
+    {
+      "ein": "530196605",
+      "ein_formatted": "53-0196605",
+      "name": "American National Red Cross",
+      "city": "Washington",
+      "state": "DC",
+      "ntee_code": "P21",
+      "subsection_code": 3,
+      "url": "https://projects.propublica.org/nonprofits/organizations/530196605"
+    }
+  ]
+}

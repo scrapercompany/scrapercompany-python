@@ -1,0 +1,54 @@
+{
+  "store": "kith.com",
+  "fetched_at": "2026-10-24T15:04:00Z",
+  "request_id": "req_0123456789abcdef0123456789abcdef",
+  "name": "Kith",
+  "domain": "kith.com",
+  "url": "https://kith.com",
+  "currency": "USD",
+  "description": "Apparel.",
+  "theme": {
+    "name": "Dawn",
+    "id": 42,
+    "role": "main"
+  },
+  "apps": [
+    {
+      "name": "klaviyo"
+    }
+  ],
+  "policies": [
+    {
+      "kind": "privacy",
+      "title": "Privacy Policy",
+      "url": "https://kith.com/policies/privacy-policy"
+    }
+  ],
+  "menus": [],
+  "contacts": {
+    "emails": [
+      {
+        "email": "hello@example-goods.test",
+        "label": "customer service"
+      }
+    ],
+    "phones": [
+      {
+        "phone": "+18554407474",
+        "label": "customer service"
+      }
+    ],
+    "socials": [
+      {
+        "network": "instagram",
+        "url": "https://instagram.com/examplegoods"
+      }
+    ]
+  },
+  "socials": [
+    {
+      "network": "instagram",
+      "url": "https://instagram.com/examplegoods"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "search_parameters": {
+    "city": "tn--nashville",
+    "page": 1,
+    "category": "food-and-drink"
+  },
+  "url": "https://www.eventbrite.com/b/tn--nashville/food-and-drink/",
+  "events": [
+    {
+      "id": "1033169547809",
+      "name": "Nashville Wine & Chocolate Walk",
+      "url": "https://www.eventbrite.com/e/nashville-wine-chocolate-walk-tickets-1033169547809",
+      "description": "Wine tasting and chocolate sampling at local shops",
+      "start_date": "2026-11-15T17:00:00",
+      "end_date": "2026-11-15T20:00:00",
+      "category": "food-and-drink",
+      "attendance_mode": "OfflineEventAttendanceMode",
+      "venue_name": "Downtown Nashville",
+      "city": "Nashville",
+      "region": "TN",
+      "postal_code": "37203",
+      "country": "US",
+      "latitude": 36.1627,
+      "longitude": -86.7816,
+      "organizer": "Nashville Events",
+      "source_url": ""
+    }
+  ],
+  "count": 20
+}

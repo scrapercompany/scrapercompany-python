@@ -1,0 +1,86 @@
+{
+  "company": {
+    "cik": "0000320193",
+    "name": "Apple Inc.",
+    "tickers": [
+      "AAPL"
+    ]
+  },
+  "filings_read": 3,
+  "truncated": false,
+  "transactions": [
+    {
+      "filing_date": "2026-10-22",
+      "accession_number": "0001140361-26-040540",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126040540/form4.xml",
+      "form": "4",
+      "issuer": {
+        "cik": "0000320193",
+        "name": "Apple Inc.",
+        "ticker": "AAPL"
+      },
+      "insider": "Newstead Jennifer",
+      "insider_cik": "0001780525",
+      "insider_title": "SVP, GC and Government Affairs",
+      "is_director": false,
+      "is_officer": true,
+      "is_ten_percent_owner": false,
+      "rule_10b5_1": true,
+      "security": "Common Stock",
+      "derivative": false,
+      "date": "2026-10-20",
+      "code": "S",
+      "code_meaning": "open market or private sale",
+      "shares": 2399,
+      "price": 339.62,
+      "value": 814748.38,
+      "acquired_or_disposed": "disposed",
+      "shares_owned_after": 34795,
+      "ownership": "direct"
+    },
+    {
+      "filing_date": "2026-10-19",
+      "accession_number": "0001140361-26-040127",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126040127/form4.xml",
+      "form": "4",
+      "issuer": {
+        "cik": "0000320193",
+        "name": "Apple Inc.",
+        "ticker": "AAPL"
+      },
+      "insider": "Borders Ben",
+      "insider_cik": "0002100523",
+      "insider_title": "Principal Accounting Officer",
+      "is_director": false,
+      "is_officer": true,
+      "is_ten_percent_owner": false,
+      "rule_10b5_1": true,
+      "security": "Common Stock",
+      "derivative": false,
+      "date": "2026-10-15",
+      "code": "M",
+      "code_meaning": "option exercise or conversion (exempt)",
+      "shares": 1714,
+      "acquired_or_disposed": "acquired",
+      "shares_owned_after": 40451,
+      "ownership": "direct"
+    }
+  ],
+  "summary": {
+    "open_market_purchases": {
+      "count": 0,
+      "shares": 0,
+      "value": 0.0
+    },
+    "open_market_sales": {
+      "count": 11,
+      "shares": 5071,
+      "value": 1737171.28
+    }
+  },
+  "meta": {
+    "source": "sec_edgar",
+    "requests": 5,
+    "elapsed_s": 0.7
+  }
+}

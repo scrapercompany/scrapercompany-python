@@ -1,0 +1,35 @@
+{
+  "search_parameters": {
+    "engine": "/v1/defillama/protocol",
+    "slug": "aave"
+  },
+  "protocol": {
+    "id": "parent#aave",
+    "slug": "aave",
+    "name": "Aave",
+    "symbol": "AAVE",
+    "category": "Lending",
+    "description": "Aave is an open-source non-custodial liquidity protocol.",
+    "tvl_usd": 16378046023.0,
+    "chain_tvls_usd": {
+      "Ethereum": 13500000000.0,
+      "Arbitrum": 950000000.0
+    },
+    "chains": [
+      "Arbitrum",
+      "Ethereum"
+    ],
+    "website_url": "https://aave.com",
+    "defillama_url": "https://defillama.com/protocol/aave",
+    "twitter": "aave",
+    "github": [
+      "aave"
+    ],
+    "gecko_id": "aave",
+    "audits": "2",
+    "audit_links": [
+      "https://github.com/aave/aave-v3-core"
+    ],
+    "raises": []
+  }
+}

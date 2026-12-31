@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "count": 2,
+    "check_mailbox": false
+  },
+  "count": 2,
+  "summary": {
+    "total": 2,
+    "valid": 1,
+    "risky": 1,
+    "invalid": 0
+  },
+  "results": [
+    {
+      "email": "satya@microsoft.com",
+      "status": "valid",
+      "reason": "mx_verified",
+      "deliverability_score": 100,
+      "provider": "microsoft_365",
+      "has_mx": true,
+      "has_spf": true,
+      "has_dmarc": true,
+      "is_reachable": "unknown",
+      "mailbox_status": "skipped",
+      "smtp_checked": false
+    },
+    {
+      "email": "test@mailinator.com",
+      "status": "risky",
+      "reason": "disposable_domain",
+      "deliverability_score": 15,
+      "is_disposable": true,
+      "has_mx": true,
+      "is_reachable": "invalid",
+      "mailbox_status": "skipped",
+      "smtp_checked": false
+    }
+  ]
+}

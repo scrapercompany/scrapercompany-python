@@ -1,0 +1,20 @@
+{
+  "count": 1,
+  "universities": [
+    {
+      "name": "Stanford University",
+      "country": "United States",
+      "country_code": "US",
+      "domains": [
+        "stanford.edu"
+      ],
+      "web_pages": [
+        "http://www.stanford.edu/"
+      ]
+    }
+  ],
+  "meta": {
+    "source": "hipolabs_universities",
+    "elapsed_s": 0.02
+  }
+}

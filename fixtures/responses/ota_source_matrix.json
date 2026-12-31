@@ -9,26 +9,21 @@
       "max_dates_per_call": 61,
       "per_room": false,
       "currency_selectable": true,
-      "needs_browser_token": true,
       "operations": {
         "search": {
           "supported": true,
-          "needs_browser_token": true,
           "available": true
         },
         "rates": {
           "supported": true,
-          "needs_browser_token": true,
           "available": true
         },
         "rooms": {
           "supported": true,
-          "needs_browser_token": true,
           "available": true
         },
         "calendar": {
           "supported": true,
-          "needs_browser_token": true,
           "available": true
         }
       },
@@ -48,26 +43,21 @@
       "markets": [
         "AU"
       ],
-      "needs_browser_token": true,
       "operations": {
         "search": {
           "supported": true,
-          "needs_browser_token": false,
           "available": true
         },
         "rates": {
           "supported": true,
-          "needs_browser_token": true,
           "available": true
         },
         "rooms": {
           "supported": true,
-          "needs_browser_token": true,
           "available": true
         },
         "calendar": {
           "supported": false,
-          "needs_browser_token": false,
           "available": false,
           "unavailable_reason": "not supported"
         }
@@ -87,31 +77,26 @@
       "currencies": [
         "AED"
       ],
-      "needs_browser_token": false,
       "operations": {
         "search": {
           "supported": true,
-          "needs_browser_token": false,
           "available": true
         },
         "rates": {
           "supported": true,
-          "needs_browser_token": false,
           "available": true
         },
         "rooms": {
           "supported": true,
-          "needs_browser_token": false,
           "available": true
         },
         "calendar": {
           "supported": false,
-          "needs_browser_token": false,
           "available": false,
           "unavailable_reason": "not supported"
         }
       },
-      "notes": "No anti-bot gate. Richest per-date answer, and its currencies are genuine FX con…",
+      "notes": "Richest per-date answer, and its currencies are genuine FX con…",
       "available": true
     }
   }

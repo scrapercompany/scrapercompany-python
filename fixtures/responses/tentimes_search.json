@@ -1,0 +1,25 @@
+{
+  "search_parameters": {
+    "engine": "/v1/events/10times/search",
+    "city": "nashville-us",
+    "page": 1
+  },
+  "url": "https://10times.com/nashville-us",
+  "events": [
+    {
+      "id": "amle-annual-conference",
+      "name": "AMLE Annual Conference",
+      "url": "https://10times.com/amle-annual-conference",
+      "start_date": "2027-05-17",
+      "end_date": "2027-05-19",
+      "venue_city": "Nashville",
+      "venue_country": "USA",
+      "category": "Education & Training",
+      "type": "Conference",
+      "rating": 5.0
+    }
+  ],
+  "count": 46,
+  "page": 1,
+  "sign_in_to_view_more": true
+}

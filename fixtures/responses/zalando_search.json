@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/retail/zalando/search",
+    "q": "nike air max",
+    "market": "GB",
+    "page": 1
+  },
+  "products": [
+    {
+      "sku": "NI115O06Y-Q11",
+      "name": "AIR MAX 90 DRIFT UNISEX - Trainers - black",
+      "brand": "Nike Sportswear",
+      "price": 108.0,
+      "original_price": 134.99,
+      "discount_amount": 26.99,
+      "currency": "GBP",
+      "category": "SNEAKER",
+      "image": "https://img01.ztat.net/article/spp-media-p1/7cae37f6e507429996c9a8fd28e8cd3a/ff8a118fb6464c3e9df470dec379bd7c.jpg",
+      "url": "https://www.zalando.co.uk/nike-sportswear-air-max-90-drift-unisex-trainers-black-ni115o06y-q11.html"
+    }
+  ],
+  "total": 1,
+  "total_results": 275,
+  "meta": {
+    "source": "zalando",
+    "elapsed_s": 1.7
+  }
+}

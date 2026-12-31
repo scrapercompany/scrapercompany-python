@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/stubhub/search",
+    "q": "chicago bulls"
+  },
+  "url": "https://www.stubhub.com/search?q=chicago%20bulls",
+  "total": 5262,
+  "events": [
+    {
+      "id": "162291024",
+      "url": "https://www.stubhub.com/chicago-bulls-chicago-tickets-11-08-2026/event/162291024/",
+      "title": "New York Knicks at Chicago Bulls",
+      "start_date": 1794187800000,
+      "formatted_date": "Sunday, November 8",
+      "formatted_time": "7:30 PM",
+      "date_tbd": false,
+      "date_confirmed": true,
+      "time_confirmed": true,
+      "has_listings": true,
+      "currency": "USD",
+      "venue": {
+        "id": 1681,
+        "name": "United Center",
+        "city": "Chicago",
+        "state": "IL",
+        "country": "US",
+        "country_name": "United States",
+        "location": "Chicago, IL, USA",
+        "url": "https://www.stubhub.com/united-center-tickets/venue/1681/"
+      }
+    }
+  ]
+}

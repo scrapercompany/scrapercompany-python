@@ -1,0 +1,18 @@
+{
+  "search_parameters": {
+    "engine": "/v1/streeteasy/agent",
+    "url": "https://streeteasy.com/profile/826114"
+  },
+  "profile_id": "826114",
+  "name": "Alexa Lambert",
+  "license_display_type": "Licensed Real Estate Salesperson",
+  "brokerage": "Compass",
+  "bio": "Alexa Lambert has been a broker at Stribling & Associates since 1990.",
+  "profile_url": "https://streeteasy.com/profile/826114-alexa-lambert",
+  "past_sales": 720,
+  "past_rentals": 62,
+  "meta": {
+    "source": "streeteasy",
+    "elapsed_s": 0.5
+  }
+}

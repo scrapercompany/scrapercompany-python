@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "google_maps_detail",
+    "engine": "/v1/maps/detail",
     "place_token": "0x880e2c99242c7a2f:0x4de3d4bb09dba1",
     "name": "Hilton Chicago",
     "gl": "us",

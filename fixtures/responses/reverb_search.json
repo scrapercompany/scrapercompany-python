@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "query": "fender stratocaster",
+    "page": 1,
+    "limit": 25
+  },
+  "count": 1,
+  "total_results": 53976,
+  "page": 1,
+  "total_pages": 50,
+  "has_more": true,
+  "listings": [
+    {
+      "listing_id": 66395528,
+      "title": "Fender American Professional II Stratocaster HSS Maple Fingerboard Olympic White",
+      "make": "Fender",
+      "model": "American Professional II Stratocaster HSS",
+      "finish": "Olympic White",
+      "condition": "Brand New",
+      "price": 1799.99,
+      "currency": "USD",
+      "price_display": "$1,799.99",
+      "offers_enabled": false,
+      "shop_name": "Willcutt Guitars",
+      "url": "https://reverb.com/item/66395528-fender-american-professional-ii-stratocaster-hss-maple-fingerboard-olympic-white-573"
+    }
+  ]
+}

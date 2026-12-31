@@ -1,0 +1,18 @@
+{
+  "search_parameters": {
+    "engine": "/v1/us_licenses/search",
+    "state": "TX",
+    "query": "electric",
+    "limit": 20
+  },
+  "count": 1,
+  "licenses": [
+    {
+      "state": "TX",
+      "license_number": "192",
+      "license_type": "A/C Technician",
+      "business_name": "ACME ELECTRIC LLC",
+      "county": "TRAVIS"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bbb/search",
+    "query": "plumber",
+    "location": "Austin, TX",
+    "page": 1,
+    "page_size": 15
+  },
+  "query": "plumber",
+  "location": "Austin, TX",
+  "total_results": 2556,
+  "page": 1,
+  "page_size": 15,
+  "total_pages": 15,
+  "has_more": true,
+  "businesses": [
+    {
+      "business_id": "1000223803",
+      "bbb_id": "0825",
+      "name": "Calixto Plumbing",
+      "rating": "A+",
+      "rating_score": 99.18,
+      "accredited": true,
+      "phone": "(512) 945-3143",
+      "address": "8410 Georgian Dr # B",
+      "city": "Austin",
+      "state": "TX",
+      "postal_code": "78753-6003",
+      "latitude": 30.3,
+      "longitude": -97.76,
+      "primary_category": "Plumber",
+      "categories": [
+        "Plumber",
+        "Commercial Plumber"
+      ],
+      "out_of_business": false,
+      "profile_url": "https://www.bbb.org/us/tx/austin/profile/plumber/calixto-plumbing-0825-1000223803"
+    }
+  ]
+}

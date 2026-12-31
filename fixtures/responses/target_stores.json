@@ -1,0 +1,30 @@
+{
+  "search_parameters": {
+    "engine": "/v1/retail/target/stores",
+    "zip_code": "10001",
+    "limit": 1,
+    "within_miles": 50
+  },
+  "stores": [
+    {
+      "store_id": "3412",
+      "name": "Chelsea 23rd and 8th",
+      "address": "258 8th Ave",
+      "city": "New York",
+      "state": "NY",
+      "zip_code": "10011",
+      "distance_miles": 0.37,
+      "phone": "646-720-0024",
+      "status": "Open",
+      "timezone": "America/New_York",
+      "hours_today": {
+        "date": "2027-05-07",
+        "is_open": true,
+        "open": "08:00",
+        "close": "23:00"
+      },
+      "open_now": true
+    }
+  ],
+  "total": 1
+}

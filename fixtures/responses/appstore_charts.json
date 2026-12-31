@@ -1,0 +1,21 @@
+{
+  "search_parameters": {
+    "engine": "/v1/appstore/charts",
+    "country": "us",
+    "chart": "top-free",
+    "limit": 25
+  },
+  "title": "Top Free Apps",
+  "count": 1,
+  "apps": [
+    {
+      "rank": 1,
+      "id": "6448311069",
+      "name": "ChatGPT",
+      "developer": "OpenAI",
+      "genres": [
+        "Productivity"
+      ]
+    }
+  ]
+}

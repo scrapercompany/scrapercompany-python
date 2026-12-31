@@ -1,0 +1,22 @@
+{
+  "iban": "DE89370400440532013000",
+  "iban_formatted": "DE89 3704 0044 0532 0130 00",
+  "valid": true,
+  "country_code": "DE",
+  "check_digits": "89",
+  "bban": "370400440532013000",
+  "bank": {
+    "bank_code": "37040044",
+    "bank_name": "Commerzbank",
+    "bic": "COBADEFFXXX",
+    "city": "Köln",
+    "postal_code": "50447"
+  },
+  "messages": [
+    "Bank code valid: 37040044"
+  ],
+  "meta": {
+    "source": "iban",
+    "elapsed_s": 0.1
+  }
+}

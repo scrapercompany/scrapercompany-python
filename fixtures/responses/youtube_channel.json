@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "youtube_channel",
+    "engine": "/v1/youtube/channel",
     "channel": "@TED",
     "hl": "en",
     "gl": "US"

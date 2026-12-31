@@ -1,0 +1,31 @@
+{
+  "search_parameters": {
+    "engine": "/v1/clutch/search",
+    "query": "shopify"
+  },
+  "query": "shopify",
+  "companies": [
+    {
+      "provider_id": "2104810",
+      "name": "Shopify Galaxy",
+      "slug": "shopify-galaxy",
+      "url": "https://clutch.co/profile/shopify-galaxy",
+      "logo": "https://img.shgstatic.com/clutch-static-prod/image/scale/20x20/s3fs-public/logos/sg.png",
+      "rating": 5.0,
+      "review_count": 2
+    }
+  ],
+  "categories": [
+    {
+      "title": "Top Shopify Designers & Developers",
+      "path": "developers/shopify",
+      "url": "https://clutch.co/developers/shopify"
+    }
+  ],
+  "total_companies": 1,
+  "total_categories": 1,
+  "meta": {
+    "source": "clutch",
+    "time_taken_s": 0.34
+  }
+}

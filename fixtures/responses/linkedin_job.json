@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "linkedin_job",
+    "engine": "/v1/linkedin/job",
     "job_id": "4464227292"
   },
   "job": {
@@ -36,10 +36,32 @@
     ],
     "description": "We are\n\nAt Synechron, we believe in the power of digital to transform businesses for the better…",
     "description_html": "<p><strong><u>We are</u></strong></p><p>At Synechron, we believe in the power of digital to transform businesses for the better…</p>",
+    "posted_at": "2026-10-21T15:02:11.000Z",
+    "expires_at": "2026-11-20T15:02:11.000Z",
+    "hiring_team": [
+      {
+        "name": "Priya S.",
+        "profile_url": "https://www.linkedin.com/in/priya-s"
+      }
+    ],
+    "skills": [
+      "Python",
+      "Django",
+      "SQL"
+    ],
+    "education": "bachelor degree",
+    "experience_months": 60,
+    "country": "US",
+    "region": "NJ",
+    "city": "Jersey City",
+    "latitude": 40.72,
+    "longitude": -74.05,
+    "canonical_url": "https://www.linkedin.com/jobs/view/python-developer-at-synechron-4464227292",
     "link": "https://www.linkedin.com/jobs/view/4464227292/"
   },
   "meta": {
     "source": "linkedin",
-    "elapsed_s": 0.26
+    "elapsed_s": 0.91,
+    "posting_page": true
   }
 }

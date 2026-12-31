@@ -1,0 +1,46 @@
+{
+  "search_parameters": {
+    "engine": "/v1/stackexchange/question",
+    "question_id": 11227809,
+    "site": "stackoverflow",
+    "answers_limit": 10
+  },
+  "question": {
+    "question_id": 11227809,
+    "title": "Why is processing a sorted array faster than processing an unsorted array?",
+    "url": "https://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster",
+    "tags": [
+      "java",
+      "c++",
+      "performance",
+      "branch-prediction"
+    ],
+    "score": 27548,
+    "view_count": 1920000,
+    "answer_count": 26,
+    "is_answered": true,
+    "accepted_answer_id": 11227902,
+    "creation_date": 1340805096,
+    "last_activity_date": 1732900000,
+    "owner": {
+      "user_id": 87234,
+      "display_name": "GManNickG",
+      "reputation": 498000,
+      "profile_url": "https://stackoverflow.com/users/87234/gmannickg"
+    },
+    "body_text": "Here is a piece of C++ code showing faster execution on sorted arrays."
+  },
+  "answers_count": 1,
+  "answers": [
+    {
+      "answer_id": 11227902,
+      "score": 34800,
+      "is_accepted": true,
+      "creation_date": 1340805400,
+      "last_activity_date": 1732900000,
+      "owner_name": "Mysticial",
+      "owner_reputation": 473523,
+      "body_text": "You are a victim of branch prediction fail."
+    }
+  ]
+}

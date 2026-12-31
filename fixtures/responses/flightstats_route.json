@@ -1,0 +1,51 @@
+{
+  "search_parameters": {
+    "engine": "/v1/flightstats/route",
+    "origin": "CGK",
+    "destination": "DPS",
+    "hour": 12,
+    "include_codeshares": true,
+    "limit": 50
+  },
+  "source_url": "https://www.flightstats.com/v2/flight-tracker/route/CGK/DPS/?hour=12",
+  "title": "(CGK) Jakarta Soekarno-Hatta International Airport - (DPS) Denpasar Ngurah Rai International Airport",
+  "date_label": "15-Jan-2027",
+  "departure_airport": {
+    "code": "CGK",
+    "iata": "CGK",
+    "icao": "WIII",
+    "name": "Jakarta Soekarno-Hatta International Airport",
+    "city": "Jakarta",
+    "country": "ID",
+    "timezone": "Asia/Jakarta",
+    "active": true
+  },
+  "arrival_airport": {
+    "code": "DPS",
+    "iata": "DPS",
+    "icao": "WADD",
+    "name": "Denpasar Ngurah Rai International Airport",
+    "city": "Denpasar",
+    "country": "ID",
+    "timezone": "Asia/Makassar",
+    "active": true
+  },
+  "total_flights": 42,
+  "count": 1,
+  "flights": [
+    {
+      "flight_id": 1427486551,
+      "carrier_code": "6D",
+      "carrier_name": "Pelita Air Service",
+      "flight_number": "108",
+      "flight_code": "6D108",
+      "is_codeshare": false,
+      "sort_time_utc": "2027-01-15T05:00:00.000Z",
+      "departure_time_24": "12:00",
+      "departure_time_ampm": "12:00PM",
+      "arrival_time_24": "14:50",
+      "arrival_time_ampm": "2:50PM",
+      "url": "https://www.flightstats.com/v2/flight-tracker/6D/108?year=2027&month=1&date=15&flightId=1427486551"
+    }
+  ]
+}

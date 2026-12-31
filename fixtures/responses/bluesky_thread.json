@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bluesky/thread",
+    "post": "https://bsky.app/profile/bsky.app/post/3n3fbpqxoj227",
+    "depth": 6
+  },
+  "reply_count": 1,
+  "post": {
+    "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.post/3n3fbpqxoj227",
+    "url": "https://bsky.app/profile/bsky.app/post/3n3fbpqxoj227",
+    "author_handle": "bsky.app",
+    "text": "Welcome to Bluesky!",
+    "like_count": 4210,
+    "repost_count": 612,
+    "reply_count": 185,
+    "quote_count": 94
+  },
+  "replies": [
+    {
+      "uri": "at://did:plc:example/app.bsky.feed.post/3n3fc000",
+      "url": "https://bsky.app/profile/alice.bsky.social/post/3n3fc000",
+      "author_handle": "alice.bsky.social",
+      "text": "Excited for this!",
+      "like_count": 12,
+      "depth": 1
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "search_parameters": {
+    "engine": "/v1/maps/leads",
+    "search_terms": [
+      "dentist"
+    ],
+    "location": "Austin, TX"
+  },
+  "leads": [
+    {
+      "name": "Bright Smiles Dental",
+      "category": "Dentist",
+      "email": "appointments@brightsmiles.example",
+      "email_status": "valid",
+      "email_source": "https://brightsmiles.example/contact",
+      "all_emails": [
+        {
+          "email": "appointments@brightsmiles.example",
+          "status": "valid",
+          "source": "https://brightsmiles.example/contact"
+        },
+        {
+          "email": "info@brightsmiles.example",
+          "status": "risky-role",
+          "source": "https://brightsmiles.example/"
+        }
+      ],
+      "email_count": 2,
+      "phone": "(512) 555-0142",
+      "website": "https://brightsmiles.example/",
+      "rating": 4.8,
+      "address": "1200 S Congress Ave, Austin, TX 78704",
+      "lat": 30.2461,
+      "lng": -97.749,
+      "place_id": "0x8644b599a60bc4cf:0x14d5e7f0a1b2c3d4",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Bright+Smiles+Dental&query_place_id=0x8644b599a60bc4cf:0x14d5e7f0a1b2c3d4",
+      "search_term": "dentist",
+      "facebook": "https://www.facebook.com/brightsmilesdental",
+      "instagram": "https://www.instagram.com/brightsmilesdental"
+    }
+  ],
+  "total": 1,
+  "searched": 10,
+  "with_website": 8,
+  "with_email": 3,
+  "scraped_at": "2026-11-06T12:00:00+00:00",
+  "meta": {
+    "source": "google_maps",
+    "partial": false,
+    "elapsed_s": 4.21
+  }
+}

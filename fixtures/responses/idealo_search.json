@@ -1,0 +1,26 @@
+{
+  "search_parameters": {
+    "engine": "/v1/retail/idealo/search",
+    "q": "playstation 5",
+    "domain": "idealo.de"
+  },
+  "products": [
+    {
+      "product_id": "203554857",
+      "title": "Sony PlayStation 5 Slim (PS5 Slim) Digital Edition",
+      "price": 599.99,
+      "currency": "EUR",
+      "offer_count": 77,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203554857_-playstation-5-slim-ps5-slim-digital-edition-sony.html"
+    },
+    {
+      "product_id": "203721237",
+      "title": "Sony PlayStation 5 Slim (PS5 Slim) Standard Edition",
+      "price": 649.99,
+      "currency": "EUR",
+      "offer_count": 62,
+      "url": "https://www.idealo.de/preisvergleich/OffersOfProduct/203721237_-playstation-5-slim-ps5-slim-standard-edition-sony.html"
+    }
+  ],
+  "total": 2
+}

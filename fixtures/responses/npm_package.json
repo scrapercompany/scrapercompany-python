@@ -1,0 +1,38 @@
+{
+  "search_parameters": {
+    "engine": "/v1/npm/package",
+    "package": "express"
+  },
+  "package": {
+    "name": "express",
+    "version": "5.3.0",
+    "description": "Fast, unopinionated, minimalist web framework",
+    "license": "MIT",
+    "author": "TJ Holowaychuk",
+    "maintainers": [
+      "wesleytodd",
+      "ulisesgascon"
+    ],
+    "keywords": [
+      "express",
+      "framework",
+      "web"
+    ],
+    "homepage_url": "http://expressjs.com/",
+    "repository_url": "https://github.com/expressjs/express.git",
+    "npm_url": "https://www.npmjs.com/package/express",
+    "monthly_downloads": 831283221,
+    "dependencies_count": 30,
+    "dependencies": {
+      "accepts": "^2.0.0",
+      "cookie": "^0.7.1"
+    },
+    "peer_dependencies": {},
+    "engines": {
+      "node": ">= 18"
+    },
+    "unpacked_size_bytes": 218400,
+    "file_count": 48,
+    "tarball_url": "https://registry.npmjs.org/express/-/express-5.3.0.tgz"
+  }
+}

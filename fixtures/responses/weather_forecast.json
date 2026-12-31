@@ -1,0 +1,100 @@
+{
+  "location": {
+    "lat": 40.71,
+    "lon": -74.01,
+    "timezone": "America/New_York",
+    "timezone_source": "nws",
+    "requested": {
+      "lat": 40.7128,
+      "lon": -74.006
+    },
+    "elevation_m": 2,
+    "place": "New York, NY"
+  },
+  "source": "nws",
+  "attribution": "Weather data from the NOAA National Weather Service",
+  "license": {
+    "provider": "NOAA National Weather Service",
+    "url": "https://www.weather.gov/",
+    "license": "US public domain",
+    "license_url": "https://www.weather.gov/disclaimer",
+    "changes": "Expanded grid intervals to hours, converted units, derived condition codes and summed hours into daily values."
+  },
+  "units": {
+    "temperature": "°C",
+    "wind_speed": "km/h",
+    "precipitation": "mm",
+    "humidity": "%",
+    "cloud_cover": "%",
+    "precipitation_probability": "%",
+    "wind_direction": "°"
+  },
+  "updated_at": "2026-11-02T20:41:42+00:00",
+  "fetched_at": "2026-11-03T04:24:00Z",
+  "expires_at": "2026-11-03T05:24:00Z",
+  "cached": false,
+  "stale": false,
+  "current": {
+    "time": "2026-11-03T04:00:00Z",
+    "local_time": "2026-11-02T23:00-05:00",
+    "temperature": 16.1,
+    "feels_like": 16.1,
+    "humidity": 51,
+    "wind_speed": 13.0,
+    "wind_direction": 230,
+    "cloud_cover": 23,
+    "precipitation": 0.0,
+    "precipitation_probability": 1,
+    "condition": "mostly_clear"
+  },
+  "hourly": [
+    {
+      "time": "2026-11-03T04:00:00Z",
+      "local_time": "2026-11-02T23:00-05:00",
+      "temperature": 16.1,
+      "feels_like": 16.1,
+      "humidity": 51,
+      "wind_speed": 13.0,
+      "wind_direction": 230,
+      "cloud_cover": 23,
+      "precipitation": 0.0,
+      "precipitation_probability": 1,
+      "condition": "mostly_clear"
+    },
+    {
+      "time": "2026-11-03T05:00:00Z",
+      "local_time": "2026-11-03T00:00-05:00",
+      "temperature": 15.0,
+      "feels_like": 15.0,
+      "humidity": 55,
+      "wind_speed": 11.1,
+      "wind_direction": 240,
+      "cloud_cover": 21,
+      "precipitation": 0.0,
+      "precipitation_probability": 1,
+      "condition": "mostly_clear"
+    }
+  ],
+  "daily": [
+    {
+      "date": "2027-05-14",
+      "hours_covered": 1,
+      "temperature_max": 16.1,
+      "temperature_min": 16.1,
+      "precipitation": 0.0,
+      "precipitation_probability": 1,
+      "wind_speed_max": 13.0,
+      "condition": "mostly_clear"
+    },
+    {
+      "date": "2027-05-15",
+      "hours_covered": 24,
+      "temperature_max": 20.0,
+      "temperature_min": 11.7,
+      "precipitation": 0.0,
+      "precipitation_probability": 3,
+      "wind_speed_max": 16.7,
+      "condition": "mostly_clear"
+    }
+  ]
+}

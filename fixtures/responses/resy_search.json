@@ -1,0 +1,56 @@
+{
+  "search_parameters": {
+    "engine": "/v1/resy/search",
+    "query": "pizza",
+    "latitude": 40.7128,
+    "longitude": -74.006,
+    "radius_meters": 16100,
+    "day": "2027-06-26",
+    "party_size": 2,
+    "page": 1,
+    "per_page": 20
+  },
+  "venues": [
+    {
+      "venue_id": 85342,
+      "name": "Crazy Pizza",
+      "url_slug": "crazy-pizza",
+      "url": "https://resy.com/cities/ny/crazy-pizza",
+      "location_code": "ny",
+      "locality": "New York",
+      "region": "NY",
+      "country": "United States",
+      "neighborhood": "SoHo",
+      "latitude": 40.7233,
+      "longitude": -74.003,
+      "cuisines": [
+        "Pizza",
+        "Italian"
+      ],
+      "price_range": 3,
+      "rating": 4.6,
+      "rating_count": 320,
+      "image_url": "https://image.resy.com/3/003/2/85342/example.jpg",
+      "available_slots": [
+        {
+          "start": "2026-12-15 19:00:00",
+          "end": "2026-12-15 20:30:00",
+          "seating_type": "Dining Room",
+          "config_id": 1757159,
+          "config_token": "rgs://resy/85342/3899152/3/2026-12-15/2026-12-15/19:00:00/2/Dining Room",
+          "min_party_size": 2,
+          "max_party_size": 4,
+          "currency": "USD",
+          "is_global_dining_access": false
+        }
+      ]
+    }
+  ],
+  "total_results": 81,
+  "page": 1,
+  "per_page": 20,
+  "cuisines": [
+    "Pizza",
+    "Italian"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "search_parameters": {
+    "engine": "/v1/thomasnet/search",
+    "query": "valve",
+    "mode": "all",
+    "area": "NA",
+    "page": 1
+  },
+  "results": [
+    {
+      "tgramsId": "567647",
+      "name": "Magnatrol Valve Corp.",
+      "description": "Manufacturer of standard and custom automatic control, explosion proof, and packless solenoid valves. Made from bronze and stainless steel materials.",
+      "searchDescription": "Manufacturer of standard and custom automatic control, explosion proof, and packless solenoid valves.",
+      "tier": "VERIFIED",
+      "type": "M",
+      "typeLabel": "Manufacturer",
+      "primaryPhone": "(866) 695-2531",
+      "website": "https://www.magnatrol.com/",
+      "address": {
+        "address1": "67 Fifth Ave.",
+        "city": "Hawthorne",
+        "state": "NJ",
+        "stateName": "New Jersey",
+        "zip": "07507",
+        "country": "USA",
+        "latitude": 40.94959729,
+        "longitude": -74.1548383
+      },
+      "annualSales": "$5 - 9.9 Mil",
+      "numberEmployees": "10-49",
+      "yearFounded": "1936",
+      "logoUrl": "https://cdn.thomasnet.com/ccp/00567647/192836.jpg",
+      "logoTitle": "Magnatrol Valve Corp. Company Logo",
+      "isAdvertiser": true,
+      "xometryVerified": false,
+      "isClaimed": true,
+      "isTopResponder": false,
+      "isMultiLocation": true,
+      "mainLocationTgramsId": "567647",
+      "mainLocationName": "Magnatrol Valve Corp.",
+      "otherActivities": [
+        "C"
+      ],
+      "heading": {
+        "headingId": "90052002",
+        "name": "Valves",
+        "naturalName": "Valves",
+        "url": "https://www.magnatrol.com/"
+      },
+      "brands": [
+        {
+          "name": "Magnatrol"
+        }
+      ],
+      "videoTypes": [],
+      "sponsored": false,
+      "sponsoredHeadings": [],
+      "searchRank": 8,
+      "profileUrl": "https://www.thomasnet.com/company/567647/profile"
+    }
+  ],
+  "total": 4681,
+  "total_pages": 147,
+  "page": 1,
+  "heading": {
+    "headingId": "90052002",
+    "name": "Valves",
+    "urlSlug": "valves"
+  },
+  "meta": {
+    "source": "thomasnet",
+    "elapsed_s": 4.21
+  }
+}

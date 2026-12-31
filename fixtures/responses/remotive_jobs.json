@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/remotive/jobs",
+    "query": "python",
+    "limit": 25
+  },
+  "total_jobs": 145,
+  "count": 1,
+  "jobs": [
+    {
+      "job_id": 1954321,
+      "title": "Senior Python Backend Engineer",
+      "company_name": "Acme Remote",
+      "company_logo": "https://remotive.com/job/1954321/logo",
+      "category": "Software Development",
+      "job_type": "full_time",
+      "publication_date": "2026-11-28T14:20:00",
+      "candidate_required_location": "Worldwide",
+      "salary": "$140,000 - $175,000",
+      "tags": [
+        "python",
+        "fastapi",
+        "sql"
+      ],
+      "url": "https://remotive.com/remote-jobs/software-dev/senior-python-1954321",
+      "description_snippet": "Build distributed Python APIs and data pipelines."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/crypto_perps/funding",
+    "symbol": "BTC",
+    "exchanges": [
+      "binance",
+      "bybit",
+      "okx"
+    ]
+  },
+  "symbol": "BTC",
+  "exchanges_count": 3,
+  "funding_spread_bps": 1.105,
+  "total_open_interest_usd": 12600655243.19,
+  "exchanges": [
+    {
+      "exchange": "binance",
+      "contract": "BTCUSDT",
+      "mark_price": 59739.9,
+      "index_price": 59764.29,
+      "funding_rate": 0.0001,
+      "annualized_funding_pct": 10.95,
+      "next_funding_time_ms": 1796083200000,
+      "open_interest_coins": 106852.6,
+      "open_interest_usd": 6383364000.0
+    }
+  ]
+}

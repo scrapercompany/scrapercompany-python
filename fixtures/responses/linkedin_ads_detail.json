@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "engine": "/v1/linkedin/ads/detail",
+    "ad_id": "1650556243"
+  },
+  "ad": {
+    "ad_id": "1650556243",
+    "url": "https://www.linkedin.com/ad-library/detail/1650556243",
+    "advertiser": "Acme Cloud",
+    "paid_for_by": "Acme Cloud Inc.",
+    "ad_format": "Single Image Ad",
+    "ad_copy": "Automate global billing and reconciliation in minutes.",
+    "date_range": "Ran from Jun 1, 2026 to Jun 30, 2026",
+    "impressions": "10k-50k",
+    "destination_url": "https://acmecloud.example/demo",
+    "images": [
+      "https://media.licdn.com/dms/image/creative.jpg"
+    ]
+  }
+}

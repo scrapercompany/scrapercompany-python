@@ -1,0 +1,44 @@
+{
+  "search_parameters": {
+    "engine": "/v1/aircraft/registration",
+    "n_number": "N100HY"
+  },
+  "n_number": "N100HY",
+  "number_status": "assigned",
+  "status": "Valid",
+  "serial_number": "2100",
+  "manufacturer": "AVIAT AIRCRAFT INC",
+  "model": "A-1B",
+  "aircraft_type": "Fixed Wing Single-Engine",
+  "engine_type": "Reciprocating",
+  "certificate_issue_date": "10/15/2026",
+  "expiration_date": "10/31/2033",
+  "mode_s_octal": "50002572",
+  "mode_s_hex": "A0057A",
+  "type_registration": "LLC",
+  "fractional_owner": "NO",
+  "dealer": "No",
+  "owner": {
+    "name": "LAKE HOPPERS SEAPLANE ACADEMY LLC",
+    "street": "2615 N NOKOMIS NE",
+    "city": "ALEXANDRIA",
+    "state": "MINNESOTA",
+    "county": "DOUGLAS",
+    "postal_code": "56308-8615",
+    "country": "UNITED STATES",
+    "other_names": [],
+    "withheld": false
+  },
+  "airworthiness": {
+    "classification": "Standard",
+    "category": "Normal",
+    "date": "07/24/2008",
+    "engine_manufacturer": "LYCOMING",
+    "engine_model": "O-360 SERIES",
+    "type_certificate": "A-22CE",
+    "type_certificate_holder": "AVIAT AIRCRAFT INC",
+    "exception_code": "No"
+  },
+  "source_url": "https://registry.faa.gov/aircraftinquiry/Search/NNumberInquiry",
+  "full_record_url": "https://aircraft.faa.gov/e.gov/nd/"
+}

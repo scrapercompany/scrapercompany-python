@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "/v1/properati/search",
+    "country": "ar",
+    "operation": "venta",
+    "location": "capital-federal",
+    "property_type": "departamento",
+    "page": 1
+  },
+  "country": "ar",
+  "operation": "venta",
+  "location": "capital-federal",
+  "property_type": "departamento",
+  "page": 1,
+  "has_more": true,
+  "listings": [
+    {
+      "id": "01a21d9b-a1d2-734c-9fe2-b2418e5c7ea5",
+      "url": "https://www.properati.com.ar/detalle/14032-32-a1f2-b2418e5c7ec5-1a21dbb-a002-736c",
+      "title": "Apartamento en Venta en Caballito",
+      "price": 495000.0,
+      "currency": "USD",
+      "price_text": "USD 495.000",
+      "location": "Caballito, Capital Federal",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "area_sqm": 173.0,
+      "agency": "B+P Bienes Raices",
+      "published_text": "Publicado hace 2 días",
+      "is_featured": true,
+      "images": [
+        "https://img.properati.com/sample.jpg"
+      ]
+    }
+  ]
+}

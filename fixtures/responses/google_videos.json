@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "google_videos",
+    "engine": "/v1/google/videos",
     "q": "how to make cold brew",
     "page": 1,
     "gl": "us",
@@ -50,7 +50,6 @@
   "total": 2,
   "meta": {
     "source": "google_videos",
-    "elapsed_s": 5.1,
-    "rendered": true
+    "elapsed_s": 5.1
   }
 }

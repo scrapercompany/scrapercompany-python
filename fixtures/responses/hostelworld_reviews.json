@@ -1,0 +1,36 @@
+{
+  "source": "hostelworld",
+  "property_id": "282310",
+  "total": 296,
+  "offset": 0,
+  "limit": 10,
+  "count": 1,
+  "rating_scale": 10.0,
+  "next_page_token": "2",
+  "reviews": [
+    {
+      "source": "hostelworld",
+      "review_id": "16765303",
+      "rating": 8.6,
+      "text": "Was right on the beach which was really nice. Nacpan beach was gorgeous.",
+      "date": "2026-12-07",
+      "author": "avdU7BQfiG09UEC9",
+      "author_country": "USA",
+      "trip_type": "Regularvacation",
+      "language": "en",
+      "rating_scale": 10.0,
+      "sub_ratings": {
+        "value": 8.0,
+        "safety": 6.0,
+        "location": 8.0,
+        "staff": 10.0,
+        "atmosphere": 10.0,
+        "cleanliness": 8.0,
+        "facilities": 10.0
+      },
+      "machine_translated": true,
+      "age_group": "18-24",
+      "author_review_count": 17
+    }
+  ]
+}

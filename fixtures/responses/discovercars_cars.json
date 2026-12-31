@@ -1,0 +1,93 @@
+{
+  "search_parameters": {
+    "engine": "/v1/cars/discovercars",
+    "location_id": "4798",
+    "pickup": "2026-12-01T10:00",
+    "dropoff": "2026-12-03T10:00",
+    "currency": "USD"
+  },
+  "location": {
+    "id": "4798",
+    "name": "Los Angeles Airport (LAX)"
+  },
+  "days": 2,
+  "cheapest": {
+    "offer_id": "8af49c27-4e19-4aea-b3a9-ee45ebd19030-C6HT",
+    "supplier": "Priceless",
+    "car_name": "Toyota Corolla",
+    "car_class": "Intermediate",
+    "acriss": "ICAR",
+    "total": 86.57,
+    "per_day": 43.28,
+    "currency": "USD",
+    "transmission": "automatic",
+    "seats": 5,
+    "doors": 4,
+    "bags": 1,
+    "mileage": "unlimited",
+    "free_cancellation": true,
+    "payment": "Pay part now",
+    "fuel_policy": "Same to same",
+    "pickup_location": "Free shuttle service",
+    "supplier_rating": 5.7,
+    "deposit": "US$200.00 – US$1,000.00",
+    "image": "https://www.discovercars.com/images/car/8524/220.png",
+    "link": "https://www.discovercars.com/en/offer/8af49c27-4e19-4aea-b3a9-ee45ebd19030-C6HT"
+  },
+  "cheapest_by_class": [
+    {
+      "car_class": "Intermediate",
+      "total": 86.57,
+      "supplier": "Priceless",
+      "car_name": "Toyota Corolla",
+      "offer_id": "8af49c27-4e19-4aea-b3a9-ee45ebd19030-C6HT"
+    },
+    {
+      "car_class": "Full-size",
+      "total": 93.94,
+      "supplier": "Priceless",
+      "car_name": "Nissan Altima",
+      "offer_id": "8af49c27-4e19-4aea-b3a9-ee45ebd19030-T9SM"
+    },
+    {
+      "car_class": "Compact SUV",
+      "total": 94.98,
+      "supplier": "Priceless",
+      "car_name": "Nissan Kicks",
+      "offer_id": "8af49c27-4e19-4aea-b3a9-ee45ebd19030-5VUX"
+    }
+  ],
+  "offers": [
+    {
+      "offer_id": "8af49c27-4e19-4aea-b3a9-ee45ebd19030-C6HT",
+      "supplier": "Priceless",
+      "car_name": "Toyota Corolla",
+      "car_class": "Intermediate",
+      "acriss": "ICAR",
+      "total": 86.57,
+      "per_day": 43.28,
+      "currency": "USD",
+      "transmission": "automatic",
+      "seats": 5,
+      "doors": 4,
+      "bags": 1,
+      "mileage": "unlimited",
+      "free_cancellation": true,
+      "payment": "Pay part now",
+      "fuel_policy": "Same to same",
+      "pickup_location": "Free shuttle service",
+      "supplier_rating": 5.7,
+      "deposit": "US$200.00 – US$1,000.00",
+      "image": "https://www.discovercars.com/images/car/8524/220.png",
+      "link": "https://www.discovercars.com/en/offer/8af49c27-4e19-4aea-b3a9-ee45ebd19030-C6HT"
+    }
+  ],
+  "total": 1,
+  "total_offers": 40,
+  "suppliers": 14,
+  "meta": {
+    "source": "discovercars",
+    "price_basis": "rental_total_as_listed",
+    "elapsed_s": 4.1
+  }
+}

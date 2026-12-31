@@ -1,0 +1,42 @@
+{
+  "search_parameters": {
+    "engine": "/v1/telegram/channel",
+    "channel": "durov"
+  },
+  "channel": {
+    "handle": "durov",
+    "title": "Pavel Durov",
+    "description": "Founder/CEO/Owner of Telegram.",
+    "url": "https://t.me/durov",
+    "preview_url": "https://t.me/s/durov",
+    "photo_url": "https://cdn4.telesco.pe/file/example.jpg",
+    "verified": true,
+    "member_count": 9850000,
+    "member_count_text": "9.85M",
+    "photo_count": 107,
+    "video_count": 47,
+    "link_count": 204
+  },
+  "posts": [
+    {
+      "post_id": 575,
+      "channel": "durov",
+      "url": "https://t.me/durov/575",
+      "date": "2026-10-15T18:00:00+00:00",
+      "author": "Pavel Durov",
+      "text": "Example public channel update.",
+      "html": "Example public channel update.",
+      "views": 796000,
+      "views_text": "796K",
+      "is_forwarded": false,
+      "photos": [],
+      "videos": [],
+      "links": [],
+      "hashtags": [],
+      "has_media": false
+    }
+  ],
+  "post_count": 1,
+  "next_before": 555,
+  "has_more": true
+}

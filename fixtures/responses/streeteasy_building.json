@@ -1,0 +1,64 @@
+{
+  "search_parameters": {
+    "engine": "/v1/streeteasy/building",
+    "url": "https://streeteasy.com/building/solace"
+  },
+  "id": "6617761",
+  "slug": "solace",
+  "name": "Solace",
+  "url": "https://streeteasy.com/building/solace",
+  "type": "Rental building",
+  "description": "<p>Solace — 74 St Marks Brooklyn</p>",
+  "address": {
+    "street": "74 Saint Marks Place",
+    "city": "BROOKLYN",
+    "state": "NY",
+    "zip_code": "11217"
+  },
+  "area_name": "Park Slope",
+  "latitude": 40.681538,
+  "longitude": -73.97985,
+  "year_built": 2026,
+  "floor_count": 18,
+  "unit_count": 247,
+  "amenities": [
+    "DOORMAN",
+    "ELEVATOR",
+    "GYM",
+    "LAUNDRY"
+  ],
+  "policies": [
+    "PETS_ALLOWED",
+    "SMOKE_FREE",
+    "GUARANTORS_ACCEPTED"
+  ],
+  "pets": {
+    "cats_allowed": true,
+    "dogs_allowed": true
+  },
+  "documents_url": "https://streeteasy.com/building/solace/documents",
+  "rental_inventory": [
+    {
+      "bedrooms": "1",
+      "available_count": 4,
+      "available_min_price": 3550,
+      "available_max_price": 4800
+    }
+  ],
+  "sale_inventory": [],
+  "schools": [
+    {
+      "name": "P.S. 282 Park Slope",
+      "district": "13",
+      "grades": [
+        "PK",
+        "0K",
+        "01"
+      ]
+    }
+  ],
+  "meta": {
+    "source": "streeteasy",
+    "elapsed_s": 0.5
+  }
+}

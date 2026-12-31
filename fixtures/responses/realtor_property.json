@@ -1,0 +1,37 @@
+{
+  "search_parameters": {
+    "engine": "/v1/realtor/property",
+    "url": "8102930727"
+  },
+  "property_id": "8102930727",
+  "listing_id": "2991781467",
+  "status": "for_sale",
+  "price": 400000,
+  "currency": "USD",
+  "hoa_fee": 0,
+  "address": "1704 Shelbourne Dr, Austin, TX 78752",
+  "city": "Austin",
+  "state": "Texas",
+  "state_code": "TX",
+  "postal_code": "78752",
+  "beds": 3,
+  "baths": 2,
+  "sqft": 1556,
+  "lot_sqft": 9561,
+  "year_built": 1969,
+  "description": "Warm and inviting 3-bedroom, 2-bath home in Austin.",
+  "photos": [
+    {
+      "url": "https://ap.rdcpix.com/example.jpg"
+    }
+  ],
+  "nearby_schools": [
+    {
+      "name": "Andrews Elementary School",
+      "rating": 4,
+      "distance_miles": 0.4,
+      "funding_type": "public"
+    }
+  ],
+  "url": "https://www.realtor.com/realestateandhomes-detail/1704-Shelbourne-Dr_Austin_TX_78752_M81029-30727"
+}

@@ -1,0 +1,22 @@
+{
+  "search_parameters": {
+    "engine": "/v1/california_bar/attorney",
+    "bar_number": "230000"
+  },
+  "attorney": {
+    "bar_number": "230000",
+    "name": "Firstname Middle Surname",
+    "status": "Active",
+    "admitted_date": "1/28/2004",
+    "email": "attorney@example.com",
+    "address": "PO Box 100, Springville, CA 93265-0000",
+    "law_school": "San Joaquin COL; Fresno CA",
+    "status_history": [
+      {
+        "date": "Present",
+        "license_status": "Active"
+      }
+    ],
+    "profile_url": "https://apps.calbar.ca.gov/attorney/Licensee/Detail/230000"
+  }
+}

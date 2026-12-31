@@ -1,0 +1,49 @@
+{
+  "search_parameters": {
+    "engine": "/v1/norway_brreg/search",
+    "query": "Equinor",
+    "page": 1,
+    "limit": 20
+  },
+  "count": 1,
+  "total_results": 26,
+  "page": 1,
+  "total_pages": 2,
+  "has_more": true,
+  "companies": [
+    {
+      "org_number": "923609016",
+      "name": "EQUINOR ASA",
+      "url": "https://virksomhet.brreg.no/nb/oppslag/enheter/923609016",
+      "org_form_code": "ASA",
+      "org_form": "Allmennaksjeselskap",
+      "nace_code": "06.100",
+      "nace_description": "Utvinning av råolje",
+      "sector_code": "2100",
+      "sector": "Private aksjeselskaper mv.",
+      "employees": 21182,
+      "website": "www.equinor.com",
+      "phone": "51 99 00 00",
+      "founded_date": "1972-09-18",
+      "registered_date": "1995-03-12",
+      "vat_registered": true,
+      "business_register": true,
+      "bankrupt": false,
+      "in_liquidation": false,
+      "forced_liquidation": false,
+      "last_annual_accounts": "2025",
+      "business_address": {
+        "lines": [
+          "Forusbeen 50"
+        ],
+        "postal_code": "4035",
+        "city": "STAVANGER",
+        "municipality": "STAVANGER",
+        "municipality_code": "1103",
+        "country": "Norge",
+        "country_code": "NO",
+        "formatted": "Forusbeen 50, 4035 STAVANGER, Norge"
+      }
+    }
+  ]
+}

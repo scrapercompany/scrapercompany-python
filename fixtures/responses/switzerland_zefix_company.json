@@ -1,0 +1,43 @@
+{
+  "search_parameters": {
+    "engine": "/v1/switzerland_zefix/company",
+    "identifier": "CHE-103.867.266"
+  },
+  "company": {
+    "ehraid": 372098,
+    "uid": "CHE103867266",
+    "uid_formatted": "CHE-103.867.266",
+    "chid": "CH-270-3002061-2",
+    "name": "Novartis AG",
+    "legal_seat": "Basel",
+    "legal_form_id": 3,
+    "legal_form": "AG (Stock Corporation)",
+    "status_code": "EXISTIEREND",
+    "status": "Active",
+    "shab_date": "2026-10-02",
+    "cantonal_excerpt_url": "https://bs.chregister.ch/cr-portal/auszug/auszug.xhtml?uid=CHE-103.867.266",
+    "url": "https://www.zefix.ch/en/search/entity/list/firm/372098",
+    "purpose": "Zweck der Gesellschaft ist die Beteiligung an Unternehmen im Gesundheitsbereich.",
+    "translations": [
+      "Novartis Inc.",
+      "Novartis SA"
+    ],
+    "address": {
+      "street": "Lichtstr.",
+      "house_number": "35",
+      "postal_code": "4056",
+      "city": "Basel",
+      "formatted": "Lichtstr. 35, 4056 Basel"
+    },
+    "audit_firms": [
+      {
+        "ehraid": 1001,
+        "uid": "CHE-106.839.438",
+        "name": "KPMG AG",
+        "legal_seat": "Zürich"
+      }
+    ],
+    "old_names": [],
+    "branch_offices_count": 0
+  }
+}

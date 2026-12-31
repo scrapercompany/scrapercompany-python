@@ -1,0 +1,55 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ota/rakuten/search",
+    "name": "ホテルニューオータニ",
+    "city": "東京",
+    "limit": 2
+  },
+  "search_status": "matched",
+  "recommended_match": {
+    "hotel_no": "28439",
+    "name": "ホテルニューオータニ",
+    "area": "東京都 東京２３区内 赤坂・六本木・霞ヶ関・永田町",
+    "url": "https://travel.rakuten.co.jp/HOTEL/28439/28439.html",
+    "upstream_rank": 0,
+    "identity_score": 1.0,
+    "match_score": 1.0,
+    "confidence": "high",
+    "city_score": 1.0
+  },
+  "warnings": [],
+  "matches": [
+    {
+      "hotel_no": "28439",
+      "name": "ホテルニューオータニ",
+      "area": "東京都 東京２３区内 赤坂・六本木・霞ヶ関・永田町",
+      "url": "https://travel.rakuten.co.jp/HOTEL/28439/28439.html",
+      "upstream_rank": 0,
+      "identity_score": 1.0,
+      "match_score": 1.0,
+      "confidence": "high",
+      "city_score": 1.0
+    },
+    {
+      "hotel_no": "1443",
+      "name": "ニューオータニイン東京",
+      "area": "東京都 東京２３区内 品川・大井町・蒲田・羽田空港",
+      "url": "https://travel.rakuten.co.jp/HOTEL/1443/1443.html",
+      "upstream_rank": 3,
+      "identity_score": 0.75,
+      "match_score": 0.8,
+      "confidence": "high",
+      "city_score": 1.0
+    }
+  ],
+  "meta": {
+    "source": "rakuten",
+    "matches": 2,
+    "selection_method": "name_city_confidence",
+    "match_threshold": 0.8,
+    "match_margin": 0.12,
+    "upstream_hits": 5,
+    "requests": 1,
+    "elapsed_s": 1.097
+  }
+}

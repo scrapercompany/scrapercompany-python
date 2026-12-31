@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "tripadvisor_search",
+    "engine": "/v1/ota/tripadvisor/search",
     "name": "Moxy Boston Downtown",
     "city": "Boston",
     "limit": 5

@@ -1,0 +1,61 @@
+{
+  "search_parameters": {
+    "engine": "/v1/orcid/profile",
+    "orcid_id": "0000-0002-1825-0097"
+  },
+  "researcher": {
+    "orcid_id": "0000-0002-1825-0097",
+    "url": "https://orcid.org/0000-0002-1825-0097",
+    "name": "Josiah Carberry",
+    "given_names": "Josiah",
+    "family_names": "Carberry",
+    "credit_name": "Josiah Carberry",
+    "biography": "Professor of Psychoceramics.",
+    "emails": [
+      "j.carberry@brown.edu"
+    ],
+    "countries": [
+      "US"
+    ],
+    "keywords": [
+      "psychoceramics",
+      "cracked pots"
+    ],
+    "urls": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Josiah_S._Carberry"
+      }
+    ],
+    "employments": [
+      {
+        "organization": "Brown University",
+        "role": "Professor",
+        "department": "Psychoceramics",
+        "city": "Providence",
+        "country": "US",
+        "start_date": "1929-09"
+      }
+    ],
+    "educations": [
+      {
+        "organization": "Brown University",
+        "role": "PhD",
+        "city": "Providence",
+        "country": "US",
+        "start_date": "1925",
+        "end_date": "1929"
+      }
+    ],
+    "works_count": 6,
+    "works": [
+      {
+        "title": "Bulk metallic glasses",
+        "type": "journal-article",
+        "journal": "Journal of Cracked Pots",
+        "publication_date": "2012-08",
+        "doi": "10.1000/xyz123"
+      }
+    ]
+  }
+}

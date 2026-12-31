@@ -1,0 +1,19 @@
+{
+  "search_parameters": {
+    "engine": "/v1/twitch/games",
+    "limit": 20
+  },
+  "games": [
+    {
+      "id": "509658",
+      "name": "Just Chatting",
+      "display_name": "Just Chatting",
+      "viewers_count": 128190,
+      "broadcasters_count": 4200,
+      "box_art_url": "https://static-cdn.jtvnw.net/ttv-boxart/509658.jpg",
+      "url": "https://www.twitch.tv/directory/category/just-chatting"
+    }
+  ],
+  "next_cursor": "eyJzIjoxfQ==",
+  "has_more": true
+}

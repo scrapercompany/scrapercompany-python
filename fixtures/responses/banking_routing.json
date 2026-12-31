@@ -1,0 +1,24 @@
+{
+  "routing_number": "021000021",
+  "valid_checksum": true,
+  "found": true,
+  "bank_name": "JPMORGAN CHASE BANK, NA",
+  "brand": "Chase",
+  "bic8": "CHASUS33",
+  "state": "FL",
+  "supports_wire": true,
+  "supports_ach": true,
+  "branches": [
+    {
+      "name": "JPMORGAN CHASE BANK, NA",
+      "city": "TAMPA",
+      "state": "FL",
+      "postal_code": "33610",
+      "country": "US"
+    }
+  ],
+  "meta": {
+    "source": "us_routing",
+    "elapsed_s": 0.3
+  }
+}

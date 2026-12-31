@@ -1,0 +1,81 @@
+{
+  "search_parameters": {
+    "engine": "/v1/flightstats/flight",
+    "carrier": "AA",
+    "flight_number": "100"
+  },
+  "flight": {
+    "flight_id": 1427441461,
+    "carrier_code": "AA",
+    "carrier_name": "American Airlines",
+    "flight_number": "100",
+    "flight_code": "AA100",
+    "status": "Scheduled",
+    "status_code": "S",
+    "status_description": "On time",
+    "flight_state": "currentDatePreDeparture",
+    "note_message": "Tracking will begin after departure",
+    "is_scheduled": true,
+    "is_tracking": false,
+    "is_landed": false,
+    "is_canceled": false,
+    "is_diverted": false,
+    "departure_delay_minutes": 0,
+    "arrival_delay_minutes": 0,
+    "delay_wording": "On time",
+    "last_updated_text": "Status Last Updated 5 minutes ago",
+    "flight_duration": "7h 20m",
+    "equipment_iata": "77W",
+    "equipment_name": "Boeing 777-300ER",
+    "tail_number": "N731AN",
+    "sort_time_utc": "2027-01-15T23:00:00.000Z",
+    "departure": {
+      "airport_code": "JFK",
+      "iata": "JFK",
+      "name": "New York John F. Kennedy International Airport",
+      "city": "New York",
+      "state": "NY",
+      "country": "US",
+      "timezone": "America/New_York",
+      "terminal": "8",
+      "gate": "2",
+      "scheduled_local": "2027-01-15T18:00:00.000",
+      "scheduled_utc": "2027-01-15T23:00:00.000Z",
+      "estimated_actual_local": "2027-01-15T18:00:00.000",
+      "estimated_actual_utc": "2027-01-15T23:00:00.000Z",
+      "estimated_actual_label": "Estimated",
+      "scheduled_time_24": "18:00",
+      "estimated_actual_time_24": "18:00",
+      "timezone_abbr": "EST"
+    },
+    "arrival": {
+      "airport_code": "LHR",
+      "iata": "LHR",
+      "name": "London Heathrow Airport",
+      "city": "London",
+      "state": "EN",
+      "country": "GB",
+      "timezone": "Europe/London",
+      "terminal": "3",
+      "baggage": "5",
+      "scheduled_local": "2027-01-16T06:20:00.000",
+      "scheduled_utc": "2027-01-16T06:20:00.000Z",
+      "estimated_actual_local": "2027-01-16T06:20:00.000",
+      "estimated_actual_utc": "2027-01-16T06:20:00.000Z",
+      "estimated_actual_label": "Estimated",
+      "scheduled_time_24": "06:20",
+      "estimated_actual_time_24": "06:20",
+      "timezone_abbr": "GMT"
+    },
+    "codeshares": [
+      {
+        "carrier_code": "BA",
+        "carrier_name": "British Airways",
+        "flight_number": "1511",
+        "flight_code": "BA1511"
+      }
+    ],
+    "positions_count": 0,
+    "url": "https://www.flightstats.com/v2/flight-tracker/AA/100"
+  }
+}

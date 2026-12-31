@@ -1,0 +1,43 @@
+{
+  "search_parameters": {
+    "engine": "/v1/epa_echo/facilities",
+    "state": "MA",
+    "significant_noncompliance_only": false,
+    "page": 1,
+    "limit": 20
+  },
+  "count": 1,
+  "total_results": 80000,
+  "total_penalties_usd": 90737549.0,
+  "page": 1,
+  "has_more": true,
+  "facilities": [
+    {
+      "registry_id": "3602345822",
+      "url": "https://echo.epa.gov/detailed-facility-report?fid=3602345822",
+      "name": "SHARKNINJA OPERATING LLC",
+      "street": "89 A ST, STE 100",
+      "city": "NEEDHAM",
+      "state": "MA",
+      "zip_code": "02494",
+      "county": "NORFOLK",
+      "latitude": 42.2974,
+      "longitude": -71.2192,
+      "federal_facility": false,
+      "compliance_status": "No Violation Identified",
+      "significant_noncompliance": false,
+      "quarters_in_noncompliance": 0,
+      "inspection_count": 2,
+      "last_inspection_date": "06/14/2025",
+      "formal_enforcement_actions": 0,
+      "total_penalties_usd": 0.0,
+      "rcra_status": "No Violation",
+      "naics_codes": [
+        "335210"
+      ],
+      "sic_codes": [
+        "3634"
+      ]
+    }
+  ]
+}

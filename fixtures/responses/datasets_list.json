@@ -1,0 +1,26 @@
+{
+  "datasets": [
+    {
+      "name": "llm-prices",
+      "title": "LLM token prices",
+      "description": "Input, output and cache prices per million tokens for every model on every host we track.",
+      "refresh_every_hours": 6.0,
+      "sources": [
+        "openrouter.ai/api/v1/models",
+        "github.com/BerriAI/litellm model price table"
+      ],
+      "attribution": "",
+      "tags": [
+        "ai",
+        "pricing"
+      ],
+      "stats": {
+        "items": 3905,
+        "observations": 3905,
+        "first_day": "2027-05-15",
+        "last_day": "2027-05-15",
+        "built_at": "2026-11-03T04:17:40+00:00"
+      }
+    }
+  ]
+}

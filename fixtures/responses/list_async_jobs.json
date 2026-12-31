@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "id": "asyncjob_0123456789abcdef0123456789abcdef",
+      "job_id": "asyncjob_0123456789abcdef0123456789abcdef",
+      "status": "succeeded",
+      "priority": 5,
+      "status_url": "/v1/async/jobs/asyncjob_0123456789abcdef0123456789abcdef",
+      "poll_url": "/v1/async/jobs/asyncjob_0123456789abcdef0123456789abcdef",
+      "callback_status": "not_configured",
+      "callback_attempts": 0,
+      "meta": {},
+      "credits_used": 8,
+      "include_results": false,
+      "items_total": 1,
+      "items_succeeded": 1,
+      "items_failed": 0,
+      "created_at": "2026-08-10T14:05:00Z",
+      "finished_at": "2026-08-10T14:05:02Z",
+      "items": []
+    }
+  ],
+  "next_cursor": "asyncjob_0123456789abcdef0123456789abcdef"
+}

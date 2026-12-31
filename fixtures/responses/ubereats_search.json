@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ubereats/search",
+    "city_slug": "chicago-il",
+    "category": "pizza",
+    "limit": 20
+  },
+  "url": "https://www.ubereats.com/category/chicago-il/pizza",
+  "stores": [
+    {
+      "uuid": "bf7c7b19-5acf-5cd8-bdd1-a83f35400bce",
+      "title": "Pequod's Pizza (Chicago)",
+      "slug": "pequods-pizza-chicago",
+      "url": "https://www.ubereats.com/store/pequods-pizza-chicago/bf7c7b19-5acf-5cd8-bdd1-a83f35400bce",
+      "address": "2207 N Clybourn Ave, Chicago, IL 60614",
+      "eta_text": "52 min",
+      "price_bucket": "$$",
+      "categories": [
+        "Pizza",
+        "Italian"
+      ],
+      "is_open": true,
+      "is_chain": false,
+      "hero_image_url": "https://tb-static.uber.com/example.jpeg"
+    }
+  ],
+  "total_results": 1
+}

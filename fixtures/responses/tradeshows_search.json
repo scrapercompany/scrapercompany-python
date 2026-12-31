@@ -1,0 +1,27 @@
+{
+  "search_parameters": {
+    "engine": "/v1/events/tradeshows/search",
+    "country": "germany",
+    "city": "Munich"
+  },
+  "url": "https://www.eventseye.com/fairs/c1_trade-shows_germany.html",
+  "events": [
+    {
+      "id": "f-electronica-1020-1",
+      "name": "ELECTRONICA",
+      "description": "International Trade Fair for Electronic Components, Systems and Applications",
+      "url": "https://www.eventseye.com/fairs/f-electronica-1020-1.html",
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-25",
+      "frequency": "every 2 years",
+      "city": "Munich",
+      "venue_name": "Fairground Messe München",
+      "source": "eventseye"
+    }
+  ],
+  "count": 24,
+  "pages": 8,
+  "sources": [
+    "eventseye"
+  ]
+}

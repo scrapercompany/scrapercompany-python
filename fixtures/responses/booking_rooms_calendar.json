@@ -1,0 +1,78 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ota/booking/rooms/calendar",
+    "pagename": "avenir-montmartre",
+    "country": "fr",
+    "start_date": "2027-06-25",
+    "days": 2,
+    "nights": 1,
+    "currency": "EUR",
+    "adults": 2,
+    "rooms": 1,
+    "country_market": "FR",
+    "single_room": false
+  },
+  "property": {
+    "pagename": "avenir-montmartre",
+    "hotel_id": "54189",
+    "name": "Hôtel Avenir Montmartre"
+  },
+  "point_of_sale": {
+    "country_market": "FR",
+    "verified": true
+  },
+  "dates": [
+    {
+      "check_in": "2027-06-25",
+      "check_out": "2027-06-26",
+      "nights": 1,
+      "available": true,
+      "availability": "available",
+      "currency": "EUR",
+      "cheapest_rate": 110.5,
+      "cheapest_original_price": 136.5,
+      "standard_price": 137.0,
+      "on_promotion": true,
+      "discount_percent": 19.0,
+      "cheapest_rate_basis": "requested_occupancy",
+      "room_count": 1,
+      "rooms": [
+        {
+          "name": "Standard Double Room",
+          "room_id": "5418901",
+          "beds": "1 double bed",
+          "room_size": 14.0,
+          "max_persons": 2,
+          "cheapest_rate": 110.5,
+          "cheapest_rate_any_occupancy": 110.5,
+          "rate_plans": [
+            {
+              "block_id": "5418901_123456_0_2_0",
+              "price": 110.5,
+              "original_price": 136.5,
+              "on_promotion": true,
+              "discount_percent": 19.0,
+              "currency": "EUR",
+              "guests": 2,
+              "fits_occupancy": true,
+              "free_cancellation": false,
+              "non_refundable": true,
+              "breakfast_included": false,
+              "tax_included": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "unavailable_dates": [],
+  "meta": {
+    "source": "booking",
+    "calls": 2,
+    "dates": 2,
+    "fetched_dates": 1,
+    "priced_dates": 1,
+    "on_promotion_dates": 1,
+    "failed_dates": 0
+  }
+}

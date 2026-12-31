@@ -1,0 +1,19 @@
+{
+  "search_parameters": {
+    "engine": "/v1/tiktok/profile",
+    "handle": "@tiktok"
+  },
+  "profile": {
+    "unique_id": "tiktok",
+    "nickname": "TikTok",
+    "signature": "Make Your Day",
+    "verified": true,
+    "avatar": "https://p16-common-sign.tiktokcdn.com/…/a.jpg",
+    "followers": 92000000,
+    "following": 4,
+    "hearts": 1200000000,
+    "videos_count": 1200,
+    "private": false,
+    "videos": []
+  }
+}

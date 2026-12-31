@@ -1,0 +1,27 @@
+{
+  "search_parameters": {
+    "engine": "/v1/nhtsa/vin",
+    "vin": "5YJ3E1EA7LF700001"
+  },
+  "vehicle": {
+    "vin": "5YJ3E1EA7LF700001",
+    "make": "TESLA",
+    "model": "Model 3",
+    "model_year": 2020,
+    "trim": "Standard Range",
+    "body_class": "Sedan/Saloon",
+    "vehicle_type": "PASSENGER CAR",
+    "manufacturer": "TESLA, INC.",
+    "plant_city": "FREMONT",
+    "plant_state": "CALIFORNIA",
+    "plant_country": "UNITED STATES (USA)",
+    "drive_type": "RWD/Rear-Wheel Drive",
+    "fuel_type_primary": "Electric",
+    "electrification_level": "BEV (Battery Electric Vehicle)",
+    "transmission_style": "Automatic",
+    "doors": "4",
+    "gvwr": "Class 1D: 5,001 - 6,000 lb",
+    "error_code": "0",
+    "error_text": "0 - VIN decoded clean."
+  }
+}

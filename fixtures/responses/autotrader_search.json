@@ -1,0 +1,42 @@
+{
+  "search_parameters": {
+    "engine": "/v1/autotrader/search",
+    "make": "honda",
+    "model": "civic",
+    "zip": "60601"
+  },
+  "url": "https://www.autotrader.com/cars-for-sale/honda/civic?zip=60601",
+  "total": 1,
+  "listings": [
+    {
+      "id": "794277232",
+      "vin": "5N1BT3BB3NC721916",
+      "url": "https://www.autotrader.com/cars-for-sale/vehicle/794277232",
+      "title": "Used 2022 Nissan Rogue SV w/ SV Premium Package",
+      "condition": "used",
+      "price": 18740,
+      "currency": "USD",
+      "availability": "InStock",
+      "year": 2022,
+      "make": "Nissan",
+      "model": "Rogue",
+      "mileage": 56690,
+      "mileage_unit": "mi",
+      "exterior_color": "White",
+      "interior_color": "Black",
+      "engine": "3-Cylinder Turbo",
+      "transmission": "Continuously Variable Automatic",
+      "drivetrain": "All Wheel Drive",
+      "fuel_type": "Gasoline",
+      "fuel_efficiency": "28 City / 35 Highway",
+      "photo": "https://images.autotrader.com/hn/c/example.jpg",
+      "seller": "Berman Nissan of Chicago",
+      "seller_phone": "7732954650",
+      "city": "Chicago",
+      "state": "IL",
+      "postal_code": "60618",
+      "street": "3456 N KEDZIE AVE",
+      "description": "Location: Chicago, IL. This 2022 Nissan Rogue is listed for $18740"
+    }
+  ]
+}

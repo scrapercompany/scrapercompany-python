@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "domain": "openai.com"
+  },
+  "rdap": {
+    "domain": "openai.com",
+    "handle": "764064142_DOMAIN_COM-VRSN",
+    "registrar": "MarkMonitor Inc.",
+    "domain_age_days": 7255,
+    "statuses": [
+      "client delete prohibited",
+      "client transfer prohibited"
+    ],
+    "nameservers": [
+      "ns1-02.azure-dns.com",
+      "ns2-02.azure-dns.net"
+    ],
+    "dnssec_signed": false
+  }
+}

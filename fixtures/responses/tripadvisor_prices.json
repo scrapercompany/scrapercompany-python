@@ -1,9 +1,9 @@
 {
   "search_parameters": {
-    "engine": "tripadvisor_property",
+    "engine": "/v1/ota/tripadvisor",
     "location_id": "17768161",
-    "check_in_date": "2027-01-27",
-    "check_out_date": "2027-01-31",
+    "check_in_date": "2027-05-08",
+    "check_out_date": "2027-05-12",
     "nights": 4,
     "adults": 2,
     "rooms": 1,
@@ -46,8 +46,8 @@
       "provider": "Booking.com",
       "provider_name": "Booking.com",
       "location_id": "17768161",
-      "check_in": "2027-01-27",
-      "check_out": "2027-01-31",
+      "check_in": "2027-05-08",
+      "check_out": "2027-05-12",
       "price": 1700.0,
       "price_value": 1700.0,
       "price_text": "$1,700",

@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "/v1/zoopla/search",
+    "area": "bristol",
+    "mode": "sale",
+    "page": 1
+  },
+  "listings": [
+    {
+      "listing_id": "74607091",
+      "address": "Fortfield Road, Bristol BS14",
+      "price": 205000,
+      "price_text": "£205,000",
+      "currency": "GBP",
+      "bedrooms": 2,
+      "bathrooms": 1,
+      "property_type": "flat",
+      "title": "2 bed flat for sale",
+      "summary": "An excellent opportunity to purchase this two-bedroom ground floor apartment ...",
+      "size_sqft": 613,
+      "latitude": 51.412357,
+      "longitude": -2.569054,
+      "agent": "Hunters - Whitchurch",
+      "listed": "26th Oct 2026",
+      "under_offer": false,
+      "image": "https://lid.zoocdn.com/645/430/492266b9b94d954d55e8160b8d1879ca80a20a03.jpg",
+      "url": "https://www.zoopla.co.uk/for-sale/details/74607091/"
+    }
+  ],
+  "total": 1,
+  "total_results": 2143,
+  "meta": {
+    "source": "zoopla",
+    "elapsed_s": 1.3
+  }
+}

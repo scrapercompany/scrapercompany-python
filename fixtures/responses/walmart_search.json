@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "walmart_search",
+    "engine": "/v1/walmart/search",
     "q": "bathrobe"
   },
   "products": [

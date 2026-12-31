@@ -1,0 +1,24 @@
+{
+  "search_parameters": {
+    "engine": "/v1/seo/domain_rank",
+    "domain": "stripe.com"
+  },
+  "domain": "stripe.com",
+  "ranked": true,
+  "current_rank": 230,
+  "latest_date": "2026-12-16",
+  "authority_score": 70,
+  "best_rank_30d": 230,
+  "worst_rank_30d": 235,
+  "history_days": 2,
+  "history": [
+    {
+      "date": "2026-12-16",
+      "rank": 230
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 235
+    }
+  ]
+}

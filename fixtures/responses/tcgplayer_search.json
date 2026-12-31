@@ -1,0 +1,37 @@
+{
+  "search_parameters": {
+    "engine": "/v1/retail/tcgplayer/search",
+    "q": "foundations play booster box",
+    "size": 24
+  },
+  "products": [
+    {
+      "product_id": "562116",
+      "title": "Magic: The Gathering Foundations - Play Booster Pack",
+      "set_name": "Foundations",
+      "product_line": "Magic: The Gathering",
+      "market_price": 6.6568,
+      "lowest_price": 4.79,
+      "lowest_price_with_shipping": 6.86,
+      "total_listings": 74,
+      "quantity": 29,
+      "seller": "CrispyCollects TCG",
+      "url": "https://www.tcgplayer.com/product/562116"
+    },
+    {
+      "product_id": "562118",
+      "title": "Magic: The Gathering Foundations - Play Booster Display",
+      "set_name": "Foundations",
+      "product_line": "Magic: The Gathering",
+      "market_price": 176.33,
+      "lowest_price": 173.9,
+      "lowest_price_with_shipping": 174.98,
+      "total_listings": 46,
+      "quantity": 2,
+      "seller": "SLR_Collectibles",
+      "url": "https://www.tcgplayer.com/product/562118"
+    }
+  ],
+  "total": 2,
+  "total_results": 25
+}

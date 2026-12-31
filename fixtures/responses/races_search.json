@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/events/races/search",
+    "state": "NY",
+    "start_date": "2027-06-12",
+    "page": 1,
+    "per_page": 20
+  },
+  "races": [
+    {
+      "id": "12345",
+      "name": "LOOP THE LAKE The Great New York State Marathon Weekend",
+      "url": "https://runsignup.com/Race/NY/Syracuse/TheGreatNewYorkStateMarathon",
+      "start_date": "2028-04-26",
+      "end_date": "2028-04-27",
+      "event_types": [
+        "running_race"
+      ],
+      "events": [
+        "Marathon",
+        "Half Marathon"
+      ],
+      "address": "Onondaga Lake Park",
+      "city": "Syracuse",
+      "region": "NY",
+      "postal_code": "13088",
+      "country": "US",
+      "is_virtual": false
+    }
+  ],
+  "count": 17,
+  "page": 1
+}

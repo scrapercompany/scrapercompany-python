@@ -1,0 +1,18 @@
+{
+  "search_parameters": {
+    "engine": "/v1/us_permits/search",
+    "city": "AUS",
+    "query": "plumbing",
+    "limit": 20
+  },
+  "count": 1,
+  "permits": [
+    {
+      "city": "AUS",
+      "permit_number": "2026-151612 PP",
+      "permit_type": "Plumbing Permit",
+      "status": "Active",
+      "address": "100 CONGRESS AVE"
+    }
+  ]
+}

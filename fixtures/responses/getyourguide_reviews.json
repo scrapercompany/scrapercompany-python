@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/getyourguide/reviews",
+    "activity_id": "195566",
+    "limit": 20,
+    "offset": 0
+  },
+  "activity_id": "195566",
+  "total_reviews": 94623,
+  "rating": 4.75,
+  "category_ratings": {
+    "guide": 4.83,
+    "valueForMoney": 4.55
+  },
+  "has_more": true,
+  "reviews": [
+    {
+      "review_id": "129633729",
+      "rating": 5,
+      "text": "Loved our guide who was funny and friendly as well as informative!",
+      "author": "Patricia A",
+      "author_country": "United States",
+      "language": "en",
+      "date": "2026-11-15T17:22:22+01:00",
+      "traveler_type": "friends",
+      "photos": []
+    }
+  ],
+  "offset": 0,
+  "limit": 20,
+  "meta": {
+    "source": "getyourguide"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "search_parameters": {
+    "engine": "/v1/cruisemapper/positions",
+    "line": "Royal Caribbean",
+    "min_lat": 10,
+    "max_lat": 30,
+    "min_lon": -90,
+    "max_lon": -60
+  },
+  "ships": [
+    {
+      "name": "Independence Of The Seas",
+      "imo": 9349681,
+      "mmsi": 309374000,
+      "flag": "BS",
+      "line": {
+        "id": 1,
+        "name": "Royal Caribbean"
+      },
+      "operator": "Royal Caribbean",
+      "lat": 24.56299,
+      "lon": -80.81555,
+      "speed_knots": 14.0,
+      "course": 244,
+      "heading": 244,
+      "destination": "Cozumel",
+      "reported_at": "2026-11-09T06:19:36Z"
+    }
+  ],
+  "total": 18,
+  "skipped_rows": 0
+}

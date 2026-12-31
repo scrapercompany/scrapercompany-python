@@ -1,0 +1,67 @@
+{
+  "query": "\"vertical saas\"",
+  "forms": [
+    "10-K"
+  ],
+  "page": 1,
+  "total": 10,
+  "hits": [
+    {
+      "form": "10-K",
+      "filing_date": "2025-08-08",
+      "period_ending": "2025-03-31",
+      "accession_number": "0001641172-25-022649",
+      "file_name": "form10-k.htm",
+      "file_type": "10-K",
+      "file_description": "10-K",
+      "companies": [
+        "Landbay Inc"
+      ],
+      "ciks": [
+        "0001672572"
+      ],
+      "locations": [
+        "Flushing, NY"
+      ],
+      "incorporated_in": [
+        "NY"
+      ],
+      "sic_codes": [
+        "1040"
+      ],
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1672572/000164117225022649/form10-k.htm",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1672572/000164117225022649/0001641172-25-022649-index.htm"
+    },
+    {
+      "form": "10-K",
+      "filing_date": "2025-08-20",
+      "period_ending": "2025-06-30",
+      "accession_number": "0001193125-25-184080",
+      "file_name": "inta-20250630.htm",
+      "file_type": "10-K",
+      "file_description": "10-K",
+      "companies": [
+        "Intapp, Inc."
+      ],
+      "ciks": [
+        "0001565687"
+      ],
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "incorporated_in": [
+        "DE"
+      ],
+      "sic_codes": [
+        "7372"
+      ],
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1565687/000119312525184080/inta-20250630.htm",
+      "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1565687/000119312525184080/0001193125-25-184080-index.htm"
+    }
+  ],
+  "meta": {
+    "source": "sec_edgar",
+    "requests": 1,
+    "elapsed_s": 0.35
+  }
+}

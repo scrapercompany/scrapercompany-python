@@ -1,0 +1,41 @@
+{
+  "source": "airbnb",
+  "property_id": "50595816",
+  "total": 106,
+  "offset": 0,
+  "limit": 24,
+  "rating_scale": 5.0,
+  "next_page_token": "24",
+  "count": 1,
+  "pages_fetched": 1,
+  "reviews": [
+    {
+      "source": "airbnb",
+      "review_id": "1494375313585413400",
+      "rating": 2.0,
+      "text": "Noisy at night and the hot tub was closed.",
+      "date": "2025-08-23",
+      "author": "GuestB",
+      "management_reply": "Thank you for staying with us, we are sorry about the noise.",
+      "language": "en",
+      "url": "https://www.airbnb.com/rooms/50595816",
+      "management_reply_date": "2025-09",
+      "rating_scale": 5.0
+    }
+  ],
+  "provenance": {
+    "schema_version": 1,
+    "observation_id": "rateobs_b0d4900bc980e8edf29f7cf231121192",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-10-03T05:30:00.000Z",
+    "source": "airbnb",
+    "source_kind": "reviews",
+    "source_property_id": "50595816",
+    "price_basis": "unknown",
+    "derivation": "upstream"
+  },
+  "elapsed_s": 0.61,
+  "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+  "observed_at": "2026-10-03T05:30:00.000Z",
+  "warnings": []
+}

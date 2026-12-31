@@ -1,0 +1,89 @@
+{
+  "search_parameters": {
+    "engine": "/v1/importyeti/hs-code",
+    "code": "847330"
+  },
+  "hs_code": "8473.30",
+  "description": "Parts and accessories of the machines of heading 8471",
+  "full_description": "Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof ; Parts and accessories (other than covers, carrying cases and the like) suitable for use solely or principally with machines of headings 8470 to 8472 ; Parts and accessories of the machines of heading 8471",
+  "total_shipments": 439975,
+  "total_weight_kg": 12411789439,
+  "total_teu": 1288229,
+  "first_shipment_date": "2015-01-01",
+  "last_shipment_date": "2026-10-08",
+  "top_origin_countries": [
+    {
+      "country": "China",
+      "shipments": 236253
+    }
+  ],
+  "top_importers": [
+    {
+      "name": "Cloud Network Technology Singapore",
+      "url": "https://www.importyeti.com/company/cloud-network-technology-singapore",
+      "slug": "cloud-network-technology-singapore",
+      "address": "8807 Fallbrook Dr, # 16, Houston, Tx 77064, Us",
+      "city": "Houston",
+      "country": "United States of America",
+      "shipment_country": "United States of America",
+      "shipment_country_code": "US",
+      "total_shipments": 9426,
+      "shipments_last_12_months": 1314,
+      "weight_kg": 70424307,
+      "teu": 18598,
+      "fastest_growing": false,
+      "new": false
+    }
+  ],
+  "top_suppliers": [
+    {
+      "name": "Hongfujin Precision Electronics",
+      "url": "https://www.importyeti.com/supplier/hongfujin-precision-electronics",
+      "slug": "hongfujin-precision-electronics",
+      "address": "Foxconn Technology Group No 1 2Nd O Ptical Valley Road East-Lake Develo Pment Zone Wuhan City Hubei 430000",
+      "city": "Wuhan Shi",
+      "country": "China",
+      "shipment_country": "China",
+      "shipment_country_code": "CN",
+      "total_shipments": 4409,
+      "shipments_last_12_months": 1123,
+      "weight_kg": 46350897,
+      "teu": 9153,
+      "fastest_growing": true,
+      "new": false
+    }
+  ],
+  "tariff_lines": [
+    {
+      "code": "8473.30.11",
+      "description": "Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof ; Parts and accessories (other than covers, carrying cases and the like) suitable for use solely or principally with machines of headings 8470 to 8472 ; Parts and accessories of the machines of heading 8471 ; Not incorporating a cathode ray tube ; Printed circuit assemblies",
+      "general_duty": "Free"
+    }
+  ],
+  "recent_shipments": [
+    {
+      "date": "2026-10-08",
+      "bill_of_lading": "BANQ1077047752",
+      "master_bol": "COSU6466101910",
+      "bill_type": "H",
+      "supplier_name": "Galaxy Chenbro Micom Co Ltd",
+      "supplier_country": "Taiwan",
+      "supplier_country_code": "TW",
+      "supplier_url": "https://www.importyeti.com/supplier/galaxy-chenbro-micom",
+      "description": "Computer Plts",
+      "weight_kg": 8424,
+      "quantity": 162,
+      "quantity_unit": "CTN",
+      "containers": 1,
+      "route": "Asia,Pacific",
+      "estimated_shipping_cost_usd": 8176.84,
+      "carrier_scac": "COSU"
+    }
+  ],
+  "data_updated_at": "2026-11-04",
+  "url": "https://www.importyeti.com/hs-codes/847330-parts-and-accessories-of-the-machines-of",
+  "meta": {
+    "source": "importyeti",
+    "elapsed_s": 0.34
+  }
+}

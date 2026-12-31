@@ -1,0 +1,13 @@
+{
+  "country_code": "IE",
+  "vat_number": "6388047V",
+  "full_vat_number": "IE6388047V",
+  "valid": true,
+  "name": "GOOGLE IRELAND LIMITED",
+  "address": "3RD FLOOR, GORDON HOUSE, BARROW STREET, DUBLIN 4",
+  "request_date": "2026-12-17T09:50:00.000Z",
+  "meta": {
+    "source": "eu_vies",
+    "elapsed_s": 0.45
+  }
+}

@@ -1,23 +1,27 @@
-"""The sync and async clients: auth, retries, error mapping and credit reporting."""
+"""The sync and async clients: auth, retries, error mapping, credit reporting and guardrails."""
 
 from __future__ import annotations
 
 import asyncio
+import inspect
 import logging
 import os
 import platform
 import time
-from typing import Any, Dict, Mapping, Optional, Union
+from dataclasses import dataclass
+from typing import Any, Callable, Dict, Mapping, Optional, Union
 
 import httpx
 
 from ._errors import (
     APIConnectionError,
     APITimeoutError,
+    CreditLimitExceededError,
     InvalidResponseError,
     MissingAPIKeyError,
     make_status_error,
 )
+from ._jobs import JobInput, async_wait_for_job, wait_for_job
 from ._resources import AsyncResources, SyncResources
 from ._response import ApiResponse
 from ._retry import RETRY_STATUSES, backoff_delay, parse_retry_after, retry_delay
@@ -32,6 +36,37 @@ API_KEY_ENV = "SCRAPERCOMPANY_API_KEY"
 BASE_URL_ENV = "SCRAPERCOMPANY_BASE_URL"
 
 Timeout = Union[float, httpx.Timeout, None]
+
+
+@dataclass(frozen=True)
+class ChargeInfo:
+    """Credit charge event emitted to ``on_charge`` callbacks after a billable response.
+
+    Supports both attribute access (``info.credits_charged``) and dict-style indexing
+    (``info["credits_charged"]`` or ``info["creditsCharged"]``).
+    """
+
+    credits_charged: int
+    credits_remaining: Optional[int]
+    path: str
+    method: str = ""
+    request_id: Optional[str] = None
+    total_credits_charged: int = 0
+
+    def __getitem__(self, key: str) -> Any:
+        aliases = {
+            "creditsCharged": "credits_charged",
+            "creditsRemaining": "credits_remaining",
+            "requestId": "request_id",
+            "totalCreditsCharged": "total_credits_charged",
+        }
+        attr = aliases.get(key, key)
+        if hasattr(self, attr):
+            return getattr(self, attr)
+        raise KeyError(key)
+
+
+OnChargeCallback = Callable[[ChargeInfo], Any]
 
 
 def _sleep(seconds: float) -> None:
@@ -80,6 +115,8 @@ class _BaseClient:
     base_url: str
     timeout: Timeout
     max_retries: int
+    max_credits: Optional[int]
+    on_charge: Optional[OnChargeCallback]
 
     def __init__(
         self,
@@ -89,6 +126,8 @@ class _BaseClient:
         timeout: Timeout,
         max_retries: int,
         default_headers: Optional[Mapping[str, str]],
+        on_charge: Optional[OnChargeCallback] = None,
+        max_credits: Optional[int] = None,
     ) -> None:
         key = api_key if api_key is not None else os.environ.get(API_KEY_ENV)
         if not key:
@@ -98,11 +137,21 @@ class _BaseClient:
             )
         if max_retries < 0:
             raise ValueError("max_retries must be >= 0")
+        if max_credits is not None and max_credits < 0:
+            raise ValueError("max_credits must be >= 0")
         self.api_key = key
         self.base_url = (base_url or os.environ.get(BASE_URL_ENV) or DEFAULT_BASE_URL).rstrip("/")
         self.timeout = timeout
         self.max_retries = max_retries
+        self.on_charge = on_charge
+        self.max_credits = max_credits
+        self._credits_spent: int = 0
         self._default_headers: Dict[str, str] = dict(default_headers or {})
+
+    @property
+    def credits_spent(self) -> int:
+        """Cumulative credits charged across calls made by this client instance."""
+        return self._credits_spent
 
     def __repr__(self) -> str:
         return f"<{type(self).__name__} base_url={self.base_url!r} max_retries={self.max_retries}>"
@@ -128,6 +177,68 @@ class _BaseClient:
 
     def _url(self, path: str) -> str:
         return self.base_url + (path if path.startswith("/") else "/" + path)
+
+    def _check_preflight_credits(self, path: str, call_max_credits: Optional[int]) -> None:
+        if call_max_credits is not None and call_max_credits < 0:
+            raise ValueError("max_credits must be >= 0")
+        if self.max_credits is not None and self.max_credits > 0 and self._credits_spent >= self.max_credits:
+            raise CreditLimitExceededError(
+                f"Client credit budget exhausted ({self._credits_spent}/{self.max_credits} credits spent) "
+                f"before calling {path}.",
+                credits_charged=0,
+                total_credits_charged=self._credits_spent,
+                max_credits=self.max_credits,
+                path=path,
+            )
+
+    def _record_charge(
+        self,
+        res: ApiResponse[Any],
+        method: str,
+        path: str,
+        call_max_credits: Optional[int],
+    ) -> Optional[ChargeInfo]:
+        charged = res.credits_charged
+        info: Optional[ChargeInfo] = None
+        if charged is not None and charged > 0:
+            self._credits_spent += charged
+            info = ChargeInfo(
+                credits_charged=charged,
+                credits_remaining=res.credits_remaining,
+                path=path,
+                method=method,
+                request_id=res.request_id,
+                total_credits_charged=self._credits_spent,
+            )
+        return info
+
+    def _check_post_credits(
+        self,
+        res: ApiResponse[Any],
+        path: str,
+        call_max_credits: Optional[int],
+    ) -> None:
+        charged = res.credits_charged or 0
+        if call_max_credits is not None and charged > call_max_credits:
+            raise CreditLimitExceededError(
+                f"Call to {path} charged {charged} credits, exceeding per-call "
+                f"max_credits={call_max_credits}.",
+                credits_charged=charged,
+                total_credits_charged=self._credits_spent,
+                max_credits=call_max_credits,
+                path=path,
+                response=res,
+            )
+        if self.max_credits is not None and self._credits_spent > self.max_credits:
+            raise CreditLimitExceededError(
+                f"Call to {path} brought total spent to {self._credits_spent} credits, "
+                f"exceeding client max_credits={self.max_credits}.",
+                credits_charged=charged,
+                total_credits_charged=self._credits_spent,
+                max_credits=self.max_credits,
+                path=path,
+                response=res,
+            )
 
     # -- response handling --------------------------------------------------------------
     def _process(self, response: httpx.Response, attempts: int) -> ApiResponse[Any]:
@@ -199,8 +310,10 @@ class ScraperCompany(SyncResources, _BaseClient):
         timeout: Seconds (or an ``httpx.Timeout``) per attempt. Default 120.
         max_retries: Extra attempts after a 429, 5xx or a connection failure. Default 2.
         default_headers: Headers sent with every request.
-        http_client: Your own ``httpx.Client`` (custom transport, event hooks...). It is not closed by
+        http_client: Your own ``httpx.Client`` (proxies, custom transport...). It is not closed by
             this client.
+        on_charge: Optional callback invoked with :class:`ChargeInfo` after each billable call.
+        max_credits: Optional cumulative credit budget guardrail for this client instance.
     """
 
     def __init__(
@@ -212,6 +325,8 @@ class ScraperCompany(SyncResources, _BaseClient):
         max_retries: int = DEFAULT_MAX_RETRIES,
         default_headers: Optional[Mapping[str, str]] = None,
         http_client: Optional[httpx.Client] = None,
+        on_charge: Optional[OnChargeCallback] = None,
+        max_credits: Optional[int] = None,
     ) -> None:
         _BaseClient.__init__(
             self,
@@ -220,6 +335,8 @@ class ScraperCompany(SyncResources, _BaseClient):
             timeout=timeout,
             max_retries=max_retries,
             default_headers=default_headers,
+            on_charge=on_charge,
+            max_credits=max_credits,
         )
         self._owns_http = http_client is None
         self._http: httpx.Client = http_client if http_client is not None else httpx.Client()
@@ -244,6 +361,8 @@ class ScraperCompany(SyncResources, _BaseClient):
         timeout: Timeout = _UNSET,
         max_retries: int = _UNSET,
         default_headers: Optional[Mapping[str, str]] = None,
+        on_charge: Optional[OnChargeCallback] = _UNSET,
+        max_credits: Optional[int] = _UNSET,
     ) -> "ScraperCompany":
         """A copy of this client with some options changed, sharing the same connection pool.
 
@@ -256,6 +375,33 @@ class ScraperCompany(SyncResources, _BaseClient):
             max_retries=self.max_retries if max_retries is _UNSET else max_retries,
             default_headers={**self._default_headers, **(default_headers or {})},
             http_client=self._http,
+            on_charge=self.on_charge if on_charge is _UNSET else on_charge,
+            max_credits=self.max_credits if max_credits is _UNSET else max_credits,
+        )
+
+    def wait_for_job(
+        self,
+        job: JobInput,
+        *,
+        kind: Optional[str] = None,
+        interval: float = 1.0,
+        max_interval: float = 10.0,
+        backoff_factor: float = 1.5,
+        timeout: float = 300.0,
+        include_results: Optional[bool] = None,
+        on_poll: Optional[Callable[[ApiResponse[Any], int], Any]] = None,
+    ) -> ApiResponse[Any]:
+        """Poll an async or calendar job with exponential backoff until terminal status."""
+        return wait_for_job(
+            self,
+            job,
+            kind=kind,
+            interval=interval,
+            max_interval=max_interval,
+            backoff_factor=backoff_factor,
+            timeout=timeout,
+            include_results=include_results,
+            on_poll=on_poll,
         )
 
     # -- transport -------------------------------------------------------------------
@@ -268,13 +414,15 @@ class ScraperCompany(SyncResources, _BaseClient):
         params: Optional[Mapping[str, Any]] = None,
         headers: Optional[Mapping[str, str]] = None,
         idempotency_key: Optional[str] = None,
+        max_credits: Optional[int] = None,
     ) -> ApiResponse[Any]:
-        """Send a request with auth, retries and error mapping.
+        """Send a request with auth, retries, credit guardrails and error mapping.
 
         The generated methods call this; use it directly for an endpoint the SDK does not wrap yet:
 
         >>> client.request("POST", "/v1/calendar", json={"token": "...", "days": 30}).data
         """
+        self._check_preflight_credits(path, max_credits)
         request = self._http.build_request(
             method,
             self._url(path),
@@ -308,7 +456,12 @@ class ScraperCompany(SyncResources, _BaseClient):
             except httpx.HTTPError as exc:  # the response started: never retry
                 response.close()
                 raise self._transport_error(exc) from exc
-            return self._process(response, attempts)
+            res = self._process(response, attempts)
+            info = self._record_charge(res, method, path, max_credits)
+            if info is not None and self.on_charge is not None:
+                self.on_charge(info)
+            self._check_post_credits(res, path, max_credits)
+            return res
 
 
 # --------------------------------------------------------------------------------------
@@ -337,6 +490,8 @@ class AsyncScraperCompany(AsyncResources, _BaseClient):
         max_retries: int = DEFAULT_MAX_RETRIES,
         default_headers: Optional[Mapping[str, str]] = None,
         http_client: Optional[httpx.AsyncClient] = None,
+        on_charge: Optional[OnChargeCallback] = None,
+        max_credits: Optional[int] = None,
     ) -> None:
         _BaseClient.__init__(
             self,
@@ -345,6 +500,8 @@ class AsyncScraperCompany(AsyncResources, _BaseClient):
             timeout=timeout,
             max_retries=max_retries,
             default_headers=default_headers,
+            on_charge=on_charge,
+            max_credits=max_credits,
         )
         self._owns_http = http_client is None
         self._http: httpx.AsyncClient = http_client if http_client is not None else httpx.AsyncClient()
@@ -368,6 +525,8 @@ class AsyncScraperCompany(AsyncResources, _BaseClient):
         timeout: Timeout = _UNSET,
         max_retries: int = _UNSET,
         default_headers: Optional[Mapping[str, str]] = None,
+        on_charge: Optional[OnChargeCallback] = _UNSET,
+        max_credits: Optional[int] = _UNSET,
     ) -> "AsyncScraperCompany":
         """A copy of this client with some options changed, sharing the same connection pool."""
         return type(self)(
@@ -377,6 +536,33 @@ class AsyncScraperCompany(AsyncResources, _BaseClient):
             max_retries=self.max_retries if max_retries is _UNSET else max_retries,
             default_headers={**self._default_headers, **(default_headers or {})},
             http_client=self._http,
+            on_charge=self.on_charge if on_charge is _UNSET else on_charge,
+            max_credits=self.max_credits if max_credits is _UNSET else max_credits,
+        )
+
+    async def wait_for_job(
+        self,
+        job: JobInput,
+        *,
+        kind: Optional[str] = None,
+        interval: float = 1.0,
+        max_interval: float = 10.0,
+        backoff_factor: float = 1.5,
+        timeout: float = 300.0,
+        include_results: Optional[bool] = None,
+        on_poll: Optional[Callable[[ApiResponse[Any], int], Any]] = None,
+    ) -> ApiResponse[Any]:
+        """Poll an async or calendar job with exponential backoff until terminal status."""
+        return await async_wait_for_job(
+            self,
+            job,
+            kind=kind,
+            interval=interval,
+            max_interval=max_interval,
+            backoff_factor=backoff_factor,
+            timeout=timeout,
+            include_results=include_results,
+            on_poll=on_poll,
         )
 
     async def request(
@@ -388,8 +574,10 @@ class AsyncScraperCompany(AsyncResources, _BaseClient):
         params: Optional[Mapping[str, Any]] = None,
         headers: Optional[Mapping[str, str]] = None,
         idempotency_key: Optional[str] = None,
+        max_credits: Optional[int] = None,
     ) -> ApiResponse[Any]:
-        """Send a request with auth, retries and error mapping (see :meth:`ScraperCompany.request`)."""
+        """Send a request with auth, retries, credit guardrails and error mapping."""
+        self._check_preflight_credits(path, max_credits)
         request = self._http.build_request(
             method,
             self._url(path),
@@ -423,7 +611,14 @@ class AsyncScraperCompany(AsyncResources, _BaseClient):
             except httpx.HTTPError as exc:  # the response started: never retry
                 await response.aclose()
                 raise self._transport_error(exc) from exc
-            return self._process(response, attempts)
+            res = self._process(response, attempts)
+            info = self._record_charge(res, method, path, max_credits)
+            if info is not None and self.on_charge is not None:
+                maybe = self.on_charge(info)
+                if inspect.isawaitable(maybe):
+                    await maybe
+            self._check_post_credits(res, path, max_credits)
+            return res
 
 
-__all__ = ["DEFAULT_BASE_URL", "AsyncScraperCompany", "ScraperCompany"]
+__all__ = ["DEFAULT_BASE_URL", "AsyncScraperCompany", "ChargeInfo", "ScraperCompany"]

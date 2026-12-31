@@ -1,0 +1,66 @@
+{
+  "search_parameters": {
+    "engine": "/v1/stepstone/job",
+    "job_id": "14631300",
+    "country": "de"
+  },
+  "job": {
+    "job_id": "14631300",
+    "title": "Senior Python Entwickler (m/w/d)",
+    "company": "Digital.Wolff, Plötz & Co GmbH",
+    "company_id": "5244835",
+    "company_logo": "https://www.stepstone.de/upload_de/logo/alt/238901.png",
+    "company_sectors": [
+      "IT & Internet"
+    ],
+    "company_size": "11-50",
+    "location": "Berlin",
+    "address": {
+      "addressCountry": "de",
+      "streetAddress": "Berlin",
+      "addressLocality": "Berlin"
+    },
+    "posted_at": "2026-11-16T02:44:49.777Z",
+    "valid_through": "2026-12-16T02:44:49.777Z",
+    "employment_type": [
+      "FULL_TIME"
+    ],
+    "contract_type": "Feste Anstellung",
+    "work_type": "Homeoffice möglich, Teilzeit, Vollzeit",
+    "home_office": true,
+    "industry": "IT, IT-Softwareentwicklung",
+    "salary": {
+      "min": 46000,
+      "max": 65000,
+      "currency": "EUR",
+      "period": "year",
+      "estimated": true
+    },
+    "introduction": "Ob Payment-Solution, OSINT-Werkzeug oder Kryptografie-Tools: Python passt immer.",
+    "tasks": "• Backend-Programmierung mit dem Django-Framework\n• REST-APIs\n• Dokumentation und Tests",
+    "requirements": "• Studium der Informatik oder vergleichbare Qualifikation\n• Deutsch auf Muttersprachenniveau",
+    "benefits": "• Unbefristeter Arbeitsvertrag\n• Flexible Arbeitszeiten und mobiles Arbeiten",
+    "contact": "Wir freuen uns auf Ihre Bewerbung.",
+    "description": "Einleitung\n\nOb Payment-Solution, OSINT-Werkzeug oder Kryptografie-Tools: Python passt immer.\n\nTätigkeiten\n• Backend-Programmierung mit dem Django-Framework",
+    "description_html": "<h4>Einleitung</h4>\n<p>Ob Payment-Solution, OSINT-Werkzeug oder Kryptografie-Tools: Python passt immer.</p>",
+    "sections": [
+      {
+        "name": "profile",
+        "title": "Qualifikationen",
+        "text": "• Studium der Informatik oder vergleichbare Qualifikation",
+        "html": "<ul>\n <li>Studium der Informatik oder vergleichbare Qualifikation</li>\n</ul>"
+      }
+    ],
+    "link": "https://www.stepstone.de/stellenangebote--Senior-Python-Entwickler-m-w-d-Berlin-Digital-Wolff-Ploetz-Co-GmbH--14631300-inline.html",
+    "apply_url": "https://www.stepstone.de/stellenangebote--Senior-Python-Entwickler-m-w-d-Berlin-Digital-Wolff-Ploetz-Co-GmbH--14631300-inline.html",
+    "easy_apply": false,
+    "online": true,
+    "language": "de",
+    "badges": [
+      "Sei einer der ersten Bewerber"
+    ]
+  },
+  "meta": {
+    "source": "stepstone"
+  }
+}

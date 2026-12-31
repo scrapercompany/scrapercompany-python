@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/pinterest/search",
+    "query": "minimalist kitchen",
+    "page_size": 25
+  },
+  "query": "minimalist kitchen",
+  "bookmark": "Y2JVSG81example",
+  "has_more": true,
+  "pins": [
+    {
+      "id": "424605071146444013",
+      "title": "Minimalist kitchen design",
+      "description": "Warm oak cabinets and stone counters.",
+      "alt_text": "Modern minimalist kitchen",
+      "domain": "example.com",
+      "link": "https://example.com/kitchen",
+      "dominant_color": "#ac8e69",
+      "image_url": "https://i.pinimg.com/originals/example.jpg",
+      "image_width": 1200,
+      "image_height": 1800,
+      "thumbnail_url": "https://i.pinimg.com/236x/example.jpg",
+      "is_video": false,
+      "is_promoted": false,
+      "repin_count": 142,
+      "created_at": "Tue, 15 Oct 2026 12:00:00 +0000",
+      "pinner_username": "pinterest",
+      "pinner_name": "Pinterest",
+      "board_name": "Kitchen Ideas",
+      "board_url": "https://www.pinterest.com/pinterest/kitchen-ideas/",
+      "url": "https://www.pinterest.com/pin/424605071146444013/"
+    }
+  ]
+}

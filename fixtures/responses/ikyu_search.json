@@ -1,0 +1,65 @@
+{
+  "search_parameters": {
+    "engine": "/v1/ota/ikyu/search",
+    "name": "Hotel New Otani",
+    "city": "Tokyo",
+    "source": "ikyu",
+    "limit": 2
+  },
+  "search_status": "matched",
+  "recommended_match": {
+    "hotel_no": "00002130",
+    "name": "Hotel New Otani Tokyo",
+    "address": "4-1 Kioicho, Chiyoda-ku",
+    "area": "3-minute walk from Akasaka-mitsuke Station",
+    "prefecture": "Tokyo Metropolis",
+    "url": "https://www.ikyu.com/00002130/",
+    "match_score": 1.0,
+    "confidence": "high",
+    "coordinates": {
+      "latitude": 35.681248,
+      "longitude": 139.734155
+    }
+  },
+  "warnings": [],
+  "matches": [
+    {
+      "hotel_no": "00002130",
+      "name": "Hotel New Otani Tokyo",
+      "address": "4-1 Kioicho, Chiyoda-ku",
+      "area": "3-minute walk from Akasaka-mitsuke Station",
+      "prefecture": "Tokyo Metropolis",
+      "url": "https://www.ikyu.com/00002130/",
+      "match_score": 1.0,
+      "confidence": "high",
+      "coordinates": {
+        "latitude": 35.681248,
+        "longitude": 139.734155
+      }
+    },
+    {
+      "hotel_no": "00000171",
+      "name": "Tokyo Dome Hotel",
+      "address": "1-3-61 Koraku, Bunkyo-ku",
+      "area": "2-minute walk from Suidobashi Station",
+      "prefecture": "Tokyo Metropolis",
+      "url": "https://www.ikyu.com/00000171/",
+      "match_score": 0.2,
+      "confidence": "low",
+      "coordinates": {
+        "latitude": 35.703618,
+        "longitude": 139.753517
+      }
+    }
+  ],
+  "meta": {
+    "source": "ikyu",
+    "matches": 2,
+    "selection_method": "name_city_confidence",
+    "match_threshold": 0.8,
+    "match_margin": 0.12,
+    "language": "en",
+    "requests": 1,
+    "elapsed_s": 0.357
+  }
+}

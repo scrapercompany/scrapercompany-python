@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/duckduckgo/search",
+    "q": "python web scraping",
+    "page": 1
+  },
+  "search_information": {
+    "region": "wt-wt",
+    "page": 1,
+    "results_on_page": 10,
+    "has_more": true,
+    "time_taken_s": 0.76
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Python Web Scraping Tutorial - GeeksforGeeks",
+      "link": "https://www.geeksforgeeks.org/python/python-web-scraping-tutorial/",
+      "displayed_link": "www.geeksforgeeks.org/python/python-web-scraping-tutorial/",
+      "snippet": "Web scraping is the process of extracting data from websites automatically. Python is widely used for web scraping because of its easy syntax and powerful libraries like BeautifulSoup, Scrapy and Selenium."
+    },
+    {
+      "position": 2,
+      "title": "Beautiful Soup: Build a Web Scraper With Python",
+      "link": "https://realpython.com/beautiful-soup-web-scraper-python/",
+      "displayed_link": "realpython.com/beautiful-soup-web-scraper-python/",
+      "snippet": "Build a Python web scraper with Requests and Beautiful Soup. Learn to fetch a page's HTML and extract the specific data you're interested in."
+    }
+  ],
+  "meta": {
+    "source": "duckduckgo"
+  }
+}

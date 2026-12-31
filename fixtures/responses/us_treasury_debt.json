@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "page": 1,
+    "limit": 10
+  },
+  "count": 1,
+  "total_records": 8420,
+  "page": 1,
+  "has_more": true,
+  "records": [
+    {
+      "record_date": "2026-11-27",
+      "debt_held_public_usd": 33000473233647.08,
+      "intragov_holdings_usd": 7822402085874.51,
+      "total_public_debt_usd": 40822875319521.59,
+      "fiscal_year": "2027",
+      "fiscal_quarter": "1"
+    }
+  ]
+}

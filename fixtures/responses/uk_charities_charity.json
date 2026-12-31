@@ -1,0 +1,22 @@
+{
+  "search_parameters": {
+    "engine": "/v1/uk_charities/charity",
+    "identifier": "5024327"
+  },
+  "charity": {
+    "charity_number": "1147420",
+    "organisation_number": "5024327",
+    "name": "BEYOND CANCER",
+    "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5024327",
+    "reporting_status": "Charity reporting is up to date (on time)",
+    "total_income_gbp": 17622,
+    "total_expenditure_gbp": 16888,
+    "trustees_count": 6,
+    "volunteers_count": 6,
+    "employees_count": 0,
+    "email": "enquiries@beyondcancer.org.uk",
+    "phone": "07700900000",
+    "website": "https://www.beyondcancer.org.uk",
+    "address": "BEYOND CANCER CHARITY, PO BOX 463"
+  }
+}

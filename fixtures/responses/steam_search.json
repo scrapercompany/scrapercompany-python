@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "/v1/steam/search",
+    "query": "hades",
+    "sort": "relevance",
+    "country": "US",
+    "language": "english",
+    "page": 1,
+    "per_page": 25
+  },
+  "count": 1,
+  "total_results": 259,
+  "page": 1,
+  "per_page": 25,
+  "has_more": true,
+  "apps": [
+    {
+      "app_id": 1145360,
+      "name": "Hades",
+      "url": "https://store.steampowered.com/app/1145360/Hades/",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/capsule_231x87.jpg",
+      "release_date": "Sep 17, 2020",
+      "platforms": [
+        "win",
+        "mac"
+      ],
+      "is_free": false,
+      "price_final": 24.99,
+      "price_text": "$24.99",
+      "discount_percent": 0,
+      "review_summary": "Overwhelmingly Positive",
+      "review_positive_percent": 98,
+      "review_count": 143563
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "search_parameters": {
+    "engine": "/v1/facebook/ads/page",
+    "url": "https://www.facebook.com/nike"
+  },
+  "page": {
+    "page_id": "15087023444",
+    "page_name": "Nike",
+    "ad_library_url": "https://www.facebook.com/ads/library/?view_all_page_id=15087023444&search_type=page&active_status=all&country=ALL&ad_type=all&media_type=all"
+  },
+  "meta": {
+    "source": "facebook_ad_library"
+  }
+}

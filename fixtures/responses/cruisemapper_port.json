@@ -1,0 +1,41 @@
+{
+  "search_parameters": {
+    "engine": "/v1/cruisemapper/port",
+    "port": "Miami",
+    "month": "2026-12"
+  },
+  "port": {
+    "id": 40,
+    "name": "Miami (Florida)",
+    "url": "https://www.cruisemapper.com/ports/miami-port-40",
+    "country_code": "US",
+    "country": "USA",
+    "region": "Bahamas - Caribbean - Bermuda",
+    "local_time": "2026-11-09 01:25"
+  },
+  "month": "2026-12",
+  "schedule": [
+    {
+      "date": "2027-06-12",
+      "ship": {
+        "id": 605,
+        "name": "Seven Seas Mariner",
+        "url": "https://www.cruisemapper.com/ships/Seven-Seas-Mariner-605"
+      },
+      "line": {
+        "id": 28,
+        "name": "Regent Seven Seas Cruises"
+      },
+      "arrival": "2026-12-01T06:00",
+      "departure": "2026-12-01T19:00"
+    }
+  ],
+  "total": 151,
+  "available_months": [
+    "2026-11",
+    "2026-12",
+    "2027-01"
+  ],
+  "skipped_rows": 0,
+  "unset_times": 0
+}

@@ -1,0 +1,16 @@
+{
+  "search_parameters": {
+    "engine": "/v1/tiktok/users",
+    "handle": "tiktok",
+    "kind": "followers"
+  },
+  "users": [
+    {
+      "unique_id": "fan",
+      "nickname": "Fan",
+      "followers": 1200
+    }
+  ],
+  "total": 1000,
+  "count": 1
+}

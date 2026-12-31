@@ -1,0 +1,20 @@
+{
+  "store": "allbirds.com",
+  "fetched_at": "2026-10-24T15:04:00Z",
+  "request_id": "req_0123456789abcdef0123456789abcdef",
+  "name": "Allbirds",
+  "domain": "www.allbirds.com",
+  "url": "https://www.allbirds.com",
+  "myshopify_domain": "weareallbirds.myshopify.com",
+  "description": "Comfortable shoes.",
+  "currency": "USD",
+  "country": "US",
+  "city": "Beverly Hills",
+  "province": "California",
+  "ships_to_countries": [
+    "US"
+  ],
+  "products_count": 397,
+  "collections_count": 1346,
+  "money_format": "${{amount}}"
+}

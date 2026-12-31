@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/events/livenation/search",
+    "site": "au",
+    "city": "Sydney",
+    "page": 1
+  },
+  "events": [
+    {
+      "id": "1651279",
+      "name": "Des Bishop",
+      "url": "https://www.livenation.com.au/event/des-bishop-sydney-tickets-edp1651279",
+      "event_date": "2026-11-10T00:00:00Z",
+      "event_date_utc": "2026-11-10T12:59:00Z",
+      "timezone": "Australia/Sydney",
+      "venue_id": 1252651,
+      "venue_name": "Comedy Store",
+      "venue_address": "122 Lang Rd, Moore Park NSW 2021",
+      "venue_city": "Sydney",
+      "venue_country": "Australia",
+      "genres": [
+        {
+          "key": "comedy",
+          "name": "Comedy"
+        }
+      ],
+      "lineup": [
+        {
+          "id": "492635",
+          "name": "Des Bishop",
+          "type": "headline"
+        }
+      ]
+    }
+  ],
+  "count": 20,
+  "total": 127,
+  "page": 1
+}

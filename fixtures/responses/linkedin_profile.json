@@ -1,0 +1,50 @@
+{
+  "search_parameters": {
+    "engine": "/v1/linkedin/profile",
+    "linkedin_url": "https://www.linkedin.com/in/satyanadella"
+  },
+  "profile": {
+    "full_name": "Satya Nadella",
+    "first_name": "Satya",
+    "last_name": "Nadella",
+    "headline": "Chairman and CEO at Microsoft",
+    "location": "Redmond, Washington, United States",
+    "followers": 12297704,
+    "connections": 500,
+    "about": "As chairman and CEO of Microsoft, I define my mission and that of my company as empowering every person and every organization on the planet to achieve more.",
+    "linkedin_url": "https://www.linkedin.com/in/satyanadella",
+    "current_company": "Microsoft",
+    "current_role": "Chairman and CEO",
+    "experiences": [
+      {
+        "company": "Microsoft",
+        "title": "Chairman and CEO",
+        "location": "Redmond, Washington, United States",
+        "start_date": "2014-02",
+        "current": true
+      }
+    ],
+    "activities": [
+      {
+        "title": "AI infrastructure milestone",
+        "text": "Sharing how teams are building with cloud AI.",
+        "link": "https://www.linkedin.com/posts/satyanadella_ai-activity-7200000000000000000",
+        "interaction": "Posted by Satya Nadella",
+        "published_at": "2026-11-10T16:00:00Z",
+        "likes": 18420,
+        "comments": 612
+      }
+    ],
+    "people_also_viewed": [
+      {
+        "name": "Brad Smith",
+        "headline": "Vice Chair and President at Microsoft",
+        "linkedin_url": "https://www.linkedin.com/in/brad-smith-microsoft",
+        "location": "Redmond, Washington, United States",
+        "profile_picture": "https://media.licdn.com/dms/image/example-brad.jpg"
+      }
+    ],
+    "last_updated": "2026-11-15T12:00:00Z"
+  },
+  "credits": 10
+}

@@ -1,0 +1,51 @@
+{
+  "search_parameters": {
+    "engine": "/v1/npi/search",
+    "taxonomy_description": "Cardiology",
+    "city": "Boston",
+    "state": "MA",
+    "limit": 20,
+    "skip": 0
+  },
+  "count": 1,
+  "skip": 0,
+  "has_more": true,
+  "providers": [
+    {
+      "npi": "1234567893",
+      "url": "https://npiregistry.cms.hhs.gov/provider-view/1234567893",
+      "enumeration_type": "NPI-1",
+      "entity_kind": "individual",
+      "name": "FIRSTNAME SURNAME PharmD",
+      "first_name": "FIRSTNAME",
+      "last_name": "SURNAME",
+      "credential": "PharmD",
+      "gender": "F",
+      "status": "A",
+      "primary_specialty": "Pharmacist, Cardiology",
+      "practice_address": {
+        "purpose": "LOCATION",
+        "address_1": "55 FRUIT ST",
+        "city": "BOSTON",
+        "state": "MA",
+        "postal_code": "021142696",
+        "country_code": "US",
+        "phone": "617-726-2000",
+        "formatted": "55 FRUIT ST, BOSTON, MA, 021142696"
+      },
+      "phone": "617-726-2000",
+      "taxonomies": [
+        {
+          "code": "1835C0206X",
+          "description": "Pharmacist, Cardiology",
+          "primary": true,
+          "state": "MA",
+          "license": "PH00000"
+        }
+      ],
+      "enumeration_date": "2024-03-11",
+      "last_updated": "2024-03-11",
+      "certification_date": "2024-03-11"
+    }
+  ]
+}

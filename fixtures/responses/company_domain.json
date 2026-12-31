@@ -1,0 +1,19 @@
+{
+  "search_parameters": {
+    "engine": "/v1/company/domain",
+    "company_name": "Stripe",
+    "limit": 5
+  },
+  "domain": "stripe.com",
+  "website": "https://stripe.com",
+  "company_name": "Stripe",
+  "confidence": 0.98,
+  "alternatives": [
+    {
+      "domain": "stripes.co",
+      "website": "https://stripes.co",
+      "company_name": "Stripes",
+      "confidence": 0.672
+    }
+  ]
+}

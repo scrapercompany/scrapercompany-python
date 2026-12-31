@@ -1,0 +1,19 @@
+{
+  "location": "London, GB",
+  "latitude": 51.5,
+  "longitude": -0.1,
+  "timezone": "Europe/London",
+  "time": "2026-12-17T10:00",
+  "us_aqi": 38,
+  "european_aqi": 52,
+  "pm2_5": 6.6,
+  "pm10": 9.3,
+  "carbon_monoxide": 210.0,
+  "nitrogen_dioxide": 18.4,
+  "sulphur_dioxide": 2.1,
+  "ozone": 45.0,
+  "meta": {
+    "source": "open_meteo_aqi",
+    "elapsed_s": 0.2
+  }
+}

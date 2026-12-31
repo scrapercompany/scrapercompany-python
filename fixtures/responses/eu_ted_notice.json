@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/eu_ted/notice",
+    "publication_number": "418722-2016"
+  },
+  "publication_number": "418722-2016",
+  "url": "https://ted.europa.eu/en/notice/-/detail/418722-2016",
+  "title": "Framework contract for software implementation services",
+  "description": "Provision of enterprise software architecture and implementation.",
+  "buyer_name": "European Border and Coast Guard Agency — Frontex",
+  "buyer_city": "Warsaw",
+  "buyer_country": [
+    "POL"
+  ],
+  "publication_date": "2026-10-15+02:00",
+  "deadline_date": "2026-12-01T12:00:00Z",
+  "notice_type": "cn-standard",
+  "procedure_type": "open",
+  "cpv_codes": [
+    "48000000"
+  ],
+  "contract_nature": [
+    "services"
+  ],
+  "performance_countries": [
+    "POL"
+  ],
+  "estimated_value": 1500000.0,
+  "currency": "EUR",
+  "html_url": "https://ted.europa.eu/en/notice/418722-2016/html",
+  "pdf_url": "https://ted.europa.eu/en/notice/418722-2016/pdf",
+  "xml_url": "https://ted.europa.eu/en/notice/418722-2016/xml"
+}

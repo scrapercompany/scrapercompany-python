@@ -1,0 +1,21 @@
+{
+  "base": "USD",
+  "date": "2027-06-27",
+  "amount": 100.0,
+  "count": 3,
+  "rates": {
+    "EUR": 0.93423,
+    "GBP": 0.78368,
+    "JPY": 162.01
+  },
+  "converted": {
+    "EUR": 93.423,
+    "GBP": 78.368,
+    "JPY": 16201.0
+  },
+  "unavailable": [],
+  "meta": {
+    "source": "ecb_frankfurter",
+    "elapsed_s": 0.35
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "search_parameters": {
+    "engine": "/v1/uk_contracts/notice",
+    "notice_id": "63fe71d2-7766-4567-9e62-058c7379cf54"
+  },
+  "notice": {
+    "notice_id": "63fe71d2-7766-4567-9e62-058c7379cf54",
+    "ocid": "ocds-b5fd17-395f5749-af36-4fb4-a98e-b864e666af1b",
+    "release_id": "63fe71d2-7766-4567-9e62-058c7379cf54-922879",
+    "url": "https://www.contractsfinder.service.gov.uk/Notice/63fe71d2-7766-4567-9e62-058c7379cf54",
+    "title": "DSP1 1453 Tamar Way Tree Works",
+    "description": "Tree works under dynamic purchasing system.",
+    "status": "active",
+    "tags": [
+      "tender"
+    ],
+    "published_at": "2026-11-30T14:34:08Z",
+    "deadline_at": "2026-12-18T12:00:00Z",
+    "contract_start_at": "2027-01-15T00:00:00Z",
+    "contract_end_at": "2027-06-30T00:00:00Z",
+    "buyer_id": "GB-CFS-340427",
+    "buyer_name": "London Borough of Haringey",
+    "value_amount": 85000.0,
+    "value_currency": "GBP",
+    "cpv_code": "71000000",
+    "cpv_description": "Architectural, construction, engineering and inspection services",
+    "cpv_codes": [
+      "71000000",
+      "71400000"
+    ],
+    "procurement_category": "services",
+    "procurement_method": "selective",
+    "suitable_for_sme": true,
+    "suitable_for_vcse": false,
+    "awards": [],
+    "parties": [
+      {
+        "id": "GB-CFS-340427",
+        "name": "London Borough of Haringey",
+        "roles": [
+          "buyer"
+        ],
+        "locality": "London",
+        "postal_code": "N22 8LE",
+        "country": "United Kingdom",
+        "email": "procurement@haringey.gov.uk"
+      }
+    ],
+    "documents": []
+  }
+}

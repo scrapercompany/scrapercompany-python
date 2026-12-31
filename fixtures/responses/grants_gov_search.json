@@ -1,0 +1,18 @@
+{
+  "search_parameters": {
+    "engine": "/v1/grants_gov/search",
+    "keyword": "climate",
+    "limit": 20
+  },
+  "hit_count": 42,
+  "count": 1,
+  "opportunities": [
+    {
+      "id": "351234",
+      "number": "DE-FOA-0001234",
+      "title": "Clean Energy Innovation Grant",
+      "agency_code": "DOE",
+      "status": "posted"
+    }
+  ]
+}

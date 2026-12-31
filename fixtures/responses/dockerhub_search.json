@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/dockerhub/search",
+    "query": "nginx",
+    "page": 1,
+    "limit": 25
+  },
+  "total_results": 297054,
+  "page": 1,
+  "count": 1,
+  "has_more": true,
+  "repositories": [
+    {
+      "repo_name": "nginx",
+      "short_description": "Official build of Nginx.",
+      "star_count": 21450,
+      "pull_count": 13654538231,
+      "is_official": true,
+      "is_automated": false,
+      "url": "https://hub.docker.com/_/nginx"
+    }
+  ]
+}

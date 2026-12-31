@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "query": "dune",
+    "page": 1,
+    "limit": 20
+  },
+  "count": 1,
+  "page": 1,
+  "has_more": true,
+  "books": [
+    {
+      "book_id": "44767458",
+      "title": "Dune",
+      "series": "Dune (Series #1)",
+      "author": "Frank Herbert",
+      "average_rating": 4.29,
+      "ratings_count": 1700000,
+      "reviews_count": 91300,
+      "published_year": 2019,
+      "url": "https://www.goodreads.com/book/show/44767458"
+    }
+  ]
+}

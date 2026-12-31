@@ -1,0 +1,35 @@
+{
+  "search_parameters": {
+    "engine": "/v1/coingecko/markets",
+    "vs_currency": "usd",
+    "order": "market_cap_desc",
+    "page": 1,
+    "limit": 25
+  },
+  "page": 1,
+  "count": 1,
+  "has_more": true,
+  "coins": [
+    {
+      "id": "bitcoin",
+      "symbol": "btc",
+      "name": "Bitcoin",
+      "market_cap_rank": 1,
+      "current_price": 58974.0,
+      "market_cap": 1168000000000,
+      "fully_diluted_valuation": 1238000000000,
+      "total_volume": 31200000000,
+      "high_24h": 59500.0,
+      "low_24h": 57800.0,
+      "price_change_percentage_24h": 1.45,
+      "circulating_supply": 19780000.0,
+      "total_supply": 21000000.0,
+      "max_supply": 21000000.0,
+      "ath": 108000.0,
+      "ath_date": "2026-01-20T09:11:54.000Z",
+      "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png",
+      "last_updated": "2026-11-30T17:00:00.000Z",
+      "url": "https://www.coingecko.com/en/coins/bitcoin"
+    }
+  ]
+}

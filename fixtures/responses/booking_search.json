@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "booking_search",
+    "engine": "/v1/ota/booking/search",
     "name": "Moxy Boston Downtown",
     "city": "Boston",
     "limit": 5

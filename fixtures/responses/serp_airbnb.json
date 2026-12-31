@@ -9,20 +9,20 @@
     "request_url": "https://www.airbnb.ca/s/Toronto/homes?..."
   },
   "search_parameters": {
-    "engine": "airbnb",
+    "engine": "/v1/serp/airbnb",
     "airbnb_domain": "airbnb.ca",
     "currency": "CAD",
     "q": "Toronto",
-    "check_in_date": "2026-12-11",
-    "check_out_date": "2026-12-13",
+    "check_in_date": "2027-03-22",
+    "check_out_date": "2027-03-24",
     "adults": "2",
     "include_taxes": "true"
   },
   "search_information": {
     "query_displayed": "Homes in Toronto, Canada",
     "results": "Over 1,000 homes in Toronto",
-    "check_in_date": "2026-12-11",
-    "check_out_date": "2026-12-13",
+    "check_in_date": "2027-03-22",
+    "check_out_date": "2027-03-24",
     "adults": 2,
     "guests": "2 guests"
   },
@@ -59,8 +59,8 @@
           }
         ]
       },
-      "check_in_date": "2026-12-11",
-      "check_out_date": "2026-12-13",
+      "check_in_date": "2027-03-22",
+      "check_out_date": "2027-03-24",
       "time_period": "Sep 10 – 12",
       "accommodations": [
         "1 bedroom",

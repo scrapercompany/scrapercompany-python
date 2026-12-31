@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/arxiv/search",
+    "query": "transformer",
+    "category": "cs.CL",
+    "sort_by": "relevance",
+    "start": 0,
+    "limit": 20
+  },
+  "total_results": 4820,
+  "count": 1,
+  "has_more": true,
+  "papers": [
+    {
+      "arxiv_id": "2402.05964v2",
+      "title": "A Survey on Transformer Compression",
+      "abstract": "Transformer models have achieved remarkable performance across tasks.",
+      "authors": [
+        "Jane Doe",
+        "John Smith"
+      ],
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "published": "2024-02-09T18:00:00Z",
+      "updated": "2024-03-01T12:00:00Z",
+      "comment": "28 pages",
+      "abs_url": "http://arxiv.org/abs/2402.05964v2",
+      "pdf_url": "https://arxiv.org/pdf/2402.05964v2.pdf"
+    }
+  ]
+}

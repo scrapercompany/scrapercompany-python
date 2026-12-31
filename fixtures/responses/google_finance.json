@@ -1,0 +1,42 @@
+{
+  "search_parameters": {
+    "engine": "/v1/google/finance",
+    "q": "TSLA:NASDAQ"
+  },
+  "summary": {
+    "title": "Tesla Inc (TSLA)",
+    "stock": "TSLA",
+    "exchange": "NASDAQ",
+    "price": 390.84,
+    "price_text": "$390.84",
+    "currency": "USD",
+    "price_change": 11.059998,
+    "price_change_percent": 2.9122117,
+    "previous_close": 379.78,
+    "as_of": "Closed: Nov 11, 4:00:01 PM GMT-5"
+  },
+  "knowledge_graph": {
+    "key_stats": [
+      {
+        "label": "Open",
+        "value": "$386.58"
+      },
+      {
+        "label": "High",
+        "value": "$395.43"
+      },
+      {
+        "label": "P/E ratio",
+        "value": "429.75"
+      },
+      {
+        "label": "52-wk high",
+        "value": "$498.82"
+      }
+    ]
+  },
+  "meta": {
+    "source": "google_finance",
+    "elapsed_s": 0.6
+  }
+}

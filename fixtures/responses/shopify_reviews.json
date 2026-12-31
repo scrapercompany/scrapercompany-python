@@ -1,0 +1,29 @@
+{
+  "store": "allbirds.com",
+  "fetched_at": "2026-10-24T15:04:00Z",
+  "request_id": "req_0123456789abcdef0123456789abcdef",
+  "product": "womens-wool-runner",
+  "source": "judgeme",
+  "summary": {
+    "average": 4.5,
+    "reported_total": 40,
+    "scraped_count": 1,
+    "distribution": {}
+  },
+  "reviews": [
+    {
+      "review_id": "101",
+      "rating": 5,
+      "title": "Loved them",
+      "body": "Wore them all week.",
+      "date": "2024-05-01",
+      "verified_buyer": true,
+      "photos": [
+        "https://cdn.example/rev/101.jpg"
+      ],
+      "videos": [],
+      "helpful_votes": 3,
+      "source": "judgeme"
+    }
+  ]
+}

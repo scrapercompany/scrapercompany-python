@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "/v1/nominatim/reverse",
+    "latitude": 48.8583701,
+    "longitude": 2.2944813,
+    "zoom": 18,
+    "language": "en"
+  },
+  "place": {
+    "place_id": 98364976,
+    "osm_type": "way",
+    "osm_id": 5013364,
+    "osm_url": "https://www.openstreetmap.org/way/5013364",
+    "name": "Eiffel Tower",
+    "display_name": "Avenue Gustave Eiffel, Quartier du Gros-Caillou, 7th Arrondissement, Paris, France",
+    "category": "highway",
+    "type": "pedestrian",
+    "latitude": 48.8583701,
+    "longitude": 2.2944813,
+    "bounding_box": [
+      48.8574753,
+      48.8590466,
+      2.2933084,
+      2.2956897
+    ],
+    "address": {
+      "road": "Avenue Gustave Eiffel",
+      "suburb": "Quartier du Gros-Caillou",
+      "city": "Paris",
+      "state": "Ile-de-France",
+      "postcode": "75007",
+      "country": "France",
+      "country_code": "fr"
+    }
+  }
+}

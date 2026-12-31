@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/google/ads/advertisers",
+    "query": "nike"
+  },
+  "advertisers": [
+    {
+      "advertiser_id": "AR16735076323512287233",
+      "name": "Nike, Inc.",
+      "country": "US",
+      "creative_count_min": 10000,
+      "creative_count_max": 20000,
+      "is_verified": true,
+      "transparency_url": "https://adstransparency.google.com/advertiser/AR16735076323512287233"
+    }
+  ],
+  "domains": [
+    "nike.com",
+    "nike.sk",
+    "nike.ae"
+  ],
+  "advertisers_returned": 1,
+  "domains_returned": 3,
+  "next_domain_token": "Cgr/wEAkAAAAAAAAEhBaZDk9PR41inXRBjEAAAAAGgn8+GeE+LzznP0=",
+  "meta": {
+    "source": "google_ads_transparency"
+  }
+}

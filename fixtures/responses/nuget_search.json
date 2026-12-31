@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "/v1/nuget/search",
+    "query": "Newtonsoft.Json",
+    "prerelease": false,
+    "skip": 0,
+    "limit": 20
+  },
+  "total_results": 1420,
+  "count": 1,
+  "has_more": true,
+  "packages": [
+    {
+      "id": "Newtonsoft.Json",
+      "version": "13.0.3",
+      "title": "Json.NET",
+      "description": "Json.NET is a popular high-performance JSON framework for .NET",
+      "authors": [
+        "James Newton-King"
+      ],
+      "owners": [
+        "dotnetfoundation"
+      ],
+      "tags": [
+        "json"
+      ],
+      "total_downloads": 10009905460,
+      "verified": true,
+      "project_url": "https://www.newtonsoft.com/json",
+      "license_url": "https://licenses.nuget.org/MIT",
+      "icon_url": "https://api.nuget.org/v3-flatcontainer/newtonsoft.json/13.0.3/icon",
+      "nuget_url": "https://www.nuget.org/packages/Newtonsoft.Json",
+      "versions_count": 124
+    }
+  ]
+}

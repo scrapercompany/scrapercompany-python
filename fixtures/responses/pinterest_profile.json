@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "engine": "/v1/pinterest/profile",
+    "username": "pinterest"
+  },
+  "id": "424605208526455283",
+  "username": "pinterest",
+  "full_name": "Pinterest",
+  "about": "Ideas for every project.",
+  "website": "https://www.pinterest.com",
+  "domain_verified": true,
+  "is_verified_merchant": false,
+  "follower_count": 1250000,
+  "following_count": 12,
+  "pin_count": 4800,
+  "board_count": 64,
+  "monthly_views": 10000000,
+  "avatar_url": "https://i.pinimg.com/280x280_RS/example.jpg",
+  "url": "https://www.pinterest.com/pinterest/"
+}

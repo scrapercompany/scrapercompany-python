@@ -1,0 +1,49 @@
+{
+  "search_parameters": {
+    "engine": "/v1/clutch/reviews",
+    "slug": "bairesdev",
+    "page": 1
+  },
+  "company_name": "BairesDev",
+  "slug": "bairesdev",
+  "url": "https://clutch.co/profile/bairesdev#reviews",
+  "rating": 4.9,
+  "total_reviews": 63,
+  "page": 1,
+  "total_pages": 7,
+  "reviews_on_page": 1,
+  "has_more": true,
+  "reviews": [
+    {
+      "review_id": "259674",
+      "is_featured": true,
+      "title": "React Native & Python MVP Development for LLM Company",
+      "date": "Jan 5, 2024",
+      "rating": 5.0,
+      "quality": 5.0,
+      "schedule": 5.0,
+      "cost": 5.0,
+      "willing_to_refer": 5.0,
+      "quote": "They always had something solid and impressive to show.",
+      "summary": "An LLM company hired BairesDev to build their MVP using React Native.",
+      "feedback": "BairesDev has shown solid and regular progress during weekly sprints.",
+      "services": [
+        "AI Development",
+        "Custom Software Development"
+      ],
+      "project_size": "Confidential",
+      "project_length": "Aug. 2023 - Feb. 2024",
+      "reviewer_title": "Co-Founder & CTO, Freeplay",
+      "reviewer_name": "Eric Ryan",
+      "reviewer_industry": "Other industries",
+      "reviewer_location": "Boulder, Colorado",
+      "reviewer_company_size": "1-10 Employees",
+      "review_type": "Online Review",
+      "verified": true
+    }
+  ],
+  "meta": {
+    "source": "clutch",
+    "time_taken_s": 0.65
+  }
+}

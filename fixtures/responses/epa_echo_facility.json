@@ -1,0 +1,45 @@
+{
+  "search_parameters": {
+    "engine": "/v1/epa_echo/facility",
+    "registry_id": "3602345822"
+  },
+  "facility": {
+    "registry_id": "3602345822",
+    "url": "https://echo.epa.gov/detailed-facility-report?fid=3602345822",
+    "name": "SHARKNINJA OPERATING LLC",
+    "street": "89 A ST, STE 100",
+    "city": "NEEDHAM",
+    "state": "MA",
+    "zip_code": "02494",
+    "county": "NORFOLK",
+    "latitude": 42.2974,
+    "longitude": -71.2192,
+    "permits_count": 1,
+    "permits": [
+      {
+        "system": "RCRAInfo",
+        "source_id": "MAR000512345",
+        "status": "Active",
+        "statute": "RCRA"
+      }
+    ],
+    "compliance_summaries": [
+      {
+        "statute": "RCRA",
+        "inspections": 2,
+        "last_inspection": "06/14/2025",
+        "current_status": "No Violation Identified",
+        "quarters_in_nc": 0,
+        "informal_actions": 0,
+        "formal_actions": 0,
+        "penalties_usd": 0.0
+      }
+    ],
+    "naics": [
+      {
+        "code": "335210",
+        "description": "Small Electrical Appliance Manufacturing"
+      }
+    ]
+  }
+}

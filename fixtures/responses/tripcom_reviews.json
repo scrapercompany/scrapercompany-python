@@ -1,0 +1,48 @@
+{
+  "source": "tripcom",
+  "property_id": "2138139",
+  "total": 203,
+  "offset": 0,
+  "limit": 10,
+  "rating_scale": 10.0,
+  "next_page_token": "2",
+  "count": 1,
+  "pages_fetched": 1,
+  "reviews": [
+    {
+      "source": "tripcom",
+      "review_id": "2112300058",
+      "rating": 10.0,
+      "text": "Very comfortable stay, great location.",
+      "date": "2026-09-28",
+      "author": "Guest_A",
+      "author_country": "Singapore",
+      "trip_type": "Couple",
+      "stay_date": "2026-09",
+      "room_type": "King Room",
+      "management_reply": "Dear Guest, thank you for staying with us.",
+      "language": "en",
+      "helpful_votes": 1,
+      "provider": "trip.com",
+      "management_reply_date": "2026-09-30",
+      "rating_scale": 10.0
+    }
+  ],
+  "provenance": {
+    "schema_version": 1,
+    "observation_id": "rateobs_c24e4ea3aed9f6342322fde6fe51b36b",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-10-03T05:30:00.000Z",
+    "source": "tripcom",
+    "source_kind": "reviews",
+    "source_property_id": "2138139",
+    "price_basis": "unknown",
+    "derivation": "upstream"
+  },
+  "elapsed_s": 0.74,
+  "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+  "observed_at": "2026-10-03T05:30:00.000Z",
+  "warnings": [
+    "25 repeat reviews by the same guests are folded by Trip.com; paging covers 178"
+  ]
+}

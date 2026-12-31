@@ -1,0 +1,40 @@
+{
+  "search_parameters": {
+    "engine": "/v1/nominatim/search",
+    "query": "Eiffel Tower",
+    "language": "en",
+    "limit": 10
+  },
+  "count": 1,
+  "places": [
+    {
+      "place_id": 97665530,
+      "osm_type": "way",
+      "osm_id": 5013364,
+      "osm_url": "https://www.openstreetmap.org/way/5013364",
+      "name": "Eiffel Tower",
+      "display_name": "Eiffel Tower, 5, Avenue Anatole France, Paris, France",
+      "category": "tourism",
+      "type": "attraction",
+      "importance": 0.91,
+      "latitude": 48.8582599,
+      "longitude": 2.2945006,
+      "bounding_box": [
+        48.8574753,
+        48.8590466,
+        2.2933084,
+        2.2956897
+      ],
+      "address": {
+        "road": "Avenue Anatole France",
+        "house_number": "5",
+        "suburb": "Quartier du Gros-Caillou",
+        "city": "Paris",
+        "state": "Ile-de-France",
+        "postcode": "75007",
+        "country": "France",
+        "country_code": "fr"
+      }
+    }
+  ]
+}

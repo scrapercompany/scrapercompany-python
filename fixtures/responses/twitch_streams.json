@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/twitch/streams",
+    "game": "Just Chatting",
+    "limit": 20
+  },
+  "game": "Just Chatting",
+  "streams": [
+    {
+      "stream_id": "321423381212",
+      "title": "Late night Q&A",
+      "viewers_count": 7895,
+      "started_at": "2026-10-15T20:00:00Z",
+      "language": "en",
+      "broadcaster_id": "37402112",
+      "broadcaster_login": "shroud",
+      "broadcaster_name": "shroud",
+      "game_id": "509658",
+      "game_name": "Just Chatting",
+      "tags": [
+        "English"
+      ],
+      "thumbnail_url": "https://static-cdn.jtvnw.net/example.jpg",
+      "url": "https://www.twitch.tv/shroud"
+    }
+  ],
+  "next_cursor": "eyJzIjoyfQ==",
+  "has_more": true
+}

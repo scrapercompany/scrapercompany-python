@@ -1,0 +1,18 @@
+{
+  "search_parameters": {
+    "engine": "/v1/recalls/search",
+    "source": "cpsc",
+    "query": "stroller",
+    "limit": 20
+  },
+  "count": 1,
+  "recalls": [
+    {
+      "source": "cpsc",
+      "recall_id": "10880",
+      "recall_number": "26639",
+      "date": "2026-07-23",
+      "title": "Stroller Recall"
+    }
+  ]
+}

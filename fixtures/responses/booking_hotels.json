@@ -1,0 +1,117 @@
+{
+  "source": "booking",
+  "search_parameters": {
+    "query": "New York",
+    "check_in": "2027-06-19",
+    "check_out": "2027-06-21",
+    "nights": 2,
+    "adults": 2,
+    "children_ages": [],
+    "rooms": 1,
+    "currency": "USD",
+    "language": "en-us",
+    "sort": "popularity",
+    "limit": 25,
+    "offset": 0
+  },
+  "search_information": {
+    "total_results": 446,
+    "destination": {
+      "name": "New York",
+      "dest_id": 20088325,
+      "dest_type": "CITY",
+      "country": "US"
+    }
+  },
+  "properties": [
+    {
+      "position": 1,
+      "hotel_id": 2769928,
+      "pagename": "freehand-new-york",
+      "country": "us",
+      "name": "Freehand New York",
+      "url": "https://www.booking.com/hotel/us/freehand-new-york.html",
+      "property_type": "Hotels",
+      "property_type_id": 204,
+      "stars": 4.0,
+      "stars_kind": "stars",
+      "review_score": 8.0,
+      "review_label": "Very Good",
+      "review_count": 2708,
+      "secondary_score": {
+        "label": "Location",
+        "score": 9.3
+      },
+      "address": "23 Lexington Avenue",
+      "city": "New York (New York)",
+      "district": "Gramercy, New York",
+      "distance": "3.1 km from downtown",
+      "transit": "23rd Street station is within 200 meters",
+      "coordinates": {
+        "latitude": 40.7398336,
+        "longitude": -73.9842543
+      },
+      "dest_id": 20088325,
+      "photo": "https://cf.bstatic.com/xdata/images/hotel/square600/616499567.jpg?k=3986043bd47a869827d184f17a74202ce5c5c867593ace03a5a2d019efd2023e&o=",
+      "price": {
+        "total": 1203.83,
+        "per_night": 601.91,
+        "currency": "USD",
+        "before_discount": 1302.42,
+        "taxes_and_fees": 199.0,
+        "tax_inclusive": false,
+        "total_with_taxes": 1402.83,
+        "charges_text": "+US$199 taxes",
+        "deal_badges": [],
+        "nights": 2,
+        "provenance": {
+          "schema_version": 1,
+          "observation_id": "rateobs_0123456789abcdef0123456789abcdef",
+          "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+          "observed_at": "2026-08-07T01:23:45.678Z",
+          "source": "booking",
+          "source_kind": "ota",
+          "source_property_id": "us/freehand-new-york",
+          "requested_currency": "USD",
+          "returned_currency": "USD",
+          "price_basis": "stay_total",
+          "derivation": "upstream"
+        }
+      },
+      "room": {
+        "name": "Three's Company",
+        "room_id": "276992806",
+        "beds": [
+          {
+            "count": 1,
+            "type_id": 4
+          },
+          {
+            "count": 1,
+            "type_id": 6
+          }
+        ],
+        "units": 1
+      },
+      "free_cancellation": false,
+      "no_prepayment": false,
+      "sold_out": false,
+      "preferred_partner": true,
+      "sponsored": false,
+      "sustainability": [],
+      "is_closed": false
+    }
+  ],
+  "pagination": {
+    "offset": 0,
+    "returned": 1,
+    "next_offset": 1
+  },
+  "point_of_sale": {},
+  "meta": {
+    "source": "booking",
+    "calls": 2,
+    "elapsed_s": 2.41,
+    "observed_at": "2026-08-07T01:23:45.678Z"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "bic": "CHASUS33XXX",
+  "bic8": "CHASUS33",
+  "found": true,
+  "valid_format": true,
+  "bank_name": "JPMORGAN CHASE BANK, N.A.",
+  "bank_code": "CHAS",
+  "country_code": "US",
+  "location_code": "33",
+  "branch_code": "XXX",
+  "city": "NEW YORK",
+  "address": "270 PARK AVENUE",
+  "postal_code": "10179",
+  "entity_type": "HO",
+  "archived": false,
+  "branches": [
+    {
+      "bic": "CHASUS31HPQ",
+      "name": "JPMORGAN CHASE BANK, N.A.",
+      "city": "NEW YORK",
+      "country_code": "US"
+    }
+  ],
+  "meta": {
+    "source": "swift_bic",
+    "elapsed_s": 0.4
+  }
+}

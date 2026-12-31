@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/meetup/search",
+    "query": "python",
+    "limit": 25
+  },
+  "count": 1,
+  "events": [
+    {
+      "event_id": "301234567",
+      "title": "Python AI Workshop",
+      "url": "https://www.meetup.com/python-builders/events/301234567/",
+      "date_time": "2027-01-12T09:00:00-05:00",
+      "end_time": "2027-01-12T12:00:00-05:00",
+      "event_type": "ONLINE",
+      "going_count": 84,
+      "max_tickets": 150,
+      "group_name": "Python Builders",
+      "group_urlname": "python-builders",
+      "venue_name": "Online event",
+      "city": "New York",
+      "state": "NY",
+      "country": "us",
+      "image_url": "https://secure.meetupstatic.com/photos/event/highres.jpeg",
+      "description": "Hands-on workshop building practical Python projects."
+    }
+  ]
+}

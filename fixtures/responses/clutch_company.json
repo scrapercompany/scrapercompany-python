@@ -1,0 +1,64 @@
+{
+  "search_parameters": {
+    "engine": "/v1/clutch/company",
+    "slug": "bairesdev"
+  },
+  "company": {
+    "provider_id": "40866",
+    "name": "BairesDev",
+    "slug": "bairesdev",
+    "url": "https://clutch.co/profile/bairesdev",
+    "website": "https://www.bairesdev.com/",
+    "logo": "https://img.shgstatic.com/clutch-static-prod/image/scale/50x50/s3fs-public/logos/bairesdev.png",
+    "tagline": "Software Outsourcing & Dev | 500 Active Clients",
+    "description": "BairesDev is a software development partner building high-quality software.",
+    "rating": 4.9,
+    "review_count": 63,
+    "verified": "Premier Verified",
+    "clutch_guarantee": false,
+    "founded": 2009,
+    "min_project_size": "$50,000+",
+    "hourly_rate": "$50 - $99 / hr",
+    "employees": "1,000 - 9,999",
+    "phone": "1 (408) 478-2739",
+    "address": {
+      "street": "50 California Street",
+      "city": "San Francisco, United States",
+      "region": "CA",
+      "postal_code": "94111",
+      "country": "US"
+    },
+    "locations_summary": "San Francisco, CA +5",
+    "languages_summary": "3 Languages",
+    "timezones_summary": "14 Timezones",
+    "social_links": [
+      "https://www.linkedin.com/company/bairesdev"
+    ],
+    "certifications": [],
+    "credentials": [],
+    "service_lines": [
+      {
+        "name": "AI Development",
+        "percent": 15,
+        "url": "https://clutch.co/developers/artificial-intelligence"
+      }
+    ],
+    "industries": [
+      {
+        "name": "Information technology",
+        "percent": 25
+      }
+    ],
+    "client_sizes": [
+      {
+        "name": "Enterprise (>$1B)",
+        "percent": 50
+      }
+    ],
+    "focus_areas": []
+  },
+  "meta": {
+    "source": "clutch",
+    "time_taken_s": 0.62
+  }
+}

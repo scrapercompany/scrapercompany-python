@@ -1,0 +1,26 @@
+{
+  "search_parameters": {
+    "query": "nike",
+    "country": "us",
+    "page": 1,
+    "limit": 25
+  },
+  "country": "us",
+  "count": 1,
+  "page": 1,
+  "has_more": true,
+  "items": [
+    {
+      "item_id": "11039851512",
+      "title": "Toddler Boys Nike Sweatsuit",
+      "brand": "Nike",
+      "size": "24M | 2T/2",
+      "condition": "Good",
+      "price": 6.0,
+      "total_price_incl_fee": 7.0,
+      "currency": "USD",
+      "favorites_count": 25,
+      "url": "https://www.vinted.com/items/11039851512-toddler-boys-nike-sweatsuit"
+    }
+  ]
+}

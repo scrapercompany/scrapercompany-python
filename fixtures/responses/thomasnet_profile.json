@@ -1,0 +1,95 @@
+{
+  "search_parameters": {
+    "engine": "/v1/thomasnet/profile",
+    "url": "https://www.thomasnet.com/company/kunkle-valve-dist-m-m-control-30734959/profile",
+    "include_emails": false,
+    "include_families": true
+  },
+  "tgramsId": "30734959",
+  "name": "Kunkle Valve Dist. - M & M Control",
+  "description": "Distributor of safety, pressure reducing, and relief valve products for industrial and commercial applications.",
+  "tier": "VERIFIED",
+  "type": "D",
+  "typeLabel": "Distributor",
+  "primaryPhone": "(847) 265-8300",
+  "website": "https://www.mmcontrol.com/kunkle.php",
+  "address": {
+    "address1": "24418 West Old Monaville Rd.",
+    "city": "Lake Villa",
+    "state": "IL",
+    "stateName": "Illinois",
+    "zip": "60046",
+    "country": "USA",
+    "latitude": 42.40472194,
+    "longitude": -88.0638889
+  },
+  "annualSales": "$5 - 9.9 Mil",
+  "numberEmployees": "10-49",
+  "yearFounded": "1984",
+  "logoUrl": "https://cdn.thomasnet.com/ccp/30734959/197609.gif",
+  "logoTitle": "Kunkle Valve Dist. - M & M Control Company Logo",
+  "isAdvertiser": true,
+  "xometryVerified": false,
+  "isClaimed": true,
+  "isTopResponder": false,
+  "isMultiLocation": false,
+  "otherActivities": [
+    "C"
+  ],
+  "brands": [
+    {
+      "name": "Kunkle"
+    }
+  ],
+  "videoTypes": [],
+  "profileUrl": "https://www.thomasnet.com/company/kunkle-valve-dist-m-m-control-30734959/profile",
+  "descriptionByCompany": "M&M Control Service represents the top manufacturers in the industry.",
+  "headings": [],
+  "families": [
+    {
+      "id": "151845",
+      "name": "Valves"
+    }
+  ],
+  "personnel": [
+    {
+      "name": "Paul Fionda",
+      "title": "President"
+    },
+    {
+      "name": "Rich Murov",
+      "title": "CEO/CFO"
+    }
+  ],
+  "social": [
+    {
+      "type": "LINKEDIN",
+      "url": "http://www.linkedin.com/company/591670?trk=tyah"
+    }
+  ],
+  "certifications": [],
+  "certificationTotals": [
+    {
+      "type": "QUALITY",
+      "count": 1
+    }
+  ],
+  "locationTypes": [
+    "No Location Type Found"
+  ],
+  "locations": [],
+  "videos": [],
+  "news": [],
+  "whitepapers": [],
+  "additionalInformation": [],
+  "products": [],
+  "categories": [],
+  "capabilities": [],
+  "configurators": [],
+  "isAffiliationPage": false,
+  "canonicalUrl": "https://www.thomasnet.com/company/kunkle-valve-dist-m-m-control-30734959/profile",
+  "meta": {
+    "source": "thomasnet",
+    "elapsed_s": 5.02
+  }
+}

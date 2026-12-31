@@ -1,0 +1,26 @@
+{
+  "query": "bridgewater",
+  "companies": [
+    {
+      "cik": "0001341317",
+      "name": "Bridgewater Bancshares Inc",
+      "tickers": [
+        "BWB",
+        "BWBBP"
+      ]
+    },
+    {
+      "cik": "0001705149",
+      "name": "ACS Bridgewater, LLC"
+    },
+    {
+      "cik": "0001813297",
+      "name": "SNH Bridgewater LLC"
+    }
+  ],
+  "meta": {
+    "source": "sec_edgar",
+    "requests": 1,
+    "elapsed_s": 0.31
+  }
+}

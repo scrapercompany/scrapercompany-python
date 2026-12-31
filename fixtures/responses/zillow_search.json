@@ -1,0 +1,32 @@
+{
+  "search_parameters": {
+    "engine": "/v1/zillow/search",
+    "location": "Chicago, IL",
+    "limit": 40
+  },
+  "url": "https://www.zillow.com/homes/Chicago-IL_rb/",
+  "total": 1,
+  "listings": [
+    {
+      "id": "3667694",
+      "url": "https://www.zillow.com/homedetails/3923-N-Mozart-St-Chicago-IL-60618/3667694_zpid/",
+      "price": 625000,
+      "price_text": "$625,000",
+      "currency": "USD",
+      "address": "3923 N Mozart St, Chicago, IL 60618",
+      "city": "Chicago",
+      "state": "IL",
+      "postal_code": "60618",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 2200,
+      "year_built": 1995,
+      "property_type": "SINGLE_FAMILY",
+      "status": "For Sale by Agent",
+      "latitude": 41.952847,
+      "longitude": -87.69912,
+      "days_on_market": -1,
+      "photo": "https://photos.zillowstatic.com/fp/example.jpg"
+    }
+  ]
+}

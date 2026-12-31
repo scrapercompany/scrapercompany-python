@@ -1,0 +1,43 @@
+{
+  "search_parameters": {
+    "engine": "/v1/instagram/post",
+    "post": "https://www.instagram.com/p/DfcAeLUEnIg/"
+  },
+  "post": {
+    "code": "DfcAeLUEnIg",
+    "post_id": "4025094240694596128",
+    "link": "https://www.instagram.com/p/DfcAeLUEnIg/",
+    "type": "carousel",
+    "caption": "Hati-hati! keramahan orang Bali bisa bikin susah move on! 🥹💖\n\nPernah ngalamin salah satunya ga? spill dong di kolom komentar 🤩\n\n#TheKeranjangBali #Quotes #Bali #ExploreBali #BaliTr",
+    "posted_at": "2026-11-07T10:50:46Z",
+    "likes": 35,
+    "comments_count": 14,
+    "image": "https://instagram.fykz2-1.fna.fbcdn.net/v/t51.82787-15/893578878_18454355773193836_505273283866069075_n.jpg",
+    "media": [
+      {
+        "type": "image",
+        "image": "https://instagram.fykz2-1.fna.fbcdn.net/v/t51.82787-15/893578878_18454355773193836_505273283866069075_n.jpg",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "type": "image",
+        "image": "https://instagram.fykz2-1.fna.fbcdn.net/v/t51.82787-15/892370336_18454355785193836_8029799673291297170_n.jpg",
+        "width": 1080,
+        "height": 1350
+      }
+    ],
+    "owner": {
+      "id": "5927585835",
+      "username": "thekeranjangbali",
+      "verified": true,
+      "followers": 187070,
+      "avatar": "https://scontent.cdninstagram.com/v/t51.2885-19/75244472_576890729713221_5363643034275676160_n.jpg"
+    },
+    "location": {
+      "id": "1038285576031399",
+      "name": "The Keranjang Bali",
+      "link": "https://www.instagram.com/explore/locations/1038285576031399/the-keranjang-bali/"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "search_parameters": {
+    "engine": "/v1/homedepot/stores",
+    "place": "10001",
+    "radius": 50,
+    "limit": 2
+  },
+  "matched_place": "10001",
+  "stores": [
+    {
+      "store_id": "6175",
+      "name": "Manhattan West 23rd St",
+      "street": "40 West 23rd Street",
+      "city": "New York",
+      "state": "NY",
+      "postal_code": "10010",
+      "county": "New York",
+      "phone": "(212)929-9571",
+      "distance_miles": 0.47,
+      "lat": 40.741848,
+      "lng": -73.991359,
+      "hours": {
+        "monday": {
+          "open": "7:00",
+          "close": "21:00"
+        },
+        "tuesday": {
+          "open": "7:00",
+          "close": "21:00"
+        }
+      },
+      "services": [
+        "keyCutting",
+        "kitchenShowroom",
+        "toolRental",
+        "virtualAssistance",
+        "wiFi"
+      ],
+      "url": "https://www.homedepot.com/l/Manhattan-West-23rd-St/NY/New-York/10010/6175"
+    },
+    {
+      "store_id": "6140",
+      "name": "Midtown Manhattan (Relo 6177)",
+      "street": "410 East 61st Street",
+      "city": "New York",
+      "state": "NY",
+      "postal_code": "10065",
+      "county": "New York",
+      "phone": "(212)209-0500",
+      "distance_miles": 1.93,
+      "lat": 40.76066,
+      "lng": -73.9609,
+      "hours": {
+        "monday": {
+          "open": "7:00",
+          "close": "21:00"
+        },
+        "tuesday": {
+          "open": "7:00",
+          "close": "21:00"
+        }
+      },
+      "services": [],
+      "url": "https://www.homedepot.com/l/Midtown-Manhattan-Relo-6177/NY/New-York/10065/6140"
+    }
+  ],
+  "meta": {
+    "source": "homedepot"
+  }
+}

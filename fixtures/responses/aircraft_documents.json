@@ -1,0 +1,39 @@
+{
+  "search_parameters": {
+    "engine": "/v1/aircraft/documents",
+    "n_number": "N100HY"
+  },
+  "total": 10,
+  "returned": 3,
+  "truncated": false,
+  "window_days": 180,
+  "documents": [
+    {
+      "collateral_type": "Aircraft",
+      "collateral": "100HY",
+      "document_type": "S/A",
+      "document_type_name": "security agreement",
+      "receipt_date": "10/19/2026",
+      "count": 4
+    },
+    {
+      "collateral_type": "Aircraft",
+      "collateral": "100HY",
+      "document_type": "S/A",
+      "document_type_name": "security agreement",
+      "receipt_date": "07/08/2026",
+      "count": 4
+    },
+    {
+      "collateral_type": "Aircraft",
+      "collateral": "100HY",
+      "document_type": "BOS",
+      "document_type_name": "bill of sale",
+      "receipt_date": "07/07/2026",
+      "count": 2
+    }
+  ],
+  "source_url": "https://registry.faa.gov/aircraftinquiry/Search/DocumentIndexInquiry",
+  "full_record_url": "https://aircraft.faa.gov/e.gov/nd/",
+  "note": "FAA publishes only the last 180 days here; this is not a complete title chain or a legal opinion."
+}

@@ -1,0 +1,34 @@
+{
+  "search_parameters": {
+    "engine": "/v1/flixbus/trips",
+    "from_city": "Berlin",
+    "to_city": "Munich",
+    "departure_date": "2027-07-27",
+    "adults": 1,
+    "currency": "EUR",
+    "limit": 25
+  },
+  "from_city_id": "40d8f682-8646-11e6-9066-549f350fcb0c",
+  "from_city_name": "Berlin",
+  "to_city_id": "40d901a5-8646-11e6-9066-549f350fcb0c",
+  "to_city_name": "Munich",
+  "departure_date": "2027-07-27",
+  "count": 1,
+  "trips": [
+    {
+      "uid": "direct:berlin:munich:1",
+      "status": "available",
+      "departure_time": "2027-07-27T07:15:00+01:00",
+      "arrival_time": "2027-07-27T14:35:00+01:00",
+      "departure_station": "Berlin Südkreuz",
+      "arrival_station": "Munich ZOB",
+      "duration_minutes": 440,
+      "price": 29.98,
+      "currency": "EUR",
+      "transfer_type": "Direct",
+      "transfers": 0,
+      "seats_left": 18,
+      "provider": "flixbus"
+    }
+  ]
+}

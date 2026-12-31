@@ -54,8 +54,7 @@ Pricing = "https://scrapercompany.com/pricing"
 Status = "https://status.scrapercompany.com"
 Support = "https://scrapercompany.com/contact"
 Repository = "https://github.com/scrapercompany/scrapercompany-python"
-Issues = "https://github.com/scrapercompany/scrapercompany-python/issues"
-Changelog = "https://github.com/scrapercompany/scrapercompany-python/blob/main/python/CHANGELOG.md"
+Changelog = "https://github.com/scrapercompany/scrapercompany-python/blob/main/CHANGELOG.md"
 
 [dependency-groups]
 dev = [
@@ -79,7 +78,7 @@ include = ["/src/scrapercompany", "/README.md", "/LICENSE", "/CHANGELOG.md", "/p
 [tool.ruff]
 line-length = 110
 target-version = "py39"
-extend-exclude = ["src/scrapercompany/types.py", "src/scrapercompany/_resources.py"]
+extend-exclude = ["src/scrapercompany/types.py", "src/scrapercompany/_resources"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]

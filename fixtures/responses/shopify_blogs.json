@@ -1,0 +1,11 @@
+{
+  "store": "allbirds.com",
+  "fetched_at": "2026-10-24T15:04:00Z",
+  "request_id": "req_0123456789abcdef0123456789abcdef",
+  "blogs": [
+    {
+      "handle": "the-perch",
+      "url": "https://www.allbirds.com/blogs/the-perch"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "search_parameters": {
+    "engine": "/v1/serp/google_flights_explore",
+    "origin": "JFK",
+    "origin_city": "New York",
+    "origin_id": "/m/02_286",
+    "currency": "USD",
+    "hl": "en",
+    "gl": "us"
+  },
+  "origin_airports": [
+    {
+      "code": "JFK",
+      "name": "John F. Kennedy International Airport",
+      "city": "New York",
+      "country": "United States",
+      "distance": "12 mi",
+      "travel_time_minutes": 39
+    }
+  ],
+  "destinations": [
+    {
+      "destination": "Las Vegas",
+      "destination_id": "/m/0cv3w",
+      "destination_airport": "LAS",
+      "origin_airport": "JFK",
+      "departure_date": "2027-08-06",
+      "return_date": "2027-08-15",
+      "price": 147.0,
+      "currency": "USD",
+      "display_price": "$147",
+      "price_exact": 147.0,
+      "airline": "Frontier",
+      "airline_code": "F9",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+      "stops": 1,
+      "duration_minutes": 561,
+      "latitude": 36.171563,
+      "longitude": -115.1391009,
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:example",
+      "google_flights_url": "https://www.google.com/travel/flights/search?..."
+    }
+  ],
+  "count": 1,
+  "meta": {
+    "source": "html",
+    "elapsed_s": 0.42
+  }
+}

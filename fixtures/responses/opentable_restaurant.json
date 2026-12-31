@@ -1,0 +1,65 @@
+{
+  "search_parameters": {
+    "engine": "/v1/opentable/restaurant",
+    "slug": "carbone-new-york"
+  },
+  "restaurant": {
+    "restaurant_id": "224971",
+    "slug": "carbone-new-york",
+    "name": "Carbone",
+    "url": "https://www.opentable.com/r/carbone-new-york",
+    "description": "Italian-American dining in Manhattan.",
+    "cuisine": "Italian",
+    "cuisines": [
+      "Italian"
+    ],
+    "neighborhood": "Theater District",
+    "price_band": "$30 and under",
+    "price_tier": 2,
+    "rating": 4.5,
+    "review_count": 420,
+    "recent_reservations": 32,
+    "dining_style": "Casual Dining",
+    "dress_code": "Business Casual",
+    "hours_of_operation": "Daily 5:00 pm - 10:30 pm",
+    "payment_options": [
+      "AMEX",
+      "Visa",
+      "MasterCard"
+    ],
+    "address": {
+      "street": "331 W 38th St",
+      "city": "New York",
+      "state": "NY",
+      "postal_code": "10018",
+      "country": "United States"
+    },
+    "latitude": 40.7556,
+    "longitude": -73.9933,
+    "has_takeout": false,
+    "menus": [
+      {
+        "title": "Main Menu",
+        "currency": "USD",
+        "sections": [
+          {
+            "title": "Antipasti",
+            "items": [
+              {
+                "title": "Caprese",
+                "description": "Fresh mozzarella",
+                "price": "22"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reviews": [],
+    "images": []
+  },
+  "meta": {
+    "source": "opentable",
+    "time_taken_s": 4.1
+  }
+}

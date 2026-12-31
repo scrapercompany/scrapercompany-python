@@ -1,0 +1,27 @@
+{
+  "search_parameters": {
+    "sport": "NBA",
+    "guaranteed_only": true,
+    "limit": 25
+  },
+  "sport": "NBA",
+  "count": 1,
+  "total_matched": 2875,
+  "contests": [
+    {
+      "contest_id": 198408866,
+      "draft_group_id": 157564,
+      "name": "NBA $100K Fadeaway [$20K to 1st]",
+      "sport": "NBA",
+      "game_type": "Classic",
+      "entry_fee_usd": 15.0,
+      "prize_pool_usd": 100000.0,
+      "entries": 4210,
+      "max_entries": 7800,
+      "fill_pct": 53.97,
+      "max_entries_per_user": 150,
+      "guaranteed": true,
+      "start_label": "Tue 7:00PM"
+    }
+  ]
+}

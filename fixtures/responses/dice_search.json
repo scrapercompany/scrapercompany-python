@@ -1,0 +1,29 @@
+{
+  "search_parameters": {
+    "engine": "/v1/events/dice/search",
+    "city": "london"
+  },
+  "events": [
+    {
+      "id": "6ae4a34ced4a67000107c981",
+      "name": "HUGEL on the Thames",
+      "url": "https://dice.fm/event/6ae4a34ced4a67000107c981",
+      "start_date": "2027-08-07T14:00:00+01:00",
+      "end_date": "2027-08-07T23:00:00+01:00",
+      "timezone": "Europe/London",
+      "multi_day": false,
+      "on_sale_date": "2026-11-06T15:00:00+00:00",
+      "venue_name": "Old Royal Naval College",
+      "venue_address": "Old Royal Naval College, King William Walk, London, Greenwich SE10 9NN, UK",
+      "venue_city": "London",
+      "venue_country": "United Kingdom",
+      "venue_country_code": "GB",
+      "price_from": 72.1,
+      "currency": "GBP",
+      "status": "on-sale",
+      "sold_out": false
+    }
+  ],
+  "count": 30,
+  "url": "https://dice.fm/browse/london"
+}

@@ -1,0 +1,21 @@
+{
+  "search_parameters": {
+    "engine": "/v1/events/bandsintown/search",
+    "city": "nashville-tn"
+  },
+  "events": [
+    {
+      "id": "1039790038",
+      "name": "Steve Earle @ Ryman Auditorium",
+      "url": "https://www.bandsintown.com/e/1039790038-steve-earle-at-ryman-auditorium",
+      "start_date": "2026-11-14T19:30:00",
+      "end_date": "2027-05-26",
+      "artist": "Steve Earle",
+      "venue_name": "Ryman Auditorium",
+      "city": "Nashville, TN",
+      "rsvp_count": 207
+    }
+  ],
+  "count": 36,
+  "url": "https://www.bandsintown.com/c/nashville-tn"
+}

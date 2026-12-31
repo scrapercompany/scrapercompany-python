@@ -1,0 +1,42 @@
+{
+  "search_parameters": {
+    "engine": "/v1/seek/jobs",
+    "site": "au",
+    "keywords": "python",
+    "where": "Sydney",
+    "page": 1,
+    "page_size": 22
+  },
+  "site": "au",
+  "total_count": 635,
+  "page": 1,
+  "page_size": 22,
+  "has_more": true,
+  "jobs": [
+    {
+      "job_id": "95908577",
+      "title": "Full Stack Engineer (Python) (React)",
+      "company": "The Onset",
+      "advertiser_id": "43028454",
+      "location": "Sydney NSW",
+      "country_code": "AU",
+      "salary_label": "AUD 1000 - 1200 per day",
+      "work_types": [
+        "Contract/Temp"
+      ],
+      "classification": "Information & Communication Technology",
+      "subclassification": "Engineering - Software",
+      "teaser": "Greenfield Platform | Major Australian Retailer",
+      "bullet_points": [
+        "Full Stack Engineer",
+        "Python / React"
+      ],
+      "listing_date": "2026-10-16T01:45:06Z",
+      "listing_date_display": "12d ago",
+      "is_featured": false,
+      "role_id": "full-stack-software-engineer",
+      "logo_url": "https://bx-branding-gateway.cloud.seek.com.au/example/jdpLogo",
+      "url": "https://www.seek.com.au/job/95908577"
+    }
+  ]
+}

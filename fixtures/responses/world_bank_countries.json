@@ -1,0 +1,28 @@
+{
+  "search_parameters": {
+    "engine": "/v1/world_bank/countries",
+    "income_level": "HIC",
+    "page": 1,
+    "limit": 100
+  },
+  "count": 1,
+  "total_results": 85,
+  "page": 1,
+  "total_pages": 1,
+  "has_more": false,
+  "countries": [
+    {
+      "id": "USA",
+      "iso2_code": "US",
+      "name": "United States",
+      "capital_city": "Washington D.C.",
+      "region_id": "NAC",
+      "region": "North America",
+      "income_level_id": "HIC",
+      "income_level": "High income",
+      "lending_type": "Not classified",
+      "latitude": "38.8895",
+      "longitude": "-77.032"
+    }
+  ]
+}

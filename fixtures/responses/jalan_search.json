@@ -1,0 +1,42 @@
+{
+  "search_status": "matched",
+  "recommended_match": {
+    "hotel_no": "351645",
+    "name": "ホテルニューオータニ",
+    "area": "東京都 > 六本木・麻布・赤坂・青山 > 赤坂・溜池",
+    "url": "https://www.jalan.net/yad351645/",
+    "match_score": 1.0,
+    "confidence": "high",
+    "coordinates": {
+      "latitude": 35.681075,
+      "longitude": 139.734713
+    }
+  },
+  "warnings": [],
+  "matches": [
+    {
+      "hotel_no": "351645",
+      "name": "ホテルニューオータニ",
+      "area": "東京都 > 六本木・麻布・赤坂・青山 > 赤坂・溜池",
+      "url": "https://www.jalan.net/yad351645/",
+      "match_score": 1.0,
+      "confidence": "high",
+      "coordinates": {
+        "latitude": 35.681075,
+        "longitude": 139.734713
+      }
+    },
+    {
+      "hotel_no": "335522",
+      "name": "ホテルニューオータニ大阪",
+      "area": "大阪府 > 大阪城・京橋・市内東部 > 谷町・大阪城公園",
+      "url": "https://www.jalan.net/yad335522/",
+      "match_score": 0.6,
+      "confidence": "medium",
+      "coordinates": {
+        "latitude": 34.690871,
+        "longitude": 135.532619
+      }
+    }
+  ]
+}

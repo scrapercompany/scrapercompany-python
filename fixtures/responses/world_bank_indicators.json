@@ -1,0 +1,26 @@
+{
+  "search_parameters": {
+    "engine": "/v1/world_bank/indicators",
+    "topic_id": 3,
+    "page": 1,
+    "limit": 50
+  },
+  "count": 1,
+  "total_results": 250,
+  "page": 1,
+  "total_pages": 5,
+  "has_more": true,
+  "indicators": [
+    {
+      "id": "NY.GDP.MKTP.CD",
+      "name": "GDP (current US$)",
+      "source_id": "2",
+      "source_name": "World Development Indicators",
+      "source_organization": "World Bank national accounts data",
+      "source_note": "GDP at purchaser's prices is the sum of gross value added.",
+      "topics": [
+        "Economy & Growth"
+      ]
+    }
+  ]
+}

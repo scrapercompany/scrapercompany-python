@@ -1,0 +1,22 @@
+{
+  "search_parameters": {
+    "page_or_url": "openai",
+    "limit": 20
+  },
+  "page": {
+    "handle": "openai",
+    "name": "OpenAI",
+    "category": "Computer Company",
+    "followers_count": 861888,
+    "url": "https://www.facebook.com/openai"
+  },
+  "count": 1,
+  "posts": [
+    {
+      "post_id": "2239916273446579",
+      "text": "Introducing GPT-Live, a new generation of voice models.",
+      "reactions_count": 1912,
+      "url": "https://www.facebook.com/reel/2239916273446579/"
+    }
+  ]
+}

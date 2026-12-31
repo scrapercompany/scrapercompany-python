@@ -1,0 +1,31 @@
+{
+  "search_parameters": {
+    "engine": "/v1/orcid/search",
+    "query": "machine learning",
+    "limit": 20,
+    "start": 0
+  },
+  "count": 1,
+  "total_results": 1247526,
+  "start": 0,
+  "has_more": true,
+  "researchers": [
+    {
+      "orcid_id": "0000-0002-1825-0097",
+      "url": "https://orcid.org/0000-0002-1825-0097",
+      "name": "Josiah Carberry",
+      "given_names": "Josiah",
+      "family_names": "Carberry",
+      "credit_name": "Josiah Carberry",
+      "other_names": [
+        "J. S. Carberry"
+      ],
+      "emails": [
+        "j.carberry@brown.edu"
+      ],
+      "institutions": [
+        "Brown University"
+      ]
+    }
+  ]
+}

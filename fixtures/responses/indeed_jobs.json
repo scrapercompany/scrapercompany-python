@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "indeed_jobs",
+    "engine": "/v1/indeed/jobs",
     "q": "hotel jobs",
     "location": "Chicago, IL",
     "page": 1

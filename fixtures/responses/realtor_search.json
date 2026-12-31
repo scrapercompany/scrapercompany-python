@@ -1,0 +1,36 @@
+{
+  "search_parameters": {
+    "engine": "/v1/realtor/search",
+    "location": "Austin, TX",
+    "status": "for_sale",
+    "limit": 20,
+    "offset": 0
+  },
+  "location": "Austin, TX",
+  "status": "for_sale",
+  "offset": 0,
+  "total": 2527,
+  "count": 1,
+  "listings": [
+    {
+      "property_id": "8102930727",
+      "listing_id": "2991781467",
+      "status": "for_sale",
+      "price": 400000,
+      "currency": "USD",
+      "address": "1704 Shelbourne Dr, Austin, TX 78752",
+      "city": "Austin",
+      "state": "TX",
+      "postal_code": "78752",
+      "lat": 30.327864,
+      "lon": -97.683779,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1556,
+      "property_type": "single_family",
+      "year_built": 1969,
+      "brokerage": "Keller Williams Realty",
+      "url": "https://www.realtor.com/realestateandhomes-detail/1704-Shelbourne-Dr_Austin_TX_78752_M81029-30727"
+    }
+  ]
+}

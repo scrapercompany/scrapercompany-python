@@ -1,0 +1,24 @@
+{
+  "search_parameters": {
+    "engine": "/v1/events/allevents/search",
+    "city": "nashville"
+  },
+  "events": [
+    {
+      "id": "210003560499458",
+      "name": "The 60th Annual CMA Awards",
+      "url": "https://allevents.in/nashville/the-60th-annual-cma-awards/210003560499458",
+      "start_date": "2027-05-30",
+      "end_date": "2027-05-30",
+      "status": "EventScheduled",
+      "venue_name": "Bridgestone Arena",
+      "city": "Nashville",
+      "region": "TN",
+      "country": "US",
+      "latitude": 36.15995,
+      "longitude": -86.778572
+    }
+  ],
+  "count": 20,
+  "url": "https://allevents.in/nashville/all"
+}

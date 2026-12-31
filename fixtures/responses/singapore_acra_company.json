@@ -1,0 +1,31 @@
+{
+  "search_parameters": {
+    "engine": "/v1/singapore_acra/company",
+    "uen": "200809332W",
+    "letter": "G"
+  },
+  "shard": "G",
+  "company": {
+    "uen": "200809332W",
+    "name": "GRAB MEDIA PTE. LTD.",
+    "entity_type": "Local Company",
+    "company_type": "EXEMPT PRIVATE COMPANY LIMITED BY SHARES",
+    "status": "Live Company",
+    "incorporation_date": "2008-05-14",
+    "uen_issue_date": "2008-05-14",
+    "annual_return_date": "2025-11-28",
+    "primary_ssic_code": "73100",
+    "primary_ssic_description": "ADVERTISING ACTIVITIES",
+    "officers_count": 3,
+    "address": {
+      "block": "3",
+      "street": "MEDIA CLOSE",
+      "level": "05",
+      "unit": "01",
+      "postal_code": "138498",
+      "formatted": "3 MEDIA CLOSE #05-01, Singapore 138498"
+    },
+    "former_names": [],
+    "audit_firms": []
+  }
+}

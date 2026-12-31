@@ -1,0 +1,12 @@
+{
+  "store": "allbirds.com",
+  "fetched_at": "2026-10-24T15:04:00Z",
+  "request_id": "req_0123456789abcdef0123456789abcdef",
+  "products_seen": 50,
+  "pages_scanned": 1,
+  "vendors": [
+    "Allbirds"
+  ],
+  "price_min_minor": 2500,
+  "price_max_minor": 2500
+}

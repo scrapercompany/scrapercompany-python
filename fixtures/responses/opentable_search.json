@@ -1,0 +1,47 @@
+{
+  "search_parameters": {
+    "engine": "/v1/opentable/search",
+    "term": "sushi new york",
+    "covers": 2,
+    "page": 1
+  },
+  "metro": {
+    "metro_id": 8,
+    "name": "New York City"
+  },
+  "restaurants": [
+    {
+      "restaurant_id": "1319164",
+      "name": "Restaurant Le B",
+      "url": "https://www.opentable.com/r/le-b-new-york",
+      "cuisine": "Contemporary American",
+      "neighborhood": "West Village",
+      "price_band": "$50 and over",
+      "price_tier": 4,
+      "rating": 4.6,
+      "review_count": 120,
+      "recent_reservations": 15,
+      "dining_style": "Fine Dining",
+      "description": "Seasonal tasting menu.",
+      "top_review": "Outstanding service and atmosphere.",
+      "address": {
+        "street": "283 W 12th St",
+        "city": "New York",
+        "state": "NY",
+        "postal_code": "10014",
+        "country": "United States"
+      },
+      "latitude": 40.7372,
+      "longitude": -74.0046,
+      "phone": "(212) 555-0100",
+      "has_takeout": false,
+      "awards": [],
+      "image": "https://resizer.otstatic.com/sample.jpg"
+    }
+  ],
+  "total": 1,
+  "meta": {
+    "source": "opentable",
+    "time_taken_s": 4.2
+  }
+}

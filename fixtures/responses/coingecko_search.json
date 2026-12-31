@@ -1,0 +1,19 @@
+{
+  "search_parameters": {
+    "engine": "/v1/coingecko/search",
+    "query": "solana",
+    "limit": 20
+  },
+  "count": 1,
+  "coins": [
+    {
+      "id": "solana",
+      "name": "Solana",
+      "symbol": "SOL",
+      "market_cap_rank": 5,
+      "thumb": "https://coin-images.coingecko.com/coins/images/4128/thumb/solana.png",
+      "url": "https://www.coingecko.com/en/coins/solana"
+    }
+  ],
+  "exchanges": []
+}

@@ -1,0 +1,24 @@
+{
+  "search_parameters": {
+    "engine": "/v1/crypto_perps/markets",
+    "exchange": "bybit",
+    "sort_by": "open_interest_usd",
+    "limit": 25
+  },
+  "total_contracts": 420,
+  "count": 1,
+  "contracts": [
+    {
+      "exchange": "bybit",
+      "contract": "BTCUSDT",
+      "mark_price": 59750.0,
+      "index_price": 59764.0,
+      "funding_rate": 1.008e-05,
+      "annualized_funding_pct": 1.1038,
+      "open_interest_coins": 70350.2,
+      "open_interest_usd": 4203424450.0,
+      "volume_24h_usd": 5120000000.0,
+      "price_change_24h_pct": 1.42
+    }
+  ]
+}

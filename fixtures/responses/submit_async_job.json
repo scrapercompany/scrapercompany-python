@@ -1,0 +1,48 @@
+{
+  "id": "asyncjob_0123456789abcdef0123456789abcdef",
+  "job_id": "asyncjob_0123456789abcdef0123456789abcdef",
+  "status": "queued",
+  "priority": 5,
+  "status_url": "/v1/async/jobs/asyncjob_0123456789abcdef0123456789abcdef",
+  "poll_url": "/v1/async/jobs/asyncjob_0123456789abcdef0123456789abcdef",
+  "callback_url": "https://example.com/webhooks/scrapercompany",
+  "callback_status": "pending",
+  "callback_attempts": 0,
+  "meta": {
+    "batch": "q3-comp-set"
+  },
+  "max_credits": 100,
+  "credits_used": 0,
+  "include_results": false,
+  "items_total": 2,
+  "items_succeeded": 0,
+  "items_failed": 0,
+  "created_at": "2026-08-10T14:05:00Z",
+  "updated_at": "2026-08-10T14:05:00Z",
+  "items": [
+    {
+      "id": "asyncitem_0123456789abcdef0123456789abcdef",
+      "item_id": "asyncitem_0123456789abcdef0123456789abcdef",
+      "index": 0,
+      "operation": "POST /v1/calendar",
+      "method": "POST",
+      "path": "/v1/calendar",
+      "label": "Boston Marriott Copley Place",
+      "status": "queued",
+      "attempts": 0,
+      "credits": 0
+    },
+    {
+      "id": "asyncitem_0123456789abcdef0123456789abcdea",
+      "item_id": "asyncitem_0123456789abcdef0123456789abcdea",
+      "index": 1,
+      "operation": "POST /v1/offers",
+      "method": "POST",
+      "path": "/v1/offers",
+      "label": "Same property, seller by seller",
+      "status": "queued",
+      "attempts": 0,
+      "credits": 0
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "engine": "/v1/klook/locations",
+    "query": "Tokyo"
+  },
+  "locations": [
+    {
+      "city_id": 28,
+      "name": "Tokyo",
+      "slug": "tokyo",
+      "url": "https://www.klook.com/en-US/city/28-tokyo-things-to-do/",
+      "image": "https://res.klook.com/image/upload/cities/ncojtgrbpaxdkt8qy5jq.jpg"
+    }
+  ],
+  "total": 1,
+  "meta": {
+    "source": "klook",
+    "time_taken_s": 0.21
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "search_parameters": {
+    "engine": "/v1/resy/venue",
+    "url_slug": "carbone",
+    "location": "ny"
+  },
+  "venue": {
+    "venue_id": 6194,
+    "name": "Carbone",
+    "url_slug": "carbone",
+    "url": "https://resy.com/cities/ny/carbone",
+    "cuisine": "Italian",
+    "price_range": 4,
+    "currency_symbol": "$",
+    "rating": 4.8,
+    "rating_count": 4120,
+    "address": "181 Thompson Street",
+    "locality": "New York",
+    "region": "NY",
+    "postal_code": "10012",
+    "country": "United States",
+    "neighborhood": "Greenwich Village",
+    "latitude": 40.7279891,
+    "longitude": -74.0002311,
+    "phone": "+12122543000",
+    "website": "http://carbonenewyork.com/",
+    "menu_url": "https://carbonenewyork.com/?menu=dinner",
+    "description": "Italian-American dining in Greenwich Village.",
+    "images": [
+      "https://image.resy.com/3/003/2/6194/example.jpg"
+    ],
+    "resy_select": false,
+    "is_global_dining_access": true
+  }
+}

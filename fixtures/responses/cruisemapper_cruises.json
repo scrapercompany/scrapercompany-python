@@ -1,0 +1,65 @@
+{
+  "search_parameters": {
+    "engine": "/v1/cruisemapper/cruises",
+    "cruise_type": "Transatlantic",
+    "nights": "any",
+    "month": "2027-04",
+    "page": 1,
+    "include_itinerary": true
+  },
+  "cruises": [
+    {
+      "id": 5263085,
+      "departure_date": "2027-10-13",
+      "ship": {
+        "id": 1506,
+        "name": "Le Laperouse",
+        "url": "https://www.cruisemapper.com/ships/Le-Laperouse-1506"
+      },
+      "line": {
+        "id": 40,
+        "name": "Ponant Cruises"
+      },
+      "title": "10 nights, one-way from Fort-de-France to Santa Cruz de Tenerife",
+      "nights": 10,
+      "round_trip": false,
+      "departure_port": "Fort-de-France",
+      "arrival_port": "Santa Cruz de Tenerife",
+      "price_usd": 3710,
+      "itinerary": [
+        {
+          "date": "2027-10-13",
+          "depart": "16:00",
+          "time_text": "16:00",
+          "port": {
+            "name": "Fort-de-France, Martinique",
+            "id": 2382,
+            "url": "https://www.cruisemapper.com/ports/fort-de-france-port-2382"
+          },
+          "country_code": "MQ",
+          "kind": "departure"
+        },
+        {
+          "date": "2027-10-23",
+          "arrive": "07:00",
+          "time_text": "07:00",
+          "port": {
+            "name": "Santa Cruz de Tenerife, Canary Islands",
+            "id": 94,
+            "url": "https://www.cruisemapper.com/ports/santa-cruz-de-tenerife-port-94"
+          },
+          "country_code": "ES",
+          "kind": "arrival"
+        }
+      ],
+      "distance_nm": 2718,
+      "theme": "Transatlantic,Reposition Spring cruise"
+    }
+  ],
+  "total": 438,
+  "page": 1,
+  "per_page": 15,
+  "pages": 30,
+  "skipped_rows": 0,
+  "itineraries_failed": 0
+}

@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "google_news",
+    "engine": "/v1/news",
     "q": "Hilton Chicago",
     "gl": "US",
     "hl": "en"

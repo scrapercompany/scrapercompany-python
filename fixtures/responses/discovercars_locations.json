@@ -1,0 +1,34 @@
+{
+  "query": "Paris",
+  "places": [
+    {
+      "place_id": 1908,
+      "name": "Paris Charles de Gaulle Airport (CDG)",
+      "type": "airport",
+      "city": "Paris",
+      "country": "France",
+      "label": "Paris Charles de Gaulle Airport (CDG), Paris, France"
+    },
+    {
+      "place_id": 1022,
+      "name": "Paris (all locations)",
+      "type": "downtown",
+      "city": "Paris",
+      "country": "France",
+      "label": "Paris (all locations), France"
+    },
+    {
+      "place_id": 2014,
+      "name": "Paris Orly Airport (ORY)",
+      "type": "airport",
+      "city": "Paris",
+      "country": "France",
+      "label": "Paris Orly Airport (ORY), Paris, France"
+    }
+  ],
+  "total": 10,
+  "meta": {
+    "source": "discovercars",
+    "elapsed_s": 0.72
+  }
+}

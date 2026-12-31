@@ -1,0 +1,40 @@
+{
+  "search_parameters": {
+    "engine": "/v1/google/rank",
+    "q": "payment processing api",
+    "domain": "stripe.com",
+    "page": 1,
+    "num": 10,
+    "hl": "en",
+    "gl": "us",
+    "include_subdomains": true
+  },
+  "found": true,
+  "rank": 1,
+  "page": 1,
+  "matched_url": "https://stripe.com/payments",
+  "title": "Stripe Payments | Payment Processing Platform for the Internet",
+  "snippet": "Accept payments online, in person, and around the world with Stripe's API.",
+  "matches_count": 1,
+  "matches": [
+    {
+      "rank": 1,
+      "domain": "stripe.com",
+      "title": "Stripe Payments | Payment Processing Platform for the Internet",
+      "url": "https://stripe.com/payments",
+      "displayed_link": "stripe.com › payments",
+      "snippet": "Accept payments online, in person, and around the world with Stripe's API."
+    }
+  ],
+  "total_results_checked": 10,
+  "top_results": [
+    {
+      "rank": 1,
+      "domain": "stripe.com",
+      "title": "Stripe Payments | Payment Processing Platform for the Internet",
+      "url": "https://stripe.com/payments",
+      "displayed_link": "stripe.com › payments",
+      "snippet": "Accept payments online, in person, and around the world with Stripe's API."
+    }
+  ]
+}

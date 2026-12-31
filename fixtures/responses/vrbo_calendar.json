@@ -1,8 +1,8 @@
 {
   "property": {
     "property_id": "122942416",
-    "calendar_start": "2027-01-20",
-    "calendar_end": "2028-01-19",
+    "calendar_start": "2027-05-01",
+    "calendar_end": "2028-04-29",
     "available_by_default": false,
     "default_min_stay": 1,
     "default_max_stay": 999,
@@ -17,7 +17,7 @@
   },
   "calendar": [
     {
-      "date": "2027-01-20",
+      "date": "2027-05-01",
       "available": true,
       "checkin_allowed": false,
       "checkout_allowed": true,
@@ -27,7 +27,7 @@
       "max_stay": 357
     },
     {
-      "date": "2027-01-21",
+      "date": "2027-05-02",
       "available": true,
       "checkin_allowed": true,
       "checkout_allowed": true,
@@ -37,7 +37,7 @@
       "max_stay": 356
     },
     {
-      "date": "2028-01-15",
+      "date": "2028-04-25",
       "available": false,
       "checkin_allowed": false,
       "checkout_allowed": true,
@@ -48,10 +48,10 @@
     }
   ],
   "search_parameters": {
-    "engine": "vrbo_calendar",
+    "engine": "/v1/ota/vrbo/calendar",
     "property_id": "122942416",
-    "start_date": "2027-01-20",
-    "end_date": "2028-01-19",
+    "start_date": "2027-05-01",
+    "end_date": "2028-04-29",
     "months": 12,
     "include_prices": false,
     "market": "US"

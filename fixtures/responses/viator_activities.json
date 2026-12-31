@@ -1,0 +1,53 @@
+{
+  "search_parameters": {
+    "engine": "/v1/viator/activities",
+    "query": "Colosseum",
+    "page": 1,
+    "currency": "USD"
+  },
+  "search_information": {
+    "page": 1,
+    "page_size": 24,
+    "results_on_page": 24,
+    "total_results": 200,
+    "has_more": true,
+    "time_taken_s": 0.92
+  },
+  "activities": [
+    {
+      "product_code": "15932P15",
+      "title": "Colosseum, Roman Forum and Palatine Hill Guided Tour",
+      "description": "Walk in the footsteps of gladiators and emperors as your guide transports you back to ancient Rome.",
+      "url": "https://www.viator.com/tours/x/x/d511-15932P15",
+      "rating": 4.6,
+      "review_count": 12099,
+      "price": {
+        "from": 54.81,
+        "currency": "USD",
+        "pricing_type": "TRAVELLER_BY_AGE_BAND",
+        "varies_by_group_size": true
+      },
+      "destination": {
+        "destination_id": 511,
+        "name": "Rome"
+      },
+      "duration": "2h 30m",
+      "free_cancellation": true,
+      "likely_to_sell_out": true,
+      "badges": [
+        "LIKELY_TO_SELL_OUT"
+      ],
+      "languages": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "it"
+      ],
+      "image": "https://dynamic-media.tacdn.com/media/photo-o/30/3f/cd/56/caption.jpg?w=600&h=400&s=1"
+    }
+  ],
+  "meta": {
+    "source": "viator"
+  }
+}

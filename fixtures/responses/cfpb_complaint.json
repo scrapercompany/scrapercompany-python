@@ -1,0 +1,22 @@
+{
+  "search_parameters": {
+    "engine": "/v1/cfpb/complaint",
+    "complaint_id": "9995967"
+  },
+  "complaint": {
+    "complaint_id": "9995967",
+    "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/detail/9995967",
+    "date_received": "2024-09-04",
+    "date_sent_to_company": "2024-09-04",
+    "company": "WELLS FARGO & COMPANY",
+    "product": "Checking or savings account",
+    "sub_product": "Checking account",
+    "issue": "Managing an account",
+    "sub_issue": "Deposits and withdrawals",
+    "company_response": "Closed with explanation",
+    "timely": "Yes",
+    "state": "CA",
+    "zip_code": "90001",
+    "submitted_via": "Web"
+  }
+}

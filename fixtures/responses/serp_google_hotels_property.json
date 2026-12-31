@@ -1,9 +1,9 @@
 {
   "search_parameters": {
-    "engine": "google_hotels_property",
+    "engine": "/v1/serp/google_hotels_property",
     "property_token": "ChUIoben2Mv6-CYaCi9tLzA3czVwbjQQAQ",
-    "check_in_date": "2026-12-15",
-    "check_out_date": "2026-12-16",
+    "check_in_date": "2027-03-26",
+    "check_out_date": "2027-03-27",
     "adults": 2,
     "currency": "USD",
     "gl": "us",

@@ -1,0 +1,40 @@
+{
+  "search_parameters": {
+    "engine": "/v1/npm/search",
+    "query": "express",
+    "limit": 20,
+    "offset": 0
+  },
+  "total_results": 48210,
+  "count": 1,
+  "has_more": true,
+  "packages": [
+    {
+      "name": "express",
+      "version": "5.3.0",
+      "description": "Fast, unopinionated, minimalist web framework",
+      "license": "MIT",
+      "keywords": [
+        "express",
+        "framework",
+        "web"
+      ],
+      "date": "2026-11-30T16:21:48.000Z",
+      "publisher": "wesleytodd",
+      "maintainers": [
+        "wesleytodd",
+        "ulisesgascon"
+      ],
+      "monthly_downloads": 843752476,
+      "weekly_downloads": 210450120,
+      "dependents": 82410,
+      "score": 0.96,
+      "quality": 0.99,
+      "popularity": 0.98,
+      "maintenance": 0.92,
+      "npm_url": "https://www.npmjs.com/package/express",
+      "homepage_url": "http://expressjs.com/",
+      "repository_url": "https://github.com/expressjs/express"
+    }
+  ]
+}

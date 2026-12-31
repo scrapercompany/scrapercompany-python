@@ -1,0 +1,23 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bilibili/comments",
+    "video": "BV1BR1uzxE2C",
+    "page": 1
+  },
+  "aid": 117694133175731,
+  "page": 1,
+  "page_size": 20,
+  "total_count": 105,
+  "has_more": true,
+  "comments": [
+    {
+      "rpid": 99887766,
+      "author": "Viewer1",
+      "mid": 123456,
+      "message": "Very clear explanation!",
+      "likes": 42,
+      "reply_count": 3,
+      "ctime": 1760510000
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "search_parameters": {
+    "engine": "/v1/code_violations/search",
+    "status": "OPEN",
+    "limit": 20
+  },
+  "count": 1,
+  "violations": [
+    {
+      "id": "7578951",
+      "violation_date": "2026-12-11",
+      "violation_code": "CN062014",
+      "status": "OPEN",
+      "address": "123 N STATE ST"
+    }
+  ]
+}

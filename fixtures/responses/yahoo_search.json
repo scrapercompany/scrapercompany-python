@@ -1,0 +1,48 @@
+{
+  "search_parameters": {
+    "engine": "/v1/yahoo/search",
+    "q": "python web scraping",
+    "page": 1
+  },
+  "search_information": {
+    "region": "us",
+    "page": 1,
+    "start": 1,
+    "results_on_page": 7,
+    "has_more": true,
+    "time_taken_s": 0.63
+  },
+  "organic_results": [
+    {
+      "position": 1,
+      "title": "Python Web Scraping Tutorial - GeeksforGeeks",
+      "link": "https://www.geeksforgeeks.org/python/python-web-scraping-tutorial/",
+      "displayed_link": "https://www.geeksforgeeks.org › python › python-web-scraping",
+      "source": "GeeksForGeeks",
+      "snippet": "Python is widely used for web scraping because of its easy syntax and powerful libraries like BeautifulSoup, Scrapy and Selenium.",
+      "date": "Dec 8, 2025"
+    },
+    {
+      "position": 2,
+      "title": "Web Scraping with Python: Step-by-Step Tutorial",
+      "link": "https://pythonguides.com/web-scraping-with-python/",
+      "displayed_link": "https://pythonguides.com › web-scraping-with-python",
+      "source": "Python Guides",
+      "snippet": "Learn scraping web data with Python: fetch pages with requests, parse with Beautiful Soup, follow pages, retry errors, save to CSV and analyze with pandas.",
+      "date": "Oct 21, 2026"
+    }
+  ],
+  "related_searches": [
+    {
+      "query": "python web scraping beautifulsoup",
+      "link": "https://search.yahoo.com/search?p=python+web+scraping+beautifulsoup"
+    },
+    {
+      "query": "python web scraping tutorial",
+      "link": "https://search.yahoo.com/search?p=python+web+scraping+tutorial"
+    }
+  ],
+  "meta": {
+    "source": "yahoo_search"
+  }
+}

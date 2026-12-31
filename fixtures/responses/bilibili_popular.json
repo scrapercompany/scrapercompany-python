@@ -1,0 +1,33 @@
+{
+  "search_parameters": {
+    "engine": "/v1/bilibili/popular",
+    "page": 1,
+    "page_size": 20
+  },
+  "page": 1,
+  "page_size": 20,
+  "has_more": true,
+  "videos": [
+    {
+      "bvid": "BV1BR1uzxE2C",
+      "aid": 117694133175731,
+      "title": "Python Systems Engineering Deep Dive",
+      "description": "Walkthrough of async Python services.",
+      "author": "TechChannel",
+      "mid": 3707003708901709,
+      "author_avatar": "https://i0.hdslb.com/bfs/face/example.jpg",
+      "category": "Technology",
+      "duration_seconds": 845,
+      "pubdate": 1760500000,
+      "views": 568665,
+      "danmaku": 297,
+      "comments": 105,
+      "favorites": 2739,
+      "coins": 604,
+      "shares": 324,
+      "likes": 1816,
+      "thumbnail_url": "https://i0.hdslb.com/bfs/archive/example.jpg",
+      "url": "https://www.bilibili.com/video/BV1BR1uzxE2C"
+    }
+  ]
+}

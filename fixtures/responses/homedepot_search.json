@@ -1,0 +1,70 @@
+{
+  "search_parameters": {
+    "engine": "/v1/homedepot/search",
+    "query": "hammer",
+    "store_id": "6175",
+    "zip_code": "10010",
+    "page": 1,
+    "page_size": 24
+  },
+  "search_information": {
+    "total_results": 524,
+    "keyword": "hammer",
+    "category": "5yc1vZc98g",
+    "redirected_to": "https://www.homedepot.com/b/Tools-Hand-Tools-Hammers/N-5yc1vZc98g?NCNI-5",
+    "page": 1,
+    "page_size": 24,
+    "results_on_page": 24,
+    "has_more": true,
+    "time_taken_s": 1.41
+  },
+  "products": [
+    {
+      "item_id": "342864434",
+      "title": "23 oz. Milled Face Hickory Handle Framing Hammer",
+      "brand": "Milwaukee",
+      "model": "48-22-9418",
+      "store_sku": "1016077058",
+      "url": "https://www.homedepot.com/p/Milwaukee-23-oz-Milled-Face-Hickory-Handle-Framing-Hammer-48-22-9418/342864434",
+      "price": 35.97,
+      "original_price": 35.97,
+      "discount_amount": 0.0,
+      "discount_percent": 0.0,
+      "special_buy": false,
+      "unit": "each",
+      "rating": 4.86,
+      "review_count": 29,
+      "image": "https://images.thdstatic.com/productImages/49e5cc54-5a98-4f88-ab30-ff169c05f870/svn/milwaukee-framing-hammers-48-22-9418-64_1000.jpg",
+      "discontinued": false,
+      "availability": {
+        "pickup": true,
+        "delivery": true
+      }
+    },
+    {
+      "item_id": "342864451",
+      "title": "16 oz. Smooth Face Hickory Handle Hammer",
+      "brand": "Milwaukee",
+      "model": "48-22-9517",
+      "store_sku": "1016077063",
+      "url": "https://www.homedepot.com/p/Milwaukee-16-oz-Smooth-Face-Hickory-Handle-Hammer-48-22-9517/342864451",
+      "price": 26.97,
+      "original_price": 26.97,
+      "discount_amount": 0.0,
+      "discount_percent": 0.0,
+      "special_buy": false,
+      "unit": "each",
+      "rating": 4.9,
+      "review_count": 10,
+      "image": "https://images.thdstatic.com/productImages/8e134d21-a5df-4b67-aef9-e8ac39d3354f/svn/milwaukee-framing-hammers-48-22-9517-64_1000.jpg",
+      "discontinued": false,
+      "availability": {
+        "pickup": true,
+        "delivery": true
+      }
+    }
+  ],
+  "meta": {
+    "source": "homedepot"
+  }
+}

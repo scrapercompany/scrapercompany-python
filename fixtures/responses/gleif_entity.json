@@ -1,0 +1,26 @@
+{
+  "search_parameters": {
+    "engine": "/v1/gleif/entity",
+    "lei": "HWUPKR0MPOU8FGXBT394"
+  },
+  "lei": "HWUPKR0MPOU8FGXBT394",
+  "legal_name": "Apple Inc.",
+  "other_names": [
+    "APPLE INC"
+  ],
+  "status": "ACTIVE",
+  "registration_status": "ISSUED",
+  "jurisdiction": "US-CA",
+  "category": "GENERAL",
+  "legal_form_code": "XTIQ",
+  "registration_authority_id": "RA000598",
+  "registration_number": "C0806592",
+  "country": "US",
+  "city": "Cupertino",
+  "headquarters_address": "One Apple Park Way, Cupertino, US-CA, 95014, US",
+  "legal_address": "c/o C T Corporation System, 330 N Brand Blvd, Glendale, US-CA, 91203, US",
+  "bic": [],
+  "managing_lou": "EVK05KS7XY1DEII3R011",
+  "corroboration_level": "FULLY_CORROBORATED",
+  "url": "https://search.gleif.org/#/record/HWUPKR0MPOU8FGXBT394"
+}

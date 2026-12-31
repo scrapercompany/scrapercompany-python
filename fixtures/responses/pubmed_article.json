@@ -1,0 +1,74 @@
+{
+  "search_parameters": {
+    "engine": "/v1/pubmed/article",
+    "pmid": "39879231"
+  },
+  "article": {
+    "pmid": "39879231",
+    "title": "Effects of cold-water immersion on health and wellbeing: A systematic review and meta-analysis.",
+    "abstract": "BACKGROUND: Cold-water immersion (CWI) has gained popularity as a health and wellbeing intervention among the general population.\n\nOBJECTIVE: This systematic review and meta-analysis aimed to evaluate the psychological, cognitive, and physiological effects of CWI in healthy adults.…",
+    "abstract_sections": [
+      {
+        "label": "BACKGROUND",
+        "text": "Cold-water immersion (CWI) has gained popularity as a health and wellbeing intervention among the general population."
+      }
+    ],
+    "copyright": "Copyright: © 2025 Cain et al.…",
+    "authors": [
+      {
+        "name": "Tara Cain",
+        "last_name": "Cain",
+        "fore_name": "Tara",
+        "initials": "T",
+        "orcid": "0009-0005-3566-9972",
+        "affiliations": [
+          "Alliance for Research in Exercise Nutrition and Activity (ARENA), Allied Health and Human Performance, University of South Australia, Adelaide, Australia."
+        ]
+      }
+    ],
+    "journal": {
+      "title": "PloS one",
+      "iso_abbreviation": "PLoS One",
+      "issn": "1932-6203",
+      "issn_type": "Electronic",
+      "volume": "20",
+      "issue": "1",
+      "pub_date": "2025"
+    },
+    "publication_date": "2025-01-29",
+    "year": 2025,
+    "doi": "10.1371/journal.pone.0317615",
+    "pmcid": "PMC11778651",
+    "pii": "e0317615",
+    "publication_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "mesh_terms": [
+      {
+        "descriptor": "Humans",
+        "ui": "D006801",
+        "major_topic": false,
+        "qualifiers": []
+      }
+    ],
+    "keywords": [],
+    "languages": [
+      "eng"
+    ],
+    "publication_status": "epublish",
+    "history": {
+      "received": "2024-08-06",
+      "accepted": "2025-01-01",
+      "pubmed": "2025-01-29"
+    },
+    "reference_count": 50,
+    "conflict_of_interest": "The authors have declared that no competing interests exist.",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/39879231/"
+  },
+  "meta": {
+    "source": "pubmed",
+    "elapsed_s": 0.31
+  }
+}

@@ -17,8 +17,8 @@ SPEC = json.loads((FIXTURES.parent / "spec" / "openapi.json").read_text())
 def response_schema_name(op_id: str) -> Any:
     for item in SPEC["paths"].values():
         for verb, o in item.items():
-            if verb in ("get", "post") and o["operationId"] == op_id:
-                for code in ("200", "202"):
+            if verb in ("get", "post", "put", "patch", "delete") and o["operationId"] == op_id:
+                for code in ("200", "201", "202"):
                     if code in o["responses"]:
                         schema = o["responses"][code]["content"]["application/json"]["schema"]
                         return schema.get("$ref", "").rsplit("/", 1)[-1] or None

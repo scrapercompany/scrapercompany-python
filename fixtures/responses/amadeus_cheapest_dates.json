@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "count": 2,
+    "currency": "USD",
+    "source": "amadeus_compat"
+  },
+  "data": [
+    {
+      "type": "flight-date",
+      "origin": "JFK",
+      "destination": "LAX",
+      "departureDate": "2027-08-21",
+      "returnDate": "2027-08-26",
+      "price": {
+        "total": "198.00"
+      }
+    },
+    {
+      "type": "flight-date",
+      "origin": "JFK",
+      "destination": "LAX",
+      "departureDate": "2027-08-22",
+      "returnDate": "2027-08-27",
+      "price": {
+        "total": "224.00"
+      }
+    }
+  ]
+}

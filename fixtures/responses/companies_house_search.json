@@ -1,0 +1,20 @@
+{
+  "search_parameters": {
+    "engine": "/v1/companies_house/search",
+    "query": "monzo",
+    "page": 1
+  },
+  "query": "monzo",
+  "page": 1,
+  "total_results": 48,
+  "has_more": true,
+  "companies": [
+    {
+      "company_number": "09446231",
+      "name": "MONZO BANK LIMITED",
+      "status_summary": "09446231 - Incorporated on 18 February 2015",
+      "address": "Broadwalk House, 5 Appold Street, London, EC2A 2AG",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/09446231"
+    }
+  ]
+}

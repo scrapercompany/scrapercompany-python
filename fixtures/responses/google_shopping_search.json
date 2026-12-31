@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "google_shopping",
+    "engine": "/v1/shopping/search",
     "q": "hilton bathrobe"
   },
   "shopping_results": [

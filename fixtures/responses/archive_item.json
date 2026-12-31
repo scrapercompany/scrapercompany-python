@@ -1,0 +1,40 @@
+{
+  "search_parameters": {
+    "engine": "/v1/archive/item",
+    "identifier": "mobydickorwhale01melvuoft",
+    "include_files": true,
+    "file_formats": [
+      "EPUB"
+    ]
+  },
+  "identifier": "mobydickorwhale01melvuoft",
+  "title": "Moby-Dick; or, The whale",
+  "creator": [
+    "Melville, Herman, 1819-1891"
+  ],
+  "mediatype": "texts",
+  "year": 1922,
+  "publicdate": "2006-12-08 01:14:56",
+  "language": [
+    "eng"
+  ],
+  "subjects": [],
+  "collections": [],
+  "isbn": [],
+  "url": "https://archive.org/details/mobydickorwhale01melvuoft",
+  "download_url": "https://archive.org/download/mobydickorwhale01melvuoft",
+  "thumbnail_url": "https://archive.org/services/img/mobydickorwhale01melvuoft",
+  "files_count": 40,
+  "item_size": 120000000,
+  "files": [
+    {
+      "name": "mobydickorwhale01melvuoft.epub",
+      "format": "EPUB",
+      "source": "derivative",
+      "size": 1433807,
+      "md5": "c78305e972609a88a73bf61242926249",
+      "url": "https://archive.org/download/mobydickorwhale01melvuoft/mobydickorwhale01melvuoft.epub"
+    }
+  ],
+  "files_returned": 1
+}

@@ -1,0 +1,31 @@
+{
+  "search_parameters": {
+    "engine": "/v1/youtube/playlist",
+    "playlist": "PLrAXtmErZgOeiKm4sgNOknGvNjby9efdf",
+    "hl": "en",
+    "gl": "US"
+  },
+  "playlist": {
+    "playlist_id": "PLrAXtmErZgOeiKm4sgNOknGvNjby9efdf",
+    "title": "Example playlist",
+    "link": "https://www.youtube.com/playlist?list=PLrAXtmErZgOeiKm4sgNOknGvNjby9efdf",
+    "channel": {
+      "name": "Example"
+    },
+    "video_count_text": "10 videos"
+  },
+  "videos": [
+    {
+      "position": 1,
+      "video_id": "8jPQjjsBbIc",
+      "title": "Example video",
+      "link": "https://www.youtube.com/watch?v=8jPQjjsBbIc",
+      "views_text": "1,000 views",
+      "length": "10:00"
+    }
+  ],
+  "meta": {
+    "source": "youtube",
+    "elapsed_s": 0.4
+  }
+}

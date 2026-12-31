@@ -1,0 +1,71 @@
+{
+  "search_parameters": {
+    "engine": "/v1/google/ads/creative",
+    "advertiser_id": "AR16735076323512287233",
+    "creative_id": "CR01003845904182018049",
+    "region": "DE"
+  },
+  "creative": {
+    "creative_id": "CR01003845904182018049",
+    "advertiser_id": "AR16735076323512287233",
+    "advertiser_name": "Nike, Inc.",
+    "payer_name": "Nike, Inc.",
+    "format": "image",
+    "transparency_url": "https://adstransparency.google.com/advertiser/AR16735076323512287233/creative/CR01003845904182018049?region=DE",
+    "last_shown": "2026-11-25",
+    "last_shown_timestamp": 1795615650,
+    "category": "Apparel & Accessories",
+    "variations": [
+      {
+        "preview_script_url": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&creativeId=467086381842"
+      }
+    ],
+    "targeting": {
+      "demographics": {
+        "included": true,
+        "excluded": false
+      },
+      "geography": {
+        "included": true,
+        "excluded": false
+      },
+      "contextual": {
+        "included": false,
+        "excluded": false
+      }
+    },
+    "region_stats": [
+      {
+        "region_id": 2276,
+        "region": "DE",
+        "impressions_min": 1000,
+        "impressions_max": 2000,
+        "first_shown": "2023-03-06",
+        "last_shown": "2024-08-27",
+        "platforms": [
+          {
+            "platform": "shopping",
+            "impressions_min": 1000,
+            "impressions_max": 2000
+          }
+        ]
+      }
+    ],
+    "eea_stats": {
+      "impressions_min": 3000,
+      "impressions_max": 4000,
+      "first_shown": "2023-03-01",
+      "last_shown": "2024-08-27",
+      "platforms": [
+        {
+          "platform": "shopping",
+          "impressions_min": 2000,
+          "impressions_max": 3000
+        }
+      ]
+    }
+  },
+  "meta": {
+    "source": "google_ads_transparency"
+  }
+}

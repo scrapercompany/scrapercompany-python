@@ -1,0 +1,21 @@
+{
+  "search_parameters": {
+    "engine": "/v1/google/shorts",
+    "q": "funny cats"
+  },
+  "short_videos_results": [
+    {
+      "position": 1,
+      "title": "Ranking Funny Cat Moment",
+      "link": "https://www.youtube.com/shorts/M93h41hyPsM",
+      "video_id": "M93h41hyPsM",
+      "thumbnail": "https://i.ytimg.com/vi/M93h41hyPsM/oar2.jpg",
+      "views_text": "18M views"
+    }
+  ],
+  "total": 1,
+  "meta": {
+    "source": "google_shorts",
+    "elapsed_s": 1.1
+  }
+}

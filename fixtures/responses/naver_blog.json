@@ -1,0 +1,21 @@
+{
+  "search_parameters": {
+    "engine": "/v1/naver/blog",
+    "query": "seoul hotel",
+    "page": 1,
+    "start": 1,
+    "limit": 15
+  },
+  "count": 1,
+  "posts": [
+    {
+      "position": 1,
+      "title": "Best Seoul Hotels Guide",
+      "url": "https://blog.naver.com/traveler/224506259165",
+      "domain": "blog.naver.com",
+      "author": "Seoul Travel Notes",
+      "snippet": "Complete review of central Seoul hotels near Myeongdong and Gangnam.",
+      "thumbnail": "https://blogthumb.pstatic.net/MjAyNjEy/sample.jpg"
+    }
+  ]
+}

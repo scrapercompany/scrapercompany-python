@@ -1,0 +1,62 @@
+{
+  "source": "agoda",
+  "property_id": "746293",
+  "total": 5291,
+  "offset": 0,
+  "limit": 10,
+  "rating_scale": 10.0,
+  "next_page_token": "2",
+  "count": 2,
+  "pages_fetched": 1,
+  "reviews": [
+    {
+      "source": "agoda",
+      "review_id": "1180961352",
+      "rating": 10.0,
+      "title": "Exceptional",
+      "text": "Good service clean and well priced",
+      "date": "2026-09-13",
+      "author": "Guest A",
+      "author_country": "Egypt",
+      "trip_type": "Couple",
+      "stay_date": "2026-09-10",
+      "room_type": "Superior King",
+      "management_reply": "Dear Guest, thank you for staying with us.",
+      "helpful_votes": 0,
+      "provider": "agoda",
+      "stay_info": "Stayed 3 nights",
+      "management_reply_date": "2026-09-21",
+      "rating_scale": 10.0
+    },
+    {
+      "source": "agoda",
+      "review_id": "1187623323",
+      "rating": 9.0,
+      "text": "Location + food + ambience",
+      "negative_text": "Warm aircon",
+      "date": "2026-09-22",
+      "author": "Guest D",
+      "author_country": "Australia",
+      "trip_type": "Group",
+      "stay_date": "2026-09-18",
+      "helpful_votes": 0,
+      "provider": "booking",
+      "rating_scale": 10.0
+    }
+  ],
+  "provenance": {
+    "schema_version": 1,
+    "observation_id": "rateobs_a84d8c8e368f9625974317eb8c53a860",
+    "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+    "observed_at": "2026-10-03T05:30:00.000Z",
+    "source": "agoda",
+    "source_kind": "reviews",
+    "source_property_id": "746293",
+    "price_basis": "unknown",
+    "derivation": "upstream"
+  },
+  "elapsed_s": 1.42,
+  "collection_id": "ratecol_0123456789abcdef0123456789abcdef",
+  "observed_at": "2026-10-03T05:30:00.000Z",
+  "warnings": []
+}

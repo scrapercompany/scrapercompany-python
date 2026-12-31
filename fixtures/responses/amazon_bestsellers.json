@@ -1,0 +1,30 @@
+{
+  "search_parameters": {
+    "engine": "/v1/amazon/bestsellers",
+    "list_type": "bestsellers",
+    "category": "electronics",
+    "domain": "amazon.com",
+    "page": 1,
+    "url": "https://www.amazon.com/gp/bestsellers/electronics"
+  },
+  "title": "Amazon Best Sellers",
+  "count": 30,
+  "products": [
+    {
+      "rank": 1,
+      "asin": "B08JHCVHTY",
+      "title": "Blink Plus Plan with monthly auto-renewal",
+      "price": 10.0,
+      "price_text": "$10.00",
+      "currency": "USD",
+      "rating": 4.4,
+      "ratings_count": 282768,
+      "url": "https://www.amazon.com/dp/B08JHCVHTY",
+      "image": "https://images-na.ssl-images-amazon.com/images/I/example.jpg"
+    }
+  ],
+  "meta": {
+    "source": "amazon",
+    "elapsed_s": 0.9
+  }
+}

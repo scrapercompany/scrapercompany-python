@@ -1,0 +1,45 @@
+{
+  "search_parameters": {
+    "engine": "/v1/flightstats/airport",
+    "board": "arrivals",
+    "airport": "DPS",
+    "hour": 12,
+    "include_codeshares": true,
+    "limit": 50
+  },
+  "source_url": "https://www.flightstats.com/v2/flight-tracker/arrivals/DPS/?hour=12",
+  "title": "(DPS) Denpasar Ngurah Rai International Airport Arrivals",
+  "date_label": "15-Jan-2027",
+  "airport": {
+    "code": "DPS",
+    "iata": "DPS",
+    "icao": "WADD",
+    "name": "Denpasar Ngurah Rai International Airport",
+    "city": "Denpasar",
+    "country": "ID",
+    "timezone": "Asia/Makassar",
+    "active": true
+  },
+  "total_flights": 195,
+  "count": 1,
+  "flights": [
+    {
+      "flight_id": 1427438915,
+      "carrier_code": "TNU",
+      "carrier_name": "TransNusa",
+      "flight_number": "5104",
+      "flight_code": "TNU5104",
+      "is_codeshare": false,
+      "sort_time_utc": "2027-01-15T02:00:00.000Z",
+      "departure_time_24": "07:10",
+      "departure_time_ampm": "7:10AM",
+      "arrival_time_24": "10:00",
+      "arrival_time_ampm": "10:00AM",
+      "other_airport_code": "CGK",
+      "other_airport_city": "Jakarta",
+      "origin_airport_code": "CGK",
+      "origin_city": "Jakarta",
+      "url": "https://www.flightstats.com/v2/flight-tracker/TNU/5104?year=2027&month=1&date=15&flightId=1427438915"
+    }
+  ]
+}

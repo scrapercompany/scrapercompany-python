@@ -1,0 +1,37 @@
+{
+  "search_parameters": {
+    "engine": "/v1/pexels/videos",
+    "query": "ocean",
+    "page": 1
+  },
+  "query": "ocean",
+  "page": 1,
+  "total_pages": 100,
+  "total_results": 85563,
+  "has_more": true,
+  "videos": [
+    {
+      "id": 25961000,
+      "slug": "ocean-waves-boat",
+      "title": "Ocean waves",
+      "description": "Turquoise ocean waves.",
+      "width": 2160,
+      "height": 3840,
+      "duration": 12,
+      "fps": 60,
+      "aspect_ratio": 0.5625,
+      "tags": [
+        "ocean",
+        "sea"
+      ],
+      "video_url": "https://videos.pexels.com/video-files/25961000/example.mp4",
+      "preview_url": "https://videos.pexels.com/video-files/25961000/preview.mp4",
+      "thumbnail_url": "https://images.pexels.com/videos/25961000/thumb.jpg",
+      "url": "https://www.pexels.com/video/ocean-waves-boat-25961000/",
+      "created_at": "2024-06-10T21:19:04Z",
+      "photographer": "Creator Name",
+      "photographer_username": "creator",
+      "photographer_location": "Spain"
+    }
+  ]
+}

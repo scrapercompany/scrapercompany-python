@@ -1,6 +1,6 @@
 {
   "search_parameters": {
-    "engine": "google_play_search",
+    "engine": "/v1/google_play/search",
     "q": "spotify",
     "hl": "en",
     "gl": "us"
