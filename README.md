@@ -12,9 +12,6 @@ Sync and async clients, typed end to end, covering all **639 operations across 2
 pip install scrapercompany
 ```
 
-> The package is not on PyPI yet. Until then, install from this repository:
-> `pip install "git+https://github.com/scrapercompany/scrapercompany-python.git#subdirectory=python"`
-
 Python 3.9 or newer. Create an API key at [scrapercompany.com](https://scrapercompany.com) and export it:
 
 ```bash
